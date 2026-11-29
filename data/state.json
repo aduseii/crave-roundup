@@ -35,7 +35,6 @@
 "cf92f3e40f14": "2026-11-26T17:30:13+00:00",
 "cfe85cecb4e0": "2026-11-25T21:30:26+00:00",
 "d21f4e806813": "2026-11-29T15:30:13+00:00",
-"d74a18d9cbe8": "2026-11-22T15:30:14+00:00",
 "e1e1cc1a2399": "2026-11-29T15:30:13+00:00",
 "e6178d0aa819": "2026-11-24T20:00:12+00:00",
 "f4c1045014b8": "2026-11-23T17:30:12+00:00",
@@ -170,6 +169,12 @@
 "model": "gemini-3-flash-preview",
 "text": "\"My payments are substantial,\" 'Full House' star Candace Cameron Bure says. She is responding to 'Full House' star Jodie Sweetin's claim that she received a 1-cent residual check. (via AOL.com)"
 },
+"248f97c40409": {
+"at": "2026-11-29T17:36:01+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "“I think it wasn’t until People Magazine said, ‘We can run this story with or without you,’ that he just accepted that and ran with it,” ‘Spin City’ star Alan Ruck says. Ruck claims ‘Spin City’ star Michael J. Fox was forced to reveal his Parkinson’s diagnosis in 1998 after rumors led to people picking through his garbage for medicine"
+},
 "253ea600f6c3": {
 "at": "2026-11-24T17:32:51+00:00",
 "from_article": false,
@@ -265,6 +270,12 @@
 "from_article": true,
 "model": "gemini-flash-lite-latest",
 "text": "Mila Kunis revealed that she and her husband Ashton Kutcher have both shared on-screen kisses with Natalie Portman and Zoe Saldana. The 'Family Guy' star also reflected on the early days of their romance during an appearance on the \"Let’s Talk Off Camera\" podcast. (via Page Six)"
+},
+"37b187756662": {
+"at": "2026-11-29T17:35:47+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Friends' star Jennifer Aniston’s favorite New Balance 237 sneakers are currently on sale for $64 on Amazon. The actress reportedly wears the shoes \"a lot.\" (via Us Weekly)"
 },
 "37b946e19775": {
 "at": "2026-11-25T06:34:18+00:00",
@@ -374,6 +385,12 @@
 "model": "gemini-3-flash-preview",
 "text": "'Seinfeld' star Jason Alexander reveals he once pitched a spinoff for the series that never made it to TV. (via Parade Magazine)"
 },
+"5163a173d430": {
+"at": "2026-11-29T17:34:56+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Dad's Army' is being hailed as the British version of 'M*A*S*H' and the funnier sitcom of the two. The series is noted for focusing entirely on humor during World War II, while 'M*A*S*H' is known for its dramatic depth. (via Screen Rant)"
+},
 "52bfbba9e250": {
 "at": "2026-11-28T06:36:12+00:00",
 "from_article": false,
@@ -392,11 +409,29 @@
 "model": "gemini-3-flash-preview",
 "text": "'Will & Grace' star Eric McCormack reflects on his journey to the Hollywood Walk of Fame. (via IMDb)"
 },
+"544aa3f9e231": {
+"at": "2026-11-29T17:34:30+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "\"They thought, 'Oh yeah, the Nanny, we'll wipe the floor with her in two minutes.' But they never saw me coming!\" 'The Nanny' star Fran Drescher says of leading the SAG-AFTRA strike. (via TVLine)"
+},
 "55bf03970c55": {
 "at": "2026-11-22T17:34:08+00:00",
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Will & Grace' star Debra Messing shared a post mocking the NYC Mayor over the Rikers Island closure plan. The post referred to the mayor as \"NYC Mayor Ugandan Mamdani.\" (via Primetimer)"
+},
+"5cf79731c5be": {
+"at": "2026-11-29T17:35:34+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Full House' star Candace Cameron Bure recalls being \"mortified\" by a specific storyline on the sitcom. (via People)"
+},
+"5d107948f763": {
+"at": "2026-11-29T17:35:18+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Murderville' starring Will Arnett never received a second season at Netflix. (via IMDb)"
 },
 "5f4bf85d90e2": {
 "at": "2026-11-26T17:33:31+00:00",
@@ -415,6 +450,12 @@
 "from_article": false,
 "model": "gemini-flash-lite-latest",
 "text": "'Dig' stars Amy Poehler and Hugh Laurie discuss the surprise Season 1 finale heel turn and near-death experience (via IMDb)."
+},
+"60c3bb8e64da": {
+"at": "2026-11-29T17:33:16+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "Mike Love has passed away at the age of 85. 'Full House' star John Stamos is reportedly heartbroken following the news, which comes months after doctors urged Love to step back. 🕊️ (via Yahoo)"
 },
 "62686c6ffac6": {
 "at": "2026-11-27T17:34:57+00:00",
@@ -842,12 +883,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'South Park' S29 E6 will follow Stan, Kyle, and Cartman as they attempt to resolve power outages in South America. The town residents are determined to restore power to their consoles following the release of 'Grand Theft Auto VI'. (via Variety)"
 },
-"d74a18d9cbe8": {
-"at": "2026-11-22T15:32:12+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'SNL' star Bowen Yang made a cameo playing Jensen Huang during an opening sketch on the series. Yang left the show in 2025 during the middle of the season. (via Hollywood Life)"
-},
 "d827a45af4a4": {
 "at": "2026-11-29T06:36:00+00:00",
 "from_article": true,
@@ -932,6 +967,12 @@
 "model": "gemini-3-flash-preview",
 "text": "The 'South Park' season 29 finale features Kenny resurfacing inside 'Grand Theft Auto VI' after he was believed to have passed away in the season premiere. The episode also sees the town change its name back from South America to South Park as the community addresses local corruption. (via The Hollywood Reporter)"
 },
+"f137e028e033": {
+"at": "2026-11-29T17:35:10+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "“Tonight, I’ll cry myself to sleep. I can’t remember the last time I did that,” 'Full House' star John Stamos says in a tribute to Beach Boys founding member Mike Love. Love passed away on Friday at age 86. 🕊️ (via Deadline)"
+},
 "f263be636a4c": {
 "at": "2026-11-24T17:32:45+00:00",
 "from_article": true,
@@ -973,6 +1014,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "New episodes of 'Big City Greens' Season 5 starring Jenna Ortega will debut on Disney+ this week. The episodes 'Forever Christmas' and 'Skate Expectations' will arrive on the streaming platform three days before their Disney Channel premiere. (via ComingSoon)"
+},
+"f9ec219f24a2": {
+"at": "2026-11-29T17:35:26+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "One of the most ridiculous 'Saturday Night Live' sketches of all time trended on Twitter today. The trend comes as the show did not air a new episode. (via Yahoo)"
 },
 "fac6eaf9b04b": {
 "at": "2026-11-25T17:32:16+00:00",
@@ -1206,6 +1253,11 @@
 "edition": "morning",
 "name": "2026-11-29-morning",
 "time": "2026-11-29T06:30:12+00:00"
+},
+{
+"edition": "evening",
+"name": "2026-11-29-evening",
+"time": "2026-11-29T17:30:13+00:00"
 }
 ],
 "images": {
@@ -1252,6 +1304,10 @@
 "og:https://www.indiewire.com/criticism/shows/hunting-wives-season-2-review-netflix-reloads-1235230961/": {
 "at": "2026-11-27T07:05:04+00:00",
 "u": "https://www.indiewire.com/wp-content/uploads/2026/11/The-Hunting-Wives-Season-2-Malin-Ackerman-Netflix-series.jpg?w=650"
+},
+"og:https://www.indiewire.com/features/interviews/indiewire-honors-host-demi-adejuyigbe-interview-1235229729/": {
+"at": "2026-11-29T17:36:06+00:00",
+"u": "https://www.indiewire.com/wp-content/uploads/2026/11/DEMI-ADEJUYIGBE-1.jpg?w=650"
 },
 "og:https://www.thewrap.com/creative-content/tv-shows/amy-poehler-tina-fey-roast-los-angeles-thanksgiving/": {
 "at": "2026-11-27T17:35:02+00:00",
@@ -1309,6 +1365,10 @@
 "at": "2026-11-26T06:38:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/m9YtkXofPaqbumlFZ0GBVgi2KHS.jpg"
 },
+"tmdbperson:ashton kutcher": {
+"at": "2026-11-29T17:36:06+00:00",
+"u": "https://image.tmdb.org/t/p/w300/qJlM29jTncF9GpmE0PPVwbp5iPB.jpg"
+},
 "tmdbperson:aubrey plaza": {
 "at": "2026-11-25T06:35:42+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ejtGfjOAvUHBdVc3xTIV1HtJBi9.jpg"
@@ -1352,6 +1412,10 @@
 "tmdbperson:danny devito": {
 "at": "2026-11-25T06:35:42+00:00",
 "u": "https://image.tmdb.org/t/p/w300/6kO4IN7ndoIGw2JhyhAQN3SFmdx.jpg"
+},
+"tmdbperson:david schwimmer": {
+"at": "2026-11-29T17:36:06+00:00",
+"u": "https://image.tmdb.org/t/p/w300/XtKzJ9lM5Xwa7vCmE4xNHy6Owf.jpg"
 },
 "tmdbperson:devon scott": {
 "at": "2026-11-29T06:37:11+00:00",
@@ -1725,6 +1789,10 @@
 "at": "2026-11-28T17:35:09+00:00",
 "u": "https://image.tmdb.org/t/p/w780/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg"
 },
+"tmdbtv:full house": {
+"at": "2026-11-29T17:31:43+00:00",
+"u": "https://image.tmdb.org/t/p/w780/btUwsz9ttVBVyqtEyZvFBQFyJgv.jpg"
+},
 "tmdbtv:georgie & mandy's first marriage": {
 "at": "2026-11-23T17:33:38+00:00",
 "u": "https://image.tmdb.org/t/p/w780/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg"
@@ -1760,6 +1828,10 @@
 "tmdbtv:jam & jerusalem": {
 "at": "2026-11-24T06:34:01+00:00",
 "u": "https://image.tmdb.org/t/p/w780/uIsVoRXddUH0s5FWEKQKcxhlWQR.jpg"
+},
+"tmdbtv:jimmy kimmel live": {
+"at": "2026-11-29T17:36:06+00:00",
+"u": "https://image.tmdb.org/t/p/w780/taqVKvEmMlI2hs2g364fXWzv0ia.jpg"
 },
 "tmdbtv:last man standing": {
 "at": "2026-11-28T17:35:09+00:00",
@@ -1813,6 +1885,10 @@
 "at": "2026-11-28T06:36:51+00:00",
 "u": ""
 },
+"tmdbtv:parks and rec": {
+"at": "2026-11-29T17:36:06+00:00",
+"u": "https://image.tmdb.org/t/p/w780/v7FPlZuuwJZ6YwJggf3Jx5pZNAz.jpg"
+},
 "tmdbtv:pinwright's progress": {
 "at": "2026-11-29T06:37:11+00:00",
 "u": ""
@@ -1832,6 +1908,10 @@
 "tmdbtv:running point": {
 "at": "2026-11-27T07:05:04+00:00",
 "u": "https://image.tmdb.org/t/p/w780/xY3RLTXgV0IHmyPAE97p3ePWY1R.jpg"
+},
+"tmdbtv:sabrina the teenage witch": {
+"at": "2026-11-29T17:36:06+00:00",
+"u": "https://image.tmdb.org/t/p/w780/4PhaaA593zHfAyYUIXVWTih3qcD.jpg"
 },
 "tmdbtv:schitt's creek": {
 "at": "2026-11-27T17:35:02+00:00",
@@ -2391,6 +2471,28 @@
 "tags": [],
 "title": "‘Dancing’ Finale, a ‘Phony’ Epiphany, Nate Bargatze & Rob Lowe on Netflix"
 },
+"018645ae7d5c": {
+"channel_kind": "outlet",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "018645ae7d5c",
+"image": "https://i.ytimg.com/vi/mW9TYTw1I9o/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/watch?v=mW9TYTw1I9o",
+"outlet": "Entertainment Tonight",
+"people": [],
+"published": "2026-11-29T13:00:07+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "Bobby Flay and Brooke Williamson spill the E-Tea on their unconventional relationship and why there's a ring, but no plans for marriage.",
+"tags": [
+"Interview"
+],
+"title": "Brooke Williamson Reveals MOST SATISFYING Way to Beat Bobby Flay | Spilling the E-Tea"
+},
 "01c4e28fe38a": {
 "first_seen": "2026-11-25T06:30:11+00:00",
 "id": "01c4e28fe38a",
@@ -2706,6 +2808,28 @@
 "tags": [],
 "title": "Plot twist after plot twist 😉 #AllsFairPodcast"
 },
+"0373e4fbc3ae": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0373e4fbc3ae",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03MFRqUlFZbUIyTE5CVkp0V096U0tBMnNXOE1nQksydC1zMms2NG85MGhrN0FFdm9TdXdLaUQ3MDZUWHRUUjFpZTZyYUVsb3l4QldXbDNKWGw1dENrdWpsTUN3?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-28T21:35:58+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Saturday Night Live November 28 Repeat Episode To Feature Druski & The Strokes"
+},
 "037d7cff0050": {
 "first_seen": "2026-11-22T17:30:14+00:00",
 "id": "037d7cff0050",
@@ -2727,6 +2851,28 @@
 "summary": "",
 "tags": [],
 "title": "Recasting 10 ‘The Office’ Characters for 2026"
+},
+"03970f436362": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "03970f436362",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU29sMHhmdDRfVnctdTBUT2VVQVdpRXRVbk9CTWNJcmpXcUdtWVpOZ01fcFZxVU1saTk4cDZpbGx0cTRiT3hhOFc0V2lMZWhlanlFbC1QMF8xcHVMcS0yYTI5eElpTi02SEp1RHExMWNXNjFqamtPTXBSMkM4ZVdvb2czaw?oc=5",
+"outlet": "Variety",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T15:32:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Pays Tribute to The Beach Boys’ Co-Founder Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’"
 },
 "03a1756ec52d": {
 "first_seen": "2026-11-23T06:30:11+00:00",
@@ -2895,6 +3041,32 @@
 "tags": [],
 "title": "Trump tried to say “seditious” and it sounded like he was mispronouncing a new Black friend’s name"
 },
+"044b6ef1d999": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "044b6ef1d999",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZXU1enQ1bDFyRmpZM2loM2pfTmYyRkhNX3gtTzZNay1FY2IzOGFjVnBVaXhUZEM3bXJsZzRVQ3BidlRLUlN3THFOLUpHMkJwTmc3ZnVjUVdSYS10UzRpU3VlRzFORG01bGk4RFRhU0hheTNtUFczdDd2cEhQRUlZdkxjRF9YNTF0Y1hMX0tDTGxmYUNYR19oUmY0YTl3cW8?oc=5",
+"outlet": "People.com",
+"people": [
+"Candace Cameron Bure"
+],
+"published": "2026-11-29T14:59:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Candace Cameron Bure Says She Still Gets ‘Substantial’ Residual Checks for ‘Full House’"
+},
 "04633fdcf210": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -3046,31 +3218,6 @@
 "tags": [],
 "title": "Amanda Seyfried Needed Five-Factor Authentication To Read You Can See Everything"
 },
-"0500da51878e": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "0500da51878e",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/11/GettyImages-2249650691-1-e1795355915793.jpeg?fit=2210%2C1250&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/2026/11/22/what-did-bowen-yang-say-on-podcast-michael-rapaport/",
-"outlet": "Hollywood Life",
-"people": [
-"Bowen Yang"
-],
-"published": "2026-11-22T14:23:47+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Michael Rapaport called the 'SNL' alum 'problematic' after he apologized for slipping a controversial slur on his podcast, 'Las Culturistas.'",
-"tags": [
-"Interview"
-],
-"title": "What Did Bowen Yang Say on His Podcast? Inside the Backlash From Michael Rapaport"
-},
 "050a54e139b1": {
 "first_seen": "2026-11-28T06:30:14+00:00",
 "id": "050a54e139b1",
@@ -3114,6 +3261,28 @@
 "summary": "",
 "tags": [],
 "title": "'He's lovely': how Jennifer Aniston's boyfriend Jim Curtis is teaching Roxie Nafousi about love"
+},
+"0522e2310fdf": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0522e2310fdf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qMFdtVzJDQVZJY1ZabTFLaVNpOUhyVVFuaHRSVjRlVUV2dl8tdEkwTE1saEpkNzYxMUZFeFJnV01fLTRTMmJQdnV0ZzZBOHBvX3gyWWxoVTJPTWpyalBoSS1uQjFYc1VVWTFIZ3M4SXI?oc=5",
+"outlet": "Collider",
+"people": [],
+"published": "2026-11-29T11:01:12+00:00",
+"query": "\"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\" OR \"Aubrey Plaza\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Parks and Rec"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Perfect ‘Parks and Rec’ Cast if the Series Were Made in 2026"
 },
 "052f7e6dbf0e": {
 "first_seen": "2026-11-26T17:30:13+00:00",
@@ -3199,7 +3368,29 @@
 "strong": false,
 "summary": "Secrets don't stay hidden for long at Maxton Hall. Maxton Hall Season 3 premieres December 9, only on Prime Video. » Watch Maxton Hall on Prime Video: https://amzn.to/4a1Pcs9 » SUBSCRIBE: http://bit.ly/PrimeVideoSubscribe About Maxton...",
 "tags": [],
-"title": "James and Ruby’s Passionate Kiss | Maxton Hall | Clip | Prime Video"
+"title": "James and Ruby Share a Steamy Kiss | Maxton Hall | Clip | Prime Video"
+},
+"05a97fb6920a": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "05a97fb6920a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlBVME96V1RBUEdHc3hNU1pkZTNORXFwU3VJMEFzelVJWWpiTmxQcmlGY2V1SkpFT2VqcjBHS1RrcGp6cENEa3RURWpzZE11ZS1zWTZJOHdjZEdVenJmVEp5TERYTWtHSnNXQVc2WEp3Sy1xcl85SzFWMUhxbzY3a095SWVBcjEzSWh6RU9na1otbm1NWjJERTUwMkNwYUg3b2QyNllGM2YyRndKTDZ4WUpfQ1VuUkJyWFE?oc=5",
+"outlet": "Yahoo",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T15:08:31+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Pays Tribute To Beach Boys’ Mike Love After His Death At 85 With Original Art And Message"
 },
 "05c9b5bb1ece": {
 "first_seen": "2026-11-25T17:30:16+00:00",
@@ -3509,6 +3700,30 @@
 "Renewal"
 ],
 "title": "Ted Lasso Renewed For Season 5 At Apple TV"
+},
+"07191597f001": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "07191597f001",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFQnR3LTduU2hLelU5blVrX09yRjE0Um9KcldBMnAtdWVKd1NqRjhIb1JJMEtGdy01S0c1dGM5V1RTaHZuNWFOZVYtUW5oNlR2OUYyY2k4X2dpVWR2M01OcUt5YjZHWlk?oc=5",
+"outlet": "IMDb",
+"people": [
+"Fran Drescher"
+],
+"published": "2026-11-29T12:47:06+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Nanny"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Quote Of The Day By 'The Nanny' Star Fran Drescher: 'They Thought, 'Oh Yeah, The Nanny, We'll Wipe The Floor With...'"
 },
 "07683772e34b": {
 "first_seen": "2026-11-29T06:30:12+00:00",
@@ -4015,29 +4230,6 @@
 "tags": [],
 "title": "Late Night with Seth Meyers: Hoda Kotb, Matt Rogers"
 },
-"0a370fce67a9": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "0a370fce67a9",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxbUdUemtaMVMzOF9WVlhYQm1SUGVVQkFpM19fU2h3TVdoSTk2YXhEQUxHMGJLaVRmQUczUE96amlGaFBPU012WVExXzc3bjF6VG01cU9PWjl0dW1ZbW5OY09jNC0?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-11-22T08:29:58+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Revival",
-"Upcoming"
-],
-"title": "Sweet Valley High's Twin Stars Made Their Acting Debut On A Beloved '60s Sitcom's Revival"
-},
 "0a5a38e954f5": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -4057,6 +4249,28 @@
 "summary": "Step into the world of Blade Runner 2099, now streaming on Prime Video. » Watch Blade Runner 2099 on Prime Video: https://amzn.to/4jag2pN » SUBSCRIBE: http://bit.ly/PrimeVideoSubscribe About Blade Runner 2099: Cora, a fugitive turned Blade...",
 "tags": [],
 "title": "Lofi Spinner Ambience | Blade Runner 2099 | Prime Video"
+},
+"0a5fced8153f": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0a5fced8153f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2VvbkgwV3p5VEtfc2EtbWpXWmdZdFpObE55WDJLQlRCeE1BTElfVVpZZk96cWs5Ny1QQTJxam5Vek1GNXlHbVI0RkVCejIwRXdrOUZYc0NmWkdUTFhYb3NWM3dpTV9EMEFVOERnOVNQdHJYV3pGYTc3akhrRFktbEN0WDR2eVRDcUJfS0FYSGtDQnd4LUhNZlY1WC0xNlpoWFF1SA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-11-29T08:15:28+00:00",
+"query": "\"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\" OR \"Lisa Kudrow\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennifer Aniston’s Favorite Comfy Sneaker That She Wears ‘A Lot’ Are on (Rare!) Sale"
 },
 "0aa93c8143a7": {
 "first_seen": "2026-11-27T22:00:12+00:00",
@@ -4468,6 +4682,28 @@
 "tags": [],
 "title": "South Park’s season finale skewers billionaires and power-sucking datacentres via GTA VI"
 },
+"0b8b523dce60": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0b8b523dce60",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYnVrRFdabVlKalJHZEExNi1YbnVBUmsxUDVZUVB6V3NkUExuTTEzZGtZRW13b0hQWmRYWnR2R2FucUVOOFlFNkZza044NG9TTHhqdVNGc1FkNW5TZWpSV0FWTGhiWkRIMkRlMEpWWXVCWGRvN2dibHVkVExQUmh3NUFqbE5jNnlrelRvOWtiX29fTTBJZzZZM3U5Wkc1dWZrajQ0MGtBbVFGaXBoQWRnWElFZExTYnNhRzJNdFNzaVBWNEU?oc=5",
+"outlet": "Page Six",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T07:03:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos mourns Beach Boys legend Mike Love after bandmate’s death at 85: ‘Tonight, I’ll cry myself to sleep’"
+},
 "0b9f79b63bf2": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -4531,6 +4767,50 @@
 "summary": "",
 "tags": [],
 "title": "‘Two and a Half Men’ Hitting Free Streaming for the First Time via Deal With Pluto TV (Exclusive)"
+},
+"0bc9372d74b6": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0bc9372d74b6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HVXpUWXd6Qy1IT1pBdU5NYUp6dkZaR2pvYzJ3U0k2QVk4NXJYT3JrdVRnR0dwaW94VG1OdkZaeTdCcU4yOTBuZEI1UVdfZjZLWXlDT3J0Ni14aGZieFFHSllR?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-28T21:33:05+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Live: Zendaya, Renate Reinsve, Lucy Woodward"
+},
+"0bd469f94f80": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0bd469f94f80",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHVWtGSDU5R2FPeXhjQzNYaTBGTGQxTzVuZk5nVm5EMkp2SmFhbnNNdkxJVVZ6b3NicmcxYWVVS0JDQkNBM2F6T2pGa1FzbHFIWGZiQlRKYUNIMm5MSXNtZE9NdmlLVjdqOVRN?oc=5",
+"outlet": "Comic Book Resources",
+"people": [],
+"published": "2026-11-29T15:04:25+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Simpsons Is Finally Upgrading Its Dumbest Character After 37 Years"
 },
 "0bfe0b851ed5": {
 "first_seen": "2026-11-24T06:30:13+00:00",
@@ -4899,6 +5179,28 @@
 "summary": "",
 "tags": [],
 "title": "John Stamos Worries His Toupee Might Fly Off During Windy Macy's Thanksgiving Parade"
+},
+"0dbd5abe84a7": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "0dbd5abe84a7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uLUtIQlVkUEx6VEhuSUJXN1VxN3FCSUFqc0k3aEh0a3BwLVgzRVBmQ2k3cC1IdVI0Mmlfa3liTjNfMjF0blRESEVBM09VNEpCNEt1TDJKMXd2eFJOdHNsMnd5eEFiTjRERzhCaTl6REs1cFhsTTdQckxBWQ?oc=5",
+"outlet": "Comic Book Resources",
+"people": [],
+"published": "2026-11-29T04:53:00+00:00",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Sabrina the Teenage Witch"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sabrina the Teenage Witch Officially Begins a Complex New Era"
 },
 "0dc569ad38cb": {
 "first_seen": "2026-11-24T17:30:13+00:00",
@@ -7272,6 +7574,28 @@
 "tags": [],
 "title": "Sometimes you just need to focus on yourself. #CulpaTuya #GabrielGuevara #PrimeVideo"
 },
+"197ec3cd0b7f": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "197ec3cd0b7f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xeG5BREhGcXpDRGw3OWx5dVBmTWRPV3pQVGRYaXVnbGdIYWZoaEdVQUd1bHcyVjE5Q1lpR05hRVNQOFd2eDB5R0ZaNFFGVDczeEFrWUhvRXVaVlBfWldnVU80Vzhhbms?oc=5",
+"outlet": "IMDb",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T06:44:50+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’"
+},
 "198363738eeb": {
 "first_seen": "2026-11-26T17:30:13+00:00",
 "id": "198363738eeb",
@@ -7993,6 +8317,28 @@
 "tags": [],
 "title": "Lili Reinhart’s R-Rated Horror Movie Heading to Hulu Very Soon"
 },
+"1c903a621456": {
+"channel_kind": "talk",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "1c903a621456",
+"image": "https://i.ytimg.com/vi/YDYlcCbWgVk/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/shorts/YDYlcCbWgVk",
+"outlet": "The Daily Show",
+"people": [],
+"published": "2026-11-29T16:00:24+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "",
+"tags": [
+"Arrest"
+],
+"title": "If RFK Jr. wasn’t behind a podium, he’d get arrested by airport security @RonnyChieng"
+},
 "1c90c1acd5ff": {
 "first_seen": "2026-11-25T17:30:16+00:00",
 "id": "1c90c1acd5ff",
@@ -8191,6 +8537,26 @@
 "summary": "",
 "tags": [],
 "title": "30 Years Later, Danny DeVito’s Beloved Fantasy Classic Gets a New Streaming Home"
+},
+"1d51375bce95": {
+"channel_kind": "streamer",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "1d51375bce95",
+"image": "https://i.ytimg.com/vi/YBLjENNB6ew/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/shorts/YBLjENNB6ew",
+"outlet": "Prime Video",
+"people": [],
+"published": "2026-11-29T16:00:30+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "It had to start somewhere. Blade Runner 2099 is now streaming on Prime Video. About Blade Runner 2099: Cora, a fugitive turned Blade Runner, partners with Olwen, a dying Replicant, to hunt a runaway in a reborn Los Angeles.",
+"tags": [],
+"title": "Lore drop. #BladeRunner2099 #HunterSchafer #PrimeVideo"
 },
 "1d95c0603510": {
 "first_seen": "2026-11-27T17:30:11+00:00",
@@ -9678,6 +10044,28 @@
 ],
 "title": "Arnold Schwarzenegger’s Son Joseph Baena Joins ‘Baywatch’ Reboot as Livvy Dunne’s Love Interest"
 },
+"23d898c879d4": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "23d898c879d4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMWG9lQ2U3c3VKdHB4QnhTcmdvUzY0ME1BNElDTWJLUG5xaUlGLTczZ1Ata1REZHpUcllXUU9QNUhYNldrVTlUWnNsMmY3VVVOV3c?oc=5",
+"outlet": "IMDb",
+"people": [
+"Tisha Campbell"
+],
+"published": "2026-11-29T06:41:21+00:00",
+"query": "\"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\" OR \"Tisha Campbell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘One Last Shot’: Tisha Campbell Shares Heartbreaking Inspiration Behind Powerful Lifetime Movie"
+},
 "23d9d27b5f51": {
 "first_seen": "2026-11-26T17:30:13+00:00",
 "id": "23d9d27b5f51",
@@ -10305,6 +10693,30 @@
 ],
 "title": "Every Season of Beloved Marlon Wayans Sitcom Is Coming to Netflix"
 },
+"26542e1c1731": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "26542e1c1731",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFRHVaelctNmw5UEpkMVpsWk1ERUMzN2JQVFh6R2VyU0RuejctcGlnU1VHQm9HSTFweUZsV2J2Nkd5c094ZFI2MldiWDRYSGV1cmFKblJB?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T06:12:12+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Shane Gillis Addresses ‘SNL’ Monologue Backlash, Says He Promised the Show There Would Be “No Controversy”"
+},
 "265a4e933b76": {
 "first_seen": "2026-11-23T20:30:16+00:00",
 "id": "265a4e933b76",
@@ -10765,6 +11177,28 @@
 "Upcoming"
 ],
 "title": "Sheryl Lee Ralph-Produced ‘Until Everyone Is Seen’ Sets World AIDS Day Premiere on Hulu (Exclusive)"
+},
+"296d1552f41f": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "296d1552f41f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OLUZvaDdjTUVsZ3AyMzdpTU1TUERVNF9pRFNGMGc1cXI1RDZDaUwyWjRac2RmOHdycWRPb1YyWEJWYnJPM3pScHFxdjZab0hBU2ROSm11YU16WWdkRTB2RmhhTDBZQQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T06:35:27+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Speaks Out After the Death of His Friend Mike Love"
 },
 "297d2a3cebe6": {
 "first_seen": "2026-11-25T06:30:11+00:00",
@@ -11231,6 +11665,26 @@
 "summary": "",
 "tags": [],
 "title": "Hoda Kotb shares the details of the upcoming 100th Macy’s Thanksgiving Day Parade"
+},
+"2c283abcb8fc": {
+"channel_kind": "outlet",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "2c283abcb8fc",
+"image": "https://i.ytimg.com/vi/87RDbzC7TgE/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/watch?v=87RDbzC7TgE",
+"outlet": "Entertainment Tonight",
+"people": [],
+"published": "2026-11-29T15:00:14+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "‘Real Housewives of New York’s Erin Lichy gives ET’s Brice Sander an exclusive tour of her estimated $9 million townhouse in New York City’s Upper West Side, spanning nearly 7,000 square feet.",
+"tags": [],
+"title": "RHONY House Tour! Inside Erin Lichy’s ECLECTIC Townhouse: Parlor, Closet and THAT CHAIR! (Exclusive)"
 },
 "2c3514d41827": {
 "first_seen": "2026-11-24T17:30:13+00:00",
@@ -12653,6 +13107,28 @@
 "tags": [],
 "title": "\"Turtle Island” author Sean Sherman on how to be an ally to Native Americans on Thanksgiving"
 },
+"325bbd1b7a9c": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "325bbd1b7a9c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS00xM0xWZDdzVHIxUi1LM1lEYnNQQVJfbXVWSkZNN2s2dktwdk1wWl9oeVVVVDM2ekNwNVJsOWlrVU92ZXpuajZaOVhJMkgxXzhBV2dMZHd4MjBnczR1RndmTHVUSExOZ1V2bmMzLUdvNmtQSXF3SDlYdTZNLUEzWF9hVGd3dTFJOWlOSVhKY0VSX19TQjBSNnByUDY0eE04aEpBQTU3UQ?oc=5",
+"outlet": "People.com",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T15:00:03+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Shares Emotional Tribute to Beach Boys’ Mike Love After His Death: ‘Tonight, I’ll Cry Myself to Sleep’"
+},
 "32669791666a": {
 "first_seen": "2026-11-29T06:30:12+00:00",
 "id": "32669791666a",
@@ -13427,6 +13903,28 @@
 "summary": "",
 "tags": [],
 "title": "10 Years Later, ‘Two and a Half Men’ Star Officially Returns to CBS"
+},
+"36349baed367": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "36349baed367",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMGdXUGNseXpvRTZlYkdNTndjTXhFZ0RjeEJrUHpqdm1lZ3g2Nk9lNWlMZmpUU0paOVRTb2lWaDlBVHJIVFZSMmE0NldhSEtNaF9qMmpkeTF2cDFpdTl3WE1zV253a0NiUHNmVXViWFZrMDZKeDZ1My1Cb3RwaGd0bg?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kristen Bell"
+],
+"published": "2026-11-29T13:13:45+00:00",
+"query": "\"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\" OR \"Alyson Hannigan\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "EXCLUSIVE: Dax Shepard Hits Back at Claims About Kristen Bell Marriage"
 },
 "363e7aabcae0": {
 "first_seen": "2026-11-27T07:00:14+00:00",
@@ -16065,6 +16563,27 @@
 "tags": [],
 "title": "Get Real | Winners of Dancing with The Stars"
 },
+"42a25633c3ca": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "42a25633c3ca",
+"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/11/GettyImages-467081934-1-e1795962490555.jpg?fit=1758%2C995&quality=89&ssl=1",
+"kind": "article",
+"link": "https://hollywoodlife.com/feature/who-was-pj-gallagher-5586816/",
+"outlet": "Hollywood Life",
+"people": [],
+"published": "2026-11-29T15:30:32+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The 'Young Offenders' star made Ireland laugh for more than two decades on TV, radio and the stand-up stage. Here's what we know so far.",
+"tags": [
+"Death"
+],
+"title": "Who Was PJ Gallagher? All About the Irish Comedian Who Died at 51"
+},
 "4336dc11944c": {
 "channel_kind": "outlet",
 "first_seen": "2026-11-28T17:30:13+00:00",
@@ -16804,7 +17323,7 @@
 "Julie Bowen"
 ],
 "published": "2026-11-29T03:59:20+00:00",
-"query": "\"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\" OR \"Julie Bowen\"",
+"query": "\"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\" OR \"Kelsey Grammer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17926,26 +18445,6 @@
 "tags": [],
 "title": "Miley Cyrus and Maxx Morando’s Desert Wedding: All the Celebs and Family Who Attended"
 },
-"4aa6ab86b763": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "4aa6ab86b763",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaFpFX0x3VGRlbnNNcTI1UDhXV2FlVWhmM3QxMlZwMU5UYzlIbksza0E0U0pvZkJkV012SVJQWk4xWlpqN214TDI0WkZ2dGZnUjR0ZGVjYjFDRGpLdWxLaVVQS1A5QVlVRk1NYTkwS2ZqMGsxV1ZhUWZXWEdhOEJnbTUzbE13S1Y5ZGRsN2NHSQ?oc=5",
-"outlet": "Collider",
-"people": [],
-"published": "2026-11-22T11:44:12+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": false,
-"summary": "",
-"tags": [],
-"title": "‘Widow’s Bay’ Season 2 Is Changing the Show’s Formula in Exactly the Right Way"
-},
 "4addf823e66d": {
 "first_seen": "2026-11-28T06:30:14+00:00",
 "id": "4addf823e66d",
@@ -18798,6 +19297,28 @@
 "tags": [],
 "title": "‘South Park’ Celebrates ‘GTA VI’ But Outages, AI Data Centers & Zombie Kenny Stand In The Way In Season 29 Finale"
 },
+"4e293c00adb3": {
+"channel_kind": "talk",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "4e293c00adb3",
+"image": "https://i.ytimg.com/vi/ZXZV51giYUE/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/shorts/ZXZV51giYUE",
+"outlet": "The Tonight Show Starring Jimmy Fallon",
+"people": [],
+"published": "2026-11-29T16:00:16+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "#EthanHawke delivered the quote of the year during his interview with #AmeliaDimoldenberg 😭"
+},
 "4e6187a99927": {
 "first_seen": "2026-11-24T17:30:13+00:00",
 "id": "4e6187a99927",
@@ -19087,6 +19608,27 @@
 "tags": [],
 "title": "Jennifer Aniston Has Been Wearing These ‘It’-Girl Jeans for Decades,  And They’re Finally on Sale"
 },
+"50076ee03862": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "50076ee03862",
+"image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2150634316.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/music/news/john-stamos-mike-love-tribute-1236960356/",
+"outlet": "Variety",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T15:32:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "John Stamos has paid tribute to his Beach Boys bandmate Mike Love, writing on Instagram, “Tonight, I’ll cry myself to sleep.” “I can’t remember the last time I did that. I’ve spent so much of my life celebrating the joy that he brought.",
+"tags": [],
+"title": "John Stamos Pays Tribute to The Beach Boys’ Co-Founder Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’"
+},
 "505a0bc0fccf": {
 "first_seen": "2026-11-27T13:55:13+00:00",
 "id": "505a0bc0fccf",
@@ -19246,6 +19788,27 @@
 "summary": "",
 "tags": [],
 "title": "Netflix To Stream Jenna Ortega and Natalie Portman’s ‘The Gallerist’ Outside the United States"
+},
+"5163a173d430": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "5163a173d430",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/tsdmash_fe146.jpg",
+"kind": "article",
+"link": "https://screenrant.com/dads-army-funnier-than-mash/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-11-29T15:30:18+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Much in the same way that M*A*S*H allowed audiences to laugh through their post-war pain, Dad's Army managed to make World War II funny.",
+"tags": [],
+"title": "The British Version Of M*A*S*H Was Hands Down The Funnier Sitcom"
 },
 "516c13d8f57e": {
 "first_seen": "2026-11-24T06:30:13+00:00",
@@ -19573,6 +20136,26 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith Makes Surprise Cameo for Tatyana Ali in DWTS Finale"
+},
+"52444cc93d92": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "52444cc93d92",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQnZjTWpBN21IdlFtLW1GZzQ5V0RtSDAxZ080dVc4SGR6a2pTbWswRmhmNXhSZWdOaExDdWN4V29rc19RNFlwNVFJblBaMmxEV01PLTJQVnF4T2c2UmtVVDNYR3pBR3JINUhTOXFrQTJLellWcm1uVVZmeDBBVDY2MFFBTQ?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-11-29T15:52:00+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": false,
+"summary": "",
+"tags": [],
+"title": "Why Will Arnett's Murderville Never Got A Second Season At Netflix"
 },
 "52484782240d": {
 "first_seen": "2026-11-29T06:30:12+00:00",
@@ -20426,6 +21009,27 @@
 ],
 "title": "‘Georgie & Mandy’s First Marriage’ First Look: ‘Cheers’ Vet John Ratzenberger on His Guest Spot"
 },
+"55cf48aa4962": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "55cf48aa4962",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Alan-Ritchson-and-Arnold-Schwarzenegger.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2232060-new-prime-video-releases-this-week-november-30-december-6",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-11-29T17:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Amazon Prime Video’s new TV and movie releases for the week of November 30-December 6 include Alan Ritchson and Arnold Schwarzenegger’s new movie and more. Directed by Adam Shankman, The Man with the Bag is a Christmas action comedy.",
+"tags": [
+"Streaming"
+],
+"title": "Alan Ritchson & Arnold Schwarzenegger’s New Movie & More Prime Video Releases This Week"
+},
 "55dd9bb130eb": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -20712,6 +21316,28 @@
 "summary": "",
 "tags": [],
 "title": "Lines In Young Sheldon That Are More Important Than You Think"
+},
+"56b36c666dad": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "56b36c666dad",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KMHRSSWRxNkpnN0FqUzhQSWdPU2thNGlXMTVwN2ozX2hUcVdWRHE5SE1NcG9aY0l6RjVYMEdxdDl5Y2VPLVNndjR0d1l1RmFoMC1ZRnZBanVGTXdlWmZZLWZwUmhFRU10cnc?oc=5",
+"outlet": "IMDb",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T16:08:58+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Pays Tribute to The Beach Boys’ Co-Founder Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’"
 },
 "56c320d7ef0b": {
 "first_seen": "2026-11-27T17:30:11+00:00",
@@ -21443,6 +22069,28 @@
 "tags": [],
 "title": "John Mulaney’s ‘Jimmy Kimmel Live’ Appearance Will Feature Something ‘Unexpected’ That Has His Wife Olivia Munn Shocked (Video)"
 },
+"5a6eb15e3b13": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "5a6eb15e3b13",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45SGxFUzN5RWJxSm93djVTZmpWWWswb19UQnByOWZfUmxIRy1wWGI1VXNrNXZuZnAtMkxEaTU1Q3hwUlBhd1d0V2VvMm40bEN1b0V0RlcybGt1UnZxX0h1ZTlqcm1wNk1BMjl4Snc5eEFqUERyRzZYbjBlZjk?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-11-29T01:09:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘SNL’ Star Names the Sketch He’d Like to Permanently Delete"
+},
 "5aa6f75e039e": {
 "first_seen": "2026-11-24T17:30:13+00:00",
 "id": "5aa6f75e039e",
@@ -21751,6 +22399,30 @@
 "tags": [],
 "title": "Late Night with Seth Meyers: The Meyers Family, Tina Fey, Amy Poehler"
 },
+"5c7de43fe046": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "5c7de43fe046",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNHllSDg0Nk5fT3lBbHV1VDJZT0VkdnVOdTk5eWowOVNkNVpXNlJzclQwcTlqelBRREhjSDRRbXItdjdyWDFJOTZBNTFzNFc2Q2NHZ1VvSEFUWm92R3FLM0JjS2l3ZmVyeXJ4X3F1aTcwbHRQaGhGRThHaHJmQ2xSc1BB?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-11-29T10:00:00+00:00",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ted Lasso"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "NEWS OF THE WEEK: Ted Lasso renewed for Season 5"
+},
 "5cb9a9aa93e8": {
 "first_seen": "2026-11-24T17:30:13+00:00",
 "id": "5cb9a9aa93e8",
@@ -21837,6 +22509,32 @@
 "tags": [],
 "title": "DWTS Finale: Winner Ezra Frech REACTS to Losing Prosthetic Leg Mid-Performance"
 },
+"5cf79731c5be": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "5cf79731c5be",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSmlmZUFjaXQ5ZS1uTk9Sc1VfZ3duc0ZrRjB0T3V2cFY5OFhCc183N2xNRmYxYUd3VEN5a043UlF1eVR1MFBDRlhMWk5lMXJxNHBndGxlWWVCRE9JUzI0NGo4NDJXT1htSEpmU0d5aVktWWY3MmNXTlNmYW5zRVh2ZjUzbU5UczQzaU9GRGNpZXZjd0pTbG9qblVDSQ?oc=5",
+"outlet": "People.com",
+"people": [
+"Candace Cameron Bure"
+],
+"published": "2026-11-29T11:59:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Candace Cameron Bure Recalls One ‘Full House’ Storyline That Left Her ‘Mortified’"
+},
 "5d0fc92af180": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-27T17:30:11+00:00",
@@ -21858,6 +22556,26 @@
 "summary": "Happy Thanksgiving! Only Murders in the Building is now streaming on Hulu and Hulu on Disney+. SUBSCRIBE TO HULU'S YOUTUBE CHANNEL Subscribe to our YouTube for the latest shows & updates.",
 "tags": [],
 "title": "Thankful for neighbors who feel like family... and whoever brought the dips. 💛 #OMITB"
+},
+"5d107948f763": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "5d107948f763",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SVUtLZHhxT3RuNTJBOGJrdHJ3SUhZUFdLV055dWVLZnk1SzN3anBDcVlTczIyWUd3Qk00YjFibVM0VDBsMlRKZzdCYjg5ZHR5N2lkanlJUmpzcVE0VGdGWVVMQXJpeDR4dkE?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T16:53:02+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": false,
+"summary": "",
+"tags": [],
+"title": "Why Will Arnett's Murderville Never Got A Second Season At Netflix"
 },
 "5d2a90e499f6": {
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -22446,6 +23164,32 @@
 "summary": "",
 "tags": [],
 "title": "‘Dig’: Amy Poehler and Hugh Laurie dish on that surprise Season 1 finale heel turn and near-death experience"
+},
+"60c3bb8e64da": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "60c3bb8e64da",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWUxIa0ZDeG9xOXFmNDdISmprT0lCQ1FyN09nTDA2MVZiR2tvSVQ0OUJMc0ZtalpFNTRieWk5eGJDMms3Nm9EWVJnSkNoUUJoMEVSSDRaMWcwV2xNODFsNG5LclU1SWtrLWhoWU53NDAwVzB0TFAySnRMMHJaZUFGTGVaQ3RFZXJOdTZtSFNBRVduczNmWDlvVHh1WnBwRnYteUVCdzk4TUZjc3lyOEdVY2htWVdkQQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T09:59:34+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death"
+],
+"title": "‘Full House’ Star John Stamos Heartbroken as Mike Love Dies at 85, Months After Doctors Urged Him to Step Back"
 },
 "60d4be1d9c97": {
 "first_seen": "2026-11-25T17:30:16+00:00",
@@ -23371,6 +24115,28 @@
 "tags": [],
 "title": "Nate Bargatze Unleashes Thanksgiving Hot Takes in ‘Tonight Show’ Rant"
 },
+"6654e9fc5fed": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "6654e9fc5fed",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdVNIUGQxOTd2LURKSENIX2N0UmZ4bjdyZndwbXU2TTRIOTAyVmo4YXlITEdCQ3lES2lpakk5YXlrWWdqcGY2YVoyU3VNWDBPR0trUDJySHBVWDdsb1Q0bFZsXzJSWG9qRk1JdHh0VjBWS1Q5c2NnOEc0TmtNZE1uYWx5OHZqcVJQWEhV?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T10:53:38+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Pays Tribute To 'Beach Boys' Co-Founder Mike Love"
+},
 "665854a5bbff": {
 "first_seen": "2026-11-28T06:30:14+00:00",
 "id": "665854a5bbff",
@@ -24093,6 +24859,30 @@
 "tags": [],
 "title": "It's called fun. #Exmas #LeightonMeester #RobbieAmell #PrimeVideo"
 },
+"6a31abf4f67a": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "6a31abf4f67a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU0hWSG1LMW9NRnRQVEcxNUZiUl81WjBzZExDXzlUa2RjOFpEX0EwaFhYOGo1Rm5yb0VPemNzLWFTSjhyclZJa2tOamV3MmllaFBjYUMxUUdvRnd0OVBwUExXYks0ZHNab0dtVzJjMHRLSDRXd0JmNHRQMHM0UHFQUzVNVTJHQnV6djBvM0NtRXJwSkQ0SkViUnlTbWNIclJBS2dkT1FkVWs2WkpXSkZLRWFOVGVqam5GLU14NjlTZw?oc=5",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-11-29T12:11:00+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician"
+},
 "6a4c473b5a79": {
 "first_seen": "2026-11-22T17:30:14+00:00",
 "id": "6a4c473b5a79",
@@ -24470,7 +25260,7 @@
 "people": [
 "Danny DeVito"
 ],
-"published": "2026-11-29T01:37:56+00:00",
+"published": "2026-11-29T15:55:40+00:00",
 "query": "\"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\" OR \"Rob McElhenney\"",
 "query_relevant": false,
 "rehash": false,
@@ -26036,6 +26826,30 @@
 ],
 "title": "Avengers: Doomsday | FINAL Official Trailer (2026)"
 },
+"737007b7a1fa": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "737007b7a1fa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBLeU8wYTdnX2ZsSXpiQnZZRXA2VEtnXzRqd2ZFazN0UHF0Z0ZfRVV3amFDTUxkU3VtRGt6MnZlVUZ2MGFlWEc1Vnc1aWhPSHVyX0lJLV9ncjQ3c0FhY0IzQ1otYXQ5bHhPUlE2d2UyTHlGSlEtX3NNMmZadDE?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Tim Allen"
+],
+"published": "2026-11-29T16:01:00+00:00",
+"query": "\"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\" OR \"Cedric the Entertainer\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Tim Allen and his wife of 20 years reveal their surprisingly low-key favorite date night activity"
+},
 "737a1cbc5c72": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-29T06:30:12+00:00",
@@ -26196,7 +27010,7 @@
 "Danny DeVito"
 ],
 "published": "2026-11-28T17:52:00+00:00",
-"query": "\"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\" OR \"Rob McElhenney\"",
+"query": "\"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\" OR \"Catherine O'Hara\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26273,6 +27087,28 @@
 "summary": "",
 "tags": [],
 "title": "“Only Murders in the Building” Plans New York Return for Season 7"
+},
+"7513eb20eefa": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "7513eb20eefa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9icjhIOVhRc2ZGcEpBLTltZmloYWxOZk42Sm9fcGhTdU9NQU5FZDV1VnRDMkxYNGlRVHpaRnR1Z1hBVDEzeTZJaDJDUThIaXZSRHRDRkxHWHJLblpGNUlTMXJualUwbkhMczV0X3RYZUswbU92eWZtakVB?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Jenna Ortega"
+],
+"published": "2026-11-29T15:50:15+00:00",
+"query": "\"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\" OR \"Nate Bargatze\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jenna Ortega Starring In New Fantasy Movie With Star Wars Alum"
 },
 "753148bc650c": {
 "first_seen": "2026-11-27T17:30:11+00:00",
@@ -26444,6 +27280,25 @@
 "tags": [],
 "title": "NBC faces backlash for airing anti-Israel ad during ‘SNL’s’ Thanksgiving special: ‘Maximize hatred of Jews and Israel’"
 },
+"75dfe2b21db8": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "75dfe2b21db8",
+"image": "",
+"kind": "article",
+"link": "https://www.indiewire.com/features/interviews/indiewire-honors-host-demi-adejuyigbe-interview-1235229729/",
+"outlet": "IndieWire",
+"people": [],
+"published": "2026-11-29T17:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "IndieWire Honors: The comedian known for his special \"Demi Adejuyigbe Is Going to Do One (1) Backflip\" talks his upcoming hosting gig, his \"Kung Fu Hustle\" Criterion essay, and one day becoming a filmmaker.",
+"tags": [],
+"title": "For Comedian Demi Adejuyigbe, Making Silly Videos Has Made Way for Getting Serious About Movies"
+},
 "76050fa558b2": {
 "first_seen": "2026-11-27T17:30:11+00:00",
 "id": "76050fa558b2",
@@ -26552,6 +27407,28 @@
 "tags": [],
 "title": "Inside the Family Lives of the ‘I Dream of Jeannie’ Cast"
 },
+"76b43b386364": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "76b43b386364",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYlN6Z0xITTI5YWF3akNqbzBZcGhZRDQwaU4zdjg2UlhCamRhWm5pM0tXQWhON3BXeGlMN1lYNElMNkM4WWJkT3M0eEU3VkZLdjZYclNFaHlWbWptel80ZV9YM2ZPSUtmaVBPeGZRcGJoVWY1WkNLclgxd0JvdWhYZUlJVQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-11-29T03:27:00+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"It's Always Sunny"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'It's Always Sunny' Star Celebrates Four Years of Sobriety With Emotional Message"
+},
 "76b5d4c894d4": {
 "first_seen": "2026-11-25T16:00:19+00:00",
 "id": "76b5d4c894d4",
@@ -26593,6 +27470,28 @@
 "tags": [],
 "title": "'Only Murders in the Building' red carpet – See the stars step out"
 },
+"76ee66075a29": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "76ee66075a29",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJaHp6RmtINmJudUc3QW1TSjJDNU1LVFBzbXRRd0swejAyUDZfMWw1RkZlZ3MwZ3ZsLXpYQ2Vha1FGNlYtYmplbkxpdVo3VUhOelFIb0tQRjBucUVnc0toQWVGQ081Y1Z3R1g0bi1iNjVtY29MVUE?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-11-28T22:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "“Is ‘SNL’ New Tonight (Nov. 28, 2026)? Host, Musical Guest Details"
+},
 "774193a903bb": {
 "first_seen": "2026-11-22T17:30:14+00:00",
 "id": "774193a903bb",
@@ -26600,7 +27499,7 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3RrZHpxN1VwZ2hLZFpXTkJtSTlSZkhoNjZwV0czbmxhb2Q2UW8tUmxEZERHU0JJMG56ZktfTXl3OFJfMnpzNld0ZEw5NGVuM1o5TUlzV0tmOHRBYXRfQVhpU2F6ZWJKVmtnTGoxTkdkMFdQZm5sZjBhSXk3aTE4ZWxtQ3pVXzNXQlR0UlcwRGlPSGIyNDBVS2E2VUdkZ9IBowFBVV95cUxPb0p4aGVzdEs3bWxGY2lRMWVubWJuazhRYkUxUnIwN196MGFtNDE5UU45NUVPMDJiZkZCa0xGR3lyclBhOVVpeEM0MGlzYjdDa3dNMGdyTjVzblVtakNrMjBIZjVWTS1WXzdLVkV3ZDBhVzZNQ1Znc3NmWlZFTHp0bElQdEpQZmdnUHM2bHJIMHNzcEVRTjdGdU5CN19iQmlTWDRn?oc=5",
 "outlet": "ABC News - Breaking News, Latest News and Videos",
 "people": [],
-"published": "2026-11-22T10:01:40+00:00",
+"published": "2026-11-29T11:11:07+00:00",
 "query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
@@ -26727,6 +27626,30 @@
 "Interview"
 ],
 "title": "Shane Gillis SNL Monologue Backlash: Comedian Responds"
+},
+"77e47c807730": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "77e47c807730",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA0NW52NG1XaC1KOWN5VHU5TFo5RFFRVy1fZkNPZjRqOE9uSWdmcjFiSWloX19CNVVBRnNiV21WaGw4MzZOSWQxeXJ4WUczS24zMUt3SDdBWmNLaGk5SkV4dkwwNkRTaC01QXg0TmZWdjhKZ1dq?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-11-29T13:00:00+00:00",
+"query": "\"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\" OR \"Cedric the Entertainer\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Kerr Smith recalls being the last person Punk’d on original run of Ashton Kutcher’s show: ‘I was not laughing’"
 },
 "78358d672d8a": {
 "first_seen": "2026-11-28T17:30:13+00:00",
@@ -27473,6 +28396,28 @@
 ],
 "title": "‘Nobody Wants This’ Star Timothy Simons Reveals Biggest Season 3 Concern and Looks to Season 4: “They Burned One Another,  So They’re Even”"
 },
+"7d59406c337c": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "7d59406c337c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zVXhfZlRZOE5OQk1UMnBsQXljbnoxQ3BNb1B5MGFhZWNXaDd1cXFnMjh1V1Y2VVNzQlhrTGdNTmJIUTMtS1ZuZ2MtYW8yRU5yY0l5TklUaElKYW1kS3ZLQ3J5NlJmUmM?oc=5",
+"outlet": "IMDb",
+"people": [
+"Will Smith"
+],
+"published": "2026-11-29T15:49:43+00:00",
+"query": "\"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\" OR \"Will Smith\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'Hancock 2' Is Finally Moving Forward, Will Smith Delivers \"Special\" New Development"
+},
 "7d6d266c0522": {
 "first_seen": "2026-11-27T13:55:13+00:00",
 "id": "7d6d266c0522",
@@ -27813,6 +28758,28 @@
 "summary": "",
 "tags": [],
 "title": "'The Office' stars support Lucy Davis after Stage 4 breast cancer diagnosis"
+},
+"7f52db3f36b0": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "7f52db3f36b0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBdkZtOFBZMlZYLXlQZmI0RVFBVnRwSVdQMVkyeVQwZTVnU1BjUWZWOGNBRWZVa1hNUXZSQ2lEdXotUHY5V3pMbzQwWHFzMEUtd0hKRmw3MnBMRTZJUG41dC0tclNrSThmZ3c?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T16:56:23+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "A Gilligan's Island Actor Reprised Their Role In Another '60s Sitcom's Failed Reboot"
 },
 "7f6e25abb964": {
 "first_seen": "2026-11-29T06:30:12+00:00",
@@ -30610,7 +31577,7 @@
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kTFJnZU5VVVlyVkJoWGI4bkh3UmthZ083TXZZZnFvVzdVS2JoUmR3UTBsY3hUSXhINVZER2hraERuRlBOWE9lRE8wQlhHVjRURHdqLXRQcEJ1X1JxZmJ4S3RnRzJpUQ?oc=5",
 "outlet": "IMDb",
 "people": [],
-"published": "2026-11-29T15:16:56+00:00",
+"published": "2026-11-29T16:10:03+00:00",
 "query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
@@ -30624,6 +31591,30 @@
 "Revival"
 ],
 "title": "A Gilligan's Island Actor Reprised Their Role In Another '60s Sitcom's Failed Reboot"
+},
+"8bc5bfdda623": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "8bc5bfdda623",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ld1BXVkVnQkVJT3FRZFJrS2xvTGxJdkN4NV92dnpQMkd0YVJFZzdkZVFvWG83bGI4ZUJCcU5QSEZoTUZhRGJRR2NxTEVzeTlaaEE?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-28T17:59:12+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death"
+],
+"title": "Ray Tintori, Filmmaker and ‘SNL’ Alum Heidi Gardner’s Boyfriend, Dies at 43"
 },
 "8bdb3cce5224": {
 "first_seen": "2026-11-22T17:30:14+00:00",
@@ -31770,6 +32761,26 @@
 "tags": [],
 "title": "Betty Gilpin Was Nervous About Her Toe-Sucking Scene in The Lowdown"
 },
+"8fef99dcd6d1": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "8fef99dcd6d1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00anhBNkQxclpVenJBdGZXd3BiYWxyOWQ4clh5d2IwNmpWMjJRR1pSOEZCNGpyMnMzaHh5QU1RV1FoMTZNLWJueU9pNlRvMGRNMm1xMmY3eC1LUnZBTHp2NWxfOTlJZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T16:05:42+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": false,
+"summary": "",
+"tags": [],
+"title": "Why Will Arnett's Murderville Never Got A Second Season At Netflix"
+},
 "900705a51a54": {
 "first_seen": "2026-11-27T07:00:14+00:00",
 "id": "900705a51a54",
@@ -32006,6 +33017,28 @@
 "summary": "Dancing With the Stars’ Connor Wood is sharing his reaction to the internet’s perception of him. In an interview with The Hollywood Reporter published on Tuesday, November 24, ahead of the season 35 finale, the comedian said that while he was a fan favorite to some viewers, “The rest of the...",
 "tags": [],
 "title": "Connor Wood Joked About 'Villain' Status Before 'DWTS' Finale"
+},
+"9172a6630407": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "9172a6630407",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14d3RKOF9kbjJhUWJmR2FzY1NpUXRTbGJtWlJWYkRGMUxVR1VZUW5YY0hKbVRaVGlvNFRkTzdfcWRlYWk5Y0FaU3VwbGVyenVyYUQ2Y05WR3lxS0lHT2VxbE5SZEFxZVVqNFF6MlZQQzZBOG9G?oc=5",
+"outlet": "TMZ",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T15:18:15+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Mourns the Death of Close Friend Mike Love: 'I'll Cry Myself to Sleep'"
 },
 "9178d7b6f00d": {
 "channel_kind": "outlet",
@@ -32468,6 +33501,28 @@
 ],
 "title": "Ted Lasso Renewed For Season 5 At Apple TV"
 },
+"93e099570eb2": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "93e099570eb2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaExVYXotYlZRbThfeVV1N0dYMW93VXM1OTJNbHhHYzAzbC1WMkRCbUNzVS05V2hNMkdyQUlDb2RORy1URUZXaUlkVzZOWGtkM01FMWk5XzZhNm96LVpRa0lSTXQ0NkNIcGtRZFJVNlpEZ1ZUNjFEbG1JUlJPbmFYU2ZZY20tSXRj?oc=5",
+"outlet": "TV Insider",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T13:46:47+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Mourns Beach Boys’ Mike Love in Emotional Tribute"
+},
 "9402562702bd": {
 "first_seen": "2026-11-29T06:30:12+00:00",
 "id": "9402562702bd",
@@ -32477,7 +33532,7 @@
 "people": [
 "John Stamos"
 ],
-"published": "2026-11-29T06:02:46+00:00",
+"published": "2026-11-29T07:59:50+00:00",
 "query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
 "query_relevant": false,
 "rehash": false,
@@ -33635,29 +34690,6 @@
 "tags": [],
 "title": "#NateBargatze is a “ham guy” on Thanksgiving 🤣 #FallonTonight"
 },
-"98c6cdf99661": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "98c6cdf99661",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Ftova-feldshuh-attends-searchlight-pictures-147133233.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/11/22/entertainment/nobody-wants-this-star-addresses-rumored-feud-with-adam-brody/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-11-22T14:08:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Nobody Wants This"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Feldshuh plays Brody’s mother, Bina, in the Netflix series.",
-"tags": [
-"Interview"
-],
-"title": "‘Nobody Wants This’ star addresses rumored feud with Adam Brody: ‘I really am extremely fond of him’"
-},
 "98ee857e73a1": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-27T17:30:11+00:00",
@@ -33941,24 +34973,24 @@
 "tags": [],
 "title": "South Park Season 29’s Finale Officially Ends A 12-Year Era"
 },
-"9abf9ad6b52a": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "9abf9ad6b52a",
-"image": "https://www.tvline.com/img/gallery/firefly-star-jewel-staite-got-her-breakout-role-in-a-classic-disney-sitcom/l-intro-1794847633.jpg",
+"9ab6ce3925e8": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "9ab6ce3925e8",
+"image": "https://www.tvinsider.com/wp-content/uploads/2025/02/drew-carey-1014x570.jpg",
 "kind": "article",
-"link": "https://www.tvline.com/2317810/firefly-star-jewel-staite-breakout-role-disney-sitcom-flash-forward/",
-"outlet": "TVLine",
+"link": "https://www.tvinsider.com/1305372/drew-carey-fun-facts/",
+"outlet": "TV Insider",
 "people": [],
-"published": "2026-11-22T13:12:00+00:00",
+"published": "2026-11-29T16:00:06+00:00",
 "rehash": false,
 "relevant": true,
 "shows": [],
 "sitcom": true,
 "source_type": "direct",
-"strong": true,
-"summary": "She may be famous as Kaylee Frye from Firefly, but Jewel Staite's breakout role was in the first show under the Disney Channel Original Series umbrella.",
+"strong": false,
+"summary": "Do you know about the ‘Price Is Right’ host’s wrestling fame? His role in ‘The Sims’? His fake glasses? Whether you know him from his standup comedy, his sitcom The Drew Carey Show, his time manning the buzzer on Whose Line Is It Anyway, or his current job hosting The Price Is Right, we’re guessing...",
 "tags": [],
-"title": "Firefly Star Jewel Staite Got Her Breakout Role In A Classic Disney Sitcom"
+"title": "The Trivia Is Right: 7 Fun Facts About TV Host Drew Carey"
 },
 "9ac0b506005c": {
 "first_seen": "2026-11-24T17:30:13+00:00",
@@ -34837,6 +35869,30 @@
 "summary": "",
 "tags": [],
 "title": "Video Fire at Will Smith and Jada Pinkett Smith's Los Angeles estate"
+},
+"9e8f2e0cca06": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "9e8f2e0cca06",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdWoxZ2hDT0xuMXR6OUlHSkRvZkZTcWFiM21uN2RqX1YyYUZyRWszQ1hOXzRlN3FpYVJKY1E2eUM4dUUtUEdmQjFuZHAtcUtXQUE?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T08:37:10+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Abbott Elementary"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "‘Abbott Elementary’ Season 6 Episode 7 Release Date, Time, Where to Watch and Preview"
 },
 "9ea3d0bf7f24": {
 "channel_kind": "talk",
@@ -37488,6 +38544,30 @@
 ],
 "title": "'The Office' stars recall the one word Steve Carell said that made everyone break"
 },
+"aa10983ba72c": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "aa10983ba72c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tR1FHWFlXWW5NeHVDUFlhVHZkZmJRamdRRE4yeE1fSWN3V3Rsb2ZHb3plWG5za3NQVFQyME5nWDFkN3k0NzJYd092SjZvSi1GdmNodWs3OV9Zdkl3b0tPeEpXZFJydw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Fran Drescher"
+],
+"published": "2026-11-29T12:54:51+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Nanny"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Quote Of The Day By 'The Nanny' Star Fran Drescher: 'They Thought, 'Oh Yeah, The Nanny, We'll Wipe The Floor With...'"
+},
 "aa138d2eb36f": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-25T06:30:11+00:00",
@@ -37507,6 +38587,26 @@
 "summary": "That wasn't too bad, right? No Hard Feelings is now streaming on Prime Video. About No Hard Feelings: On the brink of losing her childhood home, Maddie (Lawrence) discovers an intriguing job listing: wealthy helicopter parents looking for...",
 "tags": [],
 "title": "Off to a great start. #NoHardFeelings #JenniferLawrence #PrimeVideo"
+},
+"aa1fd7fb0b9a": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "aa1fd7fb0b9a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY1h6Wm5zN0w4cDhyeUVLNUZkUTF5ejFMbFlUYnRzRUh2NlVwaGJqUnJLQUlFbnlNMGcyWkxocnV2M19FT3d4bkxuaHVqa1h2NGh0LWwtM2ZiWjA4ZTRkQTRfMDBheEZwdWo3ZjRJTWpkTUZOemRFQlNQQVhNU05odFoyWQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-11-29T15:52:00+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": false,
+"summary": "",
+"tags": [],
+"title": "Why Will Arnett's Murderville Never Got A Second Season At Netflix"
 },
 "aa32393cd94e": {
 "channel_kind": "streamer",
@@ -39134,6 +40234,28 @@
 "tags": [],
 "title": "Mila Kunis Steps Out on Set of Her Moms-Gone-Wild Movie in New Orleans"
 },
+"b080c00a47e6": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "b080c00a47e6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWlRaN0xlRk1LV21lTTI3dFV1WGl2WDRHdEYyT1VhTWk0eW9mNFRhU2VMUjRGS2g3MUtVbDVGLWcxTHdObVZ2bkwxbHdxY1QyTURkTHlpc3dlTDBKNXJabk5lc0d6UEg0Rk03Z3E3VzItaWVUV1dvcTIzSVplWjlwOQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T05:55:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos ‘crying myself to sleep’ after devastating loss of mentor Mike Love"
+},
 "b0b6d7e6f6a6": {
 "first_seen": "2026-11-24T17:30:13+00:00",
 "id": "b0b6d7e6f6a6",
@@ -39959,6 +41081,28 @@
 "tags": [],
 "title": "Steven Hack Had Hoped to Reprise ‘Scrubs’ Role Before His Death at 68"
 },
+"b41a1eb89480": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "b41a1eb89480",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lN3dQcF9jNlFTeDJoNko4M24zdks0WmtxanZMZEE0NVRSUDJmM0RsX2xmYnNxLTc0X0Mtam90c1lyNmRGalFJU3B6M21ySzlzWHVnSlZCU0dqU1paRkc0Sw?oc=5",
+"outlet": "ScreenRant",
+"people": [],
+"published": "2026-11-29T15:30:18+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The British Version Of M*A*S*H Was Hands Down The Funnier Sitcom"
+},
 "b41a763070b4": {
 "first_seen": "2026-11-24T23:30:11+00:00",
 "id": "b41a763070b4",
@@ -40639,6 +41783,28 @@
 "Trailer"
 ],
 "title": "Melissa McCarthy, Clive Owen channel parental grief in The Murder of JonBenét Ramsey trailer"
+},
+"b75396a7ac34": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "b75396a7ac34",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SWmFZbFpCVXlsTWVfOGZCOEFFQ2g1RXlpcVZMZG13R3pIbVpfYl9kQmc3ZWlCZ0V3d18tNXYwTWlZbDEwZ2NpUGR2RkxkS0VuRE9vQlZ3QVBiTWdiLTVIaVd3Z0tiQQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T14:17:17+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Stamos Mourns Beach Boys’ Mike Love in Emotional Tribute"
 },
 "b781e18ada7d": {
 "first_seen": "2026-11-23T20:30:16+00:00",
@@ -41654,6 +42820,48 @@
 ],
 "title": "Justin Timberlake and Jimmy Fallon Do the ‘Cha Cha Slide’ in ‘Tonight Show’ Sneak Peek"
 },
+"bbc350a79855": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "bbc350a79855",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYlN6SHRzSTdISkdGUWg2MlQzQlRkMUR5MkljTVVkbUg4TzMxMV9xa0FqRFlPbi1YVzFwSmNDYTM5OVJwQ3N2MS1wT1d6emVzSEQ5NkQwTEtMTmZSdTVlSk9DNmdqaDVfWDRzUXl5LVdjaTY0UDdqdlZoQXM1dy1ZSlRhZWZCRDJYbHNDQ19ZRQ?oc=5",
+"outlet": "InStyle",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-11-29T06:00:00+00:00",
+"query": "\"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\" OR \"Lisa Kudrow\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Shoppers Saw “New Growth” After Using a $9 Shampoo From a Dermatologist-Approved, Jennifer Aniston-Used Brand"
+},
+"bbcfa4b09241": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "bbcfa4b09241",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd2VpYjZiT05mRkZUek96R1Etdml6Qkx2YmFNbXE5bFNRMGxUcW1JWlVTbUlsQUIyWEJXTGZ2d2g3Q1Y0ZFlPRWVvTEo0VnRzTWpRMXpQdVhWQnBTN3hteDJ6YTYyMUppZGNyZWc1OGpSNmxtcExrY0dueFBYNWFMa0tVSU9qa0pEdXU5dGVwQ2tjV3lBNy1iaWI5NW5HQ3dESDhkc1NIRjUxbTJtUkRHOU1xOHJ3QTJNWUJXc0Z1OEVqN2pKa1BaeWtWeUJtYVBPeGlBQ0xIWEhHRXlpMTgwc0doX0RLVHc?oc=5",
+"outlet": "Yahoo Sports",
+"people": [],
+"published": "2026-11-29T03:29:00+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": false,
+"summary": "",
+"tags": [],
+"title": "WWE honors Bronson Reed with emotional tributes at Survivor Series, day after star's sudden death"
+},
 "bbd9da0c4215": {
 "channel_kind": "outlet",
 "first_seen": "2026-11-25T17:30:16+00:00",
@@ -41986,6 +43194,28 @@
 "summary": "",
 "tags": [],
 "title": "Candace Cameron Bure Called Out Jodie Sweetin For One Full House Pay Day Claim"
+},
+"bd8a837b5267": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "bd8a837b5267",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckJVVjg2RG9lRmMxanlVeUZ3ajg2TGotVDlMUWREbjN6cEVHWElYa1R4Q3lPSGRGVDdqMFpSb3lBd25xMlJpMUhJNWw2WEZHWk91X1VOWXN5UFVlVnN0RnpjN3kyc3J4VU1neFdHNmFIWmVZejVxYUZMVDVzRG5tUmZBT2ZBUGg0OUVNQTd5bExaMW1DLWxxaGtMTGh5QTZaaTVmNXRCbDN2bHo5WVdlSzJJYks5U2ZYTjRaaWVPaS1vQQ?oc=5",
+"outlet": "primetimer.com",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T14:49:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "“Mike Love Unfinished by me”: John Stamos honors late Beach Boys co-founder in touching tribute"
 },
 "bda9fb02d483": {
 "first_seen": "2026-11-28T06:30:14+00:00",
@@ -43320,6 +44550,28 @@
 ],
 "title": "Steven Hack, Original ‘Cats’ Castmember and Busy Onscreen Character Actor, Dies at 68"
 },
+"c421f59771b2": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "c421f59771b2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xSVZpS1RMX0ctcWlxN0VxZVBTR3ZtS0oyYWd3SEs0RWhxdzBCVGM4MXk4Q1lUNUlzSl9IT2pTbkozSzBURFRudXBfbWRUdFhvS3hzRHloU0k1elktWEYwRU4xS18?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T05:20:58+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Tonight Show Starring Jimmy Fallon: Pedro Pascal, Claire Foy, Druski, 2 Chainz"
+},
 "c44157244d3c": {
 "first_seen": "2026-11-24T06:30:13+00:00",
 "id": "c44157244d3c",
@@ -44216,6 +45468,30 @@
 "tags": [],
 "title": "John Stamos Pays Tribute to Mike Love Following Beach Boys Star's Death"
 },
+"c83e9c0b4cbf": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "c83e9c0b4cbf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iVElyOUZzZ3NYTExrZ2Fwb1g3ckpvaUc4S1FOek9OT0pzc1pIVGRCVmU3MU1jS1pFZC1jUjNaMFRlRlh5Wmh2dXdBZk45WXQ0YjBSUWxn?oc=5",
+"outlet": "IMDb",
+"people": [
+"Candace Cameron Bure"
+],
+"published": "2026-11-29T06:43:10+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘Special Forces’: Candace Cameron Bure Reveals How Acting Skills Helped Her Win"
+},
 "c84fddc0d071": {
 "channel_kind": "talk",
 "first_seen": "2026-11-24T17:30:13+00:00",
@@ -44309,7 +45585,7 @@
 "people": [
 "John Stamos"
 ],
-"published": "2026-11-29T05:45:32+00:00",
+"published": "2026-11-29T07:13:35+00:00",
 "query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
 "query_relevant": false,
 "rehash": false,
@@ -44320,7 +45596,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "John Stamos Mourns Beach Boys’ Mike Love: ‘The Deeper the Joy, the Deeper the Sorrow’"
+"title": "John Stamos, Carnie Wilson and More Remember Beach Boys’ Mike Love"
 },
 "c8a9fef4b5a9": {
 "first_seen": "2026-11-24T06:30:13+00:00",
@@ -44702,6 +45978,28 @@
 "tags": [],
 "title": "All the ‘GTA 6’ Celebrity Cameos: Jeremy Irons, Janelle James, John Leguizamo, Chloe Fineman and More Vice City Residents"
 },
+"c9c6fbc54763": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "c9c6fbc54763",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BbmljSk9IMTRieUNoSFRMalVLZUhJOUlwV05wQVBNX0NQWVItSGplZ0NhRFNvaEllT0ZITFJFZHdIZXVaRm1LczdBMTZVWjdXY2Y5RmFQYzIwZzR4OGRQaE4wU1dRTGlJNFhvcENoeXg3S0RfcV9DQmw4MA?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T16:27:52+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mike Love Tributes: John Stamos Remembers Late Beach Boys Founding Member With Self-Drawn Portrait: “I’ll Cry Myself To Sleep”"
+},
 "c9dd3b6551b2": {
 "first_seen": "2026-11-29T06:30:12+00:00",
 "id": "c9dd3b6551b2",
@@ -44876,6 +46174,28 @@
 "tags": [],
 "title": "Way of the Warrior Kid,  Be A Warrior | Behind the Scenes | Apple TV"
 },
+"ca9c49923a15": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "ca9c49923a15",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRW5RdjgyY1RodlNsSUtRVlJ6V2l3Rmk2TkJ5QXgxeXRPLWhvVDllR2tBQ1JtZC10eUJoczJTUUNvT213UnhBNC1WUk0yVFFxMWw0S3RKT3BhaG1Ec1JJQTNtSnk0NWhLN2tCdjluQzlfSzRoWnBZbmNKUTEyUDdyV05FbjhWLVFGOHllZkFYbUhiSXVQN25WSER3WWdIM2liQUlSbG5qRmxhemxFc05sWDVSLVMwV18tVDVVQzlKcmNpamJkb0ZleVpHaVQ?oc=5",
+"outlet": "New York Post",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-11-29T16:57:00+00:00",
+"query": "\"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\" OR \"Lisa Kudrow\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The 9-minute LED light therapy mask Jennifer Aniston uses is on sale for Cyber Monday"
+},
 "ca9eddddbaef": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-27T17:30:11+00:00",
@@ -45024,7 +46344,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-11-29T03:43:14+00:00",
-"query": "\"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\" OR \"Alyson Hannigan\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45262,6 +46582,26 @@
 "summary": "",
 "tags": [],
 "title": "Jewish content creator unimpressed with Bowen Yang’s apology for using antisemitic slur"
+},
+"cd0a15cc283c": {
+"channel_kind": "outlet",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "cd0a15cc283c",
+"image": "https://i.ytimg.com/vi/RDgkV6ljX-c/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/watch?v=RDgkV6ljX-c",
+"outlet": "Entertainment Tonight",
+"people": [],
+"published": "2026-11-29T17:00:11+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "Christopher Lloyd and Lisa Loiacono chat with ET's Emily Curl at Michael J. Fox's A Funny Thing Happened on the Way to Cure Parkinson's event.",
+"tags": [],
+"title": "Christopher Lloyd Celebrates 88th Birthday With ICONIC Back to the Future Reference (Exclusive)"
 },
 "cd172e9c5459": {
 "first_seen": "2026-11-29T06:30:12+00:00",
@@ -46246,6 +47586,28 @@
 "tags": [],
 "title": "Elmo and Cookie Monster Take Over the ET Stage to Share Their Hollywood WISH LIST (Exclusive)"
 },
+"d28ddfecc96e": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "d28ddfecc96e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9PSDd6MXV2R0ZJOWlfR2hGLXBTSVR2TEd6bWdUZEZKNWFZLVd3RWMwYnZ5R255dFhmR3hiRWVsZ0dialNGTnB4U2pfV1UxRllsYzhSTzVYYzdrVFpmRk9IcXNCSTFwYWNVTDA2Vmt3UmJHcGdLakR4TkxOUkFiUQ?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-11-29T12:00:00+00:00",
+"query": "\"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\" OR \"Lisa Kudrow\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennifer Aniston's exact LED face mask designed to smooth skin and stimulate collagen is now £150 off in Black Friday"
+},
 "d29a95c5d4e9": {
 "channel_kind": "outlet",
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -46293,6 +47655,28 @@
 "Interview"
 ],
 "title": "Tina Fey and Amy Poehler Reveal Their Favorite SNL Thanksgiving Sketches, Talk Celebrating NBC100"
+},
+"d2c7926b9870": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "d2c7926b9870",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcE5MaUZNTG9uWDBudUJhamVvb3daVUpCc3k5UUVVYzZGQm1lM1hJWVJ6LXU3cmV1YlR2WDVPSkZkOUdrbExzQlJ4RHlGNWd3YnVpV2plb2VtZEpfOTdNb1dzbmFPbElCek45Vk04TFU2NUU5bGswdUtlblVRcE1XbEt1YThCajh0dHJXNTMtVTFqcXVBdUE?oc=5",
+"outlet": "TheWrap",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T08:41:10+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mike Love Remembered: John Stamos and More Pay Tribute to Late Beach Boys Co-Founder"
 },
 "d2c95e36d549": {
 "first_seen": "2026-11-23T17:30:12+00:00",
@@ -46588,6 +47972,28 @@
 "summary": "Owen Wilson swings for a second chance as Pryce bets on himself in Season 2 of Stick, now streaming on Apple TV. https://apple.co/_Stick Sometimes the best comebacks are unexpected.",
 "tags": [],
 "title": "Razzle dazzle is not Amanda's style. #Stick,  Now Streaming"
+},
+"d4b8c3e729cb": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "d4b8c3e729cb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdFlyUHRmckk1TnM0Unpzay1GMUtZYzAweWlTaUZSY3pXZzFNMGdVTkdmYVBobXZQUTdXQ0tNWVhrM0N6dkRiYllEbWdCZ3Z1QXlGX05nNmVJdVZ4bzlaQnV6MWYwbWZFbGlUZWVhLUNOTkdnTGRNTzFmXzMwckw2cGU2WEJXdjhBdHBmTHNjdw?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-11-28T19:32:17+00:00",
+"query": "\"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\" OR \"Rob McElhenney\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Hilary Duff’s Favorite Things Include a ‘Calming’ Crystal Mask That Reduces Morning Puffiness"
 },
 "d4c0a28c77a8": {
 "channel_kind": "talk",
@@ -46900,6 +48306,28 @@
 "tags": [],
 "title": "Can Amy Poehler strike sitcom gold again with Peacock's 'Dig'?"
 },
+"d649cb37ad33": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "d649cb37ad33",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazhSM0pubDlqVGprTmhZR0hNZ2Fsa1d6anYyLXpkQVFrX2RESHFxNDBKVVVsVGdpUGgwNlVCRmZGanBRVTVyTHFaMDYydl8wTl8xWmNmTE40ZUdYQWJPN08xZUk0TWZUclF6TWFOazN5ODRDS2lTWVBaVVpEMHRHTnNLZEdlZ251TG5hY1VkRm5FRjFtTkp1aUJaVFZaZ2s?oc=5",
+"outlet": "People.com",
+"people": [
+"David Schwimmer"
+],
+"published": "2026-11-29T13:30:00+00:00",
+"query": "\"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\" OR \"Jason Alexander\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Connor Wood, 31, and David Schwimmer, 60, Own This Exact Quince Sweater,  Shop It and More Men’s Gifts on Sale"
+},
 "d6500d3caf5b": {
 "first_seen": "2026-11-25T17:30:16+00:00",
 "id": "d6500d3caf5b",
@@ -47114,30 +48542,25 @@
 "tags": [],
 "title": "Brooklyn Peltz-Beckham Reacts to Wife Nicola’s Spotlight Struggles (Exclusive)"
 },
-"d74a18d9cbe8": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "d74a18d9cbe8",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2025/12/NUP_209235_00024_4a4432-e1766169989803.jpeg?fit=845%2C478&quality=89&ssl=1",
+"d74bbaeb663c": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "d74bbaeb663c",
 "kind": "article",
-"link": "https://hollywoodlife.com/feature/why-did-bowen-yang-leave-snl-5494824/",
-"outlet": "Hollywood Life",
-"people": [
-"Bowen Yang"
-],
-"published": "2026-11-22T15:10:51+00:00",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa3JkODJJRVZ3ZjRUb2F6SUViUGxaV1VZeFZKQnJ1VzBvLUZiNFVXVmFPMTRSeERPZkdVbmtNb0FQMkk1NHM5NWJoNFVORmlob3AwSFJ5MG0yWkZBTmRKMVV1WlZ4REtsY0VKUlRQbVhrLWdfSENDZEtvQkZ6MmV3WmxHQQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-11-29T04:57:00+00:00",
+"query": "\"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\" OR \"Steve Martin\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
-"shows": [
-"SNL"
-],
+"shows": [],
 "sitcom": false,
-"source_type": "direct",
+"source_type": "gnews",
 "strong": true,
-"summary": "Bowen left the NBC sketch comedy series in 2025 during the middle of the season. One year later, he made a fun cameo playing Jensen Huang during an opening sketch.",
-"tags": [
-"Exit"
-],
-"title": "Why Did Bowen Yang Leave ‘SNL’? What He Said About His Midseason Exit"
+"summary": "",
+"tags": [],
+"title": "John Candy Holiday Comedy Becomes No. 1 Streaming Movie 39 Years Later"
 },
 "d753ea6f4b13": {
 "channel_kind": "talk",
@@ -47931,26 +49354,6 @@
 "tags": [],
 "title": "‘The Lowdown’ Creator Sterlin Harjo on the Season 2 Finale, That ‘No Country’ Nod and Season 3 Status"
 },
-"daa32ee9d82d": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "daa32ee9d82d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WZG93OWQtZkstaU5zaEVDYWxBNDVSRHhVcUIwOVpJcGw5QUFaaFRqWmJaaHRRRlZjY1JFZmt6ODg1Nzd3ODlxaTNOQlhvOGZ3NWcwSUJFaU9qaG84R0JUQXBhU3pteDA0Y1E?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-11-22T02:32:56+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Before The Big Bang Theory, Simon Helberg Had A Guest Role On A Beloved Fox Sitcom"
-},
 "db1148ea16e1": {
 "first_seen": "2026-11-29T06:30:12+00:00",
 "id": "db1148ea16e1",
@@ -48084,6 +49487,28 @@
 "tags": [],
 "title": "Tim Allen Loves Improvising As Buzz Lightyear, But The Toy Story Animators Hate To See Him Coming"
 },
+"db6e34d232f2": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "db6e34d232f2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbWFpdk9XRkVTUWJjcVlvN1hPMzlwd0l1Vk41RnV2NlY2T0pUbzkxSHlKQWl3eVV3WTZ6c2k4SjlQU3ZOMG9nd2RpVnMtV1g2VDVPa0VuTmU0MlJxc0dmejBGVG1heTdtb2dFSFRuY25jMDBUWUxkZ05wZVRURU5HSHpvTlJRdGFRSlNNRHA4Y1J5QkFYR25jZXRTM2tVdEh5OVNGRXFwMVNseFoxVi05Zkk4VktXVWd3UmZaaTk0ZHZRTkY1Z3Naa1BQNHJ3R2dpRUhoblJ1bW5nekVrSjlNWg?oc=5",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-11-29T14:12:00+00:00",
+"query": "\"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\" OR \"Charlie Sheen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Spin City"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Exclusive | Michael J. Fox's 'Spin City' co-star Alan Ruck on why actor really went public with Parkinson's diagnosis"
+},
 "db738749c124": {
 "first_seen": "2026-11-27T19:00:12+00:00",
 "id": "db738749c124",
@@ -48122,6 +49547,30 @@
 "summary": "France’s Caréme was named Best Drama Series at the 54th International Emmy Awards, which were handed out Monday night in Manhattan. División Palermo from Argentina took the Comedy Series prize. See the full winners list below.",
 "tags": [],
 "title": "‘Caréme’ & ‘División Palermo’ Take Top Prizes At International Emmy Awards: Full Winners List"
+},
+"db8ee9aa30ae": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "db8ee9aa30ae",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ19XNTN3TE1YYUVfNGplWmNRNkN6M0VydFd6MEZEbUxnUTA0WC1zRlpENXh6S1hBMllyazVac1B4NDVELUdSUHdpdVY2bDI2VjVhV1hTdmtnY3h5QkprZFVIdnppRGwtWXZyXzZmRzVvTWl0VUJibmtuUy1VLVRsV1hnQnNtNFdHMW9V?oc=5",
+"outlet": "TVLine",
+"people": [
+"Fran Drescher"
+],
+"published": "2026-11-29T09:25:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Nanny"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Quote Of The Day By 'The Nanny' Star Fran Drescher: 'They Thought, 'Oh Yeah, The Nanny, We'll Wipe The Floor With...'"
 },
 "dba7bf89f70f": {
 "first_seen": "2026-11-22T17:30:14+00:00",
@@ -48290,7 +49739,7 @@
 "people": [
 "Jennifer Aniston"
 ],
-"published": "2026-11-27T02:00:00+00:00",
+"published": "2026-11-29T14:18:00+00:00",
 "query": "\"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\" OR \"Lisa Kudrow\"",
 "query_relevant": false,
 "rehash": false,
@@ -49450,6 +50899,28 @@
 "tags": [],
 "title": "A Message from Al and John | MADDEN | Prime Video"
 },
+"e0f03e212dc2": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "e0f03e212dc2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTWVFQl9MeG02Z1c4ODRzendfVTVJNWZBbnFQOXF4LUQwWkhjZzdXVXE5Z2N2WHd0UzJjZFcweTFJclJMTThQX0ZBdjFzZXU4YUtlbzYwTDVzaENERW5UcmVfNzRpSk01VFlwUmpRaVp5TXBEa1BxdXpCRW9zOWZqTXZCbFA1RTFsSzRsb1FzNmNvZ1ByRXV3UUo1QWlKd3M?oc=5",
+"outlet": "Deadline",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T16:27:00+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mike Love Tributes: John Stamos Remembers Beach Boys Founding Member"
+},
 "e100955b472a": {
 "first_seen": "2026-11-24T06:30:13+00:00",
 "id": "e100955b472a",
@@ -49586,6 +51057,30 @@
 "Renewal"
 ],
 "title": "Renewed and Canceled TV Shows 2026 Guide"
+},
+"e20475f530e4": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "e20475f530e4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSFA2cnlYazVDbnJLOFpyOEpoR1c2Nng3MWhwSWV2czJUQktJSkVpS0RxUXpIUmpFQ011QU00YWprMTZfemgyV1lNMW9zTDVHeU1sNkV6blBIZ3J3eEx6YnNWWkhDb19aakROVmpMcHYxa3VySC1EN1dyamJzTVNtc1RuU3BzcUtaT002dHRheTlpYThiWG4tTTlVdGRWLXhZZTZDNjZlSDg?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-11-29T16:25:28+00:00",
+"query": "\"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\" OR \"Kaley Cuoco\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer"
+],
+"title": "Netflix Drops 'Murder of JonBenét Ramsey' Trailer f/ Melissa McCarthy"
 },
 "e214887688d3": {
 "first_seen": "2026-11-22T17:30:14+00:00",
@@ -51959,6 +53454,28 @@
 "tags": [],
 "title": "‘Friends’ Gave Its Winning Formula an Unexpected Change in Just 22 Minutes"
 },
+"ed6cd26eba0d": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "ed6cd26eba0d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56ak5OOHNMLUs1RHVOX2FVakk5QWlJMDNRRlFkQnR0WWo1c0N3NVdOT2lxdlp0UUl6RHVmTXFPa19LdWpRRTBoRDUzbGNtRHpiOGJuUkN5NzdsMXRoU0dkLWhRNjFNTjI4RVNYZzdTT1NMNTdWXzNpQURnejE?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Zooey Deschanel"
+],
+"published": "2026-11-29T08:00:00+00:00",
+"query": "\"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\" OR \"Zooey Deschanel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "New Girl star Zooey Deschanel feels 'stoked about Christmas'"
+},
 "ed8bb49d5088": {
 "first_seen": "2026-11-23T17:30:12+00:00",
 "id": "ed8bb49d5088",
@@ -52434,6 +53951,27 @@
 "summary": "",
 "tags": [],
 "title": "Jennifer Aniston Loves a Sunday Face Mask,  Our Favorite Pick Is Under $2 a Pop Right Now"
+},
+"f137e028e033": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "f137e028e033",
+"image": "https://deadline.com/wp-content/uploads/2026/11/Mike-Love-John-Stamos.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/11/mike-love-tributes-john-stamos-beach-boys-founding-member-1237234865/",
+"outlet": "Deadline",
+"people": [
+"John Stamos"
+],
+"published": "2026-11-29T16:27:52+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "As the Beach Boys mourn the loss of Mike Love, John Stamos paid tribute to the founding member. The 3x Emmy nominee, who began performing with the band in 1985, remembered Love’s “joy that he brought” and shared a portrait he drew of the baritone crooner, who died at age 86 on Friday.",
+"tags": [],
+"title": "Mike Love Tributes: John Stamos Remembers Late Beach Boys Founding Member With Self-Drawn Portrait: “I’ll Cry Myself To Sleep”"
 },
 "f13ff8cf948a": {
 "first_seen": "2026-11-24T06:30:13+00:00",
@@ -53007,6 +54545,30 @@
 "Interview"
 ],
 "title": "Roseanne Barr says J.D. Vance is ‘really stupid’ and should ‘just resign now,’ predicts ‘Rubio will win’ the 2028 race: ‘Nobody likes him’"
+},
+"f39ab521fc9a": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "f39ab521fc9a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8za1JXQzFTZ0U2RkRLdTBRUnFHZmRyekI1N284MU9IMktzRkM4RzFlR181OVMzWWE3V2ZWUzc0R0lMczAxZUV0bThsUWs4RnlrUTJvcjc4dXU1eEVZU1lKQTM3blJUVkFpQWc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Fran Drescher"
+],
+"published": "2026-11-29T13:30:21+00:00",
+"query": "\"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\" OR \"Fran Drescher\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Nanny"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Quote Of The Day By 'The Nanny' Star Fran Drescher: 'They Thought, 'Oh Yeah, The Nanny, We'll Wipe The Floor With...'"
 },
 "f39e0f06b703": {
 "first_seen": "2026-11-27T07:00:14+00:00",
@@ -53704,6 +55266,30 @@
 "tags": [],
 "title": "The Gilded Age Season 4 | Episode 5 Preview | HBO Max"
 },
+"f70550d86536": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "f70550d86536",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lVkFlQVk1OGJpVjdqQ2lsYWh2dmpQNUFXODg1b1lvQ2dSVnMyaGhIdGQ5UDN5UDNhejdhX093ZmZkRDN0NXFCd2tkR0hhdm9YV0pnbkRGRFNhR0tKc2lmMjNfWFduU0lOVzNJLQ?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-11-29T04:08:31+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Pete Davidson explains his 'SNL' absence: I'm 'happy and sober for the first time in 8 years'"
+},
 "f71a17f0e07f": {
 "first_seen": "2026-11-25T06:30:11+00:00",
 "id": "f71a17f0e07f",
@@ -53838,6 +55424,28 @@
 "summary": "",
 "tags": [],
 "title": "‘GTA 6’ Meets ‘Tiger King’ in the HBO Max Sensation Officially Returning Next Week"
+},
+"f74b680b18e6": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "f74b680b18e6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE03am14X200NnQ4VlZPZmdDcjZ1WDczNjRlU0xnaGtOT2M4eG1sdjRMZDlTR09LaDR4Q0xHTjFhSFdSOGZNa29SVmlVWEZKQzdabUo4ekpFdENsVUhYX29wTmJibmI?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-11-29T05:55:43+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Is SNL New Tonight? Musical Guest, Host, Start Time"
 },
 "f76755628e11": {
 "first_seen": "2026-11-23T21:00:15+00:00",
@@ -54158,29 +55766,6 @@
 "tags": [],
 "title": "Jennifer Aniston’s red light mask is up to $120 off for Black Friday"
 },
-"f872cd289b32": {
-"first_seen": "2026-11-22T15:30:14+00:00",
-"id": "f872cd289b32",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Disney-1.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/news/2225972-new-disney-releases-this-week-november-23-29",
-"outlet": "ComingSoon",
-"people": [
-"Jenna Ortega"
-],
-"published": "2026-11-22T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Disney+ is adding new episodes of Big City Greens Season 5 during the week of November 23–29, 2026. The episodes, titled “Forever Christmas” and “Skate Expectations,” will debut on the streaming platform in the U.S. three days before their Disney Channel premiere.",
-"tags": [
-"Streaming"
-],
-"title": "Season 5 of Hit Jenna Ortega Series & More Disney+ Releases This Week"
-},
 "f87e2e2110b8": {
 "first_seen": "2026-11-24T17:30:13+00:00",
 "id": "f87e2e2110b8",
@@ -54290,6 +55875,28 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith and Jada Pinkett’s $42m LA mansion suffers massive fire"
+},
+"f9429b7d8aa4": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "f9429b7d8aa4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95YTlXWWxHZkNQRDRidlYxSWx4WkgxQVBXeHVWTV9wRWUxbVVXNzRFU2ktd2RiSFd2bS1hdnFpbnF6VkViYmR1TTFKN19uWC00dnlaVEZpRzJ1cnB2dXEzNWZ3?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-11-28T23:17:38+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What's next for 'The Simpsons' after years of mocking their new owner Disney?"
 },
 "f97095fd1536": {
 "first_seen": "2026-11-26T06:30:13+00:00",
@@ -54449,6 +56056,28 @@
 "Interview"
 ],
 "title": "Joe Russo Talks ‘Doomsday’ Teaser-Trailer Strategy Ahead Of Rumored Monday Drop: “I Have To interact With Fans”"
+},
+"f9ec219f24a2": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "f9ec219f24a2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOREY1TWxDaXJBM3RVVzNzLW16Y3hnbFZ0S1hVSmJRZ0pXTXJKaFJlMzV3YnQ5YVFmdXpfcEZOYTBOdkpZRmYyX3BFTlRaM1ptTk9uZ1A3YVpvcEs0SkZqajVKR1UyekNMa05QUnVRMVhTbFU3X3JDbV9iU1VaUEloejA1X1lzU1dZUV9lV3ZlLTRoQQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-11-29T16:14:27+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Without A New SNL, One Of The Show’s All-Time Most Ridiculous Sketches Trended On Social"
 },
 "f9f9aae18a5d": {
 "first_seen": "2026-11-25T06:30:11+00:00",
@@ -55047,6 +56676,28 @@
 "tags": [],
 "title": "Dig TV Review: Amy Poehler and Hugh Laurie clash over ancient relics in this entertaining sitcom"
 },
+"fc60741c757e": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "fc60741c757e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMGhmM3hqMC1rS1NuNmliNU5JZXBwYVN3ZWZwRmlzMjVpeGtkTkJtaHE3aUtkeHFwZWU2YTBxc2pUd2JHbmo4WjJWdlVrRUJFWXJuWmhFeGFSR3JOd3I4ckNkU2JsZGhFekJMZTVmSS1JUFVsaDdweTh1Smx5djFuTWhXSkxuYkYxRGc?oc=5",
+"outlet": "Cinemablend",
+"people": [],
+"published": "2026-11-29T16:14:27+00:00",
+"query": "\"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\" OR \"Zooey Deschanel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Without A New SNL, One Of The Show’s All-Time Most Ridiculous Sketches Trended On Social"
+},
 "fc68340f0e5e": {
 "first_seen": "2026-11-26T17:30:13+00:00",
 "id": "fc68340f0e5e",
@@ -55225,6 +56876,30 @@
 "Interview"
 ],
 "title": "'Dancing with the Stars' season 35: Finalist Tatyana Ali talks viral 'Fresh Prince' dance and more"
+},
+"fd2244692ee4": {
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "fd2244692ee4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjEyS09Cam1IZmVoN0JQRHM5b1luR2hMa1RyVEFIZUpTdEZtLWxCUF9pNWpQVVAzaXdPUEt5aERxTkpfV3FXR0RVd2xYRl9NMUhEYzg5TkM0MTVkSXFnM2Y2M21sZTJHZDFSRW8zR0ZYbW9mMXRqMjFqTjNzTmpWcEFLZWhlc1NrajQ0Z21UeXNDZEUxd1h5NnpOZEhqZEVtUXU5S0ZXeXEzSDhV0gGyAUFVX3lxTE1EODRTZ0lUMHdPQndiODRXU2doWnhrRVNScXd0NXZmTXkzRmk3WVVOaHFTZGdEN0pCQ216Wm1NM2pCNTJXMy01TGhIa3lFVzN2ZVNWWDVJTTZRblNlMzN4Z3RMbDBadEc1dHpzeHY4WGs4RjNkZjB6YjlMM2tHYVNjdmw0T3lqYkI0SHplREVtOWRZYlNZMkFaZnZLN2RQWTJDa0ZMaW41WFU0RmsteUNiemc?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [],
+"published": "2026-11-29T09:40:35+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Guillermo Rodriguez of 'Jimmy Kimmel Live!' joins 'Dancing with the Stars' season 35 cast"
 },
 "fd78ab58a6e2": {
 "first_seen": "2026-11-24T06:30:13+00:00",
@@ -55577,6 +57252,26 @@
 "summary": "",
 "tags": [],
 "title": "Mila Kunis Revisits the Two Famous Actresses Both She & Husband Ashton Kutcher Have Kissed on Screen"
+},
+"fe8c44982cf8": {
+"channel_kind": "talk",
+"first_seen": "2026-11-29T17:30:13+00:00",
+"id": "fe8c44982cf8",
+"image": "https://i.ytimg.com/vi/fxHXwiqT6pw/hqdefault.jpg",
+"kind": "video",
+"link": "https://www.youtube.com/shorts/fxHXwiqT6pw",
+"outlet": "First We Feast",
+"people": [],
+"published": "2026-11-29T17:00:36+00:00",
+"rehash": false,
+"relevant": false,
+"shows": [],
+"sitcom": false,
+"source_type": "youtube",
+"strong": false,
+"summary": "tryna stay Druski!",
+"tags": [],
+"title": "Steve Harvey the GOAT??"
 },
 "fec057a2e141": {
 "first_seen": "2026-11-23T06:30:11+00:00",
@@ -128261,6 +129956,950 @@
 "short",
 "speechwriter",
 "trailer"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"75dfe2b21db8"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"adejuyigbe",
+"comedian",
+"demi",
+"gett",
+"made",
+"making",
+"movi",
+"seriou",
+"silly",
+"video",
+"way"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"55cf48aa4962"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Streaming"
+],
+"tokens": [
+"alan",
+"arnold",
+"movie",
+"prime",
+"releas",
+"ritchson",
+"schwarzenegger",
+"video",
+"week"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"f137e028e033",
+"c9c6fbc54763",
+"e0f03e212dc2"
+],
+"people": [
+"John Stamos"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"beach",
+"boys",
+"cry",
+"drawn",
+"found",
+"john",
+"late",
+"love",
+"member",
+"mike",
+"myself",
+"portrait",
+"remember",
+"self",
+"sleep",
+"stamo",
+"tribut"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"9ab6ce3925e8"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"carey",
+"drew",
+"fact",
+"fun",
+"host",
+"right",
+"trivia"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"42a25633c3ca"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Death"
+],
+"tokens": [
+"all",
+"comedian",
+"died",
+"gallagher",
+"irish"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"5163a173d430",
+"b41a1eb89480"
+],
+"people": [],
+"shows": [
+"M*A*S*H"
+],
+"tags": [],
+"tokens": [
+"british",
+"down",
+"funnier",
+"hand",
+"sitcom",
+"version"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"d21f4e806813",
+"7f52db3f36b0",
+"8b8a74f64cb6",
+"e1e1cc1a2399"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Revival"
+],
+"tokens": [
+"60s",
+"actor",
+"another",
+"fail",
+"gilligan",
+"island",
+"reboot",
+"repris",
+"role",
+"sitcom"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"248f97c40409",
+"db6e34d232f2"
+],
+"people": [],
+"shows": [
+"Spin City"
+],
+"tags": [],
+"tokens": [
+"actor",
+"alan",
+"city",
+"diagnosi",
+"fox",
+"michael",
+"parkinson",
+"public",
+"really",
+"ruck",
+"spin",
+"went"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"0ec93a0e2b70"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"all",
+"cast",
+"celebrity",
+"dater",
+"exes",
+"famili",
+"guide",
+"later"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"51d8f25ac85a",
+"6a31abf4f67a"
+],
+"people": [],
+"shows": [
+"The Office"
+],
+"tags": [
+"Interview"
+],
+"tokens": [
+"60s",
+"flannery",
+"fling",
+"iconic",
+"kate",
+"musician",
+"office",
+"reveal",
+"secret"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"544aa3f9e231",
+"f39ab521fc9a",
+"aa10983ba72c",
+"07191597f001",
+"db8ee9aa30ae"
+],
+"people": [
+"Fran Drescher"
+],
+"shows": [
+"The Nanny"
+],
+"tags": [],
+"tokens": [
+"day",
+"drescher",
+"floor",
+"fran",
+"nanny",
+"quote",
+"they",
+"thought",
+"wipe",
+"yeah"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"37b187756662",
+"0a5fced8153f"
+],
+"people": [
+"Jennifer Aniston"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"aniston",
+"comfy",
+"favorite",
+"jennifer",
+"lot",
+"sale",
+"she",
+"sneaker",
+"wear"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"94643b5f4ee0"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"creator",
+"finale",
+"future",
+"lowdown",
+"teas"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"ca9c49923a15"
+],
+"people": [
+"Jennifer Aniston"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"aniston",
+"cyber",
+"jennifer",
+"led",
+"light",
+"mask",
+"minute",
+"monday",
+"sale",
+"therapy",
+"uses"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"5d107948f763",
+"8fef99dcd6d1",
+"52444cc93d92",
+"aa1fd7fb0b9a"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"arnett",
+"got",
+"murderville",
+"netflix",
+"never",
+"second"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"f9ec219f24a2",
+"fc60741c757e"
+],
+"people": [],
+"shows": [
+"SNL"
+],
+"tags": [],
+"tokens": [
+"all",
+"most",
+"ridiculou",
+"sketch",
+"snl",
+"soci",
+"time",
+"trend",
+"without"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"737007b7a1fa"
+],
+"people": [
+"Tim Allen"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"activity",
+"allen",
+"date",
+"favorite",
+"key",
+"low",
+"night",
+"reve",
+"surprisingly",
+"tim",
+"wife",
+"year"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"7513eb20eefa"
+],
+"people": [
+"Jenna Ortega"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"alum",
+"fantasy",
+"jenna",
+"movie",
+"ortega",
+"starr",
+"wars"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"7d59406c337c"
+],
+"people": [
+"Will Smith"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"deliver",
+"development",
+"finally",
+"forward",
+"hancock",
+"moving",
+"smith",
+"speci"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"0bd469f94f80"
+],
+"people": [],
+"shows": [
+"The Simpsons"
+],
+"tags": [],
+"tokens": [
+"character",
+"dumbest",
+"finally",
+"simpson",
+"upgrad",
+"year"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"d649cb37ad33"
+],
+"people": [
+"David Schwimmer"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"connor",
+"david",
+"exact",
+"gift",
+"men",
+"own",
+"quince",
+"sale",
+"schwimmer",
+"shop",
+"sweater",
+"wood"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"77e47c807730"
+],
+"people": [
+"Ashton Kutcher"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"ashton",
+"being",
+"kerr",
+"kutcher",
+"last",
+"laugh",
+"not",
+"origin",
+"person",
+"punk",
+"recall",
+"run",
+"smith"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"d28ddfecc96e"
+],
+"people": [
+"Jennifer Aniston"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"150",
+"aniston",
+"black",
+"collagen",
+"design",
+"exact",
+"face",
+"friday",
+"jennifer",
+"led",
+"mask",
+"now",
+"off",
+"skin",
+"smooth",
+"stimulate"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"5cf79731c5be"
+],
+"people": [
+"Candace Cameron Bure"
+],
+"shows": [
+"Full House"
+],
+"tags": [
+"Interview"
+],
+"tokens": [
+"bure",
+"cameron",
+"candace",
+"full",
+"house",
+"left",
+"mortifi",
+"recall",
+"storyline"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"0522e2310fdf"
+],
+"people": [],
+"shows": [
+"Parks and Rec"
+],
+"tags": [],
+"tokens": [
+"2026",
+"cast",
+"made",
+"park",
+"perfect",
+"rec"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"60c3bb8e64da"
+],
+"people": [
+"John Stamos"
+],
+"shows": [
+"Full House"
+],
+"tags": [
+"Death"
+],
+"tokens": [
+"back",
+"dies",
+"doctor",
+"full",
+"heartbroken",
+"him",
+"house",
+"john",
+"love",
+"mike",
+"month",
+"stamo",
+"step",
+"urged"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"bbc350a79855"
+],
+"people": [
+"Jennifer Aniston"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"aniston",
+"approv",
+"brand",
+"dermatologist",
+"growth",
+"jennifer",
+"saw",
+"shampoo",
+"shopper",
+"used",
+"using"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"b080c00a47e6"
+],
+"people": [
+"John Stamos"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"crying",
+"devastat",
+"john",
+"loss",
+"love",
+"mentor",
+"mike",
+"myself",
+"sleep",
+"stamo"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"d74bbaeb663c"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"becom",
+"candy",
+"comedy",
+"holiday",
+"john",
+"later",
+"movie",
+"stream",
+"year"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"0dbd5abe84a7"
+],
+"people": [],
+"shows": [
+"Sabrina the Teenage Witch"
+],
+"tags": [],
+"tokens": [
+"begin",
+"complex",
+"era",
+"officially",
+"sabrina",
+"teenage",
+"witch"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"e5924ef19cd1"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Cancel/End"
+],
+"tokens": [
+"battlestar",
+"cancel",
+"galactica",
+"prequel",
+"underrat"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"f70550d86536"
+],
+"people": [],
+"shows": [
+"SNL"
+],
+"tags": [
+"Interview"
+],
+"tokens": [
+"absence",
+"davidson",
+"explain",
+"happy",
+"pete",
+"snl",
+"sober",
+"time",
+"year"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"b2921985f330"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Streaming"
+],
+"tokens": [
+"2024",
+"february",
+"hbo",
+"max",
+"releas"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"bbcfa4b09241"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"bronson",
+"day",
+"death",
+"emotion",
+"honor",
+"reed",
+"sudden",
+"survivor",
+"tribut",
+"wwe"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"f72503437421"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Interview",
+"Revival"
+],
+"tokens": [
+"animat",
+"fillion",
+"firefly",
+"forward",
+"moving",
+"nathan",
+"reviv",
+"still"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"fc8ea73c030b"
+],
+"people": [],
+"shows": [],
+"tags": [],
+"tokens": [
+"adekaiyero",
+"ayomikun"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"f9429b7d8aa4"
+],
+"people": [],
+"shows": [
+"The Simpsons"
+],
+"tags": [],
+"tokens": [
+"disney",
+"mock",
+"next",
+"owner",
+"simpson",
+"year"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"0bc9372d74b6"
+],
+"people": [],
+"shows": [
+"Jimmy Kimmel Live"
+],
+"tags": [],
+"tokens": [
+"jimmy",
+"kimmel",
+"live",
+"lucy",
+"reinsve",
+"renate",
+"woodward",
+"zendaya"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"7e38c8eec43a"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Revival"
+],
+"tokens": [
+"boreanaz",
+"character",
+"david",
+"file",
+"key",
+"later",
+"officially",
+"reboot",
+"replac",
+"rockford",
+"year"
+]
+},
+{
+"at": "2026-11-29T17:30:13+00:00",
+"edition": "2026-11-29-evening",
+"ids": [
+"a27e28c58f52"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Revival",
+"Upcoming"
+],
+"tokens": [
+"acting",
+"bell",
+"billie",
+"danielle",
+"deadwyler",
+"debut",
+"eilish",
+"file",
+"funny",
+"gett",
+"headlin",
+"jar",
+"reboot",
+"rooster",
+"witness"
 ]
 }
 ]
