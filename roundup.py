@@ -2127,7 +2127,7 @@ def write_breaking_page(clusters: list[dict], now: dt.datetime) -> None:
     write_text(DOCS_DIR / "breaking.json", json.dumps({"checked": iso(now), "stories": feed}, ensure_ascii=False))
     body = ['<div class="intro"><h1>Breaking</h1>',
             f"<p>Deaths, renewals, cancellations, exits and revivals, newest first. "
-            f"Last checked {clock(now)} GMT. Checks run every 30 minutes.</p></div>"]
+            f"Last checked {clock(now)} GMT. Target: checks every 5 minutes, subject to scheduler delays.</p></div>"]
     if clusters:
         rows = []
         for c in clusters:
@@ -2136,7 +2136,7 @@ def write_breaking_page(clusters: list[dict], now: dt.datetime) -> None:
             rows.append(cluster_html(c, now, when=when))
         inner = "\n".join(rows)
     else:
-        inner = '<p class="empty">Nothing breaking right now. Alerts go to Telegram the moment something lands.</p>'
+        inner = '<p class="empty">Nothing breaking right now. Eligible fresh stories trigger Telegram alerts.</p>'
     body.append(section("breaking", f"Last {BREAKING_PAGE_HOURS} hours", len(clusters), inner))
     write_text(DOCS_DIR / "breaking.html",
                page("Breaking: Sitcom Crave Roundup", "\n".join(body), active="breaking", breaking=feed,
@@ -2393,7 +2393,11 @@ def run(mode: str) -> int:
     write_captions_page()
     if fresh or added or mode != "breaking" or not (DOCS_DIR / "breaking.html").exists():
         fill_images(clusters, limit=15)
-        write_breaking_page(clusters, now)
+    write_breaking_page(clusters, now)
+    write_text(DOCS_DIR / "status.json", json.dumps({"checked": iso(now_utc()), "mode": mode,
+        "sources": len(health), "healthy": sum(1 for h in health if h["ok"]),
+        "failed": [h["name"] for h in health if not h["ok"]], "fetched": len(raw),
+        "added": added, "breaking": len(clusters), "alerts_sent": sent}, ensure_ascii=False))
 
     if mode == "breaking":
         write_text(DATA_DIR / "health.json", json.dumps(health, indent=1))
