@@ -47,9 +47,9 @@ BREAKING_ALERT_HOURS = 6   # default: only stories this new trigger a Telegram a
 REPEAT_HOURS = 720     # a story shown in a roundup isn't shown again for 30 days
 BREAKING_PAGE_HOURS = 24
 SECTION_CAP = 40       # stories shown per section before "More"
-MAX_ALERTS = 5         # Telegram alerts per run; the rest go in one summary message
+MAX_ALERTS = 5         # Telegram alerts per run; remaining stories retry next run
 
-BREAKING_TAGS = ["Death", "Cancel/End", "Renewal", "Exit", "Arrest", "Revival", "Casting", "Engagement"]
+BREAKING_TAGS = ["Death", "Cancel/End", "Renewal", "Exit", "Arrest", "Revival", "Casting", "Engagement", "Pregnancy", "Reunion", "Awards"]
 
 SECTIONS = [
     ("breaking", "Breaking"),
@@ -327,6 +327,9 @@ TAG_RULES: list[tuple[str, re.Pattern]] = [
         r"\b(?:cast as|casts|joins|to star in|set to star|boards|series regular|"
         r"lands? (?:lead|role))\b", re.I)),
     ("Engagement", re.compile(r"\b(?:gets engaged|got engaged|announces? (?:their |her |his )?engagement|is engaged|ties the knot|gets married|got married)\b", re.I)),
+    ("Pregnancy", re.compile(r"\b(?:announces? (?:her |their )?pregnancy|is pregnant|expecting (?:her |their |a |first |second )*baby|welcomes? (?:her |his |their |a )*baby)\b", re.I)),
+    ("Reunion", re.compile(r"\b(?:cast reunion|cast reunites|reunion special|reunites with (?:the |former )?cast)\b", re.I)),
+    ("Awards", re.compile(r"\b(?:emmy nominations?|golden globe nominations?|wins? (?:an? |the )?(?:emmy|golden globe)|nominated for (?:an? |the )?(?:emmy|golden globe))\b", re.I)),
     ("Trailer", re.compile(r"\b(?:trailer|teaser|first look|sneak peek|promo)\b", re.I)),
     ("Upcoming", re.compile(
         r"\b(?:premiere date|sets? (?:premiere|return|debut)|premieres?|premiering|"
@@ -679,7 +682,12 @@ def same_event(it: dict, c: dict) -> bool:
     tags = set(it.get("tags", [])) & c["tags"] & set(BREAKING_TAGS)
     if not tags or not it.get("strong"):
         return False
-    return bool(set(it["shows"]) & c["shows"]) or bool(set(it["people"]) & c["people"])
+    shared_show = bool(set(it["shows"]) & c["shows"])
+    shared_person = bool(set(it["people"]) & c["people"])
+    # A shared actor/show is not enough for distinct casting or personal announcements.
+    if tags & {"Casting", "Engagement", "Pregnancy", "Trailer", "Reunion", "Awards", "Upcoming"}:
+        return (shared_show or shared_person) and jaccard(tokens(it["title"]), c["tokens"]) >= 0.4
+    return shared_show or shared_person
 
 
 def jaccard(a: set, b: set) -> float:
@@ -769,7 +777,7 @@ def already_shown(c: dict, shown: list[dict]) -> bool:
         if jaccard(c["tokens"], set(e.get("tokens", []))) >= 0.5:
             return True
         same_tag = set(c["breaking"]) & set(e.get("tags", []))
-        if same_tag and (c["shows"] & set(e.get("shows", [])) or c["people"] & set(e.get("people", []))):
+        if same_tag and not same_tag & {"Casting", "Engagement", "Pregnancy", "Trailer", "Reunion", "Awards", "Upcoming"} and (c["shows"] & set(e.get("shows", [])) or c["people"] & set(e.get("people", []))):
             return True
     return False
 
@@ -1243,7 +1251,9 @@ def alert_text(c: dict) -> str:
     p = c["primary"]
     kind = {"Death": "In memoriam", "Cancel/End": "Cancelled", "Renewal": "Renewed"}.get(
         c["breaking"][0], c["breaking"][0])
-    lines = [f"BREAKING, {kind}: {p['title']}"]
+    lines = [f"BREAKING, {kind}: {p['title']}",
+             f"Published: {c['time'].strftime('%Y-%m-%d %H:%M UTC')}",
+             f"Detected: {c['first_seen'].strftime('%Y-%m-%d %H:%M UTC')}"]
     for outlet, link in c["sources"][:3]:
         lines.append(f"{outlet}: {link}")
     url = site_url()
@@ -2362,12 +2372,16 @@ def run(mode: str) -> int:
     if first_run:
         log("First run: noting current breaking stories without alerting")
     else:
-        draft_many(fresh[:MAX_ALERTS], cfg, limit=MAX_ALERTS)
         for c in fresh[:MAX_ALERTS]:
             if send_telegram(alert_text(c), cfg):
                 sent += 1
                 for m in c["members"]:
-                    alerted[m["id"]] = iso(now)
+                    alerted[m["id"]] = iso(now_utc())
+                delay = (now_utc() - c["time"]).total_seconds()
+                log(f"  Telegram accepted {c['key']}: publication-to-alert {delay:.0f}s")
+                save_state(state)
+        # Caption generation must never delay the initial breaking notification.
+        draft_many(fresh[:MAX_ALERTS], cfg, limit=MAX_ALERTS)
     # Only acknowledge delivered alerts; failed and overflow alerts can retry.
     if first_run:
         for c in fresh:
@@ -2377,15 +2391,13 @@ def run(mode: str) -> int:
 
     write_assets()
     write_captions_page()
-    if fresh or mode != "breaking" or not (DOCS_DIR / "breaking.html").exists():
+    if fresh or added or mode != "breaking" or not (DOCS_DIR / "breaking.html").exists():
         fill_images(clusters, limit=15)
         write_breaking_page(clusters, now)
 
     if mode == "breaking":
-        if fresh:
-            save_state(state)
-        else:
-            log("Nothing new and breaking; leaving files untouched")
+        write_text(DATA_DIR / "health.json", json.dumps(health, indent=1))
+        save_state(state)
         return 0
 
     name = build_edition(mode, state, health, now, cfg)
