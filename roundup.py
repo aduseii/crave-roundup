@@ -49,7 +49,7 @@ BREAKING_PAGE_HOURS = 24
 SECTION_CAP = 40       # stories shown per section before "More"
 MAX_ALERTS = 5         # Telegram alerts per run; the rest go in one summary message
 
-BREAKING_TAGS = ["Death", "Cancel/End", "Renewal", "Exit", "Arrest", "Revival"]
+BREAKING_TAGS = ["Death", "Cancel/End", "Renewal", "Exit", "Arrest", "Revival", "Casting", "Engagement"]
 
 SECTIONS = [
     ("breaking", "Breaking"),
@@ -227,7 +227,9 @@ def http_get(url: str, *, params: dict | None = None, headers: dict | None = Non
         try:
             r = SESSION.get(url, params=params, headers=h, timeout=timeout)
             if r.status_code in (429, 500, 502, 503, 504) and attempt == 0:
-                time.sleep(3)
+                retry_after = r.headers.get("Retry-After", "")
+                delay = min(30, max(3, int(retry_after))) if retry_after.isdigit() else 3
+                time.sleep(delay)
                 continue
             if r.status_code >= 400:
                 raise FetchError(f"HTTP {r.status_code}")
@@ -324,6 +326,7 @@ TAG_RULES: list[tuple[str, re.Pattern]] = [
     ("Casting", re.compile(
         r"\b(?:cast as|casts|joins|to star in|set to star|boards|series regular|"
         r"lands? (?:lead|role))\b", re.I)),
+    ("Engagement", re.compile(r"\b(?:gets engaged|got engaged|announces? (?:their |her |his )?engagement|is engaged|ties the knot|gets married|got married)\b", re.I)),
     ("Trailer", re.compile(r"\b(?:trailer|teaser|first look|sneak peek|promo)\b", re.I)),
     ("Upcoming", re.compile(
         r"\b(?:premiere date|sets? (?:premiere|return|debut)|premieres?|premiering|"
