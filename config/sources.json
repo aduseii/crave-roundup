@@ -95,14 +95,17 @@
       "\"comedy series\"",
       "sitcom trailer OR \"comedy series\" trailer",
       "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
-      "late-night show guests"
+      "late-night show guests",
+      "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)"
     ],
     "breaking_queries": [
       "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-      "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")"
+      "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+      "(\"sitcom star\" OR \"sitcom actor\" OR \"comedy actor\" OR \"comedy actress\") (engaged OR married OR casting OR \"joins cast\")",
+      "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)"
     ],
     "watchlist_batch": 6,
-    "pause_seconds": 1.0,
+    "pause_seconds": 1,
     "allowed_outlets": [
       "ABC News",
       "AOL",
