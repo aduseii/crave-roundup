@@ -7,7 +7,7 @@ on:
     # GitHub sometimes runs these late or skips them, so whichever run happens fills the gap.
     - cron: "47 6 * * *"
     - cron: "47 17 * * *"
-    - cron: "13,43 * * * *"
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
     inputs:
       mode:
