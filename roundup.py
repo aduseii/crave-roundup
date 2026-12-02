@@ -2363,13 +2363,13 @@ def run(mode: str) -> int:
         for c in fresh[:MAX_ALERTS]:
             if send_telegram(alert_text(c), cfg):
                 sent += 1
-        if len(fresh) > MAX_ALERTS:
-            url = site_url()
-            send_telegram(f"{len(fresh) - MAX_ALERTS} more breaking stories"
-                          + (f": {url}/breaking.html" if url else " on the breaking page"))
-    for c in fresh:
-        for m in c["members"]:
-            alerted[m["id"]] = iso(now)
+                for m in c["members"]:
+                    alerted[m["id"]] = iso(now)
+    # Only acknowledge delivered alerts; failed and overflow alerts can retry.
+    if first_run:
+        for c in fresh:
+            for m in c["members"]:
+                alerted[m["id"]] = iso(now)
     log(f"{len(fresh)} new breaking stories, {sent} Telegram alerts sent")
 
     write_assets()
