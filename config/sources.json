@@ -80,6 +80,18 @@
     {
       "name": "ET Online",
       "url": "https://www.etonline.com/news/rss"
+    },
+    {
+      "name": "Deadline TV",
+      "url": "https://deadline.com/v/tv/feed/"
+    },
+    {
+      "name": "Entertainment Weekly",
+      "url": "https://feeds-api.dotdashmeredith.com/v1/rss/google/06e092d0-4dff-468a-93db-8d6a995730b4"
+    },
+    {
+      "name": "CBS News Entertainment",
+      "url": "https://www.cbsnews.com/latest/rss/entertainment"
     }
   ],
   "google_news": {
@@ -102,7 +114,10 @@
       "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
       "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
       "(\"sitcom star\" OR \"sitcom actor\" OR \"comedy actor\" OR \"comedy actress\") (engaged OR married OR casting OR \"joins cast\")",
-      "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)"
+      "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+      "(sitcom OR \"comedy series\" OR \"comedy special\") (site:paramountpressexpress.com OR site:detpress.com OR site:foxflash.com)",
+      "(sitcom OR \"comedy series\") (site:nbcuniversal.com OR site:nbcumv.com OR site:about.netflix.com OR site:netflix.com/tudum)",
+      "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)"
     ],
     "watchlist_batch": 6,
     "pause_seconds": 1,
@@ -205,7 +220,19 @@
       "Vulture",
       "What's on Netflix",
       "Yahoo",
-      "primetimer.com"
+      "primetimer.com",
+      "Paramount Press Express",
+      "Disney General Entertainment Press",
+      "Disney Entertainment Television",
+      "FOX Flash",
+      "NBCUniversal",
+      "Netflix",
+      "About Netflix",
+      "Apple TV Press",
+      "Apple",
+      "Amazon MGM Studios",
+      "Warner Bros. Discovery",
+      "WBD Press"
     ],
     "allowed_outlets_note": "Google News results are kept only from these outlets (a name also covers e.g. 'Yahoo Entertainment'). Empty list = keep all."
   },
