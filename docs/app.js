@@ -177,7 +177,43 @@
     }
     box.hidden = false;
   }
+  function refreshNewsroom() {
+    var main = document.querySelector("main.wrap");
+    if (!main || !window.fetch || location.protocol === "file:") return;
+    var panel = document.getElementById("newsroom-status");
+    if (!panel) {
+      panel = document.createElement("details");
+      panel.id = "newsroom-status";
+      panel.className = "health";
+      panel.style.margin = "12px 0";
+      var summary = document.createElement("summary");
+      summary.textContent = "Newsroom status · checking";
+      panel.appendChild(summary);
+      var info = document.createElement("p");
+      info.style.padding = "0 12px";
+      info.setAttribute("aria-live", "polite");
+      panel.appendChild(info);
+      var refresh = document.createElement("button");
+      refresh.type = "button";
+      refresh.className = "act";
+      refresh.textContent = "Refresh status";
+      refresh.addEventListener("click", function () { refreshBreaking(); });
+      panel.appendChild(refresh);
+      main.insertBefore(panel, main.firstChild);
+    }
+    fetch(ROOT + "status.json?t=" + Date.now(), {cache: "no-store"})
+      .then(function (r) { if (!r.ok) throw new Error("unavailable"); return r.json(); })
+      .then(function (d) {
+        var minutes = Math.max(0, Math.floor((Date.now() - Date.parse(d.checked))/60000));
+        panel.querySelector("summary").textContent = "Newsroom · " + (minutes > 15 ? "Check overdue" : "Last checked " + minutes + "m ago") + " · " + d.healthy + "/" + d.sources + " sources";
+        panel.querySelector("p").textContent = "Last completed: " + new Date(d.checked).toLocaleString() + " · " + d.fetched + " fetched · " + d.added + " new · " + d.breaking + " breaking · " + d.alerts_sent + " Telegram alerts. " + (d.failed.length ? "Failed sources: " + d.failed.join(", ") : "All checked sources responded.");
+      }).catch(function () {
+        panel.querySelector("summary").textContent = "Newsroom · status unavailable";
+        panel.querySelector("p").textContent = "Live metrics are unavailable. Try again after the next collector run.";
+      });
+  }
   function refreshBreaking() {
+    refreshNewsroom();
     if (!window.fetch || location.protocol === "file:") return;
     fetch(ROOT + "breaking.json?t=" + Date.now(), { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; })
