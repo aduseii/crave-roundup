@@ -1,0 +1,36 @@
+name: Telegram delivery test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/telegram-test.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Send test notification
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAMBOT || secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN || secrets.BOT_TOKEN || secrets.TELEGRAM }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import roundup
+          for name in ("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"):
+              os.environ[name] = os.environ.get(name, "").strip()
+              roundup._SECRETS.append(os.environ[name])
+          cfg = json.loads((roundup.CONFIG_DIR / "sources.json").read_text())
+          if not roundup.send_telegram("Sitcom Crave Roundup: Telegram delivery test. This is a test notification, not breaking news.", cfg):
+              raise SystemExit("Telegram test failed: check bot configuration and job logs")
+          print("Telegram accepted the test notification.")
+          PY
