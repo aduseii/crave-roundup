@@ -164,7 +164,7 @@
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
   "ok": true,
-  "count": 4,
+  "count": 10,
   "resolved": ""
  },
  {
@@ -185,7 +185,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
   "ok": true,
-  "count": 22,
+  "count": 21,
   "resolved": ""
  },
  {
@@ -205,8 +205,8 @@
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: no stories in feed"
+  "ok": true,
+  "count": 1,
+  "resolved": ""
  }
 ]
