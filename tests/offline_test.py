@@ -253,8 +253,8 @@ check("Top stories today" in idx and "Post around" not in idx and "posting sched
 check("test-key-123" not in idx and "test-key-123" not in (OUT / "data" / "state.json").read_text(),
       "TMDB key never written to pages or data")
 check("FAILED" in idx and "sources worked" in idx, "failed sources shown in the sources list")
-check([a for a in ALERTS if a.startswith("BREAKING")] == [], "first run does not send breaking alerts")
-check(any(a.startswith("Morning roundup is ready") and "aduseii.github.io/crave-roundup/" in a for a in ALERTS),
+check([a for a in ALERTS if isinstance(a, roundup.TelegramMessage) and ("BREAKING NEWS" in a or "NEWS UPDATE" in a)] == [], "first run does not send breaking alerts")
+check(any(a.startswith("<b>Morning roundup</b>") and "aduseii.github.io/crave-roundup/" in str(a.buttons) for a in ALERTS),
       "morning roundup notice sent to Telegram")
 check((OUT / "docs" / "editions" / "2026-11-07-morning.html").exists(), "edition page saved")
 cap_page = (OUT / "docs" / "captions.html").read_text()
@@ -288,12 +288,12 @@ check('src="../app.js' in (OUT / "docs" / "editions" / "2026-11-07-morning.html"
 
 PHASE["trade"] = MORNING_TRADE + REHASH + BREAKING_EXTRA + STALE_BREAKING
 run("breaking", "2026-11-07T13:13:00Z")
-BRK = lambda: [a for a in ALERTS if a.startswith("BREAKING")]
+BRK = lambda: [a for a in ALERTS if isinstance(a, roundup.TelegramMessage) and ("BREAKING NEWS" in a or "NEWS UPDATE" in a)]
 check(len(BRK()) == 1 and "Pat Example" in BRK()[0] and "In memoriam" in BRK()[0],
       "breaking check sends one alert for the new story")
-check("Draft caption (check before posting):\nDRAFT for Sitcom Actor Pat Example Dies At 81" in BRK()[0],
+check("Draft caption (check before posting):</b>\nDRAFT for Sitcom Actor Pat Example Dies At 81" in BRK()[0],
       "breaking alert includes the draft caption")
-check("aduseii.github.io/crave-roundup/breaking.html" in (BRK()[0] if BRK() else ""),
+check("aduseii.github.io/crave-roundup/breaking.html" in (str(BRK()[0].buttons) if BRK() else ""),
       "alert links to the breaking page")
 brk = (OUT / "docs" / "breaking.html").read_text()
 check(not any("Lee Sample" in a for a in ALERTS), "a 10-hour-old death doesn't send an alert")
