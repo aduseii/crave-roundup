@@ -1229,15 +1229,38 @@ def telegram_chat(cfg: dict) -> str | None:
     return chat
 
 
+class TelegramMessage(str):
+    """HTML message with optional native URL buttons and a feed-supplied photo."""
+    def __new__(cls, text, buttons=None, photo=""):
+        obj = super().__new__(cls, text)
+        obj.buttons = buttons or []
+        obj.photo = photo
+        return obj
+
+
 def send_telegram(text: str, cfg: dict | None = None) -> bool:
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat = _TG_CHAT.get("id") or (telegram_chat(cfg or {}) if token else None)
     if not token or not chat:
         return False
+    data = {"chat_id": chat, "text": str(text), "disable_web_page_preview": "true"}
+    if isinstance(text, TelegramMessage):
+        data["parse_mode"] = "HTML"
+        if text.buttons:
+            data["reply_markup"] = json.dumps({"inline_keyboard": text.buttons})
     try:
+        if isinstance(text, TelegramMessage) and text.photo and len(text) <= 1024:
+            photo_data = {k: v for k, v in data.items() if k not in ("text", "disable_web_page_preview")}
+            photo_data.update(photo=text.photo, caption=str(text))
+            try:
+                r = SESSION.post(f"https://api.telegram.org/bot{token}/sendPhoto",
+                                 data=photo_data, timeout=8)
+                if r.status_code < 400:
+                    return True
+            except requests.RequestException:
+                pass  # a failed thumbnail must not prevent the news alert
         r = SESSION.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                         data={"chat_id": chat, "text": text, "disable_web_page_preview": "true"},
-                         timeout=20)
+                         data=data, timeout=20)
         if r.status_code >= 400:
             log(f"  Telegram refused the alert: HTTP {r.status_code}")
             return False
@@ -1247,22 +1270,32 @@ def send_telegram(text: str, cfg: dict | None = None) -> bool:
         return False
 
 
-def alert_text(c: dict) -> str:
+def alert_text(c: dict) -> TelegramMessage:
     p = c["primary"]
-    kind = {"Death": "In memoriam", "Cancel/End": "Cancelled", "Renewal": "Renewed"}.get(
+    kind = {"Death": "In memoriam", "Cancel/End": "Cancellation / Ending", "Renewal": "Renewal"}.get(
         c["breaking"][0], c["breaking"][0])
-    lines = [f"BREAKING, {kind}: {p['title']}",
-             f"Published: {c['time'].strftime('%Y-%m-%d %H:%M UTC')}",
-             f"Detected: {c['first_seen'].strftime('%Y-%m-%d %H:%M UTC')}"]
-    for outlet, link in c["sources"][:3]:
-        lines.append(f"{outlet}: {link}")
+    delay = max(0, int((c["first_seen"] - c["time"]).total_seconds() // 60))
+    hours, minutes = divmod(delay, 60)
+    elapsed = f"{hours}h {minutes}m" if hours else f"{minutes}m"
+    label = "🔴 BREAKING NEWS" if delay <= 60 else "NEWS UPDATE"
+    sources = c["sources"][:3]
+    outlets = " · ".join(html.escape(outlet) for outlet, _ in sources)
+    published = c["time"].strftime("%d %b · %I:%M %p UTC").replace(" 0", " ")
+    lines = [f"<b>{label}</b> · {html.escape(kind)}", "",
+             f"<b>{html.escape(p['title'])}</b>", "",
+             f"Source: {outlets}",
+             f"<i>Published {published} · Detected {elapsed} later</i>"]
+    buttons = [[{"text": "Read article" if i == 0 else outlet, "url": link}]
+               for i, (outlet, link) in enumerate(sources) if link.startswith(("https://", "http://"))]
     url = site_url()
     if url:
-        lines.append(f"Roundup: {url}/breaking.html")
+        buttons.append([{"text": "View Crave Roundup", "url": f"{url}/breaking.html"}])
     draft = DRAFTS.get(c["key"], {}).get("text")
     if draft:
-        lines += ["", "Draft caption (check before posting):", draft]
-    return "\n".join(lines)
+        lines += ["", "<b>Draft caption (check before posting):</b>", html.escape(draft[:1500])]
+    photo = c.get("image") or ""
+    return TelegramMessage("\n".join(lines), buttons,
+                           photo if photo.startswith(("https://", "http://")) else "")
 
 
 # --------------------------------------------------------------------------
@@ -2282,8 +2315,9 @@ def build_edition(mode: str, state: dict, health: list[dict], now: dt.datetime, 
     url = site_url()
     top = "\n".join(f"{i + 1}. {c['primary']['title']}" for i, c in enumerate(ranked[:3]))
     if not rerun:  # one Telegram note per edition, even if it's rebuilt
-        state["_notice"] = (f"{mode.title()} roundup is ready: {len(clusters)} stories.\n\nTop picks:\n{top}"
-                            + (f"\n\n{url}/" if url else ""))
+        state["_notice"] = TelegramMessage(
+            f"<b>{mode.title()} roundup</b> · {len(clusters)} stories\n\n<b>Top picks</b>\n{html.escape(top)}",
+            [[{"text": "Read full roundup", "url": f"{url}/editions/{name}.html"}]] if url else [])
     state["editions"] = [e for e in state.get("editions", []) if e["name"] != name]
     state["editions"].append({"name": name, "edition": mode, "time": iso(now)})
     keep = [e for e in state.get("shown", []) if e.get("edition") != name
