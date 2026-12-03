@@ -79,9 +79,9 @@
  {
   "type": "feed",
   "name": "AV Club",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 500"
+  "ok": true,
+  "count": 50,
+  "resolved": "AV Club"
  },
  {
   "type": "feed",
@@ -163,15 +163,15 @@
  {
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 429"
+  "ok": true,
+  "count": 13,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
   "ok": true,
-  "count": 8,
+  "count": 9,
   "resolved": ""
  },
  {
