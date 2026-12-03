@@ -1,6 +1,7 @@
 {
 "alerted": {
 "08f5503bff89": "2026-11-27T19:00:12+00:00",
+"0d3371b8c443": "2026-12-03T19:30:35+00:00",
 "14a17a8b495f": "2026-11-27T17:30:11+00:00",
 "1c3154de748b": "2026-11-27T22:00:12+00:00",
 "2293575f932a": "2026-12-03T15:00:41+00:00",
@@ -63,6 +64,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Succession' star Alan Ruck has shared a rare glimpse into 'Two and a Half Men' star Charlie Sheen’s rocky sobriety journey. (via Page Six)"
+},
+"0d3371b8c443": {
+"at": "2026-12-03T19:32:15+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Scrubs' will conclude its second revival season next week on ABC without an official renewal for Season 3. The medical comedy starring Zach Braff and Donald Faison faces an uncertain future as the network weighs its performance on both linear television and Hulu. (via Collider)"
 },
 "14a17a8b495f": {
 "at": "2026-11-27T17:32:34+00:00",
@@ -2234,6 +2241,28 @@
 "tags": [],
 "title": "Joel McHale on His Wife’s Love is Blind Scandal, Being an NFL Photographer & Hosting Thanksgiving"
 },
+"00bbbdc50cd8": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "00bbbdc50cd8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2NCanNNM3hMdVdKcjYtQXlUM2g1dUcwWklaX0Y4blppU0RpVWlYSW9fSHZHVzRiMmc0SmlEYk5NQm05a0pfSWM3dGtITzJsVWpfNEVjQnBNQjM1aUpuTzNsUFdDd3dVQXEycmI1bTZ0amx2cUx4VVZmc0VjSmlHQkIxR05EY2FuR1pDb01mTFVxWlhwbllYNHZfS2lNczRnYmRNQTNwYw?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-03T19:22:53+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Parks and Recreation"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sweetgreen Teams Up with ‘Parks and Recreation’ for 4 Character-Inspired Wraps"
+},
 "00c2afabc312": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-01T17:30:13+00:00",
@@ -4048,6 +4077,27 @@
 "tags": [],
 "title": "Jon Stewart attempts to get to the bottom of the NVIDIA scandal with prop comedy"
 },
+"0aae83c34667": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "0aae83c34667",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2025/02/MixCollage-27-Feb-2025-10-18-AM-8695.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2237282-david-jason-sexual-predator-allegations-captain-tom-role",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-12-03T19:11:08+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "David Jason has addressed the allegations of being a sexual predator in a recent interview. The British television star is best known for the popular comedies Only Fools and Horses and Open All Hours.",
+"tags": [
+"Interview"
+],
+"title": "Only Fools & Horses’ David Jason Responds to Sexual Predator Allegations, View Statement"
+},
 "0ab81d6a48e0": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-01T17:30:13+00:00",
@@ -4496,6 +4546,30 @@
 "Interview"
 ],
 "title": "‘Boy Meets World' Creator Killed Off Jennifer Love Hewitt's Character to Prove Her Romance With Will Friedle Wouldn't Last, New Book Reveals"
+},
+"0d3371b8c443": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "0d3371b8c443",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/scrubs-zach-braff-sarah-chalke.jpg",
+"kind": "article",
+"link": "https://collider.com/scrubs-revival-season-2-finale-december-2026-no-renewal-abc/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-03T19:19:10+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Season 2 of the Scrubs revival at ABC will air its finale without a guarantee for Season 3, leaving the sitcom's future up in the air.",
+"tags": [
+"Renewal",
+"Revival"
+],
+"title": "ABC’s ‘Scrubs’ Revival Officially Ends Season 2 Next Week Without a Renewal Annoucement"
 },
 "0dbd5abe84a7": {
 "first_seen": "2026-11-29T17:30:13+00:00",
@@ -15096,6 +15170,30 @@
 "tags": [],
 "title": "NBC Sets Holiday Episodes for Happy’s Place, Newlyweds, St. Denis Medical and Reggie Dinkins"
 },
+"481e6f5f74f0": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "481e6f5f74f0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JZzhIMjUtczVXdGVXdEJyNjRwNVdKU28tRkoxR0ZMNi1NdUdqbVNCVzBBY19fQXpPeGY4RmNyMUVxemRtWUtSVmJGaVA1RmRqUWZPMkU4RXAwUGVPZGFyNFVEeEtGTmJYYjBvbkNB?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-03T19:25:55+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cheers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death"
+],
+"title": "Remembering the ‘Cheers’ Cast Members Who Have Died"
+},
 "48645679943b": {
 "first_seen": "2026-12-02T06:30:15+00:00",
 "id": "48645679943b",
@@ -22839,6 +22937,31 @@
 ],
 "title": "Emilio Estevez Recalls Charlie Sheen Threatening to 'Break' His Head 'Open' With a Baseball Bat During Heated Argument"
 },
+"776a640be169": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "776a640be169",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261203/dedf68eb-4dc1-4049-b231-3615d7d39285_1796324277.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438586/charlie-sheen-reveals-why-hes-been-single-for-9-years?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Charlie Sheen"
+],
+"published": "2026-12-03T19:07:13+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Two and a Half Men"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Charlie Sheen is living the life of a lone young gun. The Two and a Half Men alum revealed that he’s been single for nine years, musing that the timing correlates with when he decided to get...",
+"tags": [
+"Interview"
+],
+"title": "Charlie Sheen Reveals Why He Hasn't Dated Anyone in 9 Years"
+},
 "77863c819969": {
 "first_seen": "2026-11-26T21:55:21+00:00",
 "id": "77863c819969",
@@ -26431,7 +26554,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-03T01:24:50+00:00",
+"published": "2026-12-03T18:29:17+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -34747,6 +34870,29 @@
 "tags": [],
 "title": "Alec Baldwin's family expands even more as daughter Ireland gives birth to second child"
 },
+"b973dd2c2677": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "b973dd2c2677",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Gallerist-Natalie-Portman-Interview.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/features/2237387-natalie-portman-cathy-yan-the-gallerist-interview",
+"outlet": "ComingSoon",
+"people": [
+"Jenna Ortega"
+],
+"published": "2026-12-03T19:08:18+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The Gallerist star Natalie Portman and director Cathy Yan spoke with ComingSoon’s Tyler Treese about the star-studded dark comedy. The duo discussed the film’s examination of the intersection between commercialism and art, its stacked cast, and more.",
+"tags": [
+"Interview"
+],
+"title": "Natalie Portman Raves About Working With Jenna Ortega & Charli XCX | Interview"
+},
 "b989c2872513": {
 "first_seen": "2026-12-03T06:30:14+00:00",
 "id": "b989c2872513",
@@ -35006,6 +35152,29 @@
 "summary": "Paramount+ is here! Stream all your favorite shows now on Paramount+. Try it FREE at https://bit.ly/3qyOeOf",
 "tags": [],
 "title": "Hello, boys and girls. Brand-new episodes come out Wednesdays at 10:30/9:30c. #BeavisandButtHead"
+},
+"ba9e5474637a": {
+"first_seen": "2026-12-03T19:30:14+00:00",
+"id": "ba9e5474637a",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-vogue-com-article-zendaya-150840392_1b05fc.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/03/celebrity-news/zendaya-reveals-the-strict-rule-she-and-tom-holland-follow-in-their-marriage/",
+"outlet": "Page Six",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-03T19:11:22+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Zendaya gave rare insight into her marriage to her \"Odyssey\" co-star.",
+"tags": [
+"Interview"
+],
+"title": "Zendaya reveals the strict rule she and Tom Holland follow in their marriage"
 },
 "bab6747becf1": {
 "first_seen": "2026-12-01T06:30:15+00:00",
