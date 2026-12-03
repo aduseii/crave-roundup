@@ -313,7 +313,8 @@ TAG_RULES: list[tuple[str, re.Pattern]] = [
         r"dead,? (?:at|aged) \d+)\b", re.I)),
     ("Cancel/End", re.compile(
         r"\b(?:cancel(?:s|ed|led|ing|lation)|axed|axes|scrapped|not (?:be )?renewed|"
-        r"to end (?:with|after)|ending after|final season|series finale date)\b", re.I)),
+        r"to end (?:with|after)|ending after|renewed for (?:a |its |the )?final season|"
+        r"final season (?:announced|confirmed|ordered)|(?:announces?|confirms?|orders?) (?:a |its |the )?final season)\b", re.I)),
     ("Renewal", re.compile(
         r"\b(?:renew(?:s|ed|al)|picked up for (?:a )?(?:second|third|fourth|fifth|sixth|"
         r"seventh|eighth|ninth|tenth|\d+\w*) season)\b", re.I)),
@@ -346,6 +347,8 @@ def tag_title(title: str) -> list[str]:
     streaming = bool(STREAM_RE.search(t))
     exit_text = STREAM_LEAVING_RE.sub(" ", t)
     for name, pat in TAG_RULES:
+        if name == "Cancel/End" and re.search(r"\b(?:recalls?|reflects?|looks? back|opens up|says|discusses|explains?)\b", t, re.I) and not re.search(r"\b(?:cancel(?:s|ed|led)|axed|not renewed|to end with)\b", t, re.I):
+            continue
         if name == "Exit":
             if pat.search(exit_text):
                 tags.append(name)
@@ -365,13 +368,17 @@ def annotate(item: dict, wl: Watchlist) -> dict:
     item["shows"] = shows
     item["people"] = people
     item["sitcom"] = sitcom
-    item["relevant"] = bool(shows or people or sitcom or comedy_tv or item.get("query_relevant"))
+    item["relevant"] = bool(shows or people or sitcom or comedy_tv)
     # "strong": the headline itself names a watched show/person or says sitcom/comedy TV.
     # Only strong stories can be breaking news.
     t_shows, t_people = wl.match(item["title"])
     t = fold(item["title"])
     item["strong"] = bool(t_shows or t_people or SITCOM_RE.search(t)
                           or (COMEDY_RE.search(t) and TV_RE.search(t)))
+    # A watched actor alone does not make unrelated drama coverage breaking news.
+    if t_people and not t_shows and not SITCOM_RE.search(t) and not COMEDY_RE.search(t):
+        if re.search(r"\b(?:final season|season finale|drama series)\b", t, re.I):
+            item["strong"] = False
     item["tags"] = tag_title(item["title"])
     item["rehash"] = item["kind"] == "article" and any(p.search(fold(item["title"])) for p in NOT_NEWS)
     if item["rehash"]:
@@ -560,8 +567,24 @@ def collect(mode: str, cfg: dict, wl: Watchlist) -> tuple[list[dict], list[dict]
             log(f"  FAIL {kind:8} {name}: {msg}")
 
     log("Trade feeds")
-    for f in cfg.get("feeds", []):
-        record("feed", f["name"], lambda f=f: fetch_rss(f["name"], f["url"]))
+    from concurrent.futures import ThreadPoolExecutor
+    # Fetch independent publishers concurrently; keep result processing deterministic.
+    def fetch_one(f):
+        started = time.monotonic()
+        try:
+            return f, fetch_rss(f["name"], f["url"]), None, time.monotonic() - started
+        except Exception as e:
+            return f, None, e, time.monotonic() - started
+
+    def unpack(result, error):
+        if error is not None:
+            raise error
+        return result
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for f, result, error, elapsed in pool.map(fetch_one, cfg.get("feeds", [])):
+            record("feed", f["name"], lambda: unpack(result, error))
+            health[-1]["fetch_seconds"] = round(elapsed, 2)
 
     gn = cfg.get("google_news", {})
     pause = float(gn.get("pause_seconds", 1.0))
