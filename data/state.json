@@ -3,6 +3,7 @@
 "08f5503bff89": "2026-11-27T19:00:12+00:00",
 "14a17a8b495f": "2026-11-27T17:30:11+00:00",
 "1c3154de748b": "2026-11-27T22:00:12+00:00",
+"2293575f932a": "2026-12-03T15:00:41+00:00",
 "22970386da0f": "2026-11-30T23:30:14+00:00",
 "2ec7f029d807": "2026-11-27T19:30:13+00:00",
 "3355312613de": "2026-11-26T17:30:13+00:00",
@@ -12,6 +13,7 @@
 "6f7a2eaafe42": "2026-11-27T19:30:13+00:00",
 "7bff90c7a631": "2026-12-03T13:30:41+00:00",
 "7dbee275af63": "2026-11-27T19:30:13+00:00",
+"827bd3eeb741": "2026-12-03T15:00:41+00:00",
 "84c98022004d": "2026-12-02T21:00:44+00:00",
 "85fb93cc0266": "2026-11-27T19:30:13+00:00",
 "878d13265100": "2026-11-27T14:30:21+00:00",
@@ -122,6 +124,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "Netflix has acquired 'Friends' star Courteney Cox’s true crime thriller 'Evil Genius'. The series stars 'The Act' star Patricia Arquette and 'Stranger Things' star David Harbour. (via IMDb)"
+},
+"2293575f932a": {
+"at": "2026-12-03T15:02:06+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "The fifth and final season of 'The Morning Show' will premiere on March 31, 2027, on Apple TV+. Starring and executive produced by Reese Witherspoon and Jennifer Aniston, the 10-episode season will release its first two episodes on premiere day. (via Deadline)"
 },
 "22970386da0f": {
 "at": "2026-11-30T23:31:51+00:00",
@@ -8929,6 +8937,30 @@
 "tags": [],
 "title": "Zendaya Makes Grey Her Signature Colour for the Dune Press Tour"
 },
+"2293575f932a": {
+"first_seen": "2026-12-03T15:00:17+00:00",
+"id": "2293575f932a",
+"image": "https://deadline.com/wp-content/uploads/2026/12/the-morning-show-season-5-first-look-photos.jpg",
+"kind": "article",
+"link": "https://deadline.com/gallery/the-morning-show-season-5-release-date-photos/",
+"outlet": "Deadline TV",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-03T15:00:11+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Apple TV has set the premiere date for the fifth and final season of The Morning Show, dropping the first two episodes on Wednesday, March 31, 2027. Season 5, starring and executive produced by Reese Witherspoon and Jennifer Aniston, has 10 episodes, with new episodes premiering weekly until the...",
+"tags": [
+"Cancel/End",
+"Upcoming"
+],
+"title": "‘The Morning Show’ Season 5: Release Date & First-Look Photos Of Reese Witherspoon, Jennifer Aniston In Final Season Of Apple TV Series"
+},
 "22970386da0f": {
 "first_seen": "2026-11-30T23:30:14+00:00",
 "id": "22970386da0f",
@@ -10525,6 +10557,29 @@
 "Pregnancy"
 ],
 "title": "‘Nobody Wants This’ Star Justine Lupe Is Pregnant, Expecting Baby No. 2 With Husband Tyson Mason"
+},
+"29ee20b749c4": {
+"first_seen": "2026-12-03T15:00:17+00:00",
+"id": "29ee20b749c4",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/GettyImages-138359593-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1306922/tim-cunningham-dies-cheers-star-was-80/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-03T14:54:23+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cheers"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "He played bar patrons named Chuck, Greg, and Tim in 39 episodes of the sitcom. Tim Cunningham, the actor who played a bar patron on Cheers, has died at 80.",
+"tags": [
+"Death"
+],
+"title": "Tim Cunningham Dies: ‘Cheers’ Star Was 80"
 },
 "29f099ee3e78": {
 "first_seen": "2026-12-03T06:30:14+00:00",
@@ -14244,6 +14299,30 @@
 "summary": "",
 "tags": [],
 "title": "‘Full House’s Candace Cameron Bure Makes Rare Mary-Kate & Ashely Olsen Remarks"
+},
+"3e550179ee2c": {
+"first_seen": "2026-12-03T15:00:17+00:00",
+"id": "3e550179ee2c",
+"image": "https://variety.com/wp-content/uploads/2026/12/TheMorningShow_501_01277F.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/the-morning-show-season-5-first-look-release-date-1236964278/",
+"outlet": "Variety",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-03T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "“The Morning Show” is gearing up for its last hurrah. Apple TV’s starry, campy drama series will return for its fifth and final season on March 31. After a two-episode premiere, Apple will drop one episode per week on Wednesdays until the series finale on May 26.",
+"tags": [
+"Trailer",
+"Upcoming"
+],
+"title": "‘The Morning Show’ Season 5: Apple Drops First Look at Jennifer Aniston and Reese Witherspoon in Final Episodes and Sets Spring Release Date"
 },
 "3e6ba419f538": {
 "first_seen": "2026-11-26T17:30:13+00:00",
@@ -25753,6 +25832,27 @@
 ],
 "title": "'The Studio' Season 2 Gets Release Date, Teaser Confirms Emma Stone"
 },
+"7ab045fd61c9": {
+"first_seen": "2026-12-03T15:00:17+00:00",
+"id": "7ab045fd61c9",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2307953823-Will-Smith-and-Jada-Pinkett-Make-Rare-Apperance-e1796267245251.jpg?crop=0px%2C123px%2C1333px%2C753px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-news/news/will-smith-and-jada-pinkett-smith-make-rare-appearance/",
+"outlet": "Us Weekly",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-03T03:19:45+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Will Smith and Jada Pinkett Smith made a rare public appearance less than two weeks after a fire broke out at their $42 million Los Angeles property. The couple walked the red carpet on Wednesday, December 2, at New York City’s Cipriani 25 Broadway for the 2026 Footwear News Achievement Awards.",
+"tags": [],
+"title": "Will Smith, Jada Pinkett Smith Make Rare Appearance After Fire at L.A. Home"
+},
 "7abd96552e6d": {
 "first_seen": "2026-11-30T17:30:12+00:00",
 "id": "7abd96552e6d",
@@ -27191,6 +27291,31 @@
 "Renewal"
 ],
 "title": "The Gilded Age Renewed for Season 5"
+},
+"827bd3eeb741": {
+"first_seen": "2026-12-03T15:00:17+00:00",
+"id": "827bd3eeb741",
+"image": "https://www.thewrap.com/wp-content/uploads/2026/12/TheMorningShow_501_2_04569F.jpg?width=1024&height=576&fit=bounds",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/the-morning-show-season-5-premiere-date-first-look-photos/",
+"outlet": "TheWrap",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-03T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Reneé Rapp joins the Apple TV series as a young reporter with Jeff Daniels recurring as a self-made billionaire",
+"tags": [
+"Cancel/End",
+"Trailer",
+"Upcoming"
+],
+"title": "Reese Witherspoon and Jennifer Aniston Reunite in First Look at ‘The Morning Show’ Final Season"
 },
 "82821cadda10": {
 "first_seen": "2026-11-30T06:30:12+00:00",
@@ -39673,6 +39798,29 @@
 ],
 "title": "A Deadly Affair: The Pamela Smart Story | Official Trailer | Netflix"
 },
+"bf645a1124de": {
+"first_seen": "2026-12-03T15:00:17+00:00",
+"id": "bf645a1124de",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-prejudice.jpg",
+"kind": "article",
+"link": "https://collider.com/netflix-pride-and-prejudice-2026-rotten-tomatoes-score-is-it-good/",
+"outlet": "Collider",
+"people": [
+"Olivia Colman"
+],
+"published": "2026-12-03T14:42:29+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Netflix’s Pride and Prejudice, starring Emma Corrin and Olivia Colman, officially debuts with a strong Rotten Tomatoes score.",
+"tags": [
+"Upcoming"
+],
+"title": "Netflix’s ‘Pride and Prejudice’ Series Officially Debuts on Rotten Tomatoes With a Clear Show Stealer"
+},
 "bfa6b22f1145": {
 "first_seen": "2026-12-02T20:30:13+00:00",
 "id": "bfa6b22f1145",
@@ -49451,7 +49599,7 @@
 "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4dEJZMkJnaUxfTVYyd1otbkN2Vy1PODBQZDZNczl1UDdzZldiNDZvUnNpUTZwNmlmVEs5UkY1VEZjZDd6bUpmYUw5QV85NTdzYm10NUxneUc?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-03T01:29:52+00:00",
+"published": "2026-12-03T01:29:55+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
