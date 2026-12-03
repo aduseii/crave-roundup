@@ -79,9 +79,9 @@
  {
   "type": "feed",
   "name": "AV Club",
-  "ok": true,
-  "count": 50,
-  "resolved": "AV Club"
+  "ok": false,
+  "count": 0,
+  "error": "FetchError: HTTP 500"
  },
  {
   "type": "feed",
@@ -163,23 +163,23 @@
  {
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-  "ok": true,
-  "count": 20,
-  "resolved": ""
+  "ok": false,
+  "count": 0,
+  "error": "FetchError: HTTP 429"
  },
  {
   "type": "search",
   "name": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
   "ok": true,
-  "count": 12,
+  "count": 8,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "(\"sitcom star\" OR \"sitcom actor\" OR \"comedy actor\" OR \"comedy actress\") (engaged OR married OR casting OR \"joins cast\")",
-  "ok": true,
+  "ok": false,
   "count": 0,
-  "resolved": ""
+  "error": "FetchError: no stories in feed"
  },
  {
   "type": "search",
