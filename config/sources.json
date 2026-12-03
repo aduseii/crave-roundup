@@ -117,7 +117,10 @@
       "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
       "(sitcom OR \"comedy series\" OR \"comedy special\") (site:paramountpressexpress.com OR site:detpress.com OR site:foxflash.com)",
       "(sitcom OR \"comedy series\") (site:nbcuniversal.com OR site:nbcumv.com OR site:about.netflix.com OR site:netflix.com/tudum)",
-      "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)"
+      "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)",
+      "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+      "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+      "(\"comedy series\" OR sitcom OR \"animated comedy\") (site:bbc.co.uk/mediacentre OR site:channel4.com/press OR site:itv.com/presscentre)"
     ],
     "watchlist_batch": 6,
     "pause_seconds": 1,
@@ -232,7 +235,12 @@
       "Apple",
       "Amazon MGM Studios",
       "Warner Bros. Discovery",
-      "WBD Press"
+      "WBD Press",
+      "The Comic's Comic",
+      "BBC Media Centre",
+      "Channel 4",
+      "ITV",
+      "ITV Press Centre"
     ],
     "allowed_outlets_note": "Google News results are kept only from these outlets (a name also covers e.g. 'Yahoo Entertainment'). Empty list = keep all."
   },
