@@ -7,7 +7,9 @@
 "22970386da0f": "2026-11-30T23:30:14+00:00",
 "3092abb2eec9": "2026-12-03T17:33:40+00:00",
 "34152190ba3a": "2026-12-03T21:30:45+00:00",
+"3935a5bdfada": "2026-12-04T21:00:38+00:00",
 "5472c56d7d27": "2026-12-02T22:30:34+00:00",
+"60521178116e": "2026-12-04T21:00:38+00:00",
 "6ba0f2e26a00": "2026-12-04T18:30:36+00:00",
 "7bff90c7a631": "2026-12-03T13:30:41+00:00",
 "7fc38c5e50b2": "2026-12-03T17:33:39+00:00",
@@ -321,6 +323,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Murderville' starring Will Arnett never received a second season at Netflix. (via IMDb)"
+},
+"60521178116e": {
+"at": "2026-12-04T21:02:15+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Friends' star Courteney Cox is set to star as serial killer Dorothea Puente in the upcoming Netflix limited series 'Dorothea'. Cox will also executive produce the project, which is described as a chilling and darkly comedic documentary-style drama. (via Deadline)"
 },
 "60c3bb8e64da": {
 "at": "2026-11-29T17:33:16+00:00",
@@ -12003,6 +12011,28 @@
 "tags": [],
 "title": "Zendaya 'proud' of Tom Holland for giving up alcohol"
 },
+"2f211a5ffd68": {
+"first_seen": "2026-12-04T21:00:15+00:00",
+"id": "2f211a5ffd68",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaHFzMHMxQTZxZXNGblFabEJqZzM3T2NvZmpFcVIzQXpEdFBHcGtfa2tRYWRkMjcyYS1qVUJmOWV4ZXFhdTZweF9pYzhhSlBLS05iSGpIT3lWeHJjWDJUQXE0dU9FaUxKSlJrODI2MXpFbkxJeFQwQXZGWjN1U3BIYlB2azFSNmcxZTFJMnl2RkpqTUhPY3Ftc2gyMm1QOVBPM0VlRUZQbTk2VGYz?oc=5",
+"outlet": "People.com",
+"people": [
+"Nick Frost"
+],
+"published": "2026-12-04T20:07:45+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robbie Coltrane’s Family Gave New Hagrid Actor Nick Frost Their Blessing Ahead of Harry Potter TV Show"
+},
 "2f3c0584e682": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-02T06:30:15+00:00",
@@ -14027,6 +14057,30 @@
 "summary": "",
 "tags": [],
 "title": "Jon Stewart Busts A Gut At Mark Cuban's Bold Healthcare Prediction"
+},
+"3935a5bdfada": {
+"first_seen": "2026-12-04T21:00:15+00:00",
+"id": "3935a5bdfada",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzRzdlhwT1FBdWYtd1RjTEdseklKWjNhekxFc1ZzR3BSeE5Od1gzRmVHazdJQ3dOTzVZQ2NBeURlS3d4YjRiVFgxSWsydVBvOEZOX2VLVnhSM1hQdmtMcjc3Tklwams1eWFjaU5ITWllY29hSWg3NVcwdWlONDFiVk1ZbEdJdk9WYkJUbnJoUVFhRHE0?oc=5",
+"outlet": "Deadline",
+"people": [
+"Courteney Cox"
+],
+"published": "2026-12-04T20:45:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Courteney Cox To Star In ‘Dorothea’ Series In The Works At Netflix"
 },
 "393f3dd66e9b": {
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -21370,6 +21424,29 @@
 "tags": [],
 "title": "Travis Barker on Inducting Phil Collins into Rock Hall of Fame & Overcoming Fear After Plane Crash"
 },
+"60521178116e": {
+"first_seen": "2026-12-04T21:00:15+00:00",
+"id": "60521178116e",
+"image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1500-1.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/courteney-cox-dorothea-puente-netflix-jenny-bicks-1237241024/",
+"outlet": "Deadline TV",
+"people": [
+"Courteney Cox"
+],
+"published": "2026-12-04T20:45:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Courteney Cox is set to play serial killer and fraudster Dorothea Puente in a new limited drama series. Netflix is developing Dorothea, which comes from Sex and the City exec producer Jenny Bicks and former NBCUniversal TV chief Susan Rovner. Cox will also exec produce.",
+"tags": [
+"Casting"
+],
+"title": "Courteney Cox To Star In & Exec Produce Limited Series ‘Dorothea’ In The Works At Netflix From Jenny Bicks & Susan Rovner"
+},
 "6056f8622d1a": {
 "first_seen": "2026-12-01T02:30:15+00:00",
 "id": "6056f8622d1a",
@@ -22217,6 +22294,27 @@
 ],
 "title": "Trevor Noah’s Selling Sunset ex reveals the ‘most hurtful thing’ he did during their relationship"
 },
+"660b4f46f1dd": {
+"first_seen": "2026-12-04T21:00:15+00:00",
+"id": "660b4f46f1dd",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/10/GettyImages-2297912539-nick-cannon-bre-tiesi-e1791498740626.jpg?crop=0px%2C186px%2C1333px%2C752px&resize=1000%2C563&quality=40&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/selling-sunsets-bre-claims-nick-cannon-could-die-any-day/",
+"outlet": "Us Weekly",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-04T15:00:20+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Selling Sunset‘s Bre Tiesi made a shocking claim about partner Nick Cannon‘s health when she said he could “die any day.” During season 10 of Selling Sunset, which started streaming on Friday, December 4, Bre, 35, and Amanza Smith got into an argument that escalated into their personal issues.",
+"tags": [],
+"title": "Selling Sunset's Bre Claims Nick Cannon Could 'Die Any Day' Amid Lupus Battle"
+},
 "660ce2f24327": {
 "first_seen": "2026-12-02T06:30:15+00:00",
 "id": "660ce2f24327",
@@ -22284,6 +22382,27 @@
 "summary": "",
 "tags": [],
 "title": "John Stamos Pays Tribute To 'Beach Boys' Co-Founder Mike Love"
+},
+"6658029e7c3f": {
+"first_seen": "2026-12-04T21:00:15+00:00",
+"id": "6658029e7c3f",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fus-singer-sabrina-carpenter-poses-151001985.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/04/style/all-the-celebs-at-the-dior-pre-fall-2027-runway-show-in-ireland/",
+"outlet": "Page Six",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2026-12-04T20:30:59+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Designer Jonathan Anderson staged a tribute to his Irish roots at Trinity College in Dublin.",
+"tags": [],
+"title": "All the celebs at the Dior fashion show in Ireland: Sabrina Carpenter, Mia Goth and more"
 },
 "665854a5bbff": {
 "first_seen": "2026-11-28T06:30:14+00:00",
@@ -29222,7 +29341,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-04T17:47:03+00:00",
+"published": "2026-12-04T20:30:17+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -38215,6 +38334,31 @@
 "tags": [],
 "title": "Tina Fey Shows Off “Nightmare” Holiday Dolls on Late Night, and Amy Poehler Threatens to Skip the Wedding"
 },
+"b7f254e695fc": {
+"first_seen": "2026-12-04T21:00:15+00:00",
+"id": "b7f254e695fc",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261204/f78cfd11-462b-4fe1-9836-0bb6defe5cf9_1796414406.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438620/jaime-pressly-arrested-for-dui-in-los-angeles?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Jaime Pressly"
+],
+"published": "2026-12-04T20:49:41+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"My Name Is Earl"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jaime Pressly is facing legal troubles. The My Name is Earl alum was arrested and booked by the Los Angeles Police Department’s traffic division on Dec. 3 and charged with a misdemeanor DUI,...",
+"tags": [
+"Arrest"
+],
+"title": "Jaime Pressly Arrested for DUI, Blood Alcohol Allegedly 3X Legal Limit"
+},
 "b8459c5d35b1": {
 "first_seen": "2026-12-04T06:30:11+00:00",
 "id": "b8459c5d35b1",
@@ -43093,7 +43237,7 @@
 "ce4b479cd84b": {
 "first_seen": "2026-12-04T20:30:12+00:00",
 "id": "ce4b479cd84b",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjaime-pressly-speaks-stage-fanexpo-150999609_e74bde.jpg",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151011891.jpg",
 "kind": "article",
 "link": "https://pagesix.com/2026/12/04/celebrity-news/surveillance-video-captures-jaime-pressly-dui-crash-and-dramatic-aftermath/",
 "outlet": "Page Six",
