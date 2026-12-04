@@ -1,38 +1,36 @@
 {
 "alerted": {
-"08f5503bff89": "2026-11-27T19:00:12+00:00",
 "0d3371b8c443": "2026-12-03T19:30:35+00:00",
 "108b42cfd69b": "2026-12-03T21:30:45+00:00",
 "1c3154de748b": "2026-11-27T22:00:12+00:00",
 "2293575f932a": "2026-12-03T15:00:41+00:00",
 "22970386da0f": "2026-11-30T23:30:14+00:00",
-"2ec7f029d807": "2026-11-27T19:30:13+00:00",
 "3092abb2eec9": "2026-12-03T17:33:40+00:00",
 "34152190ba3a": "2026-12-03T21:30:45+00:00",
 "5472c56d7d27": "2026-12-02T22:30:34+00:00",
 "6ba0f2e26a00": "2026-12-04T18:30:36+00:00",
-"6f7a2eaafe42": "2026-11-27T19:30:13+00:00",
 "7bff90c7a631": "2026-12-03T13:30:41+00:00",
-"7dbee275af63": "2026-11-27T19:30:13+00:00",
 "7fc38c5e50b2": "2026-12-03T17:33:39+00:00",
 "827bd3eeb741": "2026-12-03T15:00:41+00:00",
 "84c98022004d": "2026-12-02T21:00:44+00:00",
-"85fb93cc0266": "2026-11-27T19:30:13+00:00",
 "8b8a74f64cb6": "2026-11-29T15:30:13+00:00",
+"8b8b1b5557d7": "2026-12-04T19:30:38+00:00",
 "8fa7c8235e29": "2026-12-01T17:30:13+00:00",
+"95e3ebc4e88b": "2026-12-04T19:30:38+00:00",
 "96d28e082b15": "2026-12-03T21:30:45+00:00",
 "99bc6cf8e239": "2026-12-04T17:33:30+00:00",
 "9b85bdd1cd57": "2026-12-01T02:30:15+00:00",
 "a3a00f78720f": "2026-12-02T20:30:38+00:00",
 "a88a775fab01": "2026-11-28T17:30:13+00:00",
+"c225497b809a": "2026-12-04T19:30:38+00:00",
 "c45bdfaab728": "2026-12-04T16:30:49+00:00",
 "d21f4e806813": "2026-11-29T15:30:13+00:00",
+"d8e7cd8ac352": "2026-12-04T19:30:38+00:00",
 "dba8bca4fd72": "2026-12-03T17:33:40+00:00",
 "e1e1cc1a2399": "2026-11-29T15:30:13+00:00",
 "e7f6d2ebcab2": "2026-12-04T16:30:49+00:00",
 "eac4aed6b4c4": "2026-12-02T20:30:38+00:00",
 "ee83e8cbef00": "2026-12-03T17:33:39+00:00",
-"fedb8a66e75d": "2026-11-27T19:30:13+00:00",
 "ffe234441f6a": "2026-12-03T06:33:14+00:00"
 },
 "drafts": {
@@ -41,12 +39,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Euphoria' star Zendaya, Timothée Chalamet, Florence Pugh, and Anya Taylor-Joy attended the world premiere of 'Dune: Part Three' at The Chinese Theatre in Los Angeles. The film marks the final installment of the trilogy. (via Page Six)"
-},
-"08f5503bff89": {
-"at": "2026-11-27T19:01:00+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "'Sabrina the Teenage Witch' star Nate Richert says he was “super apprehensive” about rejoining the cast after being fired. (via People)"
 },
 "0b326c333cd1": {
 "at": "2026-12-02T06:36:34+00:00",
@@ -725,6 +717,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'The Office' star Kate Flannery reveals she had a secret fling with a 1960s teen idol. \"He made me giddy,\" Flannery says. (via People)"
+},
+"c225497b809a": {
+"at": "2026-12-04T19:33:16+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Cheers' bar patron Tim Cunningham has passed away at 80. His death was reported after it was featured in the in memoriam section of SAG-AFTRA’s fall/winter magazine. 🕊️ (via Variety)"
 },
 "c2875965b57b": {
 "at": "2026-12-02T17:33:37+00:00",
@@ -2063,6 +2061,10 @@
 "tmdbtv:saturday night live": {
 "at": "2026-12-01T06:38:26+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg"
+},
+"tmdbtv:scrubs": {
+"at": "2026-12-04T19:33:22+00:00",
+"u": "https://image.tmdb.org/t/p/w780/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
 },
 "tmdbtv:seinfeld": {
 "at": "2026-11-29T06:31:39+00:00",
@@ -4030,32 +4032,6 @@
 "tags": [],
 "title": "Why Young Sheldon Was Shot Differently Than The Big Bang Theory"
 },
-"08f5503bff89": {
-"first_seen": "2026-11-27T19:00:12+00:00",
-"id": "08f5503bff89",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUzB1OUMwYmdiSTVLWHJub0NDVWJQUHNlOUF6RFhSTElZRXk4ekxZTlBqdnctQlBMNF9OTlhaYnpldUttYTlPVUpQU25oLXVSUDQxLUkydl9LQ1BxMy1NaEtFejBVNlpWNURfc1BiVlo0S2JTUHR6UWVkYUVTNWt6NG1OQXpHLXctUmZDNC1ncUp2clFGb3ctTThUQ3ZsSlBLQlpMVjBxOGJHaTNLeVhDNjktdkhjaXpiM0Q4UXMzd1B6NGNKWnlqOWFSRjA?oc=5",
-"outlet": "People.com",
-"people": [
-"Nate Richert"
-],
-"published": "2026-11-27T17:43:52+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Sabrina the Teenage Witch"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Exit"
-],
-"title": "Why Nate Richert Was ‘Super Apprehensive’ About Rejoining Sabrina the Teenage Witch Cast After Being Fired"
-},
 "08f71cb996c2": {
 "first_seen": "2026-11-30T17:30:12+00:00",
 "id": "08f71cb996c2",
@@ -5030,25 +5006,6 @@
 "summary": "",
 "tags": [],
 "title": "Emily Blunt told Christopher Nolan to shut up on set and then compared him to husband John Krasinski"
-},
-"0de2a17235df": {
-"first_seen": "2026-11-27T19:00:12+00:00",
-"id": "0de2a17235df",
-"image": "https://www.thewrap.com/wp-content/uploads/2022/09/i-care-a-lot-rosamund-pike.jpg?width=1024&height=576&fit=bounds",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/movies/best-hidden-gems-on-netflix-november-2026/",
-"outlet": "TheWrap",
-"people": [],
-"published": "2026-11-27T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "From comedies to horror to animation, there's something for everyone",
-"tags": [],
-"title": "7 Great Hidden Gems to Watch on Netflix"
 },
 "0df64738504f": {
 "first_seen": "2026-12-02T20:30:13+00:00",
@@ -6331,6 +6288,29 @@
 "tags": [],
 "title": "‘The Office’ star Kate Flannery details brief fling with Davy Jones of the Monkees"
 },
+"140a6efcc58e": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "140a6efcc58e",
+"image": "https://www.thewrap.com/wp-content/uploads/2026/12/261203_Paley-Honors_Red-Carpet_MAC2052.jpg?width=1024&height=576&fit=bounds",
+"kind": "article",
+"link": "https://www.thewrap.com/industry-news/awards/paley-honors-fall-gala-2026-harrison-ford-goldie-hawn/",
+"outlet": "TheWrap",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-04T19:22:53+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Plus, Kurt Russell gives an intimate speech for Goldie Hawn as Greg Berlanti and Melissa McCarthy also receive top honors at the Paley Honors Fall Gala",
+"tags": [
+"Interview"
+],
+"title": "Harrison Ford Says TV Has Changed the Way People Interact With Him: ‘They Just Say Thank You’"
+},
 "141522d98130": {
 "first_seen": "2026-12-01T06:30:15+00:00",
 "id": "141522d98130",
@@ -7094,6 +7074,25 @@
 "summary": "",
 "tags": [],
 "title": "'Hancock 2' Is Finally Moving Forward, Will Smith Delivers \"Special\" New Development"
+},
+"171c3f85de58": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "171c3f85de58",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Zoe-Kravitz.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/zoe-kravitz-the-void-wife-1237240938/",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-04T19:16:24+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "EXCLUSIVE: Zoë Kravitz is set to direct her second movie, The Void Wife, based on Kate Folk’s short story of the same name for Paramount Pictures’ Republic Pictures. The project is billed as a genre-bending epic comedy that explores love, commitment, and the beyond.",
+"tags": [],
+"title": "Zoë Kravitz Directing Genre-Bending Comedy ‘The Void Wife’ For Republic Pictures"
 },
 "173509818b53": {
 "first_seen": "2026-11-29T15:30:13+00:00",
@@ -8988,25 +8987,6 @@
 "Exit"
 ],
 "title": "'Ted Lasso' star Cristo Fernandez leaves pro soccer team after brief stint"
-},
-"208583c29d79": {
-"first_seen": "2026-11-27T19:30:13+00:00",
-"id": "208583c29d79",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/09/cover-art-for-dungeon-crawler-carl-unstoppable-game.jpg",
-"kind": "article",
-"link": "https://screenrant.com/dungeon-crawler-carl-matt-dinniman-rule-good/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-11-27T19:00:18+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Luckily, author Matt Dinniman knows how to ensure Dungeon Crawler Carl's adaptation can work, pairing the book's savage stakes with absurd comedy.",
-"tags": [],
-"title": "Matt Dinniman's Rule For The Dungeon Crawler Carl TV Series Has Won Me Over"
 },
 "20b022e88d83": {
 "first_seen": "2026-12-03T06:30:14+00:00",
@@ -16256,6 +16236,27 @@
 ],
 "title": "Jason Momoa Goes Full 'Proud Dad' at Son Wolf's First Movie Premiere (Exclusive)"
 },
+"449d3302ab4c": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "449d3302ab4c",
+"image": "https://www.tvline.com/img/gallery/breaking-bads-bryan-cranston-was-in-an-episode-of-this-classic-90s-western-series/l-intro-1796054486.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2330907/breaking-bad-bryan-cranston-90s-western-series-walker-texas-ranger/",
+"outlet": "TVLine",
+"people": [
+"Bryan Cranston"
+],
+"published": "2026-12-04T18:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The neo western, Breaking Bad, may be Bryan Cranston's biggest role, but before that, he guest starred in an episode of this classic '90s action show.",
+"tags": [],
+"title": "Breaking Bad's Bryan Cranston Was In An Episode Of This Classic '90s Western Series"
+},
 "44bba858e693": {
 "channel_kind": "streamer",
 "first_seen": "2026-11-29T06:30:12+00:00",
@@ -22998,6 +22999,27 @@
 "tags": [],
 "title": "“How could this be Biden’s fault?”: Jimmy Kimmel reacts after Trump blames the Biden administration for Jensen Huang affair scandal"
 },
+"6b391116ae09": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "6b391116ae09",
+"image": "https://www.tvline.com/img/gallery/tvqs-dec-4/l-intro-1796399848.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2336131/cupertino-michael-nichole-relationship-scrubs-ted-sam-lloyd-tribute-tv-questions/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-04T19:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "We tackle the biggest questions from the week in TV: Cupertino, Law & Order: SVU, Georgie & Mandy's First Marriage, NCIS: New York, and more.",
+"tags": [],
+"title": "TVLine Asks: Will Rekindled Cupertino Romance Work? Were Scrubs Alumni Missing From Tribute? Was The Voice's Audio Wonky? And More"
+},
 "6b4d6ffea0fe": {
 "first_seen": "2026-12-04T06:30:11+00:00",
 "id": "6b4d6ffea0fe",
@@ -23415,29 +23437,6 @@
 "tags": [],
 "title": "26 Years Later, William Daniels’ Favorite Boy Meets World Line Will Still Make You Cry"
 },
-"6d46854ea1aa": {
-"first_seen": "2026-11-27T19:30:13+00:00",
-"id": "6d46854ea1aa",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/11/GettyImages-490465750-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1306042/candace-cameron-bure-bold-claim-the-view-hosting-duped/",
-"outlet": "TV Insider",
-"people": [
-"Candace Cameron Bure"
-],
-"published": "2026-11-27T18:32:28+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Full House"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The 'Full House' star says she was misled when she joined as a co-host in 2015. Candace Cameron Bure made a bold claim about being \"duped\" into hosting The View.",
-"tags": [],
-"title": "Candace Cameron Bure Makes Bold Claim About ‘The View’ Hosting Gig"
-},
 "6d6f9dba4bd9": {
 "first_seen": "2026-11-28T17:30:13+00:00",
 "id": "6d6f9dba4bd9",
@@ -23684,27 +23683,6 @@
 "summary": "Ted Lasso is officially coming back for season 5,  but will every cast member return to the show? The hit Apple TV series, which premiered in 2020, follows an American football coach who moves across the pond to take over a scrappy British soccer team.",
 "tags": [],
 "title": "Which 'Ted Lasso' Stars Are,  And Aren't,  Returning for Season 5?"
-},
-"6e52db19a0fa": {
-"first_seen": "2026-11-27T19:00:12+00:00",
-"id": "6e52db19a0fa",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/11/kaiperfumeoil.png?w=1000&h=563&crop=1&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/jennifer-aniston-nicole-kidman-kai-perfume-oil/",
-"outlet": "Us Weekly",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-11-27T12:45:34+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "You can often tell a celebrity loves a perfume when they star in a big-budget campaign. However, I can’t stop thinking about one fragrance brand that has never done a glamorous promotional video, yet has amassed dozens of celeb fans, including Jennifer Aniston and Nicole Kidman,  and it’s Kai...",
-"tags": [],
-"title": "Want to Smell Like Jennifer Aniston? Her Exact Fragrance Is on Amazon"
 },
 "6e80fd5c2c2b": {
 "channel_kind": "talk",
@@ -24696,6 +24674,27 @@
 "summary": "End the year on a high note. Featured titles: Bad Monkey - December 2 Timberlake - December 11 Formula 1 MLS Subscribe to Apple TV’s YouTube channel: https://apple.co/AppleTVYouTube Follow Apple TV: Instagram: https://instagram.com/AppleTV...",
 "tags": [],
 "title": "New for December 2026 | Bad Monkey, Timberlake & More | Apple TV"
+},
+"745cc329bd10": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "745cc329bd10",
+"image": "https://variety.com/wp-content/uploads/2026/12/Best-Red-Carpet-Looks-of-2026.jpg",
+"kind": "article",
+"link": "https://variety.com/gallery/best-red-carpet-looks-2026-zendaya-beyonce-nicole-kidman-anne-hathaway-photos/",
+"outlet": "Variety",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-04T19:15:04+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "From Zendaya’s theme dressing to new fashionistas Hudson Williams, Connor Storrie and Chase Infiniti, the red carpets of 2026 gave us plenty to gag over. Here, Variety sums it up with 30 of the year’s best red carpet looks. Let the debating begin.",
+"tags": [],
+"title": "Best Red Carpet Looks of 2026: Zendaya, Beyoncé, Nicole Kidman, Anne Hathaway and More"
 },
 "7460a3e12cc1": {
 "channel_kind": "outlet",
@@ -41677,27 +41676,6 @@
 "tags": [],
 "title": "Psst! Jennifer Aniston’s Red Light Therapy Face Mask for Younger-Looking Skin Is Secretly $100 Off"
 },
-"c9181693ac6c": {
-"first_seen": "2026-11-27T19:00:12+00:00",
-"id": "c9181693ac6c",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261101/303bf490-fd80-41a1-a156-8a167b131f0e_1793572212.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438440/pete-davidson-elsie-hewitt-show-co-parenting-dynamic-on-thanksgiving?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [],
-"published": "2026-11-27T18:20:37+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Pete Davidson and Elsie Hewitt had a stinking fun Thanksgiving. The model gave fans a peek into her holiday reunion with the Saturday Night Live alum and their 11-month-old daughter Scottie as she...",
-"tags": [],
-"title": "Pete Davidson, Elsie Hewitt Show Co-Parenting Dynamic on Thanksgiving"
-},
 "c91bf74fa4b5": {
 "first_seen": "2026-11-30T06:30:12+00:00",
 "id": "c91bf74fa4b5",
@@ -45774,26 +45752,6 @@
 "tags": [],
 "title": "Exclusive | Michael J. Fox's 'Spin City' co-star Alan Ruck on why actor really went public with Parkinson's diagnosis"
 },
-"db738749c124": {
-"first_seen": "2026-11-27T19:00:12+00:00",
-"id": "db738749c124",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUQ4VVl0OFBndmtwcjhBYkltaEhGMno5c0h2aC03S29SNHMtbWFiY0ZCWGNybHdnVUh0NWdHOFd5azA5TVJtWGMtcWtGV3VyeVJfazM2Q2R0YVhLd2owTWRLM1p3ajhzQlFaSVFxVFNMd2dxNG1jV3hMb3VoV29uV0ZxSDk?oc=5",
-"outlet": "What's on Netflix",
-"people": [],
-"published": "2026-11-27T18:54:54+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Danny McBride’s Cult HBO Comedy Series Heading to Netflix for the First Time"
-},
 "db742e7155e4": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -48589,6 +48547,29 @@
 "Upcoming"
 ],
 "title": "‘The Morning Show’ Season 5: Apple Drops First Look at Jennifer Aniston and Reese Witherspoon in Final Episodes and Sets Spring Release Date"
+},
+"e95e8cd2fdbd": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "e95e8cd2fdbd",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/movies/alec-baldwin-ramy-youssef-film-martha-and-muhammad/",
+"outlet": "TheWrap",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-04T19:23:40+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The film is Youssef's feature directorial debut",
+"tags": [
+"Casting"
+],
+"title": "Alec Baldwin Boards Ramy Youssef’s ‘Martha and Muhammad’"
 },
 "e9684a5792e7": {
 "first_seen": "2026-12-03T02:30:14+00:00",
@@ -51696,6 +51677,31 @@
 ],
 "title": "Kelsey Grammer Says ‘The Marvels’ Cameo Is Why Beast Is Back for ‘Avengers: Doomsday’"
 },
+"f8e6af86ac36": {
+"first_seen": "2026-12-04T19:30:14+00:00",
+"id": "f8e6af86ac36",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/My-Name-Is-Earl-Alum-Jaime-Pressly-Arrested-After-Alleged-L.A.-Crash.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2238394-jaime-pressly-dui-arrest-los-angeles-crash",
+"outlet": "ComingSoon",
+"people": [
+"Jaime Pressly"
+],
+"published": "2026-12-04T19:13:42+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"My Name Is Earl"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jaime Pressly was arrested following a car crash in Los Angeles. The My Name Is Earl star was taken into police custody on Thursday. Pressly was allegedly driving under the influence in Studio City, according to the Los Angeles Police Department, NBC4 reports.",
+"tags": [
+"Arrest"
+],
+"title": "My Name Is Earl Alum Jaime Pressly Arrested After Alleged L.A. Crash"
+},
 "f9164b410649": {
 "first_seen": "2026-12-03T06:30:14+00:00",
 "id": "f9164b410649",
@@ -52233,27 +52239,6 @@
 "summary": "",
 "tags": [],
 "title": "There's a new sheriff in town. #Reno911"
-},
-"fb48a7b5e550": {
-"first_seen": "2026-11-27T19:00:12+00:00",
-"id": "fb48a7b5e550",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fi-play-rocky-stars-filmmakers-147715006_b469bf.jpg?w%3D1024",
-"kind": "article",
-"link": "https://pagesix.com/2026/11/27/entertainment/sylvester-stallone-was-once-broke-and-lonely-before-henry-winkler-changed-his-life/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-11-27T17:51:11+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Happy Days"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "In his memoir, \"The Steps,\" the \"Rocky\" icon recalls crossing paths with the future \"Happy Days\" star on the set of 1974's \"The Lords of Flatbush.\"",
-"tags": [],
-"title": "Sylvester Stallone was once broke and lonely,  before Henry Winkler changed his life"
 },
 "fb506676155e": {
 "first_seen": "2026-12-03T16:00:19+00:00",
