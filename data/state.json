@@ -1,6 +1,8 @@
 {
 "alerted": {
+"0190c23771dc": "2026-12-05T01:30:32+00:00",
 "0d3371b8c443": "2026-12-03T19:30:35+00:00",
+"1024fc8b7187": "2026-12-05T01:30:32+00:00",
 "108b42cfd69b": "2026-12-03T21:30:45+00:00",
 "2293575f932a": "2026-12-03T15:00:41+00:00",
 "22970386da0f": "2026-11-30T23:30:14+00:00",
@@ -14,6 +16,7 @@
 "7fc38c5e50b2": "2026-12-03T17:33:39+00:00",
 "827bd3eeb741": "2026-12-03T15:00:41+00:00",
 "84c98022004d": "2026-12-02T21:00:44+00:00",
+"8ae04527e9a3": "2026-12-05T01:30:32+00:00",
 "8b8a74f64cb6": "2026-11-29T15:30:13+00:00",
 "8b8b1b5557d7": "2026-12-04T19:30:38+00:00",
 "8fa7c8235e29": "2026-12-01T17:30:13+00:00",
@@ -24,6 +27,7 @@
 "a22eb232df0e": "2026-12-05T00:15:15+00:00",
 "a3a00f78720f": "2026-12-02T20:30:38+00:00",
 "a88a775fab01": "2026-11-28T17:30:13+00:00",
+"b535c5b928fa": "2026-12-05T01:30:32+00:00",
 "c225497b809a": "2026-12-04T19:30:38+00:00",
 "c45bdfaab728": "2026-12-04T16:30:49+00:00",
 "d21f4e806813": "2026-11-29T15:30:13+00:00",
@@ -36,6 +40,12 @@
 "ffe234441f6a": "2026-12-03T06:33:14+00:00"
 },
 "drafts": {
+"0190c23771dc": {
+"at": "2026-12-05T01:31:11+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Girl Meets World' star Sabrina Carpenter led a star-studded crowd at the Dior Fall 2027 fashion show at Trinity College in Dublin. Attendees included 'Atlanta' star Lakeith Stanfield, 'Russian Doll' star Greta Lee, and 'Catastrophe' star Sharon Horgan. (via Just Jared)"
+},
 "03bad0c3dd61": {
 "at": "2026-12-03T06:35:00+00:00",
 "from_article": true,
@@ -497,6 +507,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Girls' star Adam Driver and 'Wednesday' star Jenna Ortega are set to star in Leos Carax’s upcoming post-apocalyptic drama 'Lily May B'. (via IMDb)"
+},
+"8ae04527e9a3": {
+"at": "2026-12-05T01:31:26+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Seinfeld' was nearly canceled before its premiere due to a negative research memo. The report claimed that \"no segment of the audience was eager to watch the show again\" and criticized the supporting cast. NBC executive Brandon Tartikoff also reportedly found the show to be \"too New York, too Jewish.\" (via TVLine)"
 },
 "8b22e9a552cc": {
 "at": "2026-12-04T17:40:04+00:00",
@@ -2645,6 +2661,29 @@
 "Interview"
 ],
 "title": "Brooke Williamson Reveals MOST SATISFYING Way to Beat Bobby Flay | Spilling the E-Tea"
+},
+"0190c23771dc": {
+"first_seen": "2026-12-05T01:30:12+00:00",
+"id": "0190c23771dc",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/dior-dublin.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/04/sabrina-carpenter-joins-star-studded-crowd-at-diors-dublin-fashion-show-photos/",
+"outlet": "Just Jared",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2026-12-05T01:20:10+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Sabrina Carpenter led a star-studded crowd at Dior‘s Fall 2027 fashion show, which took place at Trinity College in Dublin!...",
+"tags": [
+"Casting"
+],
+"title": "Sabrina Carpenter Joins Star-Studded Crowd at Dior’s Dublin Fashion Show (Photos)"
 },
 "0196a67c2779": {
 "channel_kind": "streamer",
@@ -5475,6 +5514,31 @@
 "summary": "Meanwhile... The government is loosening rules on home distilling, Louis Cato & The Great Big Joy Machine are living dangerously when it comes to music licensing, and fans of pharmaceuticals are snapping up old promotional items online.",
 "tags": [],
 "title": "Meanwhile... Make Your Own Booze | Paying For \"Peanuts\" | Vintage Pharma Swag"
+},
+"1024fc8b7187": {
+"first_seen": "2026-12-05T01:30:12+00:00",
+"id": "1024fc8b7187",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGUW1BWWJVdDVjSUN0bGxLOWRUVFNtNURTWlktT3dQWE10ZkFiOGZrRlZ3X0VTZW1ubElDT1RCSENvSE5zRHFoRWFOcmhMMkRleVZsRk53dE9wTjlQYUR2VmJTekhVZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-05T01:29:28+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End",
+"Upcoming"
+],
+"title": "Seinfeld Nearly Got Canceled Before Its Premiere Because Of A Research Memo"
 },
 "104ee1c02e6e": {
 "first_seen": "2026-12-04T05:30:10+00:00",
@@ -29162,6 +29226,30 @@
 "tags": [],
 "title": "Zendaya On \"Healthy Detachment\" From 'Euphoria's Final Season & Giving Up EP Credit"
 },
+"8ae04527e9a3": {
+"first_seen": "2026-12-05T01:30:12+00:00",
+"id": "8ae04527e9a3",
+"image": "https://www.tvline.com/img/gallery/seinfeld-nearly-got-canceled-before-its-premiere-because-of-a-research-memo/l-intro-1796052955.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2330844/seinfeld-nearly-canceled-before-premiere-research-memo/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-05T01:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Seinfeld wasn't always the cultural zeitgeist it's known as today. In fact, it faced some harsh criticism before its first season was fully developed.",
+"tags": [
+"Cancel/End",
+"Upcoming"
+],
+"title": "Seinfeld Nearly Got Canceled Before Its Premiere Because Of A Research Memo"
+},
 "8ae3949664a6": {
 "first_seen": "2026-12-03T11:30:13+00:00",
 "id": "8ae3949664a6",
@@ -36449,6 +36537,29 @@
 "tags": [],
 "title": "Zendaya on ‘Dune’ motherhood and desert meditation"
 },
+"ae074007e4c4": {
+"first_seen": "2026-12-05T01:30:12+00:00",
+"id": "ae074007e4c4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNUJnTncya1JIMW5iOWNRUTlnYm4zMDB1YlVPS3hTRE4tLVhKc2dZMTkwZ2dYNzktYm1DVlRXUU8xNUVMcmhFMHdqU0NwalJ0ZUlKbm1VcjM4aXVFUGxrOFZ0RHBlek8tYnRXX3pvYS1McjA3TWkwNXlJUkxIVFA1OXlHVmdSRGl3U0lNUUlvQ1h5Y0hhV080eFdXbzk2c3c?oc=5",
+"outlet": "Deadline",
+"people": [
+"Jason Earles",
+"Billy Ray Cyrus"
+],
+"published": "2026-12-05T01:18:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom 'Clyde'"
+},
 "ae20649a49bc": {
 "channel_kind": "talk",
 "first_seen": "2026-12-02T17:30:14+00:00",
@@ -38061,6 +38172,31 @@
 "Interview"
 ],
 "title": "‘Ted Lasso’ star reveals split from wife of 10 years as he hard-launches new romance"
+},
+"b535c5b928fa": {
+"first_seen": "2026-12-05T01:30:12+00:00",
+"id": "b535c5b928fa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FlV0F0MWY2dmhsQ050eVU3NXM3WWdodUNyR3c5dnpqODVvTzR5RzhMY3g1eTVUVUlGLWl5QmF3SGtaSnh6WVVMU0tzNzlDdFF6Z3k0aDdvd0NqdldlR0d1bDcxV1U0S1ZIeU9CSDN1X0RaYUhFZ0dMaDQ3Ny1tZDhDcFV0MXhudVBaazJ5TQ?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-05T01:12:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End",
+"Upcoming"
+],
+"title": "Seinfeld Nearly Got Canceled Before Its Premiere Because Of A Research Memo"
 },
 "b5614bab7fa0": {
 "first_seen": "2026-12-03T06:30:14+00:00",
@@ -49400,6 +49536,30 @@
 "Casting"
 ],
 "title": "‘Violent Night 2’ Review: Kristen Bell Joins David Harbour in a Sequel That Feels More Like a Regift"
+},
+"eacba795f2f6": {
+"first_seen": "2026-12-05T01:30:12+00:00",
+"id": "eacba795f2f6",
+"image": "https://deadline.com/wp-content/uploads/2026/12/BillyRey.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
+"outlet": "Deadline TV",
+"people": [
+"Jason Earles",
+"Billy Ray Cyrus"
+],
+"published": "2026-12-05T01:18:55+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Hannah Montana"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "With Hannah Montana back in the zeitgeist following the success of the 20th Anniversary Special earlier this year, four key auspices have re-teamed for a new music-driven sitcom, Clyde.",
+"tags": [],
+"title": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien"
 },
 "eb142d2a55dd": {
 "first_seen": "2026-11-28T17:30:13+00:00",
