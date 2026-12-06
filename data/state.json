@@ -26,6 +26,7 @@
 "96d28e082b15": "2026-12-03T21:30:45+00:00",
 "99bc6cf8e239": "2026-12-04T17:33:30+00:00",
 "9b85bdd1cd57": "2026-12-01T02:30:15+00:00",
+"9d2537c0fbb3": "2026-12-06T11:00:43+00:00",
 "a22eb232df0e": "2026-12-05T00:15:15+00:00",
 "a3a00f78720f": "2026-12-02T20:30:38+00:00",
 "b535c5b928fa": "2026-12-05T01:30:32+00:00",
@@ -593,6 +594,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Community' star Yvette Nicole Brown has joined the short film 'Bliss' as an executive producer. The project explores Alzheimer’s. (via The Hollywood Reporter)"
+},
+"9d2537c0fbb3": {
+"at": "2026-12-06T11:03:04+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Schmigadoon!' star Dove Cameron has joined the cast of 'The Hunting Wives' Season 3. She will join Brittany Snow and Malin Åkerman as a series regular in the Netflix thriller. Character details are currently being kept under wraps. (via Collider)"
 },
 "9ee53547f9b0": {
 "at": "2026-11-30T06:38:24+00:00",
@@ -1253,6 +1260,10 @@
 },
 "og:https://collider.com/netflix-tim-allen-shifting-gears-streaming-december-2026/": {
 "at": "2026-12-04T06:37:37+00:00",
+"u": ""
+},
+"og:https://collider.com/the-hunting-wives-season-3-cast-dove-cameron/": {
+"at": "2026-12-06T11:03:09+00:00",
 "u": ""
 },
 "og:https://www.hollywoodreporter.com/tv/tv-features/scrubs-200th-episode-zach-braff-sam-lloyd-1236767677/": {
@@ -25531,7 +25542,7 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ocng5X3hlSm0yemVsbXdmanlPYXpnMVRTVTI5ZWNuZC00OWV4Sk1MdlN0MW1PakV3ZV9NY29mNkpvNTI0dGU1QW1kQ0l6bDdVQ0pSWHRJT0pGdw?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-05T13:00:49+00:00",
+"published": "2026-12-05T11:59:02+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -30610,6 +30621,28 @@
 "tags": [],
 "title": "‘Bob’s Burgers’ Creator Loren Bouchard Lands New Animated Series at Hulu"
 },
+"7d38f41848b6": {
+"first_seen": "2026-12-06T11:00:15+00:00",
+"id": "7d38f41848b6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdVJFUjRsSV84ME5IWmprSDJhZVc0LXF4S2R0M1NPekdyNU5zY20tSzlTRVlQLXBIR3QxaU5lZFg5TWVPcjJfOUE3TnN6VEJnNUt2UG9QLWVtODRCcVdqYld5ZGlWMmZvcTRFMWRaZFhodWhRY1pqTXJaS3B6LVRKcVN0TUtzWGs?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-05T15:00:00+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Friends"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Dermot Mulroney regrets turning down a longer story arc on “Friends”"
+},
 "7d525b59feaf": {
 "first_seen": "2026-12-02T17:30:14+00:00",
 "id": "7d525b59feaf",
@@ -33911,7 +33944,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-06T01:36:46+00:00",
+"published": "2026-12-06T01:35:09+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -38022,6 +38055,31 @@
 "tags": [],
 "title": "Leonardo DiCaprio, Ivanka Trump, Chris Rock and more stars hit Art Basel Miami"
 },
+"9cb9c9faa90e": {
+"first_seen": "2026-12-06T11:00:15+00:00",
+"id": "9cb9c9faa90e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFbXV1a1Rnc3ZxN0N4a2RtazdtRml2dHR5Zkd0Z2Y2Qlg2ajJnRWI2UkpPY2o5MldUa3prbmg2ZEIzTWEwaGpGZGhUcVUyaXNidHpEalR2WENLcm5wLW5HZjdzaXVTNk00ckdweHQ3M2lfYW83MmFpNERsNFE2bW8?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jason Earles",
+"Billy Ray Cyrus"
+],
+"published": "2026-12-05T22:17:00+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Hannah Montana"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Hannah Montana Stars Billy Ray Cyrus and Jason Earles Create New Sitcom 'Clyde'"
+},
 "9cd909f4563a": {
 "channel_kind": "talk",
 "first_seen": "2026-12-03T06:30:14+00:00",
@@ -38135,6 +38193,29 @@
 "Interview"
 ],
 "title": "David Corenswet Reveals He Created His Own A Capella Group, Talks Superman and Mr. Irrelevant"
+},
+"9d2537c0fbb3": {
+"first_seen": "2026-12-06T11:00:15+00:00",
+"id": "9d2537c0fbb3",
+"image": "",
+"kind": "article",
+"link": "https://collider.com/the-hunting-wives-season-3-cast-dove-cameron/",
+"outlet": "Collider",
+"people": [
+"Dove Cameron"
+],
+"published": "2026-12-06T11:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Schmigadoon! star Dove Cameron joins Netflix's steamy thriller series The Hunting Wives for Season 3. Read on for more!",
+"tags": [
+"Casting"
+],
+"title": "Dove Cameron Officially Joins Netflix’s Steamy ‘Yellowstone’ Replacement for Season 3"
 },
 "9d417d6dda4c": {
 "first_seen": "2026-12-04T06:30:11+00:00",
