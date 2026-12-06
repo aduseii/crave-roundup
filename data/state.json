@@ -24,6 +24,7 @@
 "94dd1865df70": "2026-12-06T15:30:42+00:00",
 "95e3ebc4e88b": "2026-12-04T19:30:38+00:00",
 "96d28e082b15": "2026-12-03T21:30:45+00:00",
+"97934a327bea": "2026-12-06T20:00:32+00:00",
 "99bc6cf8e239": "2026-12-04T17:33:30+00:00",
 "9a0ebb68e607": "2026-12-06T16:53:34+00:00",
 "9b85bdd1cd57": "2026-12-01T02:30:15+00:00",
@@ -558,6 +559,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Abbott Elementary' filmed at Disneyland for four days for its 100th episode, marking the longest a TV show has ever filmed at the theme park. Comedian and 'Abbott Elementary' star Quinta Brunson says the crew used wet rags to stay cool during the record-breaking shoot. The episode, titled 'One Hundred', airs Wednesday at 8:31 pm"
+},
+"97934a327bea": {
+"at": "2026-12-06T20:03:36+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "The 'Scrubs' revival will officially conclude its second season on ABC next week. There has currently been no announcement regarding a renewal for a third season. (via IMDb)"
 },
 "99bc6cf8e239": {
 "at": "2026-12-04T17:35:57+00:00",
@@ -27478,7 +27485,7 @@
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWV91aEd1bTRhT2hidTd4ODJycW9ORzU0WTNHOGwtU042Rkk0bVdSOTFJY3VoVXBfNVd2RUt0OUF3YmJnQnMyQ3cyZl8zX2lTdl8teXJ0Q0ViRmE1REdyajdKR0JCbncxdzNLemhOY0RnTVgwVXlrUDk3aWZlQjQ5MXFRX254N2RKcFI5RmlJTnRCcUJvR2RIQjFFRldKYzdPSkZab19RLWZ6dw?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-06T08:36:37+00:00",
+"published": "2026-12-06T07:56:50+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -37858,6 +37865,31 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon Startles Audience With Nsfw Joke About Finishing First"
+},
+"97934a327bea": {
+"first_seen": "2026-12-06T20:00:11+00:00",
+"id": "97934a327bea",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mM3VqVGNncHhzS3Z0bi1MQUlEWGNac0pfbFdwVkcyT2tSbE9XM1ZvajBHS2JJbERpVWVhRHBQNk91eEZIM2FHUml5NHhmSUZ1RUdCcS1LeEFfdHpQTTVlNW0xcGNFZHM?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-06T19:32:20+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal",
+"Revival"
+],
+"title": "ABC’s ‘Scrubs’ Revival Officially Ends Season 2 Next Week Without a Renewal Annoucement"
 },
 "97b2d6c47896": {
 "first_seen": "2026-12-02T17:30:14+00:00",
