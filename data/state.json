@@ -38,6 +38,7 @@
 "dba8bca4fd72": "2026-12-03T17:33:40+00:00",
 "e1e1cc1a2399": "2026-11-29T15:30:13+00:00",
 "e7f6d2ebcab2": "2026-12-04T16:30:49+00:00",
+"e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "eac4aed6b4c4": "2026-12-02T20:30:38+00:00",
 "ee83e8cbef00": "2026-12-03T17:33:39+00:00",
 "ffe234441f6a": "2026-12-03T06:33:14+00:00"
@@ -846,6 +847,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Saturday Night Live' star Alec Baldwin has joined the cast of A24’s 'Martha and Muhammad'. The film marks the feature directorial debut of 'Ramy' star Ramy Youssef and also stars Sharon Stone, Amanda Seyfried, and Jeff Daniels. (via TheWrap)"
+},
+"e9efdaf19c1f": {
+"at": "2026-12-06T12:02:47+00:00",
+"from_article": true,
+"model": "gemini-3.8-flash",
+"text": "'Georgie & Mandy’s First Marriage' will air its final episode of 2026 on December 10 before returning to CBS on January 14. The midseason finale will also feature a guest appearance from 'Cheers' star John Ratzenberger. (via Collider)"
 },
 "e9fc3132630c": {
 "at": "2026-12-04T06:35:27+00:00",
@@ -13167,6 +13174,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya 'proud' of Tom Holland for giving up alcohol"
+},
+"2f1ec5711ca7": {
+"first_seen": "2026-12-06T12:00:14+00:00",
+"id": "2f1ec5711ca7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBc1o0d0lpbmt5SDZEaDV2MllCZUUySGZCZncza2lPTGVHakdmRXBqMVEzbzdwUjd3OXR0c2xENUNQSEJ4Y3padjFvOFNHYy13TzIxSHFsR1FVZldyaG5JUEh3?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2025-04-10T08:49:27+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Saturday Night Live UK Archives"
 },
 "2f211a5ffd68": {
 "first_seen": "2026-12-04T21:00:15+00:00",
@@ -25542,7 +25571,7 @@
 "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Ocng5X3hlSm0yemVsbXdmanlPYXpnMVRTVTI5ZWNuZC00OWV4Sk1MdlN0MW1PakV3ZV9NY29mNkpvNTI0dGU1QW1kQ0l6bDdVQ0pSWHRJT0pGdw?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-05T11:59:02+00:00",
+"published": "2026-12-06T11:57:14+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -56659,6 +56688,30 @@
 ],
 "title": "SNL writer says ‘we can say whatever we want’ on the UK version of US sketch show"
 },
+"e9efdaf19c1f": {
+"first_seen": "2026-12-06T12:00:14+00:00",
+"id": "e9efdaf19c1f",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/raegan-revord-and-iain-armitage-in-young-sheldon-1.avif",
+"kind": "article",
+"link": "https://collider.com/georgie-and-mandys-first-marriage-final-2026-episode-return-date/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-06T12:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon",
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Georgie & Mandy’s First Marriage wraps up 2026 next week. Here’s when the series returns with two new episodes on CBS in 2027.",
+"tags": [
+"Revival"
+],
+"title": "‘Young Sheldon’ Spin-Off Officially Sets Final Episode of 2026"
+},
 "e9fc3132630c": {
 "first_seen": "2026-12-03T23:30:13+00:00",
 "id": "e9fc3132630c",
@@ -58103,7 +58156,7 @@
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EMHNWbDhLQ28xMlJlaUVGVWo5c0psaGNNdlVrcV83NzVzSDVmWXlQSmpLMjFzSENhQ0RGN3otRkJvd2RrWjRGWUlEdHRiVk5zb0pKbFV5QmlyRVNzNzEweTFmekJEdExTOHJIcmc4bmdGYXZDdVAxbks4N3FVUQ?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-06T06:06:26+00:00",
+"published": "2026-12-06T05:36:02+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
