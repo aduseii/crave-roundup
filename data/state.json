@@ -2863,8 +2863,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-06T04:56:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34884,7 +34884,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-06T17:21:30+00:00",
+"published": "2026-12-06T20:00:46+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -37515,6 +37515,27 @@
 "summary": "",
 "tags": [],
 "title": "‘CNN Heroes: An All-Star Tribute’ 2026: Hosts, Celebrity Presenters & How to Watch Miley Cyrus Honor Dolly Parton"
+},
+"963610332226": {
+"first_seen": "2026-12-06T20:30:16+00:00",
+"id": "963610332226",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/damon-wayans-st-denis-medical.jpg",
+"kind": "article",
+"link": "https://collider.com/st-denis-medical-peacock-streaming-success-december-2026/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-06T20:30:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "NBC's underrated love child of 'The Pitt' and The Office is one of Peacock's most-watched shows. Get more details here.",
+"tags": [],
+"title": "‘The Pitt’ Meets ‘The Office’ in NBC’s Medical Series Officially Topping the Streaming Charts"
 },
 "964412f0de84": {
 "channel_kind": "talk",
@@ -40307,6 +40328,31 @@
 "summary": "\"It was something we had thought about for a while,\" Quinta Brunson tells TheWrap of the ABC comedy's momentous twist",
 "tags": [],
 "title": "‘Abbott Elementary’ Stars and Creators Unpack 100th Episode’s Disneyland Surprise"
+},
+"a1272972168b": {
+"first_seen": "2026-12-06T20:30:16+00:00",
+"id": "a1272972168b",
+"image": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-Berlin-Celebration-Red-Carpet-Arrivals-Celebrity-Sightings-In-New-York-City-December-6-2026-1000.jpg",
+"kind": "article",
+"link": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
+"outlet": "Variety",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-06T20:25:10+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds.",
+"tags": [
+"Upcoming"
+],
+"title": "Zendaya Stuns at ‘Dune: Part Three’ Premiere in Berlin, Amanda Seyfried Celebrates Hosting ‘SNL’ and More Celeb Red Carpet Photos: December 2026"
 },
 "a13bb9b0f19d": {
 "channel_kind": "talk",
@@ -54839,8 +54885,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-06T04:58:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
