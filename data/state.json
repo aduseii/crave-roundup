@@ -19,9 +19,9 @@
 "827bd3eeb741": "2026-12-03T15:00:41+00:00",
 "84c98022004d": "2026-12-02T21:00:44+00:00",
 "8ae04527e9a3": "2026-12-05T01:30:32+00:00",
-"8b8a74f64cb6": "2026-11-29T15:30:13+00:00",
 "8b8b1b5557d7": "2026-12-04T19:30:38+00:00",
 "8fa7c8235e29": "2026-12-01T17:30:13+00:00",
+"94dd1865df70": "2026-12-06T15:30:42+00:00",
 "95e3ebc4e88b": "2026-12-04T19:30:38+00:00",
 "96d28e082b15": "2026-12-03T21:30:45+00:00",
 "99bc6cf8e239": "2026-12-04T17:33:30+00:00",
@@ -32,11 +32,9 @@
 "b535c5b928fa": "2026-12-05T01:30:32+00:00",
 "c225497b809a": "2026-12-04T19:30:38+00:00",
 "c45bdfaab728": "2026-12-04T16:30:49+00:00",
-"d21f4e806813": "2026-11-29T15:30:13+00:00",
 "d304d4d3bba0": "2026-12-05T21:30:33+00:00",
 "d8e7cd8ac352": "2026-12-04T19:30:38+00:00",
 "dba8bca4fd72": "2026-12-03T17:33:40+00:00",
-"e1e1cc1a2399": "2026-11-29T15:30:13+00:00",
 "e7f6d2ebcab2": "2026-12-04T16:30:49+00:00",
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "eac4aed6b4c4": "2026-12-02T20:30:38+00:00",
@@ -553,6 +551,12 @@
 "from_article": false,
 "model": "gemini-flash-lite-latest",
 "text": "'The Daily Show' correspondent Jordan Klepper celebrated Chuck Schumer becoming Senate majority leader again by joking on Twitter, \"Hip Hip...Needs Replacement!\" (via IMDb)"
+},
+"94dd1865df70": {
+"at": "2026-12-06T15:32:17+00:00",
+"from_article": false,
+"model": "gemini-3.8-flash",
+"text": "'Nobody Wants This' has been renewed for Season 4 at Netflix. (via IMDb)"
 },
 "96d28e082b15": {
 "at": "2026-12-03T21:32:38+00:00",
@@ -2124,6 +2128,10 @@
 "tmdbtv:no – that's me over here!": {
 "at": "2026-12-05T06:35:36+00:00",
 "u": "https://image.tmdb.org/t/p/w500/rSQcOSoThyLLzVulegbObZpSoQx.jpg"
+},
+"tmdbtv:nobody wants this": {
+"at": "2026-12-06T15:32:22+00:00",
+"u": "https://image.tmdb.org/t/p/w780/77sozyYenyY1JraK6YzLfDlTMpp.jpg"
 },
 "tmdbtv:only murders in the building": {
 "at": "2026-12-02T06:36:39+00:00",
@@ -4712,6 +4720,29 @@
 "tags": [],
 "title": "Following streaming success, Malaysian animated horror-comedy ‘Kisah Bawah Tanah’ gets movie adaptation"
 },
+"0ae161f32bf2": {
+"first_seen": "2026-12-06T15:30:21+00:00",
+"id": "0ae161f32bf2",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/06/Robert-Downey-Jr.-Marvel.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2235550-hulu-releases-this-week-new-december-7-13",
+"outlet": "ComingSoon",
+"people": [
+"Selena Gomez"
+],
+"published": "2026-12-06T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Hulu releases this week include a Robert Downey Jr. special, a Selena Gomez series, and more. Arriving on Hulu on December 10 is the Robert Downey Jr. biographical documentary, as part of Biography on Hulu.",
+"tags": [
+"Streaming"
+],
+"title": "Robert Downey Jr. Special, Selena Gomez Series & More Hulu Releases This Week"
+},
 "0af00b910ff4": {
 "first_seen": "2026-12-03T20:00:17+00:00",
 "id": "0af00b910ff4",
@@ -5719,25 +5750,6 @@
 "Trailer"
 ],
 "title": "Seth Rogen, Emma Stone & Channing Tatum Face Hollywood Chaos in The Studio Season 2 Trailer"
-},
-"0ec93a0e2b70": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "0ec93a0e2b70",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/11/later-daters-season-2-cast-guide-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/swooon/gallery/the-later-daters-season-2-cast-guide-exes-family-relationship-history/",
-"outlet": "TV Insider",
-"people": [],
-"published": "2026-11-29T14:00:55+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Get to know the five icons looking for love this season. Netflix's The Later Daters is back with an all-new, star-studded season featuring actresses, comedians, and a singer-songwriter with a superstar relative.",
-"tags": [],
-"title": "‘Later Daters’ Season 2 Celebrity Cast Guide: All About Their Exes, Families & More"
 },
 "0edc2204565d": {
 "first_seen": "2026-12-06T06:30:12+00:00",
@@ -7691,29 +7703,6 @@
 "summary": "",
 "tags": [],
 "title": "happy thanksgiving! 🦃"
-},
-"173509818b53": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "173509818b53",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/music/mike-love-dead-john-stamos-more-pay-tribute/",
-"outlet": "TheWrap",
-"people": [
-"John Stamos"
-],
-"published": "2026-11-29T08:41:10+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Full House"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"We celebrate his remarkable contribution to American music,” the “Full House” alum writes",
-"tags": [],
-"title": "Mike Love Remembered: John Stamos and More Pay Tribute to Late Beach Boys Co-Founder"
 },
 "173adb06dc4b": {
 "first_seen": "2026-12-03T17:30:23+00:00",
@@ -10715,27 +10704,6 @@
 "summary": "EXCLUSIVE: Emmy-nominated actor Vincent D’Onofrio has signed with Strand Entertainment for management. D’Onofrio recently wrapped Netflix’s Vegas drama series The Roman, opposite Oscar Isaac, Alec Baldwin, Betty Gilpin and Kate Mara.",
 "tags": [],
 "title": "Vincent D’Onofrio Signs With Strand Entertainment"
-},
-"248f97c40409": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "248f97c40409",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F2026-funny-thing-happened-way-148810553.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/11/29/celebrity-news/michael-j-foxs-spin-city-co-star-alan-ruck-on-why-actor-really-went-public-with-parkinsons-diagnosis/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-11-29T14:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Spin City"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "In 1991, Fox was diagnosed with early-onset Parkinson's disease at age 29.",
-"tags": [],
-"title": "Michael J. Fox’s ‘Spin City’ co-star Alan Ruck on why actor really went public with Parkinson’s diagnosis"
 },
 "249dbc80030b": {
 "first_seen": "2026-12-05T17:30:14+00:00",
@@ -15334,27 +15302,6 @@
 "summary": "The new Mr. Bennet is a married man in real-life, too! Though Elizabeth Bennet (Emma Corrin) and Mr. Darcy (Jack Lowden) take center stage in Netflix's Pride and Prejudice,  as always,  Mr. and Mrs. Bennet (Rufus Sewell and Olivia Colman) get their time to shine as well.",
 "tags": [],
 "title": "Rufus Sewell’s Wife: All About the ‘Pride & Prejudice’s Love Vivian Benitez"
-},
-"37b187756662": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "37b187756662",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/11/GettyImages-2234806601.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/jennifer-aniston-new-balance-sneakers-on-sale/",
-"outlet": "Us Weekly",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-11-29T08:15:28+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "When a celebrity-favorite find goes on sale, we know it’s worth moving fast! Jennifer Aniston’s go-to sneakers are currently marked down 25% at Amazon, dropping from $85 to just $64.",
-"tags": [],
-"title": "Jennifer Aniston's Favorite Comfy Sneaker That She Wears 'A Lot' Are on Sale"
 },
 "37c4db78639d": {
 "channel_kind": "outlet",
@@ -20920,29 +20867,6 @@
 "tags": [],
 "title": "Violent Night 3 Seems Likely After Second Movie’s Weekend Box Office Projections Revealed"
 },
-"51d8f25ac85a": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "51d8f25ac85a",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2Fkate-flannery-admits-romantic-fling-149955306.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/11/29/celebrity-news/the-office-star-kate-flannery-reveals-secret-fling-with-iconic-60s-musician/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-11-29T12:11:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Flannery revealed she had a fling with one of the Monkees -- and she's leaving little mystery as to which one.",
-"tags": [
-"Interview"
-],
-"title": "‘The Office’ star Kate Flannery reveals secret fling with iconic ’60s musician"
-},
 "51f4298eea08": {
 "first_seen": "2026-12-06T06:30:12+00:00",
 "id": "51f4298eea08",
@@ -21482,29 +21406,6 @@
 "summary": "",
 "tags": [],
 "title": "Hannah Montana’s Robby Ray and Jackson Reunite for a New Sitcom"
-},
-"544aa3f9e231": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "544aa3f9e231",
-"image": "https://www.tvline.com/img/gallery/quote-of-the-day-by-the-nanny-star-fran-drescher-they-thought-oh-yeah-the-nanny-well-wipe-the-floor-with/l-intro-1795621705.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2328116/quote-of-the-day-fran-drescher-being-underestimated/",
-"outlet": "TVLine",
-"people": [
-"Fran Drescher"
-],
-"published": "2026-11-29T09:25:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Nanny"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "The onetime Fran Fine parlayed her sitcom stardom into cancer advocacy and a historic run as president of SAG-AFTRA. Evidently, she is not to be taken lightly.",
-"tags": [],
-"title": "Quote Of The Day By 'The Nanny' Star Fran Drescher: 'They Thought, 'Oh Yeah, The Nanny, We'll Wipe The Floor With...'"
 },
 "5456a1d5dc2e": {
 "first_seen": "2026-12-03T17:30:23+00:00",
@@ -26879,29 +26780,6 @@
 "tags": [],
 "title": "Scrubs' Zach Braff On Honoring Ted And Sam Lloyd In 200th Episode: 'Those Tears Are Real'"
 },
-"6ccf17b85cd2": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "6ccf17b85cd2",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/11/GettyImages-2154085664-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1306108/john-stamos-mike-love-beach-boys-tribute-death/",
-"outlet": "TV Insider",
-"people": [
-"John Stamos"
-],
-"published": "2026-11-29T13:46:47+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Full House"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The 'Full House' star performed and toured with The Beach Boys for decades. John Stamos mourned the death of Beach Boys' star Mike Love in an emotional tribute posted on social media. On Saturday, November 28, Love died at 85 at his Malibu home. Emergency personnel responded shortly after 5 p.m.",
-"tags": [],
-"title": "John Stamos Mourns Beach Boys’ Mike Love in Emotional Tribute"
-},
 "6cdb9a9ddb60": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -30739,6 +30617,29 @@
 "tags": [],
 "title": "'Hancock 2' Is Finally Moving Forward, Will Smith Delivers \"Special\" New Development"
 },
+"7d5c6563f065": {
+"first_seen": "2026-12-06T15:30:21+00:00",
+"id": "7d5c6563f065",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/only-murders-in-the-building-season-6-david-tennant-nicola-coughlan-geri-halliwell-horner-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1307399/only-murders-in-london-david-tennant-nicola-coughlan-roles-revealed-explained/",
+"outlet": "TV Insider",
+"people": [
+"Nicola Coughlan"
+],
+"published": "2026-12-06T15:00:53+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Find out who is playing who in 'Only Murders in the Building's latest chapter. Only Murders in the Building is getting a makeover for Season 6 as the Hulu hit transforms into Only Murders in London. And with a title like that, you can't help but welcome some of the U.K.'s biggest stars.",
+"tags": [],
+"title": "‘Only Murders in the Building’: David Tennant, Nicola Coughlan & More Preview Season 6 Roles"
+},
 "7d7fd97a3ffa": {
 "first_seen": "2026-12-01T17:30:13+00:00",
 "id": "7d7fd97a3ffa",
@@ -33994,7 +33895,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-06T01:29:43+00:00",
+"published": "2026-12-06T15:28:12+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -34029,28 +33930,6 @@
 "summary": "First-time host Amanda Seyfried talks about celebrating her birthday at SNL, starring in Mean Girls and getting asked about a new Mamma Mia movie. Saturday Night Live.",
 "tags": [],
 "title": "Amanda Seyfried Monologue - SNL"
-},
-"8b8a74f64cb6": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "8b8a74f64cb6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kTFJnZU5VVVlyVkJoWGI4bkh3UmthZ083TXZZZnFvVzdVS2JoUmR3UTBsY3hUSXhINVZER2hraERuRlBOWE9lRE8wQlhHVjRURHdqLXRQcEJ1X1JxZmJ4S3RnRzJpUQ?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-11-29T20:19:35+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Revival"
-],
-"title": "A Gilligan's Island Actor Reprised Their Role In Another '60s Sitcom's Failed Reboot"
 },
 "8b8b1b5557d7": {
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -36041,25 +35920,6 @@
 "tags": [],
 "title": "Famous birthdays for Dec. 4: Fred Armisen, Jin"
 },
-"94643b5f4ee0": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "94643b5f4ee0",
-"image": "https://www.justjared.com/wp-content/uploads/2026/11/lowdown-three.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/11/29/the-lowdown-season-3-creator-teases-future-of-fx-series-after-season-2-finale/",
-"outlet": "Just Jared",
-"people": [],
-"published": "2026-11-29T07:36:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The Lowdown aired its season two finale this past week. The FX comedy/drama series returned with new episodes back in...",
-"tags": [],
-"title": "‘The Lowdown’ Season 3? Creator Teases Future of FX Series After Season 2 Finale"
-},
 "948e5c2bd99f": {
 "first_seen": "2026-12-03T22:00:15+00:00",
 "id": "948e5c2bd99f",
@@ -36166,6 +36026,30 @@
 "summary": "",
 "tags": [],
 "title": "Sondage : U.K. Sitcom Cast: Who Would Win?"
+},
+"94dd1865df70": {
+"first_seen": "2026-12-06T15:30:21+00:00",
+"id": "94dd1865df70",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WMTRGSHJtcldKNlpiVWdYaGFjYVBRSHVpRXNYWURLajB1ZzJhZE5LNVVsNWpOZ0lNU1Z2ZVdRTkZzeGtDTGdOci1ESjNLOXFCbFlrc3pHSndOOHRnbGV4cg?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-06T12:52:35+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Nobody Wants This"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "‘Nobody Wants This’ Renewed for Season 4 at Netflix"
 },
 "94e2f48c0e70": {
 "first_seen": "2026-12-03T10:30:14+00:00",
@@ -46365,29 +46249,6 @@
 "tags": [],
 "title": "‘The Pitt,’ ‘Abbott Elementary,’ ‘The Bear’ and More TV Shows Depicting Work, Family and Caregiving Plots See 35% Viewership Bump, Study Finds (EXCLUSIVE)"
 },
-"be5966256889": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "be5966256889",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F11%2F2025-songwriters-hall-fame-induction-146853040.jpg?w%3D1024",
-"kind": "article",
-"link": "https://pagesix.com/2026/11/29/celebrity-news/mike-love-death-john-stamos-mourns-beach-boys-musician-after-his-passing-at-85/",
-"outlet": "Page Six",
-"people": [
-"John Stamos"
-],
-"published": "2026-11-29T07:03:16+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Full House"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The “Full House” star is an honorary Beach Boy who has played drums and guitar alongside the band for 40 years.",
-"tags": [],
-"title": "John Stamos mourns Beach Boys legend Mike Love after bandmate’s death at 85: ‘Tonight, I’ll cry myself to sleep’"
-},
 "be60b83ac601": {
 "first_seen": "2026-11-30T06:30:12+00:00",
 "id": "be60b83ac601",
@@ -48398,27 +48259,6 @@
 "summary": "Domingo has been inescapable since the character debuted last year.",
 "tags": [],
 "title": "Domingo Crashed The Party Once Again For Sabrina Carpenter’s Return To ‘SNL’"
-},
-"c833099affd8": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "c833099affd8",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/11/GettyImages-2219856746-John-Stamos-Pays-Tribute-to-Mike-Love-Following-Beach-Boys-Stars-Death-e1795930694828.jpg?crop=0px%2C55px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-news/news/john-stamos-pays-tribute-to-mike-love-following-stars-death/",
-"outlet": "Us Weekly",
-"people": [
-"John Stamos"
-],
-"published": "2026-11-29T05:41:51+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "John Stamos is reflecting on the life of his late mentor, Mike Love, following the Beach Boys cofounder and frontman’s death at age 85. “Tonight, I’ll cry myself to sleep. I can’t remember the last time I did that,” Stamos, 63, wrote via a Saturday, November 28, Instagram post.",
-"tags": [],
-"title": "John Stamos Pays Tribute to Mike Love Following Beach Boys Star's Death"
 },
 "c83e9c0b4cbf": {
 "first_seen": "2026-11-29T17:30:13+00:00",
@@ -51091,27 +50931,6 @@
 "tags": [],
 "title": "Tracy Morgan gave expensive gift to entire Knicks championship roster,  except one player"
 },
-"d21f4e806813": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "d21f4e806813",
-"image": "https://www.tvline.com/img/gallery/a-gilligans-island-actor-reprised-their-role-in-another-60s-sitcoms-failed-reboot/l-intro-1795686020.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2329055/gilligans-island-actor-reprise-role-60s-sitcom-failed-reboot-new-monkees/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-11-29T15:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Several members of the \"Gilligan's Island\" cast reprised their roles from the hit sitcom in other projects, but not all of these shows were successful.",
-"tags": [
-"Revival"
-],
-"title": "A Gilligan's Island Actor Reprised Their Role In Another '60s Sitcom's Failed Reboot"
-},
 "d25bbec7fd55": {
 "channel_kind": "talk",
 "first_seen": "2026-12-03T17:30:23+00:00",
@@ -52350,6 +52169,27 @@
 "summary": "",
 "tags": [],
 "title": "We Were Told Lacey Chabert’s 'Holiday Ever After' Has 33 Disney Easter Eggs. Two I Noticed After Watching A Second Time"
+},
+"d6de4efd0133": {
+"first_seen": "2026-12-06T15:30:21+00:00",
+"id": "d6de4efd0133",
+"image": "https://www.tvline.com/img/gallery/seann-william-scott-wants-shifting-gears-to-host-a-special-american-pie-reunion/l-intro-1796148015.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2332514/seann-william-scott-american-pie-reunion-shifting-gears/",
+"outlet": "TVLine",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-06T15:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Seann William Scott currently stars in Shifting Gears with Tim Allen and Kat Dennings, but The Stifmeister is ready to reunite with his American Pie cohorts.",
+"tags": [],
+"title": "Seann William Scott Wants Shifting Gears To Host A Special American Pie Reunion"
 },
 "d714d1cef8df": {
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -54957,28 +54797,6 @@
 "summary": "",
 "tags": [],
 "title": "David Harbour had his heart set on Kristen Bell as Mrs Claus in Violent Night 2"
-},
-"e1e1cc1a2399": {
-"first_seen": "2026-11-29T15:30:13+00:00",
-"id": "e1e1cc1a2399",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelFvOVUyZWNLcGhwTEdieW9ES3JSSTRuaktuSEFtUHIxZ1dxV3FIeWpIZ25VRHBQTy1ocnhTbHVjY0FxdDR5M2dEZmhNc1EzeEthbmpJUlB1QjFMOUoydzZpVDBSR0w1bl9iX20wMmc0dVloaW9xOTdNV2pZdEx1dHQyenQxdktQc1JwNWdhTU5JXzkxQlhJTENkYXVRRTdveUdGb2UzSQ?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-11-29T15:12:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Revival"
-],
-"title": "A Gilligan's Island Actor Reprised Their Role In Another '60s Sitcom's Failed Reboot"
 },
 "e1f1433392f8": {
 "first_seen": "2026-12-03T17:30:23+00:00",
@@ -58239,7 +58057,7 @@
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EMHNWbDhLQ28xMlJlaUVGVWo5c0psaGNNdlVrcV83NzVzSDVmWXlQSmpLMjFzSENhQ0RGN3otRkJvd2RrWjRGWUlEdHRiVk5zb0pKbFV5QmlyRVNzNzEweTFmekJEdExTOHJIcmc4bmdGYXZDdVAxbks4N3FVUQ?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-06T06:07:09+00:00",
+"published": "2026-12-06T06:07:51+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
