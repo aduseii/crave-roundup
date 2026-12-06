@@ -25,6 +25,7 @@
 "95e3ebc4e88b": "2026-12-04T19:30:38+00:00",
 "96d28e082b15": "2026-12-03T21:30:45+00:00",
 "99bc6cf8e239": "2026-12-04T17:33:30+00:00",
+"9a0ebb68e607": "2026-12-06T16:53:34+00:00",
 "9b85bdd1cd57": "2026-12-01T02:30:15+00:00",
 "9d2537c0fbb3": "2026-12-06T11:00:43+00:00",
 "a22eb232df0e": "2026-12-05T00:15:15+00:00",
@@ -581,6 +582,12 @@
 "from_article": false,
 "model": "gemini-flash-lite-latest",
 "text": "'Wednesday' star Jenna Ortega's sci-fi movie 'Klara and the Sun' is releasing on digital platforms on December 8, 2026, following its theatrical run. (via ComingSoon)"
+},
+"9a0ebb68e607": {
+"at": "2026-12-06T16:56:22+00:00",
+"from_article": false,
+"model": "gemini-3.7-flash",
+"text": "Kate McKinnon made a surprise return to 'SNL' four years after leaving the show, interrogating Nvidia’s Jensen Huang. (via Entertainment Weekly)"
 },
 "9aff5c641540": {
 "at": "2026-12-01T17:33:46+00:00",
@@ -6432,6 +6439,28 @@
 "tags": [],
 "title": "Rob Lowe claims his Hotel New Hampshire director encouraged young cast to hook up"
 },
+"1205e135a927": {
+"first_seen": "2026-12-06T16:53:08+00:00",
+"id": "1205e135a927",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0UVZzck1FdWh3S3N4SlNsMUVpY1FHY3YwWld6YW0tX2gxN2RNMkpUMmkzMTg0cTdCckVLa0tYamV2aDhWdFBvSFVQN3h1ZFFrT3I2dg?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Sarah Sherman"
+],
+"published": "2024-02-28T00:29:01+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sarah Sherman Archives"
+},
 "1212582b2ff3": {
 "first_seen": "2026-11-30T17:30:12+00:00",
 "id": "1212582b2ff3",
@@ -10008,6 +10037,27 @@
 "summary": "",
 "tags": [],
 "title": "#ArnoldSchwarzenegger took accent removal classes early in his career 😭 #FallonTonight"
+},
+"21558b6054a0": {
+"first_seen": "2026-12-06T16:53:08+00:00",
+"id": "21558b6054a0",
+"image": "https://deadline.com/wp-content/uploads/2026/12/0X5A9206_R.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-06T16:49:15+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "As he brings his greedy megachurch pastor character to Netflix in Collect & Praise, Druski is backing up his comedic portrayal with some receipts. The viral comedian, who stars as Pastor Dru in the semi-scripted comedy series, took to social media with a comparison showing that the pastor’s...",
+"tags": [
+"Interview"
+],
+"title": "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”"
 },
 "217c53677b8a": {
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -18073,6 +18123,28 @@
 "summary": "",
 "tags": [],
 "title": "“No one can be smarter than Trump”: Fran Lebowitz mocks Trump and Sean Duffy on Jimmy Fallon’s Show"
+},
+"43d093b9d879": {
+"first_seen": "2026-12-06T16:53:08+00:00",
+"id": "43d093b9d879",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/weekend-update-snl-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1307469/snl-weekend-update-eviscerates-nvidia-ceo-jensen-huang-colin-jost-michael-che/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-06T16:38:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live",
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Colin Jost and Michael Che pulled no punches in their brutal takedown. Saturday Night Live's \"Weekend Update\" anchors Colin Jost and Michael Che eviscerated Nvidia CEO Jensen Huang.",
+"tags": [],
+"title": "‘SNL’ Weekend Update Eviscerates Nvidia CEO Jensen Huang"
 },
 "43ee647473fc": {
 "first_seen": "2026-12-01T17:30:13+00:00",
@@ -33977,7 +34049,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-06T15:28:12+00:00",
+"published": "2026-12-06T16:21:09+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -37304,6 +37376,30 @@
 "summary": "",
 "tags": [],
 "title": "Kristen Bell & David Harbour on ‘Violent Night 2’ Action & Holiday Hot Takes (Exclusive)"
+},
+"9a0ebb68e607": {
+"first_seen": "2026-12-06T16:53:08+00:00",
+"id": "9a0ebb68e607",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2NIUkV4Q2ZOOHJRQmtIYWJWQU9nWm1yejVBcmJmcGQweGh4cHZwRmlsLVFzZGhnUHprZVN5VVBDVUFxSGFmOHo0X3RETU5nWTZ4SWRBY0RDQXhUUU5RMWtGclk2T1lucmU4QjRpUFZJVm1DTFFtTEh1RnBHRWlLX1RObGktMzVDVUpCeXozd0NyUktH?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-06T16:39:11+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Kate McKinnon interrogates Nvidia’s Jensen Huang in surprise SNL return 4 years after leaving show"
 },
 "9a494596fe37": {
 "first_seen": "2026-12-01T06:30:15+00:00",
@@ -46673,6 +46769,28 @@
 "summary": "",
 "tags": [],
 "title": "Rowan Blanchard’s Evolution from Disney to Indie"
+},
+"bf7dffe0884b": {
+"first_seen": "2026-12-06T16:53:08+00:00",
+"id": "bf7dffe0884b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1c4Wm9pNklFcWFzLTEyRnVjdVg3c1RpT1paRDEyZE9fempPSXVYem9xSUZqMXNDNkxHblI1UUJhY2RyeWdidkhjV1JGa29ySUEwQWZaUTdTazR1YnFxTDVjS1NmRnpkVXFEWWplT3FkeXQwOTVKdFBfVEF4WTdWVnF3dG5jekJ3SDhlUmh3?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-05T19:43:40+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Amanda Seyfried shares why she said no to ‘Saturday Night Live’ ‘quite a bit of times’"
 },
 "bfa6b22f1145": {
 "first_seen": "2026-12-02T20:30:13+00:00",
