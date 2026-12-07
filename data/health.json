@@ -5,7 +5,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.38
+  "fetch_seconds": 0.13
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.93
+  "fetch_seconds": 0.74
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.35
+  "fetch_seconds": 0.48
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 30,
   "resolved": "TV Insider",
-  "fetch_seconds": 0.19
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -45,15 +45,15 @@
   "ok": true,
   "count": 10,
   "resolved": "TheWrap",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
   "name": "Decider",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 403",
-  "fetch_seconds": 0.44
+  "ok": true,
+  "count": 10,
+  "resolved": "Decider",
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Collider",
-  "fetch_seconds": 0.23
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 12,
   "resolved": "IndieWire",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.11
  },
  {
   "type": "feed",
@@ -77,7 +77,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.59
+  "fetch_seconds": 0.37
  },
  {
   "type": "feed",
@@ -85,7 +85,7 @@
   "ok": true,
   "count": 25,
   "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.31
+  "fetch_seconds": 0.28
  },
  {
   "type": "feed",
@@ -101,15 +101,15 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.64
+  "fetch_seconds": 0.7
  },
  {
   "type": "feed",
   "name": "Page Six",
   "ok": true,
-  "count": 10,
+  "count": 11,
   "resolved": "Page Six",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.2
  },
  {
   "type": "feed",
@@ -117,7 +117,7 @@
   "ok": true,
   "count": 50,
   "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.63
+  "fetch_seconds": 0.92
  },
  {
   "type": "feed",
@@ -125,7 +125,7 @@
   "ok": true,
   "count": 10,
   "resolved": "ScreenRant - TV",
-  "fetch_seconds": 0.25
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -133,7 +133,7 @@
   "ok": true,
   "count": 10,
   "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 1.03
+  "fetch_seconds": 0.46
  },
  {
   "type": "feed",
@@ -141,7 +141,7 @@
   "ok": true,
   "count": 20,
   "resolved": "ComingSoon.net \u2013 Movie Trailers, TV & Streaming News, and More",
-  "fetch_seconds": 0.51
+  "fetch_seconds": 0.65
  },
  {
   "type": "feed",
@@ -149,7 +149,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Hollywood Life",
-  "fetch_seconds": 0.27
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -157,7 +157,7 @@
   "ok": true,
   "count": 1,
   "resolved": "News",
-  "fetch_seconds": 0.18
+  "fetch_seconds": 0.24
  },
  {
   "type": "feed",
@@ -165,7 +165,7 @@
   "ok": true,
   "count": 12,
   "resolved": "TV",
-  "fetch_seconds": 1.02
+  "fetch_seconds": 0.77
  },
  {
   "type": "feed",
@@ -173,7 +173,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.48
+  "fetch_seconds": 0.51
  },
  {
   "type": "feed",
@@ -181,13 +181,55 @@
   "ok": true,
   "count": 30,
   "resolved": "Entertainment - CBSNews.com",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.21
+ },
+ {
+  "type": "search",
+  "name": "sitcom",
+  "ok": true,
+  "count": 20,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"comedy series\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "sitcom trailer OR \"comedy series\" trailer",
+  "ok": true,
+  "count": 10,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "late-night show guests",
+  "ok": true,
+  "count": 15,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+  "ok": true,
+  "count": 15,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
   "ok": true,
-  "count": 12,
+  "count": 13,
   "resolved": ""
  },
  {
@@ -208,7 +250,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
   "ok": true,
-  "count": 22,
+  "count": 23,
   "resolved": ""
  },
  {
@@ -236,14 +278,14 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
   "ok": true,
-  "count": 33,
+  "count": 36,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
   "ok": true,
-  "count": 11,
+  "count": 12,
   "resolved": ""
  },
  {
@@ -252,5 +294,854 @@
   "ok": false,
   "count": 0,
   "error": "FetchError: no stories in feed"
+ },
+ {
+  "type": "search",
+  "name": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+  "ok": true,
+  "count": 18,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+  "ok": true,
+  "count": 10,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+  "ok": true,
+  "count": 11,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Everybody Loves Raymond\" OR \"The King of Queens\" OR \"Everybody Hates Chris\" OR \"Everybody Still Hates Chris\" OR \"Black-ish\" OR \"Grown-ish\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+  "ok": true,
+  "count": 14,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+  "ok": true,
+  "count": 12,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+  "ok": true,
+  "count": 9,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+  "ok": false,
+  "count": 0,
+  "error": "FetchError: HTTP 429"
+ },
+ {
+  "type": "search",
+  "name": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+  "ok": true,
+  "count": 8,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+  "ok": true,
+  "count": 35,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"My Wife and Kids\" OR \"8 Simple Rules\" OR \"Liv and Maddie\" OR \"Good Luck Charlie\" OR \"Austin & Ally\" OR \"K.C. Undercover\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Shake It Up\" OR \"The Suite Life of Zack & Cody\" OR \"The Suite Life on Deck\" OR \"Sonny with a Chance\" OR \"That's My Jam\" OR \"Sam & Cat\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Drake & Josh\" OR \"Zoey 101\" OR \"Ned's Declassified School Survival Guide\" OR \"The Proud Family\" OR \"The Proud Family: Louder and Prouder\" OR \"Space Force\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Last Man on Earth\" OR \"The New Adventures of Old Christine\" OR \"According to Jim\" OR \"Rules of Engagement\" OR \"The Bernie Mac Show\" OR \"The Jamie Foxx Show\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Upshaws\" OR \"The Carmichael Show\" OR \"American Housewife\" OR \"Single Parents\" OR \"Better Off Ted\" OR \"Don't Trust the B---- in Apartment 23\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"A.P. Bio\" OR \"Party Down\" OR \"The Other Two\" OR \"Broad City\" OR \"Pen15\" OR \"Somebody Somewhere\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Big Mouth\" OR \"The Great North\" OR \"Krapopolis\" OR \"Grimsburg\" OR \"Universal Basic Guys\" OR \"Smiling Friends\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+  "ok": true,
+  "count": 9,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+  "ok": true,
+  "count": 23,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+  "ok": true,
+  "count": 5,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+  "ok": true,
+  "count": 14,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+  "ok": true,
+  "count": 10,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+  "ok": true,
+  "count": 15,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+  "ok": true,
+  "count": 13,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symon\u00e9\" OR \"Kel Mitchell\"",
+  "ok": true,
+  "count": 5,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+  "ok": true,
+  "count": 9,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+  "ok": true,
+  "count": 9,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Tia Mowry\" OR \"Tamera Mowry\" OR \"Tahj Mowry\" OR \"Marques Houston\" OR \"Kyla Pratt\" OR \"Countess Vaughn\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Brandy Norwood\" OR \"Jack\u00e9e Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"D.L. Hughley\" OR \"Cedric Yarbrough\" OR \"Niecy Nash\" OR \"Wanda Sykes\" OR \"Mike Epps\" OR \"Kim Cattrall\"",
+  "ok": true,
+  "count": 8,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+  "ok": true,
+  "count": 10,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+  "ok": true,
+  "count": 11,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Chelsea Peretti\" OR \"Dirk Blocker\" OR \"Joel McKinnon Miller\" OR \"D'Arcy Carden\" OR \"William Jackson Harper\" OR \"Jameela Jamil\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Manny Jacinto\" OR \"Marc Evan Jackson\" OR \"America Ferrera\" OR \"Ben Feldman\" OR \"Lauren Ash\" OR \"Colton Dunn\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Nico Santos\" OR \"Nichole Sakura\" OR \"Mark McKinney\" OR \"Joey Bragg\" OR \"Dove Cameron\" OR \"Sofia Carson\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Peyton List\" OR \"Debby Ryan\" OR \"Bridgit Mendler\" OR \"Jason Dolley\" OR \"Bradley Steven Perry\" OR \"Mia Talerico\"",
+  "ok": false,
+  "count": 0,
+  "error": "FetchError: no stories in feed"
+ },
+ {
+  "type": "search",
+  "name": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+  "ok": true,
+  "count": 14,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+  "ok": true,
+  "count": 25,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Elizabeth Gillies\" OR \"Avan Jogia\" OR \"Leon Thomas III\" OR \"Matt Bennett\" OR \"Josh Peck\" OR \"Drake Bell\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Anneliese van der Pol\" OR \"Orlando Brown\" OR \"Kyle Massey\" OR \"Vincent Martella\" OR \"Imani Hakim\" OR \"Tequan Richmond\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+  "ok": true,
+  "count": 3,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Ethan Suplee\" OR \"Jason Lee\" OR \"Jaime Pressly\" OR \"Martha Plimpton\" OR \"Garret Dillahunt\" OR \"Lucas Neff\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Maggie Lawson\" OR \"James Roday Rodriguez\" OR \"Dul\u00e9 Hill\" OR \"Zach Braff\" OR \"Donald Faison\" OR \"Sarah Chalke\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Tim Robinson\" OR \"Sam Richardson\" OR \"Patti Harrison\" OR \"John Early\" OR \"Kate Berlant\" OR \"Molly Shannon\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+  "ok": true,
+  "count": 16,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
+  "ok": true,
+  "count": 8,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Sharon Horgan\" OR \"Aisling Bea\" OR \"Dylan Moran\" OR \"Simon Pegg\" OR \"Nick Frost\" OR \"Phoebe Waller-Bridge\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Jamie-Lee O'Donnell\" OR \"Dylan Llewellyn\" OR \"Lisa McGee\" OR \"Michael McIntyre\" OR \"Lee Mack\" OR \"David Mitchell\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+  "ok": true,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Hank Azaria\" OR \"Dan Castellaneta\" OR \"Nancy Cartwright\" OR \"Yeardley Smith\" OR \"Julie Kavner\" OR \"Harry Shearer\"",
+  "ok": true,
+  "count": 2,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Billy West\" OR \"John DiMaggio\" OR \"Maurice LaMarche\" OR \"Tress MacNeille\" OR \"H. Jon Benjamin\" OR \"Kristen Schaal\"",
+  "ok": true,
+  "count": 0,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Trey Parker\" OR \"Matt Stone\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "youtube",
+  "name": "The Tonight Show Starring Jimmy Fallon",
+  "ok": true,
+  "count": 15,
+  "resolved": "The Tonight Show Starring Jimmy Fallon"
+ },
+ {
+  "type": "youtube",
+  "name": "Jimmy Kimmel Live",
+  "ok": true,
+  "count": 15,
+  "resolved": "Jimmy Kimmel Live"
+ },
+ {
+  "type": "youtube",
+  "name": "Late Night with Seth Meyers",
+  "ok": true,
+  "count": 15,
+  "resolved": "Late Night with Seth Meyers"
+ },
+ {
+  "type": "youtube",
+  "name": "The Late Show with Stephen Colbert",
+  "ok": true,
+  "count": 15,
+  "resolved": "The Late Show with Stephen Colbert"
+ },
+ {
+  "type": "youtube",
+  "name": "Saturday Night Live",
+  "ok": true,
+  "count": 15,
+  "resolved": "Saturday Night Live"
+ },
+ {
+  "type": "youtube",
+  "name": "The Daily Show",
+  "ok": true,
+  "count": 15,
+  "resolved": "The Daily Show"
+ },
+ {
+  "type": "youtube",
+  "name": "First We Feast (Hot Ones)",
+  "ok": true,
+  "count": 15,
+  "resolved": "First We Feast"
+ },
+ {
+  "type": "youtube",
+  "name": "Comedy Central",
+  "ok": true,
+  "count": 15,
+  "resolved": "Comedy Central"
+ },
+ {
+  "type": "youtube",
+  "name": "Netflix",
+  "ok": true,
+  "count": 15,
+  "resolved": "Netflix"
+ },
+ {
+  "type": "youtube",
+  "name": "Prime Video",
+  "ok": true,
+  "count": 15,
+  "resolved": "Prime Video"
+ },
+ {
+  "type": "youtube",
+  "name": "Hulu",
+  "ok": true,
+  "count": 15,
+  "resolved": "Hulu"
+ },
+ {
+  "type": "youtube",
+  "name": "Apple TV",
+  "ok": true,
+  "count": 15,
+  "resolved": "Apple TV"
+ },
+ {
+  "type": "youtube",
+  "name": "HBO Max",
+  "ok": true,
+  "count": 15,
+  "resolved": "HBO Max"
+ },
+ {
+  "type": "youtube",
+  "name": "Variety",
+  "ok": true,
+  "count": 15,
+  "resolved": "Variety"
+ },
+ {
+  "type": "youtube",
+  "name": "Entertainment Tonight",
+  "ok": true,
+  "count": 15,
+  "resolved": "Entertainment Tonight"
+ },
+ {
+  "type": "wikidata",
+  "name": "birthdays",
+  "ok": true,
+  "count": 14
+ },
+ {
+  "type": "wikidata",
+  "name": "deaths",
+  "ok": true,
+  "count": 4
+ },
+ {
+  "type": "wikidata",
+  "name": "premieres",
+  "ok": true,
+  "count": 2
+ },
+ {
+  "type": "wikidata",
+  "name": "finales",
+  "ok": true,
+  "count": 6
+ },
+ {
+  "type": "tmdb",
+  "name": "upcoming premieres",
+  "ok": true,
+  "count": 18
  }
 ]
