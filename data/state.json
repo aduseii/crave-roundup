@@ -41,6 +41,7 @@
 "e7f6d2ebcab2": "2026-12-04T16:30:49+00:00",
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "eac4aed6b4c4": "2026-12-02T20:30:38+00:00",
+"ec3018328271": "2026-12-08T23:30:34+00:00",
 "ee83e8cbef00": "2026-12-03T17:33:39+00:00",
 "f8930bd62cdc": "2026-12-08T12:00:40+00:00",
 "ffe234441f6a": "2026-12-03T06:33:14+00:00"
@@ -897,6 +898,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Hannah Montana' stars Billy Ray Cyrus and Jason Earles are set to star in the new music-themed sitcom 'Clyde'. The project reunites the duo with 'Hannah Montana' co-creator Barry O’Brien, who will co-create and executive produce the series. (via Deadline)"
+},
+"ec3018328271": {
+"at": "2026-12-08T23:31:17+00:00",
+"from_article": true,
+"model": "gemini-flash-latest",
+"text": "'Hannah Montana' star Miley Cyrus has earned her first-ever Emmy nomination at the Children’s & Family Emmy Awards.\n\nShe is nominated in the Original Song category for “Younger You” from the 'Hannah Montana 20th Anniversary Special'. (via Just Jared)"
 },
 "ecb8d24c891a": {
 "at": "2026-12-03T06:36:31+00:00",
@@ -51855,6 +51862,27 @@
 "tags": [],
 "title": "Fall Festival Movies Sold: Courteney Cox’s ‘Evil Genius’ Lands at Netflix"
 },
+"acb306e8fc15": {
+"first_seen": "2026-12-08T23:30:13+00:00",
+"id": "acb306e8fc15",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/12_51d023.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2240945-disney-encanto-major-new-project-stephanie-beatriz",
+"outlet": "ComingSoon",
+"people": [
+"Stephanie Beatriz"
+],
+"published": "2026-12-08T23:27:10+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Stephanie Beatriz delivered a major update for fans of her hit Disney movie, Encanto. The 45-year-old revealed that the movie will expand with a brand-new entry. A live, Broadway-style musical adaptation of Encanto will debut on the Disney Believe cruise in December 2027.",
+"tags": [],
+"title": "Encanto: Stephanie Beatriz Makes Major Announcement About Disney Franchise’s Return"
+},
 "acb54fbc9389": {
 "first_seen": "2026-12-06T06:30:12+00:00",
 "id": "acb54fbc9389",
@@ -70303,6 +70331,31 @@
 "Trailer"
 ],
 "title": "Amanda Seyfried's 'SNL' promo comes with an inevitable 'You Can See Everything' joke"
+},
+"ec3018328271": {
+"first_seen": "2026-12-08T23:30:13+00:00",
+"id": "ec3018328271",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/miley-cyrus-emmy-nom-reaction.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/08/miley-cyrus-reacts-to-receiving-her-first-ever-emmy-nomination-for-hannah-montana-anniversary-special/",
+"outlet": "Just Jared",
+"people": [
+"Miley Cyrus"
+],
+"published": "2026-12-08T23:09:23+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Hannah Montana"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Miley Cyrus has finally received her first-ever Emmy nomination! Miley Cyrus receives her first Emmy nomination The 34-year-old former Disney...",
+"tags": [
+"Awards"
+],
+"title": "Miley Cyrus Reacts to Receiving Her First-Ever Emmy Nomination for ‘Hannah Montana’ Anniversary Special"
 },
 "ec5e582d2315": {
 "first_seen": "2026-12-08T17:30:12+00:00",
