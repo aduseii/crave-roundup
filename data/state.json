@@ -19,6 +19,7 @@
 "8189e9ff824b": "2026-12-07T17:33:33+00:00",
 "827bd3eeb741": "2026-12-03T15:00:41+00:00",
 "84c98022004d": "2026-12-02T21:00:44+00:00",
+"8a7b100aea9e": "2026-12-08T08:30:38+00:00",
 "8ae04527e9a3": "2026-12-05T01:30:32+00:00",
 "8b8b1b5557d7": "2026-12-04T19:30:38+00:00",
 "8fa7c8235e29": "2026-12-01T17:30:13+00:00",
@@ -511,6 +512,12 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "'Seinfeld' star Jason Alexander says he \"damaged\" television by asking for too much money. (via Yahoo Finance)"
+},
+"8a7b100aea9e": {
+"at": "2026-12-08T08:33:14+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Curb Your Enthusiasm' star Larry David joined Jimmy Kimmel for a Hanukkah bit 13 years in the making. (via LateNighter)"
 },
 "8ae04527e9a3": {
 "at": "2026-12-05T01:31:26+00:00",
@@ -4810,6 +4817,25 @@
 "summary": "",
 "tags": [],
 "title": "Emma D’Arcy Officially Breaks Silence on Joining Zendaya’s New A24 Sci-Fi Movie"
+},
+"097d3d7aed29": {
+"first_seen": "2026-12-08T08:30:15+00:00",
+"id": "097d3d7aed29",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-47.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2240226-david-lietch-how-to-rob-a-bank-digital-release-date-today",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-12-08T08:25:36+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Bullet Train director’s latest action movie just landed on digital after a rough theatrical run that saw it lose thousands of screens. David Leitch’s heist comedy arrives on digital HD platforms as Amazon MGM bets on a streaming second life for the Nicholas Hoult-led film.",
+"tags": [],
+"title": "Bullet Train Director’s Latest Action Movie Arrives on Digital After Losing 2700+ Theaters"
 },
 "097d851810b5": {
 "first_seen": "2026-12-06T17:30:15+00:00",
@@ -39459,6 +39485,31 @@
 "tags": [],
 "title": "Reba McEntire Sold Her 83-Acre Tennessee Estate for $5 Million in 2017. Now You Can Spend the Night in One of Her Old Horse Stalls"
 },
+"8a7b100aea9e": {
+"first_seen": "2026-12-08T08:30:15+00:00",
+"id": "8a7b100aea9e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTllIQ2dRYjBpVnVnRGVqanNVdExNVUk5Y0pmSW8tTENjXzlCeTdocGV3RnJnY2xvVElDOEltdnY2U0M5OGNUNzhDV01GeHFHV2tvWlVpTTJEN2ZuM2tDSkF0cFVBdkpBVWU4TklyTjRGakhPNmNEVVA2d3IyaF9QZWtB?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Larry David",
+"Jimmy Kimmel"
+],
+"published": "2026-12-08T08:26:39+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Larry David Joins Jimmy Kimmel for a Hanukkah Bit 13 Years in the Making"
+},
 "8a877e1143bb": {
 "first_seen": "2026-12-03T17:30:23+00:00",
 "id": "8a877e1143bb",
@@ -66478,6 +66529,27 @@
 "summary": "",
 "tags": [],
 "title": "Selena Gomez Geeks Out Over Geri Halliwell’s Guest Role"
+},
+"eb2b5a324551": {
+"first_seen": "2026-12-08T08:30:15+00:00",
+"id": "eb2b5a324551",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/pmcfsd.jpg.webp?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2240236-klara-and-the-sun-digital-hd-release-date-today-jenna-ortega",
+"outlet": "ComingSoon",
+"people": [
+"Jenna Ortega"
+],
+"published": "2026-12-08T08:25:49+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jenna Ortega’s new sci-fi movie bombed so hard that theaters pulled it from over 2,000 screens, and now it’s already available to stream. The Taika Waititi-directed adaptation of a Nobel Prize winner’s novel hits digital platforms today after earning just $3.2 million worldwide.",
+"tags": [],
+"title": "Good News for Wednesday Fans: Jenna Ortega’s New Fantasy Movie Hits Digital Today"
 },
 "eb52e209bf00": {
 "first_seen": "2026-12-05T06:30:22+00:00",
