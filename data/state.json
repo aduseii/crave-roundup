@@ -42,6 +42,7 @@
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "eac4aed6b4c4": "2026-12-02T20:30:38+00:00",
 "ee83e8cbef00": "2026-12-03T17:33:39+00:00",
+"f8930bd62cdc": "2026-12-08T12:00:40+00:00",
 "ffe234441f6a": "2026-12-03T06:33:14+00:00"
 },
 "drafts": {
@@ -962,6 +963,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "\"We’re both straight people who look like lesbians,\" 'Saturday Night Live' star Kate McKinnon says as Elizabeth Warren. McKinnon made a surprise return to grill 'Saturday Night Live' star Bowen Yang as Nvidia CEO Jensen Huang during a cold open skewering his recent congressional hearing. (via Variety)"
+},
+"f8930bd62cdc": {
+"at": "2026-12-08T12:01:40+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Focker-In-Law' has officially surpassed the $75 million mark at the worldwide box office. The film stars 'Victorious' star Ariana Grande and Ben Stiller as a family weekend is thrown into chaos when Greg Focker grows suspicious of his son’s new girlfriend. (via Collider)"
 },
 "fb20fbfeb205": {
 "at": "2026-12-03T06:36:00+00:00",
@@ -11671,6 +11678,31 @@
 "summary": "",
 "tags": [],
 "title": "South Park Is Officially Bringing All 29 Seasons to a New Streaming Service"
+},
+"230542c02212": {
+"first_seen": "2026-12-08T12:00:16+00:00",
+"id": "230542c02212",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54bm9EcnVnMW1pTHBNLVdaQmNOdlpYR2lwVHJER1gyMVVxVHF5WUtzQzdWOVU2RjdPa1lUSm45Yy1MdVZ4eGttQnFJM3kzel9WQm9tbjRuR0t1dG1UN3ZPZHlWMWc0bHVIM1E?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-07T17:42:46+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer",
+"Interview"
+],
+"title": "‘The Simpsons Movie 2’ Trailer Parodies ‘Avengers: Doomsday’ With Homer as Captain America, Reveals Title ‘The Simpsons vs. The Future’"
 },
 "2308c43b5dbd": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -25666,6 +25698,27 @@
 "summary": "",
 "tags": [],
 "title": "Joseph Gordon-Levitt Guest-Starred In Four Episodes Of This Hit '90s Sitcom"
+},
+"564f9b74303b": {
+"first_seen": "2026-12-08T12:00:16+00:00",
+"id": "564f9b74303b",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/_amanda-seyfried-1.jpg",
+"kind": "article",
+"link": "https://collider.com/amanda-seyfried-mamma-mia-3-snl-tease/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-08T12:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Amanda Seyfried hints at reprising her role in Mamma Mia 3 during SNL, sparking excitement for a possible new film.",
+"tags": [],
+"title": "‘Mamma Mia 3’ Officially Gets Status Update From Amanda Seyfried Herself"
 },
 "56b94b8f8cb2": {
 "first_seen": "2026-12-06T17:30:15+00:00",
@@ -70507,6 +70560,29 @@
 "Interview"
 ],
 "title": "Zendaya Playfully Responds to Fans Asking About Joining Robert Pattinson in James Bond"
+},
+"f8930bd62cdc": {
+"first_seen": "2026-12-08T12:00:16+00:00",
+"id": "f8930bd62cdc",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/ariana-grande.jpg",
+"kind": "article",
+"link": "https://collider.com/focker-in-law-box-office-75-million/",
+"outlet": "Collider",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-08T11:31:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The Hunger Games: Sunrise on the Reaping leads the box office while Focker-In-Law hits $75 million but faces critical backlash.",
+"tags": [
+"Revival"
+],
+"title": "Ariana Grande’s Revival of a 26-Year-Old Franchise Hits Box Office Milestone"
 },
 "f8964220c311": {
 "first_seen": "2026-12-02T20:30:13+00:00",
