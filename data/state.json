@@ -31,6 +31,7 @@
 "9d2537c0fbb3": "2026-12-06T11:00:43+00:00",
 "a22eb232df0e": "2026-12-05T00:15:15+00:00",
 "a3a00f78720f": "2026-12-02T20:30:38+00:00",
+"adf6d171cd45": "2026-12-08T22:30:43+00:00",
 "b535c5b928fa": "2026-12-05T01:30:32+00:00",
 "c225497b809a": "2026-12-04T19:30:38+00:00",
 "c45bdfaab728": "2026-12-04T16:30:49+00:00",
@@ -680,6 +681,12 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "ASAP Rocky, Donald Glover, and more appear in the new teaser for 'The Studio' Season 2. (via Yahoo)"
+},
+"adf6d171cd45": {
+"at": "2026-12-08T22:34:03+00:00",
+"from_article": false,
+"model": "gemini-3.7-flash",
+"text": "'Modern Family' star Ed O’Neill reveals he has heard rumors of a reboot of the series and shared what it could look like. (via People)"
 },
 "ae92b3bb1b8c": {
 "at": "2026-12-03T17:35:10+00:00",
@@ -30176,6 +30183,28 @@
 "tags": [],
 "title": "Vince Vaughn & John Malkovich’s Popular Crime Show Returns to Streaming Today With New Season"
 },
+"60866ea1b6a8": {
+"first_seen": "2026-12-08T22:30:13+00:00",
+"id": "60866ea1b6a8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sTndRQi1LblZrTTRBOVd0Q3E4RTBYZEtiQWNveDBQZktEeGRkY0RYSG9ZcFJiMk5RZnhVbmI1SWlfZmxzdkgyMTRaUTU0Z3BJWVBWMm9Jb3NGcHBxVU0zT0pUOXNaWF9UN1o0d2UzZkY5QVp4aFRrZ05VdDh6MUU?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-08T22:00:00+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Where Was ‘Only Murders in the Building’ Filmed? All About the Real Locations"
+},
 "60b7485f4aae": {
 "channel_kind": "talk",
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -44984,7 +45013,7 @@
 "94d2b2d9ef22": {
 "first_seen": "2026-12-08T21:30:13+00:00",
 "id": "94d2b2d9ef22",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjessica-lange-academy-womens-luncheon-151451163.jpg?w%3D683",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feva-longoria-academy-womens-luncheon-151450290.jpg?w%3D683",
 "kind": "article",
 "link": "https://pagesix.com/2026/12/08/photos/academy-womens-luncheon-presented-by-chanel-see-looks-from-eva-longoria-tracee-ellis-ross-carrie-coon-more/",
 "outlet": "Page Six",
@@ -44998,9 +45027,9 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "The Academy Women's Luncheon Presented by Chanel took place on Tuesday at the Academy Museum of Motion Pictures in Los Angeles, celebrating recipients of the Academy Gold Fellowship for Women.",
+"summary": "The event celebrated recipients of the Academy Gold Fellowship for Women.",
 "tags": [],
-"title": "Academy Women’s Luncheon Presented by Chanel: See looks from Eva Longoria, Tracee Ellis Ross, Carrie Coon, more"
+"title": "Academy Women’s Luncheon Presented by Chanel: See looks from Eva Longoria, Tracee Ellis Ross and more"
 },
 "94d494eacc16": {
 "first_seen": "2026-12-02T17:30:14+00:00",
@@ -52112,6 +52141,31 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya on ‘Dune’ motherhood and desert meditation"
+},
+"adf6d171cd45": {
+"first_seen": "2026-12-08T22:30:13+00:00",
+"id": "adf6d171cd45",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcjk4X285NDB5QlFTT3E5X25XWkVrT2xZSGphYmVlV185emJTeFJ0Sy1MdktTNUFLYzQxT01ZR1lZYzV1aTNIZllJZTA4MmVGaFg2QVRmNlNYejBwOUNpeWt5MXdBSE83SUVhZ21Gb0t5NTU4ODNPWlB6b2Z3WmJ6WlY1OF84S3VuMlllX3Zlbw?oc=5",
+"outlet": "People.com",
+"people": [
+"Ed O'Neill"
+],
+"published": "2026-12-08T22:19:23+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival",
+"Interview"
+],
+"title": "Ed O’Neill Reveals He’s Heard ‘Rumors’ of a Modern Family Reboot and Shares What It Could Look Like (Exclusive)"
 },
 "ae074007e4c4": {
 "first_seen": "2026-12-05T01:30:12+00:00",
@@ -70415,6 +70469,28 @@
 "tags": [],
 "title": "Once an Industrial Powerhouse, SNL Reminds Us What Flint Is Unfortunately Best Known For"
 },
+"eced6635dd38": {
+"first_seen": "2026-12-08T22:30:13+00:00",
+"id": "eced6635dd38",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93aS1FLW1fQXFnUXNQUERCR3BfWU5NUUpXWktQOVpxT1d2WTRtcXRsMzBOeHRGY3JiX19pRWVzelRLcUtZV3RsVVpxbHd6Y24waWdhZTZWcXJOSkNFX196ME54TzlZclBuUGdrRUFFTlU3bHFmQlFIekV3?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-08T22:08:22+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL Ratings: Amanda Seyfried’s Episode Improves on John Mulaney’s Numbers"
+},
 "ed034e5aa862": {
 "first_seen": "2026-12-07T17:30:14+00:00",
 "id": "ed034e5aa862",
@@ -71431,7 +71507,7 @@
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PekMyUjluWl9BNkRvOExDLU9wQ1RUaGttejVxWDYtY2tQMlJyWjlaYjBXLTdzWjduUFJ1aFlMLTlwRVFwZ25JSm90Sk5rbUhucGs3YlZqZHFUWGlUTUlsZHdxWDNtcU9RTnR4cl9GV2VBb2h1dVE4?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-08T00:23:06+00:00",
+"published": "2026-12-08T00:22:21+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
