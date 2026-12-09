@@ -31,6 +31,7 @@
 "9a0ebb68e607": "2026-12-06T16:53:34+00:00",
 "9b052b745077": "2026-12-09T06:33:57+00:00",
 "9d2537c0fbb3": "2026-12-06T11:00:43+00:00",
+"9f50bd515992": "2026-12-09T11:30:39+00:00",
 "a22eb232df0e": "2026-12-05T00:15:15+00:00",
 "a3a00f78720f": "2026-12-02T20:30:38+00:00",
 "adf6d171cd45": "2026-12-08T22:30:43+00:00",
@@ -624,6 +625,12 @@
 "from_article": false,
 "model": "gemini-flash-lite-latest",
 "text": "'Only Murders in the Building' star Steve Martin has paid tribute to his co-star Michael Caine, calling him a bright spot (via Rolling Stone)"
+},
+"9f50bd515992": {
+"at": "2026-12-09T11:31:16+00:00",
+"from_article": false,
+"model": "gemini-3.7-flash",
+"text": "Jimmy Kimmel and ABC remain in contract limbo a year after his last renewal. (via LateNighter)"
 },
 "9fdf55e8a4e3": {
 "at": "2026-12-02T17:33:43+00:00",
@@ -50240,6 +50247,30 @@
 "summary": "The Kennedy Center Honors were handed out today in Washington DC, Knicks Owner James Dolan showed up to the White House alone after the team rejected Trump’s invitation, Trump was in California over the weekend where he made a passionate...",
 "tags": [],
 "title": "Trump Defends Racist John Wayne, Dodges Epstein File Release & Larry David Meets the Chanucorn!"
+},
+"9f50bd515992": {
+"first_seen": "2026-12-09T11:30:15+00:00",
+"id": "9f50bd515992",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNU0xdnBvelRUcmZ0UjZuQVQtOXlDSDhySlVTbUhxaTQwUGZZS0gta2F5aDY2d1lhaVJuc3FfcEtNcTNlUVdOSm5WUG01ejgyRTlJUFAwMURUVkp0VlJrQUZ0MDN4VDRTc2VhQVg4dlNYUlNiQlZwcS1yTnlkNXRjci1Vb1Z3c2c?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-09T11:25:11+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel, ABC Still in Contract Limbo a Year After His Last Renewal"
 },
 "9f96ca2e5697": {
 "first_seen": "2026-12-02T17:30:14+00:00",
