@@ -50,6 +50,7 @@
 "d304d4d3bba0": "2026-12-05T21:30:33+00:00",
 "d8e7cd8ac352": "2026-12-04T19:30:38+00:00",
 "dba8bca4fd72": "2026-12-03T17:33:40+00:00",
+"e6f34f0aad97": "2026-12-09T19:00:34+00:00",
 "e7f6d2ebcab2": "2026-12-04T16:30:49+00:00",
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "eac4aed6b4c4": "2026-12-02T20:30:38+00:00",
@@ -894,6 +895,12 @@
 "model": "gemini-3-flash-preview",
 "text": "\"Nvidia CEO Jensen Huang, who got his job back after completing the first company-mandated No Nut November, testified before Congress this week,\" 'SNL' star Colin Jost says. (via Variety)"
 },
+"e6f34f0aad97": {
+"at": "2026-12-09T19:02:00+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Saturday Night Live' star Kristen Wiig will lead 'Cover', a new CIA comedy series at Netflix. The series comes from 'Westworld' writer Karrie Crouse and A24. (via Screen Rant)"
+},
 "e7f6d2ebcab2": {
 "at": "2026-12-04T16:33:10+00:00",
 "from_article": true,
@@ -1378,6 +1385,10 @@
 },
 "og:https://collider.com/the-hunting-wives-season-3-cast-dove-cameron/": {
 "at": "2026-12-06T11:03:09+00:00",
+"u": ""
+},
+"og:https://screenrant.com/netflix-cover-series-kristen-wiig-casting/": {
+"at": "2026-12-09T19:02:05+00:00",
 "u": ""
 },
 "og:https://www.hollywoodreporter.com/tv/tv-features/harry-potter-john-lithgow-nick-frost-interview-jk-rowling-1236764856/": {
@@ -15317,8 +15328,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-09T05:09:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47641,6 +47652,27 @@
 ],
 "title": "Hilary Duff’s Makeup Artist Says This Serum Is Behind Her “Timeless” Skin, Shoppers Call It “Magic in a Bottle”"
 },
+"8fb7e2d96408": {
+"first_seen": "2026-12-09T19:00:13+00:00",
+"id": "8fb7e2d96408",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-simpsons_wnbygm-1.jpg",
+"kind": "article",
+"link": "https://screenrant.com/the-simpsons-best-christmas-episodes/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-09T18:30:22+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "No Christmas is complete without some classic Simpsons Christmas episodes. Here are all the show's holiday specials, in chronological order.",
+"tags": [],
+"title": "The Simpsons: Every Christmas Episode (In Chronological Order)"
+},
 "8fcf863a1c09": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "8fcf863a1c09",
@@ -55446,6 +55478,29 @@
 "Upcoming"
 ],
 "title": "#florencepugh Looks Like Royalty at the ‘Dune: Part Three’ LA Premiere"
+},
+"a8a987ecbc26": {
+"first_seen": "2026-12-09T19:00:13+00:00",
+"id": "a8a987ecbc26",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Kristen Wiig"
+],
+"published": "2026-12-09T18:38:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The A24 project from writer Karrie Crouse received a straight-to-series order.",
+"tags": [
+"Casting"
+],
+"title": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy"
 },
 "a8baa302faea": {
 "channel_kind": "talk",
@@ -72282,8 +72337,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-09T17:00:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -74429,6 +74484,27 @@
 "tags": [],
 "title": "Hey, neighbor! Brand-new episodes come out Wednesdays at 10:30/9:30c. #BeavisandButtHead"
 },
+"e681bdf5ad09": {
+"first_seen": "2026-12-09T19:00:13+00:00",
+"id": "e681bdf5ad09",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Only-murders.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/features/2241508-only-murders-in-the-building-season-6-fixes-streaming-yearly-releases",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-12-09T18:36:57+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Only Murders in the Building's newest season proves the durability of yearly television releases, upending streaming-era conventions.",
+"tags": [],
+"title": "Only Murders Season 6 Fixes Streaming’s Biggest Problem"
+},
 "e6a21c29a82c": {
 "first_seen": "2026-12-03T22:30:15+00:00",
 "id": "e6a21c29a82c",
@@ -74517,6 +74593,30 @@
 "Interview"
 ],
 "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update"
+},
+"e6f34f0aad97": {
+"first_seen": "2026-12-09T19:00:13+00:00",
+"id": "e6f34f0aad97",
+"image": "",
+"kind": "article",
+"link": "https://screenrant.com/netflix-cover-series-kristen-wiig-casting/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-09T18:49:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live",
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Netflix has a new comedy series in the works about the CIA, and a Saturday Night Live veteran has been cast to play the lead character.",
+"tags": [
+"Casting"
+],
+"title": "Netflix's New CIA Series From Westworld Alum Casts SNL Star"
 },
 "e70e9064dd58": {
 "first_seen": "2026-12-04T17:30:14+00:00",
