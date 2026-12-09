@@ -5556,8 +5556,8 @@
 "Hasan Minhaj"
 ],
 "published": "2026-12-09T15:20:00+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12446,6 +12446,29 @@
 "tags": [],
 "title": "They Cheer Different"
 },
+"1fbb9a90d486": {
+"first_seen": "2026-12-09T19:30:22+00:00",
+"id": "1fbb9a90d486",
+"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2Fpaulrudd_johnhoffman_omitb.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://decider.com/2026/12/09/only-murders-season-6-paul-rudd-cameo-was-a-happy-accident-says-ep/",
+"outlet": "Decider",
+"people": [],
+"published": "2026-12-09T19:25:06+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "We're finding Only Murders in the Building Easter eggs that even the cast and crew don't know about!",
+"tags": [
+"Interview"
+],
+"title": "‘Only Murders’ Season 6 Paul Rudd cameo was a ‘happy accident’, says EP"
+},
 "1fc44bad9f25": {
 "first_seen": "2026-12-05T06:30:22+00:00",
 "id": "1fc44bad9f25",
@@ -13839,6 +13862,25 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers slams Trump for his use of TikTok $400 million settlement"
+},
+"250b9947c25f": {
+"first_seen": "2026-12-09T19:30:22+00:00",
+"id": "250b9947c25f",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/7_a1ac61.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2241783-channing-tatum-jonah-hill-movies-leaving-netflix",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-12-09T19:19:25+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "A couple of Channing Tatum‘s hit action-comedy movies are leaving Netflix this holiday season. Together, the titles grossed $532 million worldwide. They also featured Jonah Hill. According to Netflix, 21 Jump Street and 22 Jump Street will leave the streaming platform on January 1, 2027.",
+"tags": [],
+"title": "Channing Tatum’s $532 Million Hit Comedy Movies Leave Netflix Soon"
 },
 "2514b754e733": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -30006,6 +30048,29 @@
 "Interview"
 ],
 "title": "Zendaya says welcoming Robert Pattinson to the 'Dune: Part Three' set was \"awesome\""
+},
+"57e6b84324da": {
+"first_seen": "2026-12-09T19:30:22+00:00",
+"id": "57e6b84324da",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fanya-taylor-joy-left-nakoa-151557479.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/09/photos/dune-part-3-london-premiere-red-carpet-zendaya-anya-taylor-joy-florence-pugh/",
+"outlet": "Page Six",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-09T19:23:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "From Zendaya to Florence Pugh, scroll through to see all the best moments from the star-studded premiere event.",
+"tags": [
+"Upcoming"
+],
+"title": "‘Dune: Part 3’ London premiere red carpet: Zendaya, Anya Taylor-Joy, Florence Pugh and more"
 },
 "57ec1442ca8f": {
 "channel_kind": "outlet",
@@ -48204,6 +48269,28 @@
 "tags": [],
 "title": "Jimmy Fallon Guesses the Dictators and Tech Moguls on Trump’s White House Christmas Party Guest List"
 },
+"9140c039e92c": {
+"first_seen": "2026-12-09T19:30:22+00:00",
+"id": "9140c039e92c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3M3U21LVFptUnRHTGo4a1ZjUkxiSjdwYmhGZmctOEVyekk3S2FIVGpYZVVvTjBjLWNxdnBCT0U1WW1KT3hrck5JLVBfWUM1NWZwQnBVX19vb1JKaFJjRFJCaXo0c1UxZWVFb1k0Q3JVcjJ5TXg1QnJ2aGNqNXVfUmRTNGVlc1ltc3Y5OUVVUFRnbmJ2?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-09T17:46:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Fox Comedy Series ‘Mammoth’ Casts Chris Kleckner in Lead Role"
+},
 "9178d7b6f00d": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-03T17:30:23+00:00",
@@ -53761,7 +53848,7 @@
 "link": "https://deadline.com/feature/stick-soundtrack-songs-owen-wilson-golf-show-1236424017/",
 "outlet": "Deadline TV",
 "people": [],
-"published": "2026-12-04T18:04:18+00:00",
+"published": "2026-12-09T19:19:44+00:00",
 "rehash": false,
 "relevant": true,
 "shows": [
