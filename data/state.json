@@ -10,6 +10,7 @@
 "3092abb2eec9": "2026-12-03T17:33:40+00:00",
 "34152190ba3a": "2026-12-03T21:30:45+00:00",
 "3935a5bdfada": "2026-12-04T21:00:38+00:00",
+"46c7303450cb": "2026-12-09T18:00:40+00:00",
 "4bd250af87db": "2026-12-09T17:00:46+00:00",
 "5472c56d7d27": "2026-12-02T22:30:34+00:00",
 "5f79d7200f2e": "2026-12-09T17:00:46+00:00",
@@ -21,7 +22,9 @@
 "7f0537982d78": "2026-12-09T17:33:27+00:00",
 "7fc38c5e50b2": "2026-12-03T17:33:39+00:00",
 "8189e9ff824b": "2026-12-07T17:33:33+00:00",
+"8201e084cb41": "2026-12-09T18:00:40+00:00",
 "827bd3eeb741": "2026-12-03T15:00:41+00:00",
+"832ed38d980f": "2026-12-09T18:00:40+00:00",
 "84c98022004d": "2026-12-02T21:00:44+00:00",
 "8a7b100aea9e": "2026-12-08T08:30:38+00:00",
 "8ae04527e9a3": "2026-12-05T01:30:32+00:00",
@@ -53,6 +56,7 @@
 "ec3018328271": "2026-12-08T23:30:34+00:00",
 "ee83e8cbef00": "2026-12-03T17:33:39+00:00",
 "f8930bd62cdc": "2026-12-08T12:00:40+00:00",
+"fc44bc4348c6": "2026-12-09T18:00:40+00:00",
 "ffe234441f6a": "2026-12-03T06:33:14+00:00"
 },
 "drafts": {
@@ -164,12 +168,6 @@
 "model": "gemini-flash-latest",
 "text": "The Porsche that 'Seinfeld' star Jerry Seinfeld wouldn't sell for $25 million is back on the market. (via Yahoo Autos)"
 },
-"25b599443189": {
-"at": "2026-12-02T17:33:31+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'Abbott Elementary' star Sheryl Lee Ralph reflects on the show's legacy as it hits 100 episodes. (via Entertainment Weekly)"
-},
 "25f3413a70ba": {
 "at": "2026-12-09T15:04:02+00:00",
 "from_article": true,
@@ -236,12 +234,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'House of the Dragon' star Emma D’Arcy is set to star alongside 'Euphoria' star Zendaya in a new sci-fi movie from Alex Garland and A24. (via IMDb)"
 },
-"32a2f75c8613": {
-"at": "2026-12-02T17:33:14+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "Spotify has unveiled its first-of-its-kind Favorite Podcast Interviews list for 2026, highlighting episodes from Amy Poehler, Keke Palmer, Kylie Jenner and more. The editorialized list was curated to recognize conversations that impacted pop culture over the past year. (via TheWrap)"
-},
 "34152190ba3a": {
 "at": "2026-12-03T21:32:23+00:00",
 "from_article": true,
@@ -289,6 +281,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Only Murders in the Building' season 6 has debuted to an 80% score on Rotten Tomatoes. This marks a new all-time low for the series, which previously held a record low of 89% for season 5. The new season premieres December 8 on Hulu. (via Screen Rant)"
+},
+"46c7303450cb": {
+"at": "2026-12-09T18:05:14+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Saturday Night Live' star Kristen Wiig is set to star in the upcoming Netflix comedy series 'Cover'. The series follows a CIA desk clerk suffering from amnesia and has received a straight-to-series order. (via Variety)"
 },
 "4711cecfa570": {
 "at": "2026-12-09T17:36:05+00:00",
@@ -482,12 +480,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'Euphoria' star Zendaya, 'Hacks' star Hannah Einbinder, and Sandra Hüller have earned multiple Golden Globe nominations. (via IMDb)"
 },
-"7d525b59feaf": {
-"at": "2026-12-02T17:33:25+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "Charlie Sheen says he was terrified to work with Sean Penn on 'Two and a Half Men' (via Parade Magazine)"
-},
 "7d5c6563f065": {
 "at": "2026-12-06T17:37:41+00:00",
 "from_article": true,
@@ -518,6 +510,12 @@
 "model": "gemini-3-flash-preview",
 "text": "'Family Guy' creator Seth MacFarlane’s upcoming 'Dungeon Crawler Carl' series will reportedly need at least five seasons to reach the best of the source novels. The live-action Peacock show is based on the books by Matt Dinniman and follows a man and his cat as they compete in a televised dystopian game show. (via Screen Rant)"
 },
+"832ed38d980f": {
+"at": "2026-12-09T18:03:28+00:00",
+"from_article": true,
+"model": "gemini-3.7-flash",
+"text": "Chris Kleckner has been cast in the title role of the upcoming Fox comedy series 'Mammoth'. The series hails from 'Modern Family' duo Chris Lloyd and Danny Zuker. (via Variety)"
+},
 "83a95322d3c5": {
 "at": "2026-12-03T06:35:28+00:00",
 "from_article": true,
@@ -535,12 +533,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Saturday Night Live U.K.', 'FIFA World Cup', and 'House of the Dragon' are among the winners of the Royal Television Society Craft & Design Awards. The BBC led the ceremony with 15 awards across scripted and unscripted categories. (via Variety)"
-},
-"871785902617": {
-"at": "2026-12-02T17:33:03+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "'Abbott Elementary' celebrates its 100th episode with a trip to Disneyland Resort, while 'Scrubs' reaches its 200th episode tonight. (via TVLine)"
 },
 "89871b33448d": {
 "at": "2026-12-05T17:45:08+00:00",
@@ -590,12 +582,6 @@
 "model": "gemini-flash-latest",
 "text": "'Georgie & Mandy's First Marriage' will return with two back-to-back new episodes on January 14, 2027, starting at 8 PM ET on CBS. (via Collider)"
 },
-"94bb9268beb5": {
-"at": "2026-12-02T17:32:57+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'The Daily Show' correspondent Jordan Klepper celebrated Chuck Schumer becoming Senate majority leader again by joking on Twitter, \"Hip Hip...Needs Replacement!\" (via IMDb)"
-},
 "94dd1865df70": {
 "at": "2026-12-06T15:32:17+00:00",
 "from_article": false,
@@ -632,12 +618,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'Fauda' star joins 'That '70s Show' star Ashton Kutcher in a viral social media Hanukkah series from an Israeli activist. (via Page Six)"
 },
-"99c9f3dd021c": {
-"at": "2026-12-02T17:32:51+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'Wednesday' star Jenna Ortega's sci-fi movie 'Klara and the Sun' is releasing on digital platforms on December 8, 2026, following its theatrical run. (via ComingSoon)"
-},
 "9a0ebb68e607": {
 "at": "2026-12-06T16:56:22+00:00",
 "from_article": false,
@@ -668,23 +648,11 @@
 "model": "gemini-3-flash-preview",
 "text": "'Modern Family' star Ed O'Neill has shared rumors regarding a potential reboot of the series. (via Yahoo News UK)"
 },
-"9f19e5aa08a8": {
-"at": "2026-12-02T17:33:20+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'Only Murders in the Building' star Steve Martin has paid tribute to his co-star Michael Caine, calling him a bright spot (via Rolling Stone)"
-},
 "9f50bd515992": {
 "at": "2026-12-09T11:31:16+00:00",
 "from_article": false,
 "model": "gemini-3.7-flash",
 "text": "Jimmy Kimmel and ABC remain in contract limbo a year after his last renewal. (via LateNighter)"
-},
-"9fdf55e8a4e3": {
-"at": "2026-12-02T17:33:43+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'1980s sitcom star whose devastating off-screen struggles left him homeless and broke (via Yahoo)'"
 },
 "a0e0b5fed3eb": {
 "at": "2026-12-03T06:36:14+00:00",
@@ -715,12 +683,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "\"They brought her in; they gave her a line… I said, ‘You don’t want to see her? You don’t want to read her?’ They said, ’75 million views,’\" Ed O'Neill says. The 'Modern Family' star made a rare appearance with his wife and daughters at the premiere of his new movie 'Bad Day' yesterday. (via TV"
-},
-"a3a00f78720f": {
-"at": "2026-12-02T17:33:08+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "Kristen Bell has joined the cast of 'Violent Night 2' alongside David Harbour, according to a review from IMDb."
 },
 "a49bab708868": {
 "at": "2026-12-05T06:34:46+00:00",
@@ -847,12 +809,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "TVLine has named the guest stars who stole the show on '80s sitcoms. The list includes 'Bosom Buddies' star Tom Hanks on 'Family Ties' and 'Taxi' star Christopher Lloyd on 'Cheers'. (via TVLine)"
-},
-"c2875965b57b": {
-"at": "2026-12-02T17:33:37+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'Emily in Paris' has released a trailer for Season 6, featuring Emily reuniting with Gabriel in Greece and quitting her job in the final episodes (via IMDb)"
 },
 "c7bef70740e7": {
 "at": "2026-12-04T06:36:15+00:00",
@@ -1572,10 +1528,6 @@
 "at": "2026-12-08T06:36:12+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/Image-84.jpg"
 },
-"og:https://www.thewrap.com/media-platforms/streaming/spotify-wrapped-favorite-podcast-interviews-list-2026/": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://www.thewrap.com/wp-content/uploads/2026/12/FavoriteInterviewsSpotify.jpg"
-},
 "tmdbperson:adam scott": {
 "at": "2026-12-09T06:37:05+00:00",
 "u": "https://image.tmdb.org/t/p/w300/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg"
@@ -1619,10 +1571,6 @@
 "tmdbperson:ava kolker": {
 "at": "2026-12-05T06:35:37+00:00",
 "u": "https://image.tmdb.org/t/p/w300/9Zu0rhZH0TOmnlR6iZPGoNs8zdb.jpg"
-},
-"tmdbperson:ayo edebiri": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w300/wrqYWaAmVPM2yueEEQUtMo6kCp2.jpg"
 },
 "tmdbperson:bill hader": {
 "at": "2026-12-03T06:36:37+00:00",
@@ -1780,10 +1728,6 @@
 "at": "2026-12-07T17:36:34+00:00",
 "u": "https://image.tmdb.org/t/p/w300/iWMeyJAghUYP3zxmOxzcYLU5G8Z.jpg"
 },
-"tmdbperson:hannah waddingham": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w300/eHAICyhvjiRZCgzKyJCk9hWnnjr.jpg"
-},
 "tmdbperson:hasan minhaj": {
 "at": "2026-12-09T17:36:46+00:00",
 "u": "https://image.tmdb.org/t/p/w300/6vHHhLnbKBCPmYc90qAV2Cde95F.jpg"
@@ -1831,10 +1775,6 @@
 "tmdbperson:jean smart": {
 "at": "2026-12-08T06:34:29+00:00",
 "u": "https://image.tmdb.org/t/p/w300/gOvEAOtrtedfgS7oQvPgHuJV4F8.jpg"
-},
-"tmdbperson:jenna ortega": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w300/yiL1tWLHwYrJznkjT2NKmR2YLMs.jpg"
 },
 "tmdbperson:jennette mccurdy": {
 "at": "2026-12-08T17:38:29+00:00",
@@ -1900,10 +1840,6 @@
 "at": "2026-12-03T17:34:59+00:00",
 "u": "https://image.tmdb.org/t/p/w300/vHPhDGc1om91TzoIQ4zMscpNmxF.jpg"
 },
-"tmdbperson:kevin hart": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w300/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
-},
 "tmdbperson:kirstie alley": {
 "at": "2026-12-05T06:35:29+00:00",
 "u": "https://image.tmdb.org/t/p/w300/9XZOeQtmvHdBkuMrlxO5PHPZwJo.jpg"
@@ -1927,10 +1863,6 @@
 "tmdbperson:larry david": {
 "at": "2026-12-08T06:36:13+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ojPx93eaDcanOVi4AH14uAFwXhn.jpg"
-},
-"tmdbperson:leanne morgan": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w300/e2BhxZdgZKzDxita7MUbo3c9JgK.jpg"
 },
 "tmdbperson:lee mack": {
 "at": "2026-12-09T17:36:47+00:00",
@@ -2091,10 +2023,6 @@
 "tmdbperson:sabrina carpenter": {
 "at": "2026-12-03T06:36:37+00:00",
 "u": "https://image.tmdb.org/t/p/w300/h2JcSqZ220VXDqb6xKBVcRquGGN.jpg"
-},
-"tmdbperson:sarah hyland": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w300/rEZqLqm9OiIyb5VWRbtVt1tCwFF.jpg"
 },
 "tmdbperson:scarlett estevez": {
 "at": "2026-12-04T06:37:49+00:00",
@@ -2524,10 +2452,6 @@
 "at": "2026-12-06T06:42:33+00:00",
 "u": "https://image.tmdb.org/t/p/w780/xHAF5Yi3nRWIGAJYVzYhiNSmxsp.jpg"
 },
-"tmdbtv:the daily show": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg"
-},
 "tmdbtv:the front line": {
 "at": "2026-12-06T06:42:43+00:00",
 "u": "https://image.tmdb.org/t/p/w780/inOC4xoWiQ9VxRLANEsHIV0KV1c.jpg"
@@ -2539,10 +2463,6 @@
 "tmdbtv:the jean arthur show": {
 "at": "2026-12-05T06:35:36+00:00",
 "u": "https://image.tmdb.org/t/p/w500/tj6JVUkE6BlPaUa4YT4BZd4VAjc.jpg"
-},
-"tmdbtv:the king of queens": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w780/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg"
 },
 "tmdbtv:the league": {
 "at": "2026-12-09T06:37:12+00:00",
@@ -2575,10 +2495,6 @@
 "tmdbtv:townies": {
 "at": "2026-12-04T06:37:49+00:00",
 "u": "https://image.tmdb.org/t/p/w780/3rXuNW7kI7cNnqJnkA5z03YDr8l.jpg"
-},
-"tmdbtv:two and a half men": {
-"at": "2026-12-02T17:33:48+00:00",
-"u": "https://image.tmdb.org/t/p/w780/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg"
 },
 "tmdbtv:veronica's closet": {
 "at": "2026-12-07T06:38:54+00:00",
@@ -13616,8 +13532,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-09T03:51:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -14188,6 +14104,29 @@
 "summary": "",
 "tags": [],
 "title": "Vogue/Are You In Love? - Don Toliver"
+},
+"2660d2afa6fc": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "2660d2afa6fc",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/06/Timothee-Chalamet-in-Dune.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/trailers/2241603-timothee-chalamet-selena-gomez-not-alone-trailer",
+"outlet": "ComingSoon",
+"people": [
+"Selena Gomez"
+],
+"published": "2026-12-09T17:54:03+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Timothée Chalamet and Selena Gomez are witnessing extraterrestrial visitors in the Not Alone trailer.",
+"tags": [
+"Trailer"
+],
+"title": "Not Alone Trailer: Timothée Chalamet & Selena Gomez Meet Aliens in New Sci-Fi Blockbuster Movie"
 },
 "266a453a44bc": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -23342,8 +23281,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-08T19:55:34+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24493,6 +24432,29 @@
 "summary": "",
 "tags": [],
 "title": "Favorite Chevy Chase Character"
+},
+"46c7303450cb": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "46c7303450cb",
+"image": "https://variety.com/wp-content/uploads/2026/12/Kristen-Wiig-Karrie-Crouse-Cover.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/kristen-wiig-netflix-comedy-series-cover-a24-1236969978/",
+"outlet": "Variety",
+"people": [
+"Kristen Wiig"
+],
+"published": "2026-12-09T17:30:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Kristen Wiig is set to lead the comedy series “Cover,” which has received a straight-to-series order at Netflix, Variety has learned exclusively. The official logline for the show states, “Bleeding from the head and suffering from amnesia, a seemingly unremarkable wife, mother and CIA desk clerk...",
+"tags": [
+"Casting"
+],
+"title": "Kristen Wiig to Star in Netflix Comedy Series ‘Cover’ From A24, Karrie Crouse (EXCLUSIVE)"
 },
 "46c99ffa7450": {
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -25881,8 +25843,8 @@
 "Jason Segel"
 ],
 "published": "2026-12-09T16:30:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29240,8 +29202,8 @@
 "Hasan Minhaj"
 ],
 "published": "2026-12-09T17:15:12+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32625,8 +32587,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-08T22:00:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35963,8 +35925,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-08T19:20:17+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38194,6 +38156,27 @@
 "Interview"
 ],
 "title": "‘The Office’ Star Mindy Kaling Blasted Over ‘Manipulative’ Weight-Loss Reveal"
+},
+"723fe11b5caf": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "723fe11b5caf",
+"image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2300229298.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/kristen-wiig-cia-comedy-series-cover-netflix-1237245757/",
+"outlet": "Deadline TV",
+"people": [
+"Kristen Wiig"
+],
+"published": "2026-12-09T17:57:08+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Netflix has handed a straight-to-series order for a new comedy starring Kristen Wiig. The streamer has greenlit Cover, which comes from Westworld writer Karrie Crouse, who recently joined the second season of Widow’s Bay, and I, Tonya director Craig Gillespie.",
+"tags": [],
+"title": "Kristen Wiig To Lead CIA Comedy ‘Cover’ For Netflix"
 },
 "724f538e5284": {
 "first_seen": "2026-12-03T02:30:14+00:00",
@@ -42260,8 +42243,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-09T01:21:45+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43156,6 +43139,30 @@
 "tags": [],
 "title": "Sharks' Ivar Stenberg learning Will Smith's ‘unreal' passing, setting up goal"
 },
+"8201e084cb41": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "8201e084cb41",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY1gtR2JXblJadUh2U2lDY1BBRERSZ084MEtYa1BmN1ExRm52RThXNTV2czBPcjZRSnBIWV9GTmxacl9GYnhUOUxHdkluWjcyTkhtTEl4QWI1aGlrek5zMmxsZkx5eVJVRFRES3hLNnJmNkJVLTlOYVBPcndLQ2xkZEp4dXo2aWdRRW80b0txQUJSYXM?oc=5",
+"outlet": "Variety",
+"people": [
+"Kristen Wiig"
+],
+"published": "2026-12-09T17:30:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Kristen Wiig to Star in Netflix Comedy Series ‘Cover’ From A24, Karrie Crouse (EXCLUSIVE)"
+},
 "820474214c57": {
 "channel_kind": "talk",
 "first_seen": "2026-12-06T06:30:12+00:00",
@@ -43598,6 +43605,29 @@
 "Trailer"
 ],
 "title": "The Later Daters: Season 2 | Official Trailer | Netflix"
+},
+"832ed38d980f": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "832ed38d980f",
+"image": "https://variety.com/wp-content/uploads/2026/12/Chris-Kleckner-e1796837918410.png",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/fox-comedy-series-mammoth-cast-tony-kleckner-1236970162/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-09T17:46:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Modern Family"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Chris Kleckner is set to play the title role in the upcoming Fox comedy series “Mammoth,” Variety has confirmed. The series was greenlit at the broadcaster back in September. It hails from the “Modern Family” duo Chris Lloyd and Danny Zuker. The show, which is based on the original BBC Studios U.K.",
+"tags": [
+"Casting"
+],
+"title": "Fox Comedy Series ‘Mammoth’ Casts Tony Kleckner in Lead Role"
 },
 "8356e0a885ac": {
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -49596,10 +49626,8 @@
 "source_type": "gnews",
 "strong": true,
 "summary": "",
-"tags": [
-"Casting"
-],
-"title": "Fox Comedy Series 'Mammoth' Casts Chris Kleckner In Lead Role"
+"tags": [],
+"title": "Fox Comedy Series ‘Mammoth’ Taps Chris Kleckner For Lead Role"
 },
 "95e3ebc4e88b": {
 "first_seen": "2026-12-04T00:00:14+00:00",
@@ -52657,8 +52685,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-09T11:29:11+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -56742,8 +56770,8 @@
 "Ed O'Neill"
 ],
 "published": "2026-12-08T22:19:23+00:00",
-"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -56812,8 +56840,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-09T00:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -60210,8 +60238,8 @@
 "outlet": "Radio Times",
 "people": [],
 "published": "2026-12-08T23:49:52+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -60605,8 +60633,8 @@
 "Raven-Symoné"
 ],
 "published": "2026-12-08T19:13:35+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61857,8 +61885,8 @@
 "Bob Saget"
 ],
 "published": "2026-12-08T20:57:06+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62151,8 +62179,8 @@
 "Ed O'Neill"
 ],
 "published": "2026-12-09T16:37:12+00:00",
-"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64347,8 +64375,8 @@
 "Ed O'Neill"
 ],
 "published": "2026-12-09T12:30:00+00:00",
-"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75880,8 +75908,8 @@
 "Raven-Symoné"
 ],
 "published": "2026-12-09T02:45:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -76174,8 +76202,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-08T22:19:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77115,6 +77143,27 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Takes on Jimmy Kimmel Show in Slinky Fear of God Dress & Coat"
+},
+"f017601c4f20": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "f017601c4f20",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Russell-Crowe.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2241654-russell-crowe-comedy-the-nice-guys-new-movie-jason-segel",
+"outlet": "ComingSoon",
+"people": [
+"Jason Segel"
+],
+"published": "2026-12-09T17:42:23+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Russell Crowe is making a comedy comeback with Jason Segel after The Nice Guys. According to an exclusive Deadline report, Crowe and Segel are teaming up for Salty Dogs. The movie, which is yet to enter production, will be directed by Derrick Borte.",
+"tags": [],
+"title": "Russell Crowe Ventures Back Into Comedy After The Nice Guys for New Movie With Jason Segel"
 },
 "f01c4674236c": {
 "first_seen": "2026-12-03T06:30:14+00:00",
@@ -80469,7 +80518,7 @@
 "people": [
 "Ken Jeong"
 ],
-"published": "2026-12-09T04:04:42+00:00",
+"published": "2026-12-09T04:04:00+00:00",
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -80979,6 +81028,28 @@
 "summary": "Some superhero team reunions are best avoided altogether. Seasons 1-5 of The Boys are now streaming on Prime Video. About The Boys: THE BOYS is an irreverent take on what happens when superheroes, who are as popular as celebrities, as...",
 "tags": [],
 "title": "Soldier Boy confronts Crimson Countess. #TheBoys #JensenAckles #PrimeVideo"
+},
+"fc44bc4348c6": {
+"first_seen": "2026-12-09T18:00:14+00:00",
+"id": "fc44bc4348c6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbk5RUUlCeGZtcTBGSWJFdjBnazFtTDVvYU1VaTZsZkJqX2RzOU55QkdyVC1acVBFMy0xM1hUSmtfUDdpSklyVWQxRjhQbW9DeFVESUhHd3FXemc5N3p5OHJtUkZDWWhDNXdSbFI3N3RFOVZtMVN4T0hXSE5vNVNGeUZkWk5GYUZubEZfdm4zM3FsZFE?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-09T17:46:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Fox Comedy Series ‘Mammoth’ Casts Tony Kleckner in Lead Role"
 },
 "fc4fa7cc23bf": {
 "first_seen": "2026-12-06T06:30:12+00:00",
