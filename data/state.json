@@ -5,6 +5,7 @@
 "1024fc8b7187": "2026-12-05T01:30:32+00:00",
 "108b42cfd69b": "2026-12-03T21:30:45+00:00",
 "2293575f932a": "2026-12-03T15:00:41+00:00",
+"25f3413a70ba": "2026-12-09T15:00:42+00:00",
 "2713df84c804": "2026-12-08T06:33:25+00:00",
 "3092abb2eec9": "2026-12-03T17:33:40+00:00",
 "34152190ba3a": "2026-12-03T21:30:45+00:00",
@@ -157,6 +158,12 @@
 "from_article": false,
 "model": "gemini-flash-lite-latest",
 "text": "'Abbott Elementary' star Sheryl Lee Ralph reflects on the show's legacy as it hits 100 episodes. (via Entertainment Weekly)"
+},
+"25f3413a70ba": {
+"at": "2026-12-09T15:04:02+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Gilmore Girls' star Melissa McCarthy will receive the Carol Burnett Award at the 2027 Golden Globes. She joins Sylvester Stallone as an honoree for the 'Golden Eve' special airing Tuesday, January 5, 2027, at 8:00 p.m. ET/PT on CBS. (via IndieWire)"
 },
 "268deec96677": {
 "at": "2026-12-09T06:35:47+00:00",
@@ -1390,6 +1397,10 @@
 "og:https://www.indiewire.com/awards/results/2027-film-independent-spirit-awards-nominations-1235232309/": {
 "at": "2026-12-03T06:36:36+00:00",
 "u": "https://www.indiewire.com/wp-content/uploads/2026/10/YMX3_03452_R.jpg?w=650"
+},
+"og:https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/": {
+"at": "2026-12-09T15:04:07+00:00",
+"u": "https://www.indiewire.com/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-05-53-PM-503.jpg?w=650"
 },
 "og:https://www.indiewire.com/features/commentary/globes-horror-nominations-inde-navarrette-hannah-einbinder-1235233702/": {
 "at": "2026-12-07T17:36:34+00:00",
@@ -13716,6 +13727,29 @@
 ],
 "title": "Bad Sisters and Misfits favourites join Aisling Bea in first-look trailer for Irish family TV drama based on best-selling novel"
 },
+"25f3413a70ba": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "25f3413a70ba",
+"image": "",
+"kind": "article",
+"link": "https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/",
+"outlet": "IndieWire",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-09T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "McCarthy and Stallone are the 2027 recipients of the Golden Globes' Carol Burnett Award and DeMille Award, respectively. Their “Golden Eve” ceremony will air on CBS on Tuesday, January 5, 2027.",
+"tags": [
+"Casting"
+],
+"title": "Melissa McCarthy to Receive Carol Burnett Award, Joins Sylvester Stallone as 2027 ‘Golden Eve’ Honoree"
+},
 "25f8fda5f843": {
 "first_seen": "2026-12-08T06:30:15+00:00",
 "id": "25f8fda5f843",
@@ -16184,6 +16218,27 @@
 ],
 "title": "Tish Cyrus Recalls Ex Billy Ray Cyrus’ Journey on ‘DWTS’ Season 4: ‘He Was Terrible’"
 },
+"2d7ec6c271f0": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "2d7ec6c271f0",
+"image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-5-1.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/melissa-mccarthy-golden-globes-carol-burnett-award-1236969648/",
+"outlet": "Variety",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-09T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Melissa McCarthy will be honored with the Golden Globes’ 2027 Carol Burnett Award. McCarthy will receive the award during the Globes-themed “Golden Eve” special, set to air Jan. 5, 2027, at 8 p.m. ET on CBS and Paramount+.",
+"tags": [],
+"title": "Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award"
+},
 "2d8a96d7e660": {
 "first_seen": "2026-12-06T06:00:13+00:00",
 "id": "2d8a96d7e660",
@@ -16737,6 +16792,27 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith and Jada Pinkett Smith make rare appearance days after fire at L.A. home"
+},
+"2fa6540c3b68": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "2fa6540c3b68",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/golden-globes-2027-melissa-mccarthy-carol-burnett-award-1236772399/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-09T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The award will be presented during the 'Golden Eve' special on Jan. 5, 2027.",
+"tags": [],
+"title": "Golden Globes: Melissa McCarthy to Receive Carol Burnett Award"
 },
 "2fa8e4ebd0fd": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -28484,6 +28560,29 @@
 "summary": "",
 "tags": [],
 "title": "Courteney Cox to play serial killer Dorothea Puente in Netflix limited series"
+},
+"572d6e66b791": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "572d6e66b791",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/movies/sonic-the-hedgehog-4-trailer/",
+"outlet": "TheWrap",
+"people": [
+"Kristen Bell"
+],
+"published": "2026-12-09T14:43:58+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Kristen Bell joins as Amy for the live-action animation franchise’s Imax debut in March 2027",
+"tags": [
+"Trailer"
+],
+"title": "‘Sonic the Hedgehog 4’ Rewrites History in Time-Bending New Trailer"
 },
 "574197a3415c": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -41720,6 +41819,27 @@
 "summary": "",
 "tags": [],
 "title": "Recasting 30 Rock For 2026: All 7 Main Characters"
+},
+"83ad1f1c0934": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "83ad1f1c0934",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-942066832-Kelly-Rizzo-Brought-Boyfriend-Breckin-Meyer-to-Husband-Bob-Saget-Grave.jpg",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-news/news/kelly-rizzo-brought-breckin-meyer-to-bob-sagets-grave/",
+"outlet": "Us Weekly",
+"people": [
+"Bob Saget"
+],
+"published": "2026-12-09T08:18:51+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Kelly Rizzo reached an emotional milestone in her three-year relationship with Breckin Meyer. Bob Saget’s widow, 47, revealed on the Monday, December 7, episode of the YouTube talk show Good Night With Ben Gleib, that Meyer, 52, recently accompanied her to visit her late husband’s grave.",
+"tags": [],
+"title": "Kelly Rizzo Brought Boyfriend Breckin Meyer to Husband Bob Saget's Grave"
 },
 "83e69e3b3e34": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -54993,6 +55113,29 @@
 "Upcoming"
 ],
 "title": "#jasonmoma and #lisabonet Support Nakoa-Wolf at the ‘Dune: Part Three’ LA Premiere"
+},
+"aed7c2a84901": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "aed7c2a84901",
+"image": "https://deadline.com/wp-content/uploads/2026/12/nick-frost_0-e1796809002987.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/",
+"outlet": "Deadline TV",
+"people": [
+"Nick Frost"
+],
+"published": "2026-12-09T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nick Frost can remember the exact moment when he felt that Dominic McLaughlin had embodied Harry Potter in HBO’s adaptation of J.K. Rowling’s books. The Shaun of the Dead actor, who stars as Rubeus Hagrid in the television series, said he was watching McLaughlin’s performance on a screen when the...",
+"tags": [
+"Interview"
+],
+"title": "Nick Frost Reveals Moment He First Thought “That’s Harry Potter” When Watching Dominic McLaughlin"
 },
 "aee0359046c7": {
 "first_seen": "2026-12-03T06:30:14+00:00",
@@ -75184,6 +75327,27 @@
 "summary": "If you don't know whether he prefers cats or dogs, or what number he's thinking of, do you really know \"The Late Show\" host Stephen Colbert?",
 "tags": [],
 "title": "Stephen Colbert Takes The Colbert Questionert - PART FOUR"
+},
+"f307e6ef685d": {
+"first_seen": "2026-12-09T15:00:13+00:00",
+"id": "f307e6ef685d",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/seth-meyers-predicts-trump-2028-presidential-debates/",
+"outlet": "TheWrap",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-09T14:49:15+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "\"You know Trump won't be able to resist inserting himself,\" the NBC host says",
+"tags": [],
+"title": "Seth Meyers Predicts Trump Shows Up to 2028 Republican Presidential Debates ‘Just to F–k With Their Heads’"
 },
 "f30a647e23e2": {
 "first_seen": "2026-12-04T17:30:14+00:00",
