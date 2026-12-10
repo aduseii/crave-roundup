@@ -4,7 +4,6 @@
 "0d3371b8c443": "2026-12-03T19:30:35+00:00",
 "1024fc8b7187": "2026-12-05T01:30:32+00:00",
 "108b42cfd69b": "2026-12-03T21:30:45+00:00",
-"2293575f932a": "2026-12-03T15:00:41+00:00",
 "25f3413a70ba": "2026-12-09T15:00:42+00:00",
 "2713df84c804": "2026-12-08T06:33:25+00:00",
 "3092abb2eec9": "2026-12-03T17:33:40+00:00",
@@ -22,7 +21,6 @@
 "7fc38c5e50b2": "2026-12-03T17:33:39+00:00",
 "8189e9ff824b": "2026-12-07T17:33:33+00:00",
 "8201e084cb41": "2026-12-09T18:00:40+00:00",
-"827bd3eeb741": "2026-12-03T15:00:41+00:00",
 "832ed38d980f": "2026-12-09T18:00:40+00:00",
 "8a7b100aea9e": "2026-12-08T08:30:38+00:00",
 "8ae04527e9a3": "2026-12-05T01:30:32+00:00",
@@ -146,12 +144,6 @@
 "from_article": true,
 "model": "gemini-flash-lite-latest",
 "text": "'The Simpsons' is returning to theaters with a new movie titled 'The Simpsons vs. The Future: The Movie', which hits theaters and Imax in September 2027. (via TheWrap)"
-},
-"2293575f932a": {
-"at": "2026-12-03T15:02:06+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "The fifth and final season of 'The Morning Show' will premiere on March 31, 2027, on Apple TV+. Starring and executive produced by Reese Witherspoon and Jennifer Aniston, the 10-episode season will release its first two episodes on premiere day. (via Deadline)"
 },
 "249dbc80030b": {
 "at": "2026-12-05T17:44:42+00:00",
@@ -7344,6 +7336,27 @@
 "tags": [],
 "title": "robert de niro’s 2002 monologue!"
 },
+"0f66dce300c5": {
+"first_seen": "2026-12-10T15:30:20+00:00",
+"id": "0f66dce300c5",
+"image": "",
+"kind": "article",
+"link": "https://www.cbsnews.com/video/lamorne-morris-on-why-he-wanted-to-be-the-voice-of-garfield/",
+"outlet": "CBS News Entertainment",
+"people": [
+"Lamorne Morris"
+],
+"published": "2026-12-10T15:05:24+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Lamorne Morris joins \"CBS Mornings\" to discuss his latest role as the voice of Garfield in the new Paramount+ series, \"Garfield.\"",
+"tags": [],
+"title": "Lamorne Morris on why he wanted to be the voice of Garfield"
+},
 "0f7ffa48798c": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "0f7ffa48798c",
@@ -13228,29 +13241,6 @@
 "tags": [],
 "title": "Nathan Fillion Remembers Ted Danson's Kindness During 'Cheers' Reunion"
 },
-"2293575f932a": {
-"first_seen": "2026-12-03T15:00:17+00:00",
-"id": "2293575f932a",
-"image": "https://deadline.com/wp-content/uploads/2026/12/the-morning-show-season-5-first-look-photos.jpg",
-"kind": "article",
-"link": "https://deadline.com/gallery/the-morning-show-season-5-release-date-photos/",
-"outlet": "Deadline TV",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-03T15:00:11+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Apple TV has set the premiere date for the fifth and final season of The Morning Show, dropping the first two episodes on Wednesday, March 31, 2027. Season 5, starring and executive produced by Reese Witherspoon and Jennifer Aniston, has 10 episodes, with new episodes premiering weekly until the...",
-"tags": [
-"Upcoming"
-],
-"title": "‘The Morning Show’ Season 5: Release Date & First-Look Photos Of Reese Witherspoon, Jennifer Aniston In Final Season Of Apple TV Series"
-},
 "22944b5c8820": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "22944b5c8820",
@@ -15513,29 +15503,6 @@
 "tags": [],
 "title": "‘Pride and Prejudice’ Showrunner on Courting Olivia Colman, Reinventing Austen and Jack Lowden’s Influence on Darcy’s Speech"
 },
-"29ee20b749c4": {
-"first_seen": "2026-12-03T15:00:17+00:00",
-"id": "29ee20b749c4",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/GettyImages-138359593-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1306922/tim-cunningham-dies-cheers-star-was-80/",
-"outlet": "TV Insider",
-"people": [],
-"published": "2026-12-03T14:54:23+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "He played bar patrons named Chuck, Greg, and Tim in 39 episodes of the sitcom. Tim Cunningham, the actor who played a bar patron on Cheers, has died at 80.",
-"tags": [
-"Death"
-],
-"title": "Tim Cunningham Dies: ‘Cheers’ Star Was 80"
-},
 "2a10c9e8c491": {
 "first_seen": "2026-12-04T06:30:11+00:00",
 "id": "2a10c9e8c491",
@@ -16307,6 +16274,27 @@
 "summary": "The actress who played Daphne Moon opened up about Grammer reaching a breaking point in 1996. Frasier star Jane Leeves detailed the \"heartbreaking\" Kelsey Grammer intervention when the actor reached a breaking point in 1996.",
 "tags": [],
 "title": "‘Frasier’ Star Jane Leeves Details ‘Heartbreaking’ Kelsey Grammer Intervention"
+},
+"2c578dc6e736": {
+"first_seen": "2026-12-10T15:30:20+00:00",
+"id": "2c578dc6e736",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Denise-Richards.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2242608-denise-richards-charlie-sheen-secret-drug-mule-confession",
+"outlet": "ComingSoon",
+"people": [
+"Charlie Sheen"
+],
+"published": "2026-12-10T15:19:04+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Denise Richards recently shared details of her involvement in Charlie Sheen’s past struggles with drug addiction. During an appearance on the actor’s podcast, Richards revealed that she once helped one of his drug dealers secretly deliver substances to his home.",
+"tags": [],
+"title": "Denise Richards Makes Shocking Drug ‘Mule’ Confession From Charlie Sheen’s Past"
 },
 "2c7da7a7e8aa": {
 "first_seen": "2026-12-04T23:30:13+00:00",
@@ -21838,30 +21826,6 @@
 "summary": "Justin Timberlake stops by The Tonight Show to perform a history of party songs and sing \"I'm Gonna Be (500 Miles)\" with Jimmy at Camp Winnipesaukee before talking about celebrating the 20th anniversary of his album FutureSex/LoveSounds.",
 "tags": [],
 "title": "Justin Timberlake Performs The History of Party Songs, Reminisces on \"SexyBack\" and More"
-},
-"3e550179ee2c": {
-"first_seen": "2026-12-03T15:00:17+00:00",
-"id": "3e550179ee2c",
-"image": "https://variety.com/wp-content/uploads/2026/12/TheMorningShow_501_01277F.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/the-morning-show-season-5-first-look-release-date-1236964278/",
-"outlet": "Variety",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-03T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "“The Morning Show” is gearing up for its last hurrah. Apple TV’s starry, campy drama series will return for its fifth and final season on March 31. After a two-episode premiere, Apple will drop one episode per week on Wednesdays until the series finale on May 26.",
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"title": "‘The Morning Show’ Season 5: Apple Drops First Look at Jennifer Aniston and Reese Witherspoon in Final Episodes and Sets Spring Release Date"
 },
 "3e6368749ff0": {
 "first_seen": "2026-12-07T14:30:14+00:00",
@@ -28954,7 +28918,7 @@
 "people": [
 "Hasan Minhaj"
 ],
-"published": "2026-12-09T18:11:35+00:00",
+"published": "2026-12-09T17:16:16+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -40628,27 +40592,6 @@
 "tags": [],
 "title": "Kristen Wiig To Lead CIA Comedy ‘Cover’ For Netflix"
 },
-"7ab045fd61c9": {
-"first_seen": "2026-12-03T15:00:17+00:00",
-"id": "7ab045fd61c9",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2307953823-Will-Smith-and-Jada-Pinkett-Make-Rare-Apperance-e1796267245251.jpg?crop=0px%2C123px%2C1333px%2C753px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-news/news/will-smith-and-jada-pinkett-smith-make-rare-appearance/",
-"outlet": "Us Weekly",
-"people": [
-"Will Smith"
-],
-"published": "2026-12-03T03:19:45+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Will Smith and Jada Pinkett Smith made a rare public appearance less than two weeks after a fire broke out at their $42 million Los Angeles property. The couple walked the red carpet on Wednesday, December 2, at New York City’s Cipriani 25 Broadway for the 2026 Footwear News Achievement Awards.",
-"tags": [],
-"title": "Will Smith, Jada Pinkett Smith Make Rare Appearance After Fire at L.A. Home"
-},
 "7ac25bfdcd85": {
 "first_seen": "2026-12-06T17:30:15+00:00",
 "id": "7ac25bfdcd85",
@@ -42942,29 +42885,6 @@
 "tags": [],
 "title": "Bre Tiesi Makes a Shocking Admission About Nick Cannon’s Health Battle"
 },
-"8245a6265405": {
-"first_seen": "2026-12-03T15:30:14+00:00",
-"id": "8245a6265405",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/02/jon-snow-39.jpg",
-"kind": "article",
-"link": "https://screenrant.com/dungeon-crawler-carl-tv-show-need-5-seasons-best-book/",
-"outlet": "Screen Rant",
-"people": [
-"Seth MacFarlane"
-],
-"published": "2026-12-03T15:01:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Family Guy"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "For Family Guy creator Seth MacFarlane’s adaptation to succeed, Dungeon Crawler Carl's show needs the anarchic comedy AND the found family fantasy.",
-"tags": [],
-"title": "Seth MacFarlane's Dungeon Crawler Carl TV Series Needs At Least 5 Seasons"
-},
 "8247913accdd": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "8247913accdd",
@@ -43050,30 +42970,6 @@
 "summary": "",
 "tags": [],
 "title": "Two Years Ago, Fox News Was Dominating Late Night. Now, Jimmy Kimmel Has Taken The Crown"
-},
-"827bd3eeb741": {
-"first_seen": "2026-12-03T15:00:17+00:00",
-"id": "827bd3eeb741",
-"image": "https://www.thewrap.com/wp-content/uploads/2026/12/TheMorningShow_501_2_04569F.jpg?width=1024&height=576&fit=bounds",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/the-morning-show-season-5-premiere-date-first-look-photos/",
-"outlet": "TheWrap",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-03T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Reneé Rapp joins the Apple TV series as a young reporter with Jeff Daniels recurring as a self-made billionaire",
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"title": "Reese Witherspoon and Jennifer Aniston Reunite in First Look at ‘The Morning Show’ Final Season"
 },
 "827e64a78b60": {
 "first_seen": "2026-12-06T06:30:12+00:00",
@@ -51266,6 +51162,27 @@
 "tags": [],
 "title": "Americans Are Discovering Yet Another Britishism After Florence Pugh Left Jimmy Kimmel Completely Baffled With This Very Common UK Slang Word"
 },
+"9c1ea3261109": {
+"first_seen": "2026-12-10T15:30:20+00:00",
+"id": "9c1ea3261109",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151576321.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/10/style/jennifer-lawrence-wore-75-le-specs-sunglasses/",
+"outlet": "Page Six",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-10T15:16:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The shades are a favorite of Zendaya's as well.",
+"tags": [],
+"title": "Jennifer Lawrence styled these $75 sunglasses with a four-figure Stella McCartney bag"
+},
 "9c3ac1ec2efa": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -56647,27 +56564,6 @@
 "tags": [],
 "title": "Before The Orville, Seth MacFarlane Appeared In Two Star Trek Episodes"
 },
-"ae92b3bb1b8c": {
-"first_seen": "2026-12-03T15:30:14+00:00",
-"id": "ae92b3bb1b8c",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/copy-of-collider-template-2026-12-03t073819-782.jpg",
-"kind": "article",
-"link": "https://collider.com/the-morning-show-season-5-release-date-apple-tv/",
-"outlet": "Collider",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-03T15:01:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Apple TV's The Morning Show returns for its fifth and final season on March 31, 2027, with Jennifer Aniston and Reese Witherspoon joined by more.",
-"tags": [],
-"title": "Apple TV's Original Groundbreaking Drama Officially Sets Date for Its Final Season"
-},
 "ae98008f466b": {
 "first_seen": "2026-12-06T17:30:15+00:00",
 "id": "ae98008f466b",
@@ -61959,29 +61855,6 @@
 "tags": [],
 "title": "‘The Price Is Right’ Live Episode: See George Gray in an Elf Costume & Drew Carey As a Reindeer"
 },
-"bf645a1124de": {
-"first_seen": "2026-12-03T15:00:17+00:00",
-"id": "bf645a1124de",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-prejudice.jpg",
-"kind": "article",
-"link": "https://collider.com/netflix-pride-and-prejudice-2026-rotten-tomatoes-score-is-it-good/",
-"outlet": "Collider",
-"people": [
-"Olivia Colman"
-],
-"published": "2026-12-03T14:42:29+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Netflix’s Pride and Prejudice, starring Emma Corrin and Olivia Colman, officially debuts with a strong Rotten Tomatoes score.",
-"tags": [
-"Upcoming"
-],
-"title": "Netflix’s ‘Pride and Prejudice’ Series Officially Debuts on Rotten Tomatoes With a Clear Show Stealer"
-},
 "bf7670f35dea": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "bf7670f35dea",
@@ -64601,6 +64474,27 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon & Justin Timberlake’s “History of Party Songs” Medley Will Pump You Up"
+},
+"c9641c7d95b3": {
+"first_seen": "2026-12-10T15:30:20+00:00",
+"id": "c9641c7d95b3",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/08/kaitlan-collins-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1325377/kaitlan-collins-cnn-trump-jon-stewart-podcast/",
+"outlet": "TV Insider",
+"people": [
+"Jon Stewart"
+],
+"published": "2026-12-10T15:07:05+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "See what she told Jon Stewart. CNN anchor Kaitlan Collins has shared her thoughts on the upcoming two years in politics, saying she believes President Donald Trump and his administration are in for a bumpy, unpredictable ride.",
+"tags": [],
+"title": "CNN’s Kaitlan Collins Sends Blunt Warning to Trump Over 2027"
 },
 "c97f7649d99c": {
 "first_seen": "2026-12-04T06:30:11+00:00",
@@ -78255,27 +78149,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Abbott Elementary’ Season 6 Fall Finale Airs Tonight: When Do New Episodes Return in 2027?"
-},
-"f654241ad381": {
-"first_seen": "2026-12-03T15:30:14+00:00",
-"id": "f654241ad381",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261203/7f9da438-7d32-47e2-82a2-38da717f9c49_1796310165.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438577/will-smith-jada-pinkett-smith-step-out-for-jaden-smith-fashion-award?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Will Smith"
-],
-"published": "2026-12-03T15:13:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Now this is a story all about how Will Smith and Jada Pinkett Smith enjoyed a night out. But instead of West Philadelphia, their playground for the evening was the 40th Annual Footwear News...",
-"tags": [],
-"title": "Will Smith, Jada Pinkett Smith Make Rare Joint Appearance"
 },
 "f65eaad1323d": {
 "first_seen": "2026-12-08T06:30:15+00:00",
