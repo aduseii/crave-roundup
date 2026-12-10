@@ -205,7 +205,7 @@
       .then(function (r) { if (!r.ok) throw new Error("unavailable"); return r.json(); })
       .then(function (d) {
         var minutes = Math.max(0, Math.floor((Date.now() - Date.parse(d.checked))/60000));
-        panel.querySelector("summary").textContent = "Newsroom · " + (minutes > 15 ? "Check overdue" : "Last checked " + minutes + "m ago") + " · " + d.healthy + "/" + d.sources + " sources";
+        panel.querySelector("summary").textContent = "Newsroom · " + (minutes > 45 ? "Check overdue" : "Last checked " + minutes + "m ago") + " · " + d.healthy + "/" + d.sources + " sources";
         panel.querySelector("p").textContent = "Last completed: " + new Date(d.checked).toLocaleString() + " · " + d.fetched + " fetched · " + d.added + " new · " + d.breaking + " breaking · " + d.alerts_sent + " Telegram alerts. " + (d.failed.length ? "Failed sources: " + d.failed.join(", ") : "All checked sources responded.");
       }).catch(function () {
         panel.querySelector("summary").textContent = "Newsroom · status unavailable";
@@ -233,7 +233,7 @@
       var t = titleOf(item).toLowerCase();
       var gone = hidden.has(item.dataset.id) || muted.some(function (m) { return m && t.indexOf(m) >= 0; });
       // a story you picked or posted never vanishes
-      if (item.classList.contains("sel")) gone = false;
+      if (item.classList.contains("sel") || item.classList.contains("posted") || postedSet().has(item.dataset.id)) gone = false;
       item.classList.toggle("gone", gone);
       if (gone) count++;
     });
@@ -333,7 +333,7 @@
         all(".item.nomatch", sec).forEach(function (it) { it.classList.remove("nomatch"); });
       }
       sec.classList.toggle("off", off);
-      if (filter !== "all" && !off) all("details.more", sec).forEach(function (d) { d.open = true; });
+      if ((filter !== "all" || q) && !off) all("details.more", sec).forEach(function (d) { d.open = true; });
     });
     all(".chip[data-filter]").forEach(function (c) { c.classList.toggle("on", c.dataset.filter === filter); });
   }
@@ -362,7 +362,7 @@
     }
     // links like #sec-news from elsewhere still land on their section
     if (location.hash && location.hash.indexOf("#s-") === 0) {
-      var target = document.querySelector(location.hash);
+      var target = document.getElementById(location.hash.slice(1));
       if (target) { target.classList.add("sel"); setTimeout(function () { target.classList.remove("sel"); }, 2500); }
     }
   }
@@ -378,6 +378,66 @@
     setChecked(id, box.checked);
     updateTray();
   });
+
+  function initQuickActions() {
+    var style = document.createElement("style");
+    style.textContent = ".item .quick-source,.item .quick-copy{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 12px;border-radius:8px;font-weight:650;text-decoration:none;white-space:nowrap}.item .quick-source{background:var(--soft);color:var(--ink);border:1px solid var(--rule)}.item .quick-copy{background:var(--crave);color:#081823;border:1px solid var(--crave)}.item .quick-copy:disabled{opacity:.6;cursor:wait}.item .acts{gap:8px;align-items:center}.item .quick-feedback{font-size:13px;color:var(--slate)}.item .t,.item .meta a{overflow-wrap:anywhere}.item .cap-t{white-space:pre-wrap;overflow-wrap:anywhere}.item[id]{scroll-margin-top:100px}@media(max-width:720px){.item .quick-source,.item .quick-copy{min-height:44px;flex:1 1 auto}}";
+    document.head.appendChild(style);
+    all(".item[data-id]").forEach(function(item) {
+      var actions = item.querySelector(".acts");
+      if (!actions || actions.querySelector(".quick-copy,.quick-source")) return;
+      var sources = all(".meta a[href]", item).filter(function(a) { return /^https?:$/.test(a.protocol); });
+      var packetLinks = (item.dataset.packet || "").split("\n").filter(function(l){return /^https?:\/\/\S+$/.test(l.trim());});
+      var source = sources.find(function(a){return a.hostname !== "news.google.com";}) || sources[0];
+      var href = source ? source.href : packetLinks[0];
+      if (href) {
+        var link = document.createElement("a");
+        link.className = "act quick-source";
+        link.href = href; link.target = "_blank"; link.rel = "noopener noreferrer";
+        link.textContent = (new URL(href).hostname === "news.google.com" ? "Open news link" : "Open source") + " ↗";
+        link.title = source ? source.textContent.trim() : new URL(href).hostname;
+        actions.insertBefore(link, actions.firstChild);
+      }
+      var ready = item.querySelector(".cap[data-cap]");
+      var writer = item.querySelector(".writecap-btn");
+      if (!ready && !writer) return;
+      var button = document.createElement("button");
+      button.type = "button"; button.className = "act quick-copy";
+      button.textContent = ready ? "Copy caption" : "Write caption";
+      var feedback = document.createElement("span");
+      feedback.className = "quick-feedback"; feedback.setAttribute("role", "status");
+      actions.insertBefore(button, actions.children[href ? 1 : 0] || null);
+      actions.appendChild(feedback);
+      if (writer && !ready) writer.style.display = "none";
+      button.addEventListener("click", function() {
+        var cap = item.querySelector(".writer-out .cap[data-cap]") || item.querySelector(".cap[data-cap]");
+        if (!cap || !cap.dataset.cap) {
+          if (!writer || writer.disabled) return;
+          button.disabled = true; button.textContent = "Writing…";
+          writer.click();
+          return;
+        }
+        copyText(cap.dataset.cap).then(function(ok) {
+          feedback.textContent = ok ? "Caption copied" : "Copy blocked — open caption to select text.";
+          button.textContent = ok ? "Copied ✓" : "Copy caption";
+          if (!ok) {
+            var panel = cap.closest("[data-panel]");
+            if (panel) panel.hidden = false;
+          }
+          clearTimeout(button._reset);
+          button._reset = setTimeout(function(){button.textContent = "Copy caption"; feedback.textContent = "";}, 3500);
+        });
+      });
+      if (writer) {
+        var out = item.querySelector(".writer-out");
+        if (out) new MutationObserver(function() {
+          var cap = out.querySelector(".cap[data-cap]");
+          button.disabled = false;
+          button.textContent = cap || ready ? "Copy caption" : "Write caption";
+        }).observe(out, {childList:true,subtree:true});
+      }
+    });
+  }
 
   function init() {
     var h = $("header");
@@ -492,6 +552,7 @@
 
     initChips();
     initWriter();
+    initQuickActions();
     applyHidden();
     applyPosted();
     updateTray();
@@ -518,7 +579,7 @@
     t = t.replace(/ — /g, ", ").replace(/—/g, ", ").replace(/ – /g, ", ");
     t = t.replace(/[ \t]+/g, " ").replace(/[ \t]+\n/g, "\n");
     t = t.replace(/\s*\n\s*\n\s*(\(via [^)]*\))\s*$/, " $1");
-    return t.trim().slice(0, 700);
+    return t.trim();
   }
 
   function version(n) { var m = n.match(/(\d+(?:\.\d+)?)/); return m ? parseFloat(m[1]) : 0; }
@@ -560,6 +621,7 @@
   // ask Gemini; with a link it reads the page itself (URL context tool)
   function generate(key, models, prompt, useUrl) {
     var i = 0;
+    busyModels = {};
     function next() {
       while (i < models.length && busyModels[models[i]]) i++;
       if (i >= models.length) return Promise.reject(new Error("busy"));
@@ -585,13 +647,13 @@
             var meta = c.urlContextMetadata || c.url_context_metadata || {};
             var list = meta.urlMetadata || meta.url_metadata || [];
             var read = list.some(function (u) { return /SUCCESS/.test(u.urlRetrievalStatus || u.url_retrieval_status || ""); });
-            if (!text) return next();
+            if (!text || (useUrl && !read)) return next();
             return { text: text, model: model, read: read };
           });
         }
         return r.text().then(function (errBody) {
           if (/API_KEY_INVALID|API key not valid/i.test(errBody) || r.status === 401 || r.status === 403) throw new Error("badkey");
-          if (r.status === 400 && withUrl) return attempt(model, tries, false);   // no link reading on this model
+          if (r.status === 400 && withUrl) return next();   // no link reading on this model
           if ((r.status === 429 || r.status >= 500) && tries === 0) return wait(2500).then(function () { return attempt(model, 1, withUrl); });
           busyModels[model] = true;
           return next();
@@ -634,7 +696,7 @@
     var m = err && err.message;
     if (m === "nokey") return showNote(out, "Add your Gemini key in Settings first.", true);
     if (m === "badkey") return showNote(out, "Gemini didn't accept the saved key. Check it in Settings.", true);
-    if (m === "busy") return showNote(out, "Gemini is busy or today's free limit is used up. Try again in a few minutes.");
+    if (m === "busy") return showNote(out, "Gemini could not read the source or is temporarily unavailable. Try another source or paste the article text in Captions.");
     return showNote(out, "Couldn't reach Gemini. Check your connection and try again.");
   }
 
