@@ -7,6 +7,7 @@
 "25f3413a70ba": "2026-12-09T15:00:42+00:00",
 "2713df84c804": "2026-12-08T06:33:25+00:00",
 "34152190ba3a": "2026-12-03T21:30:45+00:00",
+"35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "3935a5bdfada": "2026-12-04T21:00:38+00:00",
 "46c7303450cb": "2026-12-09T18:00:40+00:00",
 "4bd250af87db": "2026-12-09T17:00:46+00:00",
@@ -236,6 +237,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Sex and the City' star Kristin Davis and 'The Practice' star Dylan McDermott will guest star as Jacob’s parents in 'Abbott Elementary'. They will appear in the Season 6 fall finale, titled 'Parents', airing December 9 on ABC. (via TVLine)"
+},
+"35448bab9bcf": {
+"at": "2026-12-10T21:00:52+00:00",
+"from_article": false,
+"model": "gemini-flash-latest",
+"text": "'Home Improvement' star Richard Karn was not originally planned to be a series regular on the show. (via People)"
 },
 "3935a5bdfada": {
 "at": "2026-12-05T06:35:23+00:00",
@@ -2266,6 +2273,10 @@
 "tmdbtv:hannah montana": {
 "at": "2026-12-10T08:00:45+00:00",
 "u": "https://image.tmdb.org/t/p/w780/r7tiRgwCz4orOoYZIdbRdIGkfU3.jpg"
+},
+"tmdbtv:home improvement": {
+"at": "2026-12-10T21:00:58+00:00",
+"u": "https://image.tmdb.org/t/p/w780/w0s1EmnmgkBYMSqZIrYgbiRt3j6.jpg"
 },
 "tmdbtv:honestly, celeste!": {
 "at": "2026-12-05T06:35:36+00:00",
@@ -18728,6 +18739,30 @@
 ],
 "title": "Zendaya brings futuristic method dressing to the Dune: Part Three premiere in Los Angeles -"
 },
+"35448bab9bcf": {
+"first_seen": "2026-12-10T21:00:16+00:00",
+"id": "35448bab9bcf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFBuX2dBNUd1blVTYzEweUNhY2RZVmpkd0tsUDdHdmtwRlRvT2pjNWF6cU9WWC12YzRZZ0g2MkkxV2d0bVhRX0FpR2JLSmlHMnZJb1JxcnltVkE4Zk9JOXZrTExySjFqZF9odE5uZXZabVdRbGhDUXg2WElTUWFkbE5CZE9IU3E4RnI3TDdHTkNNaUFyRDRfZG1VUTIzeGxrXzFwRDZfNWdUcjNLR0NwR1pqcXFTZnBCNEE?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-10T20:29:29+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Home Improvement"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "‘Home Improvement’ Star Richard Karn Was Not Originally Slated as a Series Regular (Exclusive)"
+},
 "35570a2460e8": {
 "first_seen": "2026-12-07T06:30:17+00:00",
 "id": "35570a2460e8",
@@ -25042,27 +25077,6 @@
 "summary": "",
 "tags": [],
 "title": "Kelsey Grammer Draws Rebuke With ‘Hitler’ Line Slamming Mamdani, AOC"
-},
-"4b6db8e8a0f2": {
-"first_seen": "2026-12-03T20:30:19+00:00",
-"id": "4b6db8e8a0f2",
-"image": "https://variety.com/wp-content/uploads/2026/12/National-Lampoon.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/film/news/national-lampoon-live-show-chevy-chase-bill-murray-1236964650/",
-"outlet": "Variety",
-"people": [
-"Chevy Chase"
-],
-"published": "2026-12-03T20:07:03+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "National Lampoon is hosting a one-night-only, live arena show featuring stars including Chevy Chase and Bill Murray to celebrate more than 50 years of the comedy brand. Organized by Kate Simmons, daughter of National Lampoon co-founder Matty Simmons, the event will take place Jan.",
-"tags": [],
-"title": "National Lampoon Sets One-Night, Live Anniversary Arena Show With Bill Murray, Chevy Chase and Rip Micheals (EXCLUSIVE)"
 },
 "4b77d3649615": {
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -41730,30 +41744,6 @@
 ],
 "title": "'The Office' stars reveal how they filmed Jim's red wire prank on Dwight"
 },
-"7eba96a43a17": {
-"first_seen": "2026-12-03T21:00:15+00:00",
-"id": "7eba96a43a17",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/the-morning-show-season-5-release-date-first-look-1236768921/",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-03T20:32:14+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The Jennifer Aniston and Reese Witherspoon-starring Apple series was renewed in September 2025, hours before season four premiered. Here are a slew of first-look photos of returning and new characters when the show returns in 2027.",
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"title": "‘The Morning Show’ First Look Revealed, as Final Season Sets Premiere Date"
-},
 "7ed80dd3451c": {
 "first_seen": "2026-12-05T06:30:22+00:00",
 "id": "7ed80dd3451c",
@@ -51243,29 +51233,6 @@
 "Trailer"
 ],
 "title": "Chasing Shadows | Official Trailer | Netflix"
-},
-"9c3b7adbd4d0": {
-"first_seen": "2026-12-03T21:00:15+00:00",
-"id": "9c3b7adbd4d0",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/zendaya-explains-euphoria-executive-producer-step-back/",
-"outlet": "TheWrap",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T20:55:48+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"I tried to approach it less personally,\" the actress says",
-"tags": [
-"Interview"
-],
-"title": "Zendaya Explains Why She Stepped Back as ‘Euphoria’ Executive Producer"
 },
 "9c633d322535": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -62069,6 +62036,29 @@
 "tags": [],
 "title": "Golden Globes To Honor Melissa McCarthy With Carol Burnett Award"
 },
+"bffa55c4840f": {
+"first_seen": "2026-12-10T21:00:16+00:00",
+"id": "bffa55c4840f",
+"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/11/JBR_102_CL_1120_1866_RT3-e1795540895876.jpeg?fit=3006%2C1698&quality=89&ssl=1",
+"kind": "article",
+"link": "https://hollywoodlife.com/feature/the-murder-of-jonbenet-ramsey-netflix-release-date-cast-episodes-5585927/",
+"outlet": "Hollywood Life",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-10T20:40:26+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Melissa McCarthy stars as Patsy Ramsey and Clive Owen as John Ramsey in Netflix's new limited series.",
+"tags": [
+"Upcoming"
+],
+"title": "‘The Murder of JonBenét Ramsey’ on Netflix: Release Date, Cast, Episode Guide & More"
+},
 "bffd46d2185e": {
 "first_seen": "2026-12-10T19:54:22+00:00",
 "id": "bffd46d2185e",
@@ -69545,28 +69535,6 @@
 "tags": [],
 "title": "‘Collect & Praise’ Review: Druski’s Netflix Comedy Waters Down His Best Viral Skit"
 },
-"db12790bf0e0": {
-"first_seen": "2026-12-03T21:00:15+00:00",
-"id": "db12790bf0e0",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sdjg1MG1FX1daRHRsNE5tRUhtNThBSUY1MEszTnY1d0wtX1FWcjVYMHlWRzhTczdWMWdnd1A0U2FJRVN4SW85VW1OcjM4cVp6QkVPRGFTa0ZVNkdfdXFKSE1ia3llbTRHcEVYZS0zQ0pNaHpMTkE?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [],
-"published": "2026-12-03T20:31:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Roseanne"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Roseanne Barr documentary is in the works at Netflix"
-},
 "db19f83ba2be": {
 "channel_kind": "talk",
 "first_seen": "2026-12-04T06:30:11+00:00",
@@ -69975,27 +69943,6 @@
 "summary": "",
 "tags": [],
 "title": "‘South Park’ Officially Returns With 29 Seasons on a New Streamer"
-},
-"dc489c77f28d": {
-"first_seen": "2026-12-03T20:30:19+00:00",
-"id": "dc489c77f28d",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/chris-pratt.jpg",
-"kind": "article",
-"link": "https://collider.com/chris-pratt-way-of-the-warrior-kid-streaming-success-apple-tv-december-2026/",
-"outlet": "Collider",
-"people": [
-"Chris Pratt"
-],
-"published": "2026-12-03T20:02:27+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Chris Pratt officially leaves The Terminal List behind with a new #1 hit on Apple TV co-starring Linda Cardellini.",
-"tags": [],
-"title": "Chris Pratt’s New ‘Terminal List’ Replacement Officially Hits No. 1 on Apple TV"
 },
 "dc5472bdb86b": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -72561,28 +72508,6 @@
 ],
 "title": "Zendaya brings futuristic method dressing to the Dune: Part Three premiere in Los Angeles -"
 },
-"e4dd3d8d8034": {
-"first_seen": "2026-12-03T21:00:15+00:00",
-"id": "e4dd3d8d8034",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tim-allen-and-kat-dennings-in-a-still-from-shifting-gears.jpg",
-"kind": "article",
-"link": "https://screenrant.com/shifting-gear-season-3-trailer-2-broke-girls-reunion-kat-dennings-beth-behrs/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-03T20:50:42+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Shifting Gears season 3 sets up the show's biggest reunion yet, as the ABC sitcom prepares to return with a supersized premiere in January.",
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"title": "Shifting Gears Season 3 Officially Unveils First Look At Major Sitcom Reunion After 9 Years"
-},
 "e50b87fe946c": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -75038,28 +74963,6 @@
 "summary": "",
 "tags": [],
 "title": "The Star Power of Kevin Costner and Jennifer Aniston Couldn't Save Rumor Has It"
-},
-"ed207c7b9c63": {
-"first_seen": "2026-12-03T20:30:19+00:00",
-"id": "ed207c7b9c63",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNklEck9uUTVZQ1V4Q1o4RUU1bkxLOEdEQll5TFc4ZVMtRHYwUlZpaWFxelBNNUJsZ0J4dzZqU2UyZTM5Smo4YUd5N19kVE9sdTJ6TDBvN2hEVmNDazYtM3FuVDFQeWJpOWxuWjY5ZGNKUmhINnF6XzlqdUphLW1oV1JMQlNFb3ZMRlVDUVhkSXlKV0cycEhaN3Q5WW85dw?oc=5",
-"outlet": "Variety",
-"people": [
-"Chevy Chase"
-],
-"published": "2026-12-03T20:07:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "National Lampoon Live Show Set With Chevy Chase, Bill Murray"
 },
 "ed2d1d9169ae": {
 "first_seen": "2026-12-08T17:30:12+00:00",
