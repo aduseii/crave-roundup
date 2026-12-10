@@ -16,6 +16,7 @@
 "60521178116e": "2026-12-04T21:00:38+00:00",
 "6ba0f2e26a00": "2026-12-04T18:30:36+00:00",
 "6beb520e5b7c": "2026-12-05T06:33:25+00:00",
+"7686053f7697": "2026-12-10T19:00:45+00:00",
 "793c18e0a03c": "2026-12-05T21:30:33+00:00",
 "7ad676b15510": "2026-12-10T18:30:37+00:00",
 "7f0537982d78": "2026-12-09T17:33:27+00:00",
@@ -52,6 +53,7 @@
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "ec3018328271": "2026-12-08T23:30:34+00:00",
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
+"f257ebd28eec": "2026-12-10T19:00:45+00:00",
 "f8930bd62cdc": "2026-12-08T12:00:40+00:00",
 "fc44bc4348c6": "2026-12-09T18:00:40+00:00"
 },
@@ -439,6 +441,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "\"It’s definitely a dot-dot-dot the end of the season,\" 'Scrubs' star Zach Braff says. Braff breaks down the meaning of the final scene between J.D. and Elliot in the Season 2 finale and the show’s potential future. (via The Hollywood Reporter)"
+},
+"7686053f7697": {
+"at": "2026-12-10T19:02:17+00:00",
+"from_article": false,
+"model": "gemini-3.8-flash",
+"text": "Molly Shannon has joined the upcoming Netflix comedy 'Non-Refundable'. (via Deadline)"
 },
 "78fd94780192": {
 "at": "2026-12-09T17:35:55+00:00",
@@ -961,6 +969,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "Seth Meyers’ son says the comedian needs to win another Emmy so that all of his children have their own when he passes away. (via Entertainment Weekly)"
+},
+"f257ebd28eec": {
+"at": "2026-12-10T19:03:34+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Saturday Night Live' alum Kristen Wiig is set to star in the upcoming Netflix comedy series 'Cover'. The project comes from A24. (via IMDb)"
 },
 "f307e6ef685d": {
 "at": "2026-12-09T17:36:41+00:00",
@@ -1927,6 +1941,10 @@
 "tmdbperson:mindy kaling": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/m4veWEp9TEDallTZRobb7MLkd9K.jpg"
+},
+"tmdbperson:molly shannon": {
+"at": "2026-12-10T19:03:39+00:00",
+"u": "https://image.tmdb.org/t/p/w300/5ZTbNpJtDRU4ZCH24nJvFRxaqAD.jpg"
 },
 "tmdbperson:natalie desselle-reid": {
 "at": "2026-12-07T06:38:55+00:00",
@@ -12848,6 +12866,32 @@
 ],
 "title": "Jaime Pressly Arrested for DUI, Blood Alcohol Content Allegedly 3 Times Legal Limit"
 },
+"217e1f10fd3c": {
+"first_seen": "2026-12-10T19:00:22+00:00",
+"id": "217e1f10fd3c",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/zach-braff-season-2-scrubs-finale-fall.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/10/scrubs-season-3-renewed-canceled-zach-braff-finale/",
+"outlet": "Just Jared",
+"people": [
+"Zach Braff"
+],
+"published": "2026-12-10T18:39:08+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The team behind Scrubs is opening up about the future of the show. The ABC revival wrapped up its second...",
+"tags": [
+"Renewal",
+"Revival"
+],
+"title": "‘Scrubs’ Season 3: Is the Revival Renewed? Zach Braff & Showrunner Address Show’s Future After Finale Cliffhanger"
+},
 "21860e5c0e42": {
 "first_seen": "2026-12-06T06:30:12+00:00",
 "id": "21860e5c0e42",
@@ -14959,6 +15003,27 @@
 "summary": "Hulu Fred Armisen is joining the Hulu show for its second season.",
 "tags": [],
 "title": "‘Deli Boys’ Season 2: Everything To Know About The Beloved Hulu Comedy’s Return"
+},
+"28ecb10085c6": {
+"first_seen": "2026-12-10T19:00:22+00:00",
+"id": "28ecb10085c6",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Falec-baldwin-tom-cruise-attend-151674753.jpg?w%3D740",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/10/entertainment/alec-baldwin-shades-michael-caine-as-he-disses-late-actors-oscar-win-over-a-lister/",
+"outlet": "Page Six",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-10T18:46:38+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Baldwin told Gurus magazine that Caine's 1999 win for \"Cider House Rules\" was \"one of the biggest robberies in celluloid history.\"",
+"tags": [],
+"title": "Alec Baldwin throws shade at Michael Caine as he disses late actor’s Oscar win over A-lister"
 },
 "293a6bdc39d3": {
 "first_seen": "2026-12-03T23:30:13+00:00",
@@ -20538,29 +20603,6 @@
 "tags": [],
 "title": "‘SNL’: Kate McKinnon Returns as Elizabeth Warren to Grill Jensen Huang in Cold Open"
 },
-"3c151bd25985": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "3c151bd25985",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261203/c025dda0-b0bc-4121-8e86-f8ebee16dfb8_1796322536.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438584/zendaya-reveals-her-tom-hollands-3-week-relationship-rule?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T18:32:57+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Zendaya and Tom Holland make sure to avoid as many brand new days apart as possible. The Euphoria alum shared that she and Holland, who privately tied the knot earlier this year, have created a rule...",
-"tags": [
-"Interview"
-],
-"title": "Zendaya Reveals Her and Tom Holland’s 3-Week Relationship Rule"
-},
 "3c1cbfb40984": {
 "first_seen": "2026-12-05T06:30:22+00:00",
 "id": "3c1cbfb40984",
@@ -22218,7 +22260,7 @@
 "tags": [
 "Upcoming"
 ],
-"title": "Feraz Ozel Comedy Special: Where To Watch Debut 'Open. Now.'"
+"title": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’"
 },
 "40ea7aab259d": {
 "first_seen": "2026-12-06T06:30:12+00:00",
@@ -27520,25 +27562,6 @@
 ],
 "title": "The von Fersens | First Look | Netflix"
 },
-"5229a3211703": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "5229a3211703",
-"image": "",
-"kind": "article",
-"link": "https://www.indiewire.com/features/interviews/mp3-dropout-zach-reino-jessica-mckenna-interview-1235232512/",
-"outlet": "IndieWire",
-"people": [],
-"published": "2026-12-03T19:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Writers Jessica McKenna and Zach Reino leaned into the Dropout Cinematic Universe to create the world's best fake music-video countdown series of 2026.",
-"tags": [],
-"title": "How Dropout’s ‘MP3’ Turns Musical Comedy Into Its Own Cinematic Universe with a Fake Video Countdown Show"
-},
 "524311bcf01f": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "524311bcf01f",
@@ -32646,7 +32669,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-10T06:03:08+00:00",
+"published": "2026-12-10T06:57:40+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -39397,8 +39420,10 @@
 "source_type": "gnews",
 "strong": true,
 "summary": "",
-"tags": [],
-"title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’"
+"tags": [
+"Casting"
+],
+"title": "Molly Shannon Joins 'Non-Refundable' Comedy At Netflix (EXCLUSIVE)"
 },
 "7686147d493c": {
 "first_seen": "2026-12-05T00:30:15+00:00",
@@ -45462,27 +45487,6 @@
 "tags": [],
 "title": "she’s got a whole new look"
 },
-"8b22df0ee31c": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "8b22df0ee31c",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/roseanne-barr-doc-netflix-1236768845/",
-"outlet": "The Hollywood Reporter",
-"people": [],
-"published": "2026-12-03T18:37:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Roseanne"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The actor-comedian has given \"unprecedented access\" for the documentary film, which is currently untitled.",
-"tags": [],
-"title": "Roseanne Barr Doc Lands at Netflix"
-},
 "8b22e9a552cc": {
 "first_seen": "2026-12-04T16:00:12+00:00",
 "id": "8b22e9a552cc",
@@ -45663,6 +45667,28 @@
 "Pregnancy"
 ],
 "title": "SLOMW's Jen Affleck Welcomes Baby No. 4 With Estranged Husband Zac"
+},
+"8b8ed20647f1": {
+"first_seen": "2026-12-10T19:00:22+00:00",
+"id": "8b8ed20647f1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOGJwbmF4QXZUU1hTZG5XY2xfTC1RSVhtajVzX18tc1JXSFU2OFBwQl9KSmlvbWktNEFqNzF6WnRQR2w5YkdUTHZNZXVqYzI2WVBfRE9UOGZRMkZZT1k5dGsyM2FSVzN1YkN0bm41d2VyNWMtMk0xVVN1RVZpWWZhalpHd3BhZFlMOGc?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-10T18:38:37+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL Alum Chris Kattan Is Launching His Own Streaming Service"
 },
 "8b96a40b740f": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -46378,27 +46404,6 @@
 "Arrest"
 ],
 "title": "90 Day Fiancé Star Leida Margaretha Charged With Reckless Homicide in 5-Week-Old Daughter’s Death"
-},
-"8e3f454233a7": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "8e3f454233a7",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/barbara-eden-i-dream-of-jeannie-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307011/i-dream-of-jeannie-barbara-eden-acting-again-95/",
-"outlet": "TV Insider",
-"people": [],
-"published": "2026-12-03T18:31:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": false,
-"summary": "She most recently played Mrs. Claus in 2019's 'My Adventures with Santa.'. I Dream of Jeanniestar Barbara Eden addressed the possibility of acting again at 95,  56 years after the iconic sitcom ended.",
-"tags": [
-"Interview"
-],
-"title": "‘I Dream of Jeannie’s Barabara Eden, 95, Talks Possibility of Acting Again"
 },
 "8e5009952b9d": {
 "channel_kind": "talk",
@@ -47633,6 +47638,32 @@
 "summary": "",
 "tags": [],
 "title": "Tina Fey, Will Forte & Colman Domingo Try Italian Food (Authentic vs. American) | Food & Wine"
+},
+"91f9cb673dbd": {
+"first_seen": "2026-12-10T19:00:22+00:00",
+"id": "91f9cb673dbd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM29CYTlJUGh0LXBIeEdLRHFwZEh1TDIzMUZuMVE3S2stQUFoRGthVEpjX2pUeldYWFYzS3AwUlFKZVlvTUVaZlJqcWtmVmxhQU95cjBFeEJHY056LXZlcllGVG1LVFVyMzFKZXhZSTBwZWd5ZGRhZTlGbmdJTFBBdHVrOVdPVDRaamhjenBiY3pzczJW?oc=5",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-10T17:55:27+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival",
+"Trailer",
+"Upcoming"
+],
+"title": "'Scrubs' Revival Season 3: Premiere Date, Trailer, Cast, Plot, and More Details"
 },
 "921e26337910": {
 "first_seen": "2026-12-09T20:00:17+00:00",
@@ -51698,29 +51729,6 @@
 "summary": "",
 "tags": [],
 "title": "Don Toliver Is Pumped for Amanda Seyfried’s Lemon Squares in New ‘SNL’ Promos"
-},
-"9d4ac5539047": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "9d4ac5539047",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/04/euphoria-season-3-zendaya-trailer-still.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/news/2237308-zendaya-explains-producer-euphoria-season-3",
-"outlet": "ComingSoon",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T18:31:55+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Zendaya revealed why she stepped down as a producer on Euphoria‘s third season. The HBO drama series directed by Sam Levinson aired its final season earlier this year, with Zendaya reprising her iconic role as Rue Bennett in Season 3.",
-"tags": [
-"Interview"
-],
-"title": "‘This Season Was Tough’: Zendaya Explains Why She Wasn’t a Producer on Euphoria Season 3"
 },
 "9d5c608938a9": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -65166,27 +65174,6 @@
 "tags": [],
 "title": "Nicola Coughlan Plans to Boycott the ‘Harry Potter’ TV Show: ‘Not For Me’"
 },
-"cb7a428edb57": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "cb7a428edb57",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/03/GettyImages-2281688011-1-e1781526129489.jpeg?fit=3000%2C1695&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/tom-holland-zendaya-relationship-timeline-5216770/",
-"outlet": "Hollywood Life",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T18:33:29+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "After quietly saying \"I do,\" Tom Holland and Zendaya remain our favorite friendly neighborhood couple. Take a look back at the 'Spider-Man' co-stars' relationship.",
-"tags": [],
-"title": "Tom Holland & Zendaya Relationship Timeline: From ‘Spider-Man: Homecoming’ to Their Marriage"
-},
 "cb86a4fff8bc": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -69370,29 +69357,6 @@
 ],
 "title": "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series"
 },
-"da30082970cc": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "da30082970cc",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-04T001805.776.png?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2237221-zendaya-niece-so-cringe-bro-the-odyssey-scene",
-"outlet": "ComingSoon",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T18:50:40+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Zendaya has revealed that her toughest critic may be closer to home than she expected. The actress recalled her niece’s hilarious reaction to her role in The Odyssey.",
-"tags": [
-"Interview"
-],
-"title": "Zendaya Reveals Close Family Member’s ‘So Cringe’ Reaction to Key The Odyssey Scene"
-},
 "da456695fea5": {
 "first_seen": "2026-12-05T17:30:14+00:00",
 "id": "da456695fea5",
@@ -70228,6 +70192,28 @@
 "tags": [],
 "title": "Kirstie Alley Could See the Dead Before She Passed From Colon Cancer at 71,  Including a 'Frightening Spirit of an Old Woman'"
 },
+"dd369a428823": {
+"first_seen": "2026-12-10T19:00:22+00:00",
+"id": "dd369a428823",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMS1oNU83RlVMUmxBOGM5WkxGVXk4Zkw3bVdOT1NqQlpveWJjWmdsYl9YTktCVGNFQlN0eXN3SUJkNEk0aW8wR3FUR29xOEhaa25Ka184cDN0WTBZb0p0eWtMTFRvSHM1R3drTmhlOWNiQXFsXzhXUjJfSlpJOUc4Sm9tcEtfc2RyVUdibDVqbmd5b0lENzFvMVZuR0luMDJGam5Xdy14RDAzT1U?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-10T18:55:06+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jodie Sweetin Shares the ‘Full House’ Cast Members Who Broke Character Most Often"
+},
 "dd3f60baf4e6": {
 "first_seen": "2026-12-06T06:30:12+00:00",
 "id": "dd3f60baf4e6",
@@ -70395,28 +70381,6 @@
 "Interview"
 ],
 "title": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’"
-},
-"ddffdfd9c048": {
-"first_seen": "2026-12-03T19:00:15+00:00",
-"id": "ddffdfd9c048",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT2RNT1JfOS1ZTTVoNU5OZWZYZjI4ZkpONmZ4OW1zdUlPNjNQNXRaRGFlUlczdHFVakRjYmlrUW1Zal9GZmUxZ2ZnZmZnT1BLekJtaVd6LUJ2ZnhzMjdQc01mV2owbjRaN0NmQmZjcmxTRGZZUGlfNndZcWZwZF9QcEY4SzVkS1E?oc=5",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-03T18:42:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Roseanne"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Roseanne Barr Documentary in the Works at Netflix"
 },
 "ddfffecf97c8": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -76710,6 +76674,27 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith scores late in first period to tie Sharks vs. Penguins game"
+},
+"f2506d297ec1": {
+"first_seen": "2026-12-10T19:00:22+00:00",
+"id": "f2506d297ec1",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/TSDFATI_EC010-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1325459/family-ties-cast-reunites-37-years-after-show-ended-reunion-actors-now-photo/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-10T18:29:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "'This is making my Gen X heart incredibly happy!' one fan said of the '80s sitcom reunion. Several Family Ties cast members recently reunited 37 years after the show ended,  and fans were delighted by the rare photo of the actors today.",
+"tags": [
+"Reunion"
+],
+"title": "‘Family Ties’ Cast Reunites 37 Years After Show Ended,  See Them Today"
 },
 "f254fb29efe8": {
 "first_seen": "2026-12-08T17:30:12+00:00",
