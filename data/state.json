@@ -4,6 +4,7 @@
 "0d3371b8c443": "2026-12-03T19:30:35+00:00",
 "1024fc8b7187": "2026-12-05T01:30:32+00:00",
 "108b42cfd69b": "2026-12-03T21:30:45+00:00",
+"1b39dac32503": "2026-12-10T18:30:37+00:00",
 "25f3413a70ba": "2026-12-09T15:00:42+00:00",
 "2713df84c804": "2026-12-08T06:33:25+00:00",
 "34152190ba3a": "2026-12-03T21:30:45+00:00",
@@ -16,6 +17,7 @@
 "6ba0f2e26a00": "2026-12-04T18:30:36+00:00",
 "6beb520e5b7c": "2026-12-05T06:33:25+00:00",
 "793c18e0a03c": "2026-12-05T21:30:33+00:00",
+"7ad676b15510": "2026-12-10T18:30:37+00:00",
 "7f0537982d78": "2026-12-09T17:33:27+00:00",
 "8189e9ff824b": "2026-12-07T17:33:33+00:00",
 "8201e084cb41": "2026-12-09T18:00:40+00:00",
@@ -449,6 +451,12 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "'Cheers' actor Tim Cunningham has passed away at the age of 80. He was known for his recurring role as a background barfly on the classic sitcom. (via Deadline) 🕊️"
+},
+"7ad676b15510": {
+"at": "2026-12-10T18:33:07+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Abbott Elementary' star Zack Fox, Holmes, Chad Damiani, and Rachel Kaly have been cast as series regulars in the upcoming Prime Video workplace comedy 'New Money'. The series is created by and stars Mekki Leeper, who will co-showrun alongside Joe Mande. Rhys Thomas is set to direct the pilot. (via Deadline)"
 },
 "7c9b4731b581": {
 "at": "2026-12-08T06:34:46+00:00",
@@ -11075,6 +11083,28 @@
 ],
 "title": "Actress Jaime Pressly arrested on suspicion of DUI"
 },
+"1b39dac32503": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "1b39dac32503",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUThYWEgtUEd6cnJsUWlqNFZWY3lRN29tUVNWbnQ0THhtRmpoVmVCTVZsT2xVUHJiZm5lVFl6bDBsZnF6R1lIUXhTSkgzQ3FTSnJLNzRqQkIxaVVsZkFnMzhVQ3hyLXpyYzhRcXNVRU05d25UWDdWcHBCa00xOHAyOUUtR2x3T09Id3N0TXFUSENFRmZZUjNwUkNn?oc=5",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-10T18:00:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "'New Money' Comedy Casts 5; Rhys Thomas To Direct Pilot"
+},
 "1b574f6cbd64": {
 "first_seen": "2026-12-04T06:30:11+00:00",
 "id": "1b574f6cbd64",
@@ -14551,29 +14581,6 @@
 "summary": "EXCLUSIVE: United Talent Agency has signed Toheeb Jimoh for representation in all areas. Jimoh broke out as Nigerian footballer Sam Obisanya in Apple TV+’s Ted Lasso, earning a Primetime Emmy nomination for Outstanding Supporting Actor in a Comedy Series.",
 "tags": [],
 "title": "‘Ted Lasso’ & ‘Industry’ Actor Toheeb Jimoh Signs With UTA"
-},
-"276b1a9d0137": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "276b1a9d0137",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/culture-lifestyle/culture/zendaya-most-proud-of-tom-holland-sobriety/",
-"outlet": "TheWrap",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T18:26:34+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"I don’t think we would be able to have the future that we want, or that we both have now, without that change,\" the actress adds",
-"tags": [
-"Interview"
-],
-"title": "Zendaya Says Tom Holland’s Sobriety Is His Accomplishment of Which She’s ‘Most Proud’"
 },
 "27728f30a0c5": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -20000,29 +20007,6 @@
 "tags": [],
 "title": "Ridiculous Reasons for Dumping Your Girlfriends (Seinfeld Version)"
 },
-"39c98c857a2b": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "39c98c857a2b",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/media-platforms/tv/hulu-adult-animated-series-order-glenn-close-bobs-burgers/",
-"outlet": "TheWrap",
-"people": [
-"Kristen Schaal"
-],
-"published": "2026-12-03T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Bob's Burgers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Abbi Jacobson, Matilda Lawler and Maisy Stella will also provide voices for the untitled series order from Loren Bouchard",
-"tags": [],
-"title": "Glenn Close, Ebon Moss-Bachrach and Kristen Schaal Lead Hulu Animated Series From ‘Bob’s Burgers’ Creator"
-},
 "39e1f75474e5": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-04T06:30:11+00:00",
@@ -21066,27 +21050,6 @@
 "summary": "",
 "tags": [],
 "title": "Amanda Seyfried’s photoshoot bts! 📸"
-},
-"3d5c77e2d435": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "3d5c77e2d435",
-"image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-452478938.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/bobs-burgers-loren-bouchard-animated-hulu-glenn-close-1237239322/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-03T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Bob's Burgers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Hulu is doubling down on original animation. The streamer has ordered a new animated series from Bob’s Burgers creator Loren Bouchard with stars including Glenn Close and Ebon Moss-Bachrach as part of the voice cast.",
-"tags": [],
-"title": "‘Bob’s Burgers’ Creator Loren Bouchard Sets Animated Series At Hulu; Glenn Close & Ebon Moss-Bachrach Among Voice Cast"
 },
 "3d5f728b45fa": {
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -22235,6 +22198,28 @@
 "tags": [],
 "title": "Ricky Gervais Alley Cats"
 },
+"40e177766130": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "40e177766130",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTlZrYTY0SmsyVzdKbVRlN2htY29FMUdXNmpJUHdLQmo4MEFPUDlmaTBZWnpaWHBNYlB6YVZLTGQ1a1ltaEt0YVM3OWNRNnlhTUpwVHc3YV90ZUdlcEgxc09NUUFjMERXXzBRSXZyX0M0LWQ1cDVpeDdtbHFFbGpYSGpQR0V5UjRf?oc=5",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-10T18:26:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Feraz Ozel Comedy Special: Where To Watch Debut 'Open. Now.'"
+},
 "40ea7aab259d": {
 "first_seen": "2026-12-06T06:30:12+00:00",
 "id": "40ea7aab259d",
@@ -22728,27 +22713,6 @@
 "summary": "",
 "tags": [],
 "title": "Late Night with Seth Meyers: Billy Crystal, Ania Magliano"
-},
-"426da71b8cc5": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "426da71b8cc5",
-"image": "https://deadline.com/wp-content/uploads/2026/12/NICS-New-York-Cupertino.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/ncis-new-york-cupertino-renewed-season-2-eternally-yours-1237239682/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-03T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "You can set the clock by CBS. On Dec. 3, 2025, the network gave early Season 2 renewals to its two new fall drama series, Sheriff Country and Boston Blue, while deferring decision on its new fall comedy, DMV. Exactly a year later to the day, the network has given early Season 2 renewals to...",
-"tags": [
-"Renewal"
-],
-"title": "‘NCIS: New York’ & ‘Cupertino’ Renewed For Season 2 By CBS"
 },
 "42744b01fb14": {
 "first_seen": "2026-12-08T20:00:15+00:00",
@@ -26238,6 +26202,27 @@
 "Interview"
 ],
 "title": "Jennifer Aniston’s boyfriend Jim Curtis opens up about sister’s ‘scary, very difficult’ cancer battle"
+},
+"4ec8d854949c": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "4ec8d854949c",
+"image": "https://deadline.com/wp-content/uploads/2026/12/FerazOzel_OpenNow_Still05.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-10T18:26:50+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Comedy Dynamics will release Open. Now., the debut stand-up comedy special from comedian, actor and television writer Feraz Ozel, on Prime Video, Apple TV and more on Tuesday, December 15.",
+"tags": [
+"Upcoming"
+],
+"title": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’"
 },
 "4ed65eb09716": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -32276,6 +32261,29 @@
 "tags": [],
 "title": "Dave’s Hot Chicken ‘Rick And Morty’ Meal Is Here: Price, Collectibles And What's Included"
 },
+"60c9f6ab6601": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "60c9f6ab6601",
+"image": "https://deadline.com/wp-content/uploads/2026/12/matthew-gray-gubler-einstein-cbs-trailer.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800/",
+"outlet": "Deadline TV",
+"people": [
+"Melissa Fumero"
+],
+"published": "2026-12-10T18:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "CBS has released the trailer for Einstein, the new series starring Matthew Gray Gubler and Melissa Fumero. Monk creator Andy Breckman is executive producer and showrunner of the comedy-drama, which premieres Friday, February 12 at 8 p.m. ET/PT on CBS and streams on Paramount+.",
+"tags": [
+"Trailer"
+],
+"title": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series"
+},
 "60f6b59877b6": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "60f6b59877b6",
@@ -32638,7 +32646,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-10T06:56:20+00:00",
+"published": "2026-12-10T06:03:08+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -36984,6 +36992,29 @@
 "tags": [],
 "title": "8 Days of Christmas Sweaters 2026: Day 4 | The Tonight Show Starring Jimmy Fallon"
 },
+"6faa6791162a": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "6faa6791162a",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/10/einstein-106-jack-teri-lewis-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1189245/einstein-cast-premiere-date-trailer/",
+"outlet": "TV Insider",
+"people": [
+"Melissa Fumero"
+],
+"published": "2026-12-10T18:16:15+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Plus, find out when the series will premiere. We still have a bit to wait until we get to see Criminal Minds' Matthew Gray Gubler back on CBS, but now, we have a trailer for Einstein, the drama with comedic undertones that also stars Melissa Fumero and features Tony Shalhoub as Gubler's character's...",
+"tags": [
+"Trailer"
+],
+"title": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Team up to Solve Crime"
+},
 "6fb69a2ff44c": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "6fb69a2ff44c",
@@ -39347,6 +39378,28 @@
 ],
 "title": "David Tennant and Olivia Colman Officially Reunite for Hulu’s 6-Part Crime Series This Week"
 },
+"7686053f7697": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "7686053f7697",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWVpDT3NwNFRpWklFQm5kdHhLZnMwQnlNelUwLWxfanJhM1JQX2c2VTY3bk02MHlCRjFIRDRHOWx4R1lUZ0swa1V2Wmo0b09XZkxLTjV2ODlsdUJ5NUxBU3JBZVkyUC1Nc3JYQjJ5dzNWaW02aDVqVm1Bdnh6MFEzSkk3TmdUZVVZcG9j?oc=5",
+"outlet": "Deadline",
+"people": [
+"Molly Shannon"
+],
+"published": "2026-12-10T18:15:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’"
+},
 "7686147d493c": {
 "first_seen": "2026-12-05T00:30:15+00:00",
 "id": "7686147d493c",
@@ -40000,11 +40053,34 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": false,
-"summary": "Melissa Fumero stars alongside the \"Criminal Minds\" actor in series dropping Feb. 12",
+"summary": "Melissa Fumero stars alongside the \"Criminal Minds\" actor in the series dropping Feb. 12",
 "tags": [
 "Trailer"
 ],
 "title": "Matthew Gray Gubler’s ‘Einstein’ Is a Reckless Professor Teaming With Police in First CBS Trailer"
+},
+"794f0c8068a5": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "794f0c8068a5",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Molly-Shannon.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902/",
+"outlet": "Deadline",
+"people": [
+"Molly Shannon"
+],
+"published": "2026-12-10T18:15:39+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Molly Shannon has closed on a role in Non-Refundable, Netflix’s new comedy starring Millie Bobby Brown and Jack Innanen, sources tell Deadline. Reps for Netflix declined comment. Shannon is the latest SNL alum to join in a mystery role, following John Higgins and Melissa Villaseñor.",
+"tags": [],
+"title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’"
 },
 "7954980e0280": {
 "channel_kind": "talk",
@@ -40562,6 +40638,29 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel Doesn't Hold Back Confessing to His Nepotism Hires in 23 Years of 'Jimmy Kimmel Live!': 'I Need It'"
+},
+"7ad676b15510": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "7ad676b15510",
+"image": "https://deadline.com/wp-content/uploads/2026/12/new-money.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-10T18:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Abbott Elementary"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Prime Video’s workplace comedy series New Money has cast five who will join creator, writer and star Mekki Leeper as series regulars: Zack Fox (Abbott Elementary) as Aaron, Holmes (Overcompensating) as Cassie, Chad Damiani (Stampdown) as Doug, and Rachel Kaly (Jury Duty: Company Retreat)...",
+"tags": [
+"Casting"
+],
+"title": "Mekki Leeper’s ‘New Money’ Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot"
 },
 "7ae9c095ca6e": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -53678,27 +53777,6 @@
 "tags": [],
 "title": "Tim Allen Shares Dark Original Scene Where He Kills Santa in 'The Santa Clause'"
 },
-"a50f46738d9d": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "a50f46738d9d",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjada-pinkett-smith-smith-40th-150848764.jpg?w%3D683",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/03/celebrity-news/will-smith-jada-pinkett-smith-put-on-united-front-in-rare-appearance-after-fire-scare/",
-"outlet": "Page Six",
-"people": [
-"Will Smith"
-],
-"published": "2026-12-03T18:08:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "News broke over the summer that Will and Jada, who share two children, have resumed living together following their years-long separation.",
-"tags": [],
-"title": "Will Smith and Jada Pinkett Smith put on united front in rare appearance after fire scare"
-},
 "a521afe3fd95": {
 "first_seen": "2026-12-04T06:30:11+00:00",
 "id": "a521afe3fd95",
@@ -54398,27 +54476,6 @@
 "Interview"
 ],
 "title": "Larry David’s Daughter Cazzie Once Hid Her Instagram From Him. Now She’s Given Playboy an Interview"
-},
-"a7f3bae30647": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "a7f3bae30647",
-"image": "https://deadline.com/wp-content/uploads/2026/12/zendaya-euphoria-season-3-finale.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/zendaya-healthy-detachment-euphoria-final-season-1237239823/",
-"outlet": "Deadline TV",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T18:30:10+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Zendaya looks back on filming the final season of Euphoria and why she needed a “healthy detachment” from the HBO series. In a new interview with Vogue, the Dune: Part Three star explained why she gave up her executive producer credit on Season 3 of the Sam Levinson-created drama.",
-"tags": [],
-"title": "Zendaya On “Healthy Detachment” From ‘Euphoria’s Final Season & Giving Up EP Credit: “It Was Better For Me Not To Be As Involved”"
 },
 "a7f7cc4ed4c3": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -55332,29 +55389,6 @@
 "Interview"
 ],
 "title": "Téa Leoni says she would’ve ‘ruined’ ‘Friends’ had she played Jennifer Aniston’s iconic character"
-},
-"aae9461d915c": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "aae9461d915c",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/industry-news/public-policy-legal/lawfare-project-complaints-nbc-pulls-snl-israel-financial-aid-ad/",
-"outlet": "TheWrap",
-"people": [],
-"published": "2026-12-03T18:14:48+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The Lawfare Project has filed two complaints with the FCC and FEC, questioning WNBC in New York over the controversial \"Saturday Night Live\" Thanksgiving special commercial",
-"tags": [
-"Interview"
-],
-"title": "Jewish Nonprofit Calls for Internal Investigation Into NBC’s Anti-Israel Ad, Says Network ‘Owes Viewers Answers’"
 },
 "ab0511e6936f": {
 "first_seen": "2026-12-05T06:30:22+00:00",
@@ -58202,6 +58236,29 @@
 "summary": "",
 "tags": [],
 "title": "Jennifer Aniston and Reese Witherspoon return for the final season of ‘The Morning Show’: See the sneak-peek photos"
+},
+"b37f48589e1c": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "b37f48589e1c",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/dungeon-crawler-carl-image-of-carl-and-donut-2.jpg",
+"kind": "article",
+"link": "https://screenrant.com/dungeon-crawler-carl-series-casting-update-seth-macfarlane-response/",
+"outlet": "Screen Rant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-10T18:14:07+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Seth MacFarlane, who's executive producing Peacock's Dungeon Crawler Carl, talked about the importance of handling the series' casting.",
+"tags": [
+"Interview"
+],
+"title": "Seth MacFarlane Addresses Dungeon Crawler Carl TV Series Casting"
 },
 "b37fc7e5284b": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -64028,29 +64085,6 @@
 ],
 "title": "Joshua Jackson Praises 'Wonderful' Katie Holmes, REACTS to Dawson's Creek Revival Pitch! (Exclusive)"
 },
-"c7bef70740e7": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "c7bef70740e7",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/bobs-burgers-creator-loren-bouchard-new-show-hulu-1236768758/",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Kristen Schaal"
-],
-"published": "2026-12-03T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Bob's Burgers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The show's voice cast includes Ebon Moss-Bachrach, Glenn Close and 'Bob's' regular Kristen Schaal.",
-"tags": [],
-"title": "‘Bob’s Burgers’ Creator Loren Bouchard Lands New Animated Series at Hulu"
-},
 "c7d11c35965c": {
 "first_seen": "2026-12-05T06:30:22+00:00",
 "id": "c7d11c35965c",
@@ -66931,27 +66965,6 @@
 "tags": [],
 "title": "‘Only Murders in the Building’ Season 6 features cheeky NY Post cover with ‘killer’ Tina Fey"
 },
-"d142287b12b6": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "d142287b12b6",
-"image": "https://variety.com/wp-content/uploads/2026/12/Loren-Bouchard-Ebon-Moss-Bachrach-Glenn-Close.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-03T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Bob's Burgers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Bob Belcher, meet Atlas Beacon. Atlas is the main character, voiced by Ebon Moss-Bachrach, in a new adult animated series from “Bob’s Burgers” creator Loren Bouchard that has just been ordered to series by Hulu.",
-"tags": [],
-"title": "‘Bob’s Burgers’ Creator Sets New Animated Series at Hulu Starring Ebon Moss-Bachrach and Glenn Close"
-},
 "d1481ff4d8bf": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-04T17:30:14+00:00",
@@ -68528,6 +68541,29 @@
 "tags": [],
 "title": "Aaron Taylor-Johnson Is In Awe of Lily-Rose Depp’s Acting"
 },
+"d7674267dff9": {
+"first_seen": "2026-12-10T18:30:15+00:00",
+"id": "d7674267dff9",
+"image": "https://www.tvline.com/img/gallery/einstein-trailer-matthew-gray-gubler-and-melissa-fumero-make-a-quirky-crime-solving-team-in-new-cbs-procedural/l-intro-1796925373.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2342398/einstein-full-trailer-matthew-gray-gubler-melissa-fumero-cbs/",
+"outlet": "TVLine",
+"people": [
+"Melissa Fumero"
+],
+"published": "2026-12-10T18:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "CBS has unveiled a full trailer for its upcoming procedural Einstein, starring Matthew Gray Gubler and Melissa Fumero. Watch it here!",
+"tags": [
+"Trailer"
+],
+"title": "Einstein Trailer: Matthew Gray Gubler And Melissa Fumero Make A Quirky Crime-Solving Team In New CBS Procedural"
+},
 "d786c284ce31": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -68715,30 +68751,6 @@
 "Upcoming"
 ],
 "title": "Zendaya shows off matching tattoo with Tom Holland in daring leather gown at Dune: Part Three premiere"
-},
-"d80ed1415ef5": {
-"first_seen": "2026-12-03T18:30:13+00:00",
-"id": "d80ed1415ef5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80X2xtUktIekFMenFZRkpFRFpaLUZSdUhPVE05X3ZpZU80bzd0V2Z0MVNleGtJRmVQd2NPNmhERURaUXdRTDdVempFV0NBY3Z2VTV1UHRIZ1BUS05jaEZhRVBHdGtBQUtYYnBlRE5R?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [],
-"published": "2026-12-03T18:13:29+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Death"
-],
-"title": "‘Cheers’ star Tim Cunningham dies at 80"
 },
 "d819be693055": {
 "first_seen": "2026-12-10T06:30:13+00:00",

@@ -5,7 +5,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.12
+  "fetch_seconds": 1.57
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.76
+  "fetch_seconds": 0.96
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.08
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 30,
   "resolved": "TV Insider",
-  "fetch_seconds": 0.23
+  "fetch_seconds": 0.24
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TheWrap",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.11
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Decider",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Collider",
-  "fetch_seconds": 0.28
+  "fetch_seconds": 0.3
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 12,
   "resolved": "IndieWire",
-  "fetch_seconds": 0.79
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -77,7 +77,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.4
+  "fetch_seconds": 0.57
  },
  {
   "type": "feed",
@@ -85,7 +85,7 @@
   "ok": true,
   "count": 25,
   "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.23
+  "fetch_seconds": 0.29
  },
  {
   "type": "feed",
@@ -93,7 +93,7 @@
   "ok": true,
   "count": 50,
   "resolved": "AV Club",
-  "fetch_seconds": 0.46
+  "fetch_seconds": 0.48
  },
  {
   "type": "feed",
@@ -101,7 +101,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.22
+  "fetch_seconds": 0.24
  },
  {
   "type": "feed",
@@ -109,7 +109,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.19
  },
  {
   "type": "feed",
@@ -117,7 +117,7 @@
   "ok": true,
   "count": 50,
   "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.34
+  "fetch_seconds": 0.3
  },
  {
   "type": "feed",
@@ -133,7 +133,7 @@
   "ok": true,
   "count": 10,
   "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 0.98
+  "fetch_seconds": 0.23
  },
  {
   "type": "feed",
@@ -141,7 +141,7 @@
   "ok": true,
   "count": 20,
   "resolved": "ComingSoon.net \u2013 Movie Trailers, TV & Streaming News, and More",
-  "fetch_seconds": 0.24
+  "fetch_seconds": 0.26
  },
  {
   "type": "feed",
@@ -149,7 +149,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Hollywood Life",
-  "fetch_seconds": 0.34
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -157,7 +157,7 @@
   "ok": true,
   "count": 1,
   "resolved": "News",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -165,7 +165,7 @@
   "ok": true,
   "count": 12,
   "resolved": "TV",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.42
  },
  {
   "type": "feed",
@@ -173,7 +173,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.59
+  "fetch_seconds": 1.2
  },
  {
   "type": "feed",
@@ -208,7 +208,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
   "ok": true,
-  "count": 15,
+  "count": 19,
   "resolved": ""
  },
  {
@@ -236,14 +236,14 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
   "ok": true,
-  "count": 11,
+  "count": 12,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
   "ok": true,
-  "count": 21,
+  "count": 22,
   "resolved": ""
  },
  {
