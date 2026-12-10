@@ -2,11 +2,9 @@
 "alerted": {
 "0190c23771dc": "2026-12-05T01:30:32+00:00",
 "1024fc8b7187": "2026-12-05T01:30:32+00:00",
-"108b42cfd69b": "2026-12-03T21:30:45+00:00",
 "1b39dac32503": "2026-12-10T18:30:37+00:00",
 "25f3413a70ba": "2026-12-09T15:00:42+00:00",
 "2713df84c804": "2026-12-08T06:33:25+00:00",
-"34152190ba3a": "2026-12-03T21:30:45+00:00",
 "35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "3935a5bdfada": "2026-12-04T21:00:38+00:00",
 "46c7303450cb": "2026-12-09T18:00:40+00:00",
@@ -30,7 +28,6 @@
 "94dd1865df70": "2026-12-06T15:30:42+00:00",
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
 "95e3ebc4e88b": "2026-12-04T19:30:38+00:00",
-"96d28e082b15": "2026-12-03T21:30:45+00:00",
 "97934a327bea": "2026-12-06T20:00:32+00:00",
 "99bc6cf8e239": "2026-12-04T17:33:30+00:00",
 "9a0ebb68e607": "2026-12-06T16:53:34+00:00",
@@ -231,12 +228,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "\"On our last phone call, I was able to tell her about the work that I’m doing through my own foundation. And out of all the things we talked about and everything I had going on, that’s what she was most proud of,\" singer and 'Hannah Montana' star Miley Cyrus says. Cyrus honored her godmother Dolly Parton, who recently passed away, while accepting the CNN"
-},
-"34152190ba3a": {
-"at": "2026-12-03T21:32:23+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Sex and the City' star Kristin Davis and 'The Practice' star Dylan McDermott will guest star as Jacob’s parents in 'Abbott Elementary'. They will appear in the Season 6 fall finale, titled 'Parents', airing December 9 on ABC. (via TVLine)"
 },
 "35448bab9bcf": {
 "at": "2026-12-10T21:00:52+00:00",
@@ -585,12 +576,6 @@
 "from_article": true,
 "model": "gemini-flash-lite-latest",
 "text": "‘Frasier’ star Kelsey Grammer suggests Americans struggling financially should “move” or “get a second job” to make ends meet. (via TV Insider)"
-},
-"96d28e082b15": {
-"at": "2026-12-03T21:32:38+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "Kristin Davis and Dylan McDermott will guest star as the parents of 'Abbott Elementary' star Chris Perfetti’s character Jacob in Season 6. The pair will play Mallory and Ethan in the midseason finale episode 'Parents' airing Wednesday, December 9. (via Deadline)"
 },
 "97934a327bea": {
 "at": "2026-12-06T20:03:36+00:00",
@@ -3037,6 +3022,27 @@
 "tags": [],
 "title": "New job, same Rosa. #BadMonkey,  Now Streaming"
 },
+"01eb927eb35f": {
+"first_seen": "2026-12-10T22:00:16+00:00",
+"id": "01eb927eb35f",
+"image": "https://www.avclub.com/wp-content/uploads/2026/10/27/dig-feature.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/amy-poehler-dig-going-on-nbc-for-one-night-only",
+"outlet": "AV Club",
+"people": [
+"Amy Poehler"
+],
+"published": "2026-12-10T12:00:28+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Peacock's Amy Poehler comedy <i>Dig</i> is getting a brief shot at NBC.",
+"tags": [],
+"title": "Peacock's Amy Poehler comedy Dig is headed to NBC for one night only"
+},
 "0211402bf1e6": {
 "first_seen": "2026-12-06T05:00:14+00:00",
 "id": "0211402bf1e6",
@@ -4525,6 +4531,28 @@
 "summary": "",
 "tags": [],
 "title": "Mila Kunis introduces Stella Lefty at 2026 LA Jingle Ball"
+},
+"06c599ca66f7": {
+"first_seen": "2026-12-10T22:00:16+00:00",
+"id": "06c599ca66f7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fbmhmRmF3TDZENlIyVjBjRGxwTGFGcHZhYW5ZeUY5dEhjb0lRcTBmMnM1V25ZSGhpeVM2X0g3UGwzbjFLeXBETGE4aEpDYmNjTmJLWl9R?oc=5",
+"outlet": "The Comic's Comic",
+"people": [
+"David Spade"
+],
+"published": "2020-08-18T06:18:39+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tag: David Spade"
 },
 "06d21b0715c1": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -7416,31 +7444,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story"
-},
-"108b42cfd69b": {
-"first_seen": "2026-12-03T21:30:21+00:00",
-"id": "108b42cfd69b",
-"image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/abbott-elementary-kristin-davis-dylan-mcdermott-jacobs-parents-1236964700/",
-"outlet": "Variety",
-"people": [
-"Chris Perfetti"
-],
-"published": "2026-12-03T21:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Abbott Elementary"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kristin Davis and Dylan McDermott are joining the cast of “Abbott Elementary” as guest stars. In the Dec. 8 episode, aptly titled “Parents,” Davis and McDermott will play Mallory and Ethan, the parents of Abbott Elementary teacher Jacob Hill (Chris Perfetti).",
-"tags": [
-"Casting"
-],
-"title": "‘Abbott Elementary’ Casts Kristin Davis and Dylan McDermott as Jacob’s Parents"
 },
 "10a3c73bdf18": {
 "first_seen": "2026-12-06T17:30:15+00:00",
@@ -18265,29 +18268,6 @@
 ],
 "title": "Zendaya’s Hairstylist Shares How He Achieved Her ‘Pixie-Mullet’ at ‘Dune’ Premiere: ‘There’s a Certain Androgyny to the Look’"
 },
-"34152190ba3a": {
-"first_seen": "2026-12-03T21:30:21+00:00",
-"id": "34152190ba3a",
-"image": "https://www.tvline.com/img/gallery/casting-news-123/l-intro-1796332086.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2335481/abbott-elementary-kristin-davis-dylan-mcdermott-cast-season-6/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-03T21:01:22+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Abbott Elementary"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "A pair of TV veterans will guest-star in an upcoming episode of Abbott Elementary.",
-"tags": [
-"Casting"
-],
-"title": "Casting News: Abbott Elementary Casts Jacob's Parents, Felicity Huffman Joins The Hunting Wives, And More"
-},
 "34307f4af258": {
 "first_seen": "2026-12-07T05:00:13+00:00",
 "id": "34307f4af258",
@@ -23151,6 +23131,28 @@
 "Upcoming"
 ],
 "title": "Kat Dennings Reunites with 2 Broke Girls Costar Beth Behrs in Shifting Gears First Look 9 Years After Sitcom Ended"
+},
+"43ff47acbe74": {
+"first_seen": "2026-12-10T22:00:16+00:00",
+"id": "43ff47acbe74",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/watch-nbc-100th-anniversary-special-nbc100-live-stream-free-1236774244/",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-10T21:37:45+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office",
+"Friends"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "'NBC100: The Live Celebration' is the network's highly-anticipated three-hour primetime special, reuniting the biggest names in TV, film, music and sports.",
+"tags": [],
+"title": "Where to Stream NBC 100th Anniversary Special: ‘Friends’ Tribute, ‘The Office’ Reunion and More"
 },
 "44151c840ad1": {
 "channel_kind": "streamer",
@@ -32634,7 +32636,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-10T06:57:40+00:00",
+"published": "2026-12-10T05:58:57+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -34576,6 +34578,27 @@
 "tags": [],
 "title": "Jenna Elfman Looks Stunning on the Red Carpet After Chuck Lorre Revealed Why She Refused To Work With Him"
 },
+"678e7e38d6e4": {
+"first_seen": "2026-12-10T22:00:16+00:00",
+"id": "678e7e38d6e4",
+"image": "",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2243147-james-bond-star-zendaya-a24-sci-fi-movie-alex-garland",
+"outlet": "ComingSoon",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-10T22:00:19+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "A fan-favorite star from the James Bond saga has been cast in A24's latest.",
+"tags": [],
+"title": "Beloved James Bond Star Cast in Zendaya & A24’s Sci-Fi Movie From Civil War’s Alex Garland"
+},
 "67926530b6d9": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "67926530b6d9",
@@ -35718,6 +35741,27 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya’s Shoe Style Evolution Through the Years: Louboutins, Caged Sandals and More"
+},
+"6b94ffccdb5f": {
+"first_seen": "2026-12-10T22:00:16+00:00",
+"id": "6b94ffccdb5f",
+"image": "https://www.avclub.com/wp-content/uploads/2026/12/09/melissa-mccarthy-clive-owen.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/the-murder-of-jonbenet-ramsey-review-netflix-melissa-mccarthy",
+"outlet": "AV Club",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-10T08:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Despite some captivating work from Melissa McCarthy, The Murder Of JonBenét Ramsey is nothing more than another star-studded product rolling off the Netflix true-crime assembly line. Our review:",
+"tags": [],
+"title": "The Murder Of JonBenét Ramsey's greatest mystery: Why does this series even exist?"
 },
 "6ba0f2e26a00": {
 "first_seen": "2026-12-04T18:30:14+00:00",
@@ -48528,27 +48572,6 @@
 "tags": [],
 "title": "Ludwig star David Mitchell and 2026 Christmas special guest David Suchet tease festive murder mystery"
 },
-"948e5c2bd99f": {
-"first_seen": "2026-12-03T22:00:15+00:00",
-"id": "948e5c2bd99f",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emma-d-arcy-house-of-the-dragon-season-3-fyc.jpg",
-"kind": "article",
-"link": "https://collider.com/house-of-the-dragon-hbo-emma-darcy-rhaenyra-season-4/",
-"outlet": "Collider",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-03T22:00:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "House of the Dragon’s Emma D’Arcy discusses Rhaenyra’s journey in Season 4, her complex relationship with Alicent, and their new movie with Zendaya.",
-"tags": [],
-"title": "‘House of the Dragon’s Emma D’Arcy Teases Rhaenyra’s “Total Desperation” in Season 4"
-},
 "94928e340b18": {
 "first_seen": "2026-12-04T06:30:11+00:00",
 "id": "94928e340b18",
@@ -49337,52 +49360,6 @@
 "summary": "",
 "tags": [],
 "title": "Ania Magliano recounts Tina Fey hosting the first episode of \"SNL UK\""
-},
-"96bef4e2cd58": {
-"first_seen": "2026-12-03T21:30:21+00:00",
-"id": "96bef4e2cd58",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/abbott-elementary-season-6-guest-stars-kristin-davis-dylan-mcdermott/",
-"outlet": "TheWrap",
-"people": [],
-"published": "2026-12-03T21:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Abbott Elementary"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The duo will play Jacob's parents in Episode 8 next week",
-"tags": [],
-"title": "‘Abbott Elementary’ Enrolls Kristin Davis and Dylan McDermott as Season 6 Guest Stars"
-},
-"96d28e082b15": {
-"first_seen": "2026-12-03T21:30:21+00:00",
-"id": "96d28e082b15",
-"image": "https://deadline.com/wp-content/uploads/2026/12/Kristin-David-Dylan-McDermott.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/abbott-elementary-kristin-davis-dylan-mcdermott-cast-s6-1237240026/",
-"outlet": "Deadline TV",
-"people": [
-"Chris Perfetti"
-],
-"published": "2026-12-03T21:00:32+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Abbott Elementary"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "We’ll be meeting Jacob’s (Chris Perfetti) parents in an upcoming episode of Abbott Elementary. Kristin Davis and Dylan McDermott are set to guest star as Jacob’s (Chris Perfetti) parents Mallory and Ethan, ABC announced Thursday. The two will be introduced in the “Parents” episode on Wednesday.",
-"tags": [
-"Casting"
-],
-"title": "‘Abbott Elementary’ Casts Kristin Davis & Dylan McDermott As Jacob’s Parents For Season 6"
 },
 "96e6418ad8ed": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -50574,7 +50551,7 @@
 "people": [
 "Kelsey Grammer"
 ],
-"published": "2026-12-10T15:31:44+00:00",
+"published": "2026-12-10T15:31:00+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -80055,27 +80032,6 @@
 "Casting"
 ],
 "title": "Jessica Rothe, Dave Franco, and Alison Brie to star in New Year’s horror movie Resolution"
-},
-"fe62cc8ce3ff": {
-"first_seen": "2026-12-03T21:30:21+00:00",
-"id": "fe62cc8ce3ff",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Avengers-Doomsday-Video-Includes-Surprise-Chris-Pratt-Appearance-After-MCU-Return-Rumors.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2237577-avengers-doomsday-promotional-video-chris-pratt-appearance",
-"outlet": "ComingSoon",
-"people": [
-"Chris Pratt"
-],
-"published": "2026-12-03T21:19:44+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Chris Pratt fans may have a reason to celebrate ahead of Avengers: Doomsday‘s anticipated release. Directed by Joe and Anthony Russo, the superhero epic arrives in two weeks. Marvel Studios’ official X account recently shared a promotional clip.",
-"tags": [],
-"title": "Avengers: Doomsday Video Includes Surprise Chris Pratt Appearance After MCU Return Rumors"
 },
 "fe86d2b09521": {
 "channel_kind": "outlet",
