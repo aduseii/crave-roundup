@@ -5,7 +5,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.04
+  "fetch_seconds": 0.2
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.05
+  "fetch_seconds": 0.2
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.05
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.3
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 30,
   "resolved": "TV Insider",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TheWrap",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Decider",
-  "fetch_seconds": 0.59
+  "fetch_seconds": 0.19
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Collider",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.41
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 12,
   "resolved": "IndieWire",
-  "fetch_seconds": 0.07
+  "fetch_seconds": 1.0
  },
  {
   "type": "feed",
@@ -77,7 +77,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.38
+  "fetch_seconds": 0.43
  },
  {
   "type": "feed",
@@ -85,7 +85,7 @@
   "ok": true,
   "count": 25,
   "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.21
  },
  {
   "type": "feed",
@@ -93,7 +93,7 @@
   "ok": true,
   "count": 55,
   "resolved": "AV Club",
-  "fetch_seconds": 0.53
+  "fetch_seconds": 0.57
  },
  {
   "type": "feed",
@@ -101,7 +101,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.07
+  "fetch_seconds": 0.28
  },
  {
   "type": "feed",
@@ -109,7 +109,7 @@
   "ok": true,
   "count": 6,
   "resolved": "Page Six",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -117,7 +117,7 @@
   "ok": true,
   "count": 50,
   "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.39
+  "fetch_seconds": 0.52
  },
  {
   "type": "feed",
@@ -125,7 +125,7 @@
   "ok": true,
   "count": 10,
   "resolved": "ScreenRant - TV",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.39
  },
  {
   "type": "feed",
@@ -133,7 +133,7 @@
   "ok": true,
   "count": 10,
   "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 0.38
+  "fetch_seconds": 1.39
  },
  {
   "type": "feed",
@@ -157,7 +157,7 @@
   "ok": true,
   "count": 2,
   "resolved": "News",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -165,7 +165,7 @@
   "ok": true,
   "count": 12,
   "resolved": "TV",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.2
  },
  {
   "type": "feed",
@@ -173,7 +173,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.4
+  "fetch_seconds": 1.2
  },
  {
   "type": "feed",
@@ -181,76 +181,76 @@
   "ok": true,
   "count": 30,
   "resolved": "Entertainment - CBSNews.com",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.06
  },
  {
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 503"
+  "ok": true,
+  "count": 10,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 503"
+  "ok": true,
+  "count": 5,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "(\"sitcom star\" OR \"sitcom actor\" OR \"comedy actor\" OR \"comedy actress\") (engaged OR married OR casting OR \"joins cast\")",
   "ok": false,
   "count": 0,
-  "error": "FetchError: HTTP 429"
+  "error": "FetchError: no stories in feed"
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 429"
+  "ok": true,
+  "count": 40,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy special\") (site:paramountpressexpress.com OR site:detpress.com OR site:foxflash.com)",
   "ok": false,
   "count": 0,
-  "error": "FetchError: HTTP 429"
+  "error": "FetchError: no stories in feed"
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:nbcuniversal.com OR site:nbcumv.com OR site:about.netflix.com OR site:netflix.com/tudum)",
   "ok": false,
   "count": 0,
-  "error": "FetchError: HTTP 503"
+  "error": "FetchError: no stories in feed"
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)",
   "ok": false,
   "count": 0,
-  "error": "FetchError: HTTP 503"
+  "error": "FetchError: no stories in feed"
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 503"
+  "ok": true,
+  "count": 11,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 503"
+  "ok": true,
+  "count": 34,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "(\"comedy series\" OR sitcom OR \"animated comedy\") (site:bbc.co.uk/mediacentre OR site:channel4.com/press OR site:itv.com/presscentre)",
   "ok": false,
   "count": 0,
-  "error": "FetchError: HTTP 503"
+  "error": "FetchError: no stories in feed"
  }
 ]
