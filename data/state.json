@@ -5348,8 +5348,8 @@
 "Chris Pratt"
 ],
 "published": "2026-12-11T07:01:05+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -21839,6 +21839,27 @@
 ],
 "title": "Roseanne Barr Tells Tomi Lahren How She’s Lost Friends Over Trump"
 },
+"3ec9362290f5": {
+"first_seen": "2026-12-11T22:00:14+00:00",
+"id": "3ec9362290f5",
+"image": "https://deadline.com/wp-content/uploads/2025/08/John-Quinn-The-Price-Is-Right.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/the-price-is-right-live-show-what-to-expect-1237248558/",
+"outlet": "Deadline TV",
+"people": [
+"Drew Carey"
+],
+"published": "2026-12-11T22:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "It doesn’t seem possible that in the 54 years that The Price is Right has been on CBS, there has never been a live show hosted by Bob Barker or Drew Carey. But that will change Sunday, when TV’s longest running game show will go live to the east coast for the first time. Here,...",
+"tags": [],
+"title": "‘The Price is Right’ EP John Quinn Teases Sunday’s Live Show, Promises Plinko Will Make An Appearance"
+},
 "3ecc9209f5a6": {
 "first_seen": "2026-12-07T06:30:17+00:00",
 "id": "3ecc9209f5a6",
@@ -22809,7 +22830,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": false,
-"summary": "EXCLUSIVE: AnnaSophia Robb (I Play Rocky) and Jonah Hauer-King (A House of Dynamite) are set to lead Accidentally in Love, a new romantic comedy produced for Netflix by Matt Kaplan of Ace Entertainment/Unwell Productions. Henry Rowley (Robin Hood) will also star.",
+"summary": "EXCLUSIVE: AnnaSophia Robb (I Play Rocky) and Jonah Hauer-King (A House of Dynamite) are set to lead Accidentally in Love, a romantic comedy produced for Netflix by Matt Kaplan of Ace Entertainment/Unwell Productions. Henry Rowley (Robin Hood) will also star.",
 "tags": [],
 "title": "AnnaSophia Robb & Jonah Hauer-King To Topline Netflix Rom-Com ‘Accidentally In Love’"
 },
@@ -32329,6 +32350,28 @@
 ],
 "title": "Russell Crowe & Jason Segel To Star In High-Seas Adventure Comedy ‘Salty Dogs’"
 },
+"5f97baa1df99": {
+"first_seen": "2026-12-11T22:00:14+00:00",
+"id": "5f97baa1df99",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm5tUXR4aHJDbUhHZ2k4VXZONV9yV1BsNE5IeVJNMDhzX1gzQXF1cWpnZ1ZST2EtOGU2VHVqRnZBRWlQV042UThCRmQ4cWU5VG9jQTUweEJ0SWNPS3lJOXFZUXdpcXFNRVlQcEl6TS1YRWIxYWRGTzduT0IxRTh3S2dPSEktUnlld0h1ODFhZWh6Y3d3Q0VuMnhnNFJnUU1xc2VYNEx3cw?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-11T21:45:22+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Roseanne"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Roseanne Barr Thinks Her Castmates Were ‘Advised’ to Distance Themselves: ‘Nobody in Hollywood Thinks for Themselves’"
+},
 "5f99d389b105": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "5f99d389b105",
@@ -33493,6 +33536,27 @@
 "Arrest"
 ],
 "title": "Why Was Jaime Pressly Arrested? What We Know About Her DUI"
+},
+"62b34a4bd526": {
+"first_seen": "2026-12-11T22:00:14+00:00",
+"id": "62b34a4bd526",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ffinale-five-remaining-couples-take-149981116.jpg?w%3D819",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/11/celebrity-news/how-tatyana-alis-drastic-body-transformation-on-dwts-changed-her-life/",
+"outlet": "Page Six",
+"people": [
+"Tatyana Ali"
+],
+"published": "2026-12-11T21:43:04+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "\"I have a whole new lease on fitness and everything else,\" the \"Dancing With the Stars\" finalist told Page Six.",
+"tags": [],
+"title": "How Tatyana Ali’s drastic body transformation on ‘DWTS’ changed her life"
 },
 "62cc5106e031": {
 "channel_kind": "talk",
@@ -57836,6 +57900,27 @@
 "tags": [],
 "title": "Why Amanda Seyfried ‘Felt Like the Worst Actor’ Watching Back ‘You Can See Everything’ Performance"
 },
+"b0e224732eb8": {
+"first_seen": "2026-12-11T22:00:14+00:00",
+"id": "b0e224732eb8",
+"image": "https://www.avclub.com/wp-content/uploads/2026/12/11/MixCollage-11-Dec-2026-09-39-AM-1634.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/conan-obrien-david-letterman-nbc-100",
+"outlet": "AV Club",
+"people": [
+"Conan O'Brien"
+],
+"published": "2026-12-11T14:46:11+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Former <I>Late Show</i> hosts David Letterman and Conan O'Brien returned to NBC to honor Johnny Carson, though they first threatened to kill everyone.",
+"tags": [],
+"title": "David Letterman, Conan O'Brien make contemptuous return to NBC for 100th anniversary celebration"
+},
 "b0f1f35895af": {
 "first_seen": "2026-12-06T06:30:12+00:00",
 "id": "b0f1f35895af",
@@ -61179,29 +61264,6 @@
 "summary": "",
 "tags": [],
 "title": "Wheel of Fortune Player Gets a Taste of His Wrong Guess on Jimmy Kimmel"
-},
-"bba44c297b12": {
-"first_seen": "2026-12-04T22:00:12+00:00",
-"id": "bba44c297b12",
-"image": "https://variety.com/wp-content/uploads/2026/12/P1082OCU-e1796419956894.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/",
-"outlet": "Variety",
-"people": [
-"Courteney Cox"
-],
-"published": "2026-12-04T21:34:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Friends"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Courteney Cox has found her next role in Dorothea Puente. The “Friends” and “Scream” star will play the notorious California serial killer in a Netflix series in the works titled “Dorothea,” Variety has confirmed.",
-"tags": [],
-"title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series"
 },
 "bbc3749480d9": {
 "first_seen": "2026-12-11T17:00:16+00:00",
