@@ -49,6 +49,7 @@
 "ec3018328271": "2026-12-08T23:30:34+00:00",
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
 "f257ebd28eec": "2026-12-10T19:00:45+00:00",
+"f2f37e3dfe9e": "2026-12-11T20:30:44+00:00",
 "f8930bd62cdc": "2026-12-08T12:00:40+00:00",
 "fc44bc4348c6": "2026-12-09T18:00:40+00:00"
 },
@@ -964,6 +965,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Saturday Night Live' alum Kristen Wiig is set to star in the upcoming Netflix comedy series 'Cover'. The project comes from A24. (via IMDb)"
+},
+"f2f37e3dfe9e": {
+"at": "2026-12-11T20:31:43+00:00",
+"from_article": true,
+"model": "gemini-flash-latest",
+"text": "“If it’s a Scream Queens scene, I can’t scream. I can’t ****ing hoot and holler all day,” Ariana Grande says on why she was unable to appear in ‘American Horror Story’ Season 13.\n\nShe explained that she did not want to perform “slasher girl” type material while singing on her tour. (via Just Jared)"
 },
 "f307e6ef685d": {
 "at": "2026-12-09T17:36:41+00:00",
@@ -3245,27 +3252,6 @@
 "Interview"
 ],
 "title": "Mo’Nique’s Former Cohost Reveals Why Her Late-Night Talk Show Was Axed After 2 Seasons"
-},
-"02b38a4786e9": {
-"first_seen": "2026-12-04T20:30:12+00:00",
-"id": "02b38a4786e9",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-05T012015.944.png?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2238561-gwyneth-paltrow-avengers-doomsday-role-tease",
-"outlet": "ComingSoon",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-04T20:09:44+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Gwyneth Paltrow has sparked speculation among Marvel fans about whether Pepper Potts will return in Avengers: Doomsday. Her recent conversation with Jimmy Kimmel has only fueled the mystery. While the actress avoided confirming her involvement, she did not rule out a possible return either.",
-"tags": [],
-"title": "Avengers: Doomsday Mystery Deepens After Gwyneth Paltrow’s Marvel Comments"
 },
 "02d36874f4df": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -6792,7 +6778,7 @@
 "tags": [
 "Reunion"
 ],
-"title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100"
+"title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at ‘NBC100’"
 },
 "0d64d246c80c": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -7834,6 +7820,29 @@
 ],
 "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update"
 },
+"10e3e6ccd024": {
+"first_seen": "2026-12-11T20:30:15+00:00",
+"id": "10e3e6ccd024",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/copy-of-collider-template-2026-12-11t131204-520.jpg",
+"kind": "article",
+"link": "https://collider.com/ghosts-season-6-richie-moriarty-pete-possession/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-11T20:25:16+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ghosts"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "In an exclusive interview, Ghosts star Richie Moriarty explains Pete’s Season 6 transformation and the Christmas special’s wild possession.",
+"tags": [
+"Interview"
+],
+"title": "‘Ghosts’ Just Changed Pete Forever, Richie Moriarty Explains How"
+},
 "1116bb7a94dc": {
 "first_seen": "2026-12-08T06:30:15+00:00",
 "id": "1116bb7a94dc",
@@ -8715,27 +8724,6 @@
 "Interview"
 ],
 "title": "Jimmy Kimmel Says He Loves 'Sticking It Up' Trump's Ass Too Much to Retire"
-},
-"13b571c535e3": {
-"first_seen": "2026-12-04T20:30:12+00:00",
-"id": "13b571c535e3",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/janelle-james-ava-and-william-stanford-davis-s-mr-johnson-in-abbott-elementary.jpg",
-"kind": "article",
-"link": "https://screenrant.com/abbott-elementary-100th-episode-ava-transformation-complete/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-04T20:00:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Abbott Elementary"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "With one unexpected Disneyland twist, Abbott Elementary season 6 revealed just how much the sitcom has changed one iconic supporting star's role.",
-"tags": [],
-"title": "Abbott Elementary’s 100th Episode Completes One Character’s Transformation"
 },
 "13b5e4bd0222": {
 "channel_kind": "outlet",
@@ -26907,6 +26895,25 @@
 ],
 "title": "Jimmy Kimmel Addresses ‘Strange Thing’ Trump & Natalie Harp Did"
 },
+"4f3666d344cf": {
+"first_seen": "2026-12-11T20:30:15+00:00",
+"id": "4f3666d344cf",
+"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F11%2FBad-Day-2026.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://decider.com/2026/12/11/bad-day-netflix-review/",
+"outlet": "Decider",
+"people": [],
+"published": "2026-12-11T20:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Diaz plays the world’s most put-upon mom in this (possibly accidental) riff on ‘Falling Down.’",
+"tags": [],
+"title": "Stream It Or Skip It: ‘Bad Day’ on Netflix, a family action-comedy starring Cameron Diaz"
+},
 "4f4b657ab28c": {
 "first_seen": "2026-12-07T17:30:14+00:00",
 "id": "4f4b657ab28c",
@@ -41829,6 +41836,27 @@
 "summary": "",
 "tags": [],
 "title": "‘The Bear,' ‘Only Murders in the Building’ and more receive Golden Globes nods"
+},
+"7c07a7b36900": {
+"first_seen": "2026-12-11T20:30:15+00:00",
+"id": "7c07a7b36900",
+"image": "",
+"kind": "article",
+"link": "https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/",
+"outlet": "IndieWire",
+"people": [],
+"published": "2026-12-11T20:05:54+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "\"Sock It to Me\" explores a sketch comedy show that revolutionized comedy.",
+"tags": [],
+"title": "Lily Tomlin and George Schlatter on the Legacy of ‘Laugh-In,’ ‘SNL,’ and Donald Trump"
 },
 "7c126e044c0e": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -63152,6 +63180,27 @@
 "tags": [],
 "title": "What To Watch Saturday: Amanda Seyfried Hosts SNL, A Grand Biltmore Christmas On Hallmark, And More"
 },
+"c1fc1c433617": {
+"first_seen": "2026-12-11T20:30:15+00:00",
+"id": "c1fc1c433617",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FCT-WP-Thumb.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://pagesix.com/video/the-best-looks-from-dune-part-3-press-tour-zendaya-florence-pugh-anya-taylor-joy-and-more/",
+"outlet": "Page Six",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-11T20:08:30+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The stylish stars of “Dune” pulled out all the stops for the film trilogy’s final chapter. On this episode of “Currently Trending” Page Six Style & Shopping Director Elana Fishman is breaking down all the best looks from the “Dune: Part Three” press tour.",
+"tags": [],
+"title": "The best looks from the ‘Dune: Part 3’ press tour: Zendaya, Florence Pugh, Anya Taylor-Joy and more"
+},
 "c1fd7a8b10cb": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "c1fd7a8b10cb",
@@ -66861,27 +66910,6 @@
 "summary": "",
 "tags": [],
 "title": "Five years ago today, the War on Christmas claimed yet another victim: Fox News"
-},
-"ce4b479cd84b": {
-"first_seen": "2026-12-04T20:30:12+00:00",
-"id": "ce4b479cd84b",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151011891.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/04/celebrity-news/surveillance-video-captures-jaime-pressly-dui-crash-and-dramatic-aftermath/",
-"outlet": "Page Six",
-"people": [
-"Jaime Pressly"
-],
-"published": "2026-12-04T20:24:36+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The actress was arrested on December 3 for a DUI after a crash in Los Angeles.",
-"tags": [],
-"title": "Surveillance video captures Jaime Pressly DUI crash,  and dramatic aftermath"
 },
 "ce63faaf6abe": {
 "first_seen": "2026-12-06T17:30:15+00:00",
@@ -72793,27 +72821,6 @@
 "tags": [],
 "title": "Damn Peter... 😳 #TheGreat #Hulu"
 },
-"e38ee58e3c8b": {
-"first_seen": "2026-12-04T20:30:12+00:00",
-"id": "e38ee58e3c8b",
-"image": "",
-"kind": "article",
-"link": "https://www.indiewire.com/news/festivals/sundance-film-festival-2027-predictions-1235232958/",
-"outlet": "IndieWire",
-"people": [
-"Bill Hader"
-],
-"published": "2026-12-04T20:20:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "New films from Lin-Manuel Miranda, India Donaldson, Emily Mortimer, Sean Durkin, Bill Hader, and more are tipped to debut during Sundance's maiden trip to Boulder.",
-"tags": [],
-"title": "Sundance 2027 Predictions: 25 Movies We Hope to (and Hear We Could) See"
-},
 "e399259d4880": {
 "first_seen": "2026-12-07T17:30:14+00:00",
 "id": "e399259d4880",
@@ -77809,6 +77816,29 @@
 "summary": "If you don't know whether he prefers cats or dogs, or what number he's thinking of, do you really know \"The Late Show\" host Stephen Colbert?",
 "tags": [],
 "title": "Stephen Colbert Takes The Colbert Questionert - PART FOUR"
+},
+"f2f37e3dfe9e": {
+"first_seen": "2026-12-11T20:30:15+00:00",
+"id": "f2f37e3dfe9e",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/ariana-grande-ryan-murphy.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/11/ariana-grande-american-horror-story-exit/",
+"outlet": "Just Jared",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-11T19:58:05+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Ariana Grande‘s The Eternal Sunshine Diaries: The Making of the Tour was released on Peacock, and a moment from the...",
+"tags": [
+"Exit"
+],
+"title": "Ariana Grande Shares New Detail About Her ‘American Horror Story’ Exit: Why It Didn’t Work Out"
 },
 "f307e6ef685d": {
 "first_seen": "2026-12-09T15:00:13+00:00",
