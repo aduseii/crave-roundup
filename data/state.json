@@ -11822,6 +11822,29 @@
 "tags": [],
 "title": "Aaron Sorkin, Rashida Jones, Chris Rock, Javier Ambrossi & More at THR’s Writers Roundtable | THR Video"
 },
+"1c63d08f17df": {
+"first_seen": "2026-12-11T14:00:13+00:00",
+"id": "1c63d08f17df",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ludwig.jpg",
+"kind": "article",
+"link": "https://collider.com/ludwig-christmas-special-trailer-britbox/",
+"outlet": "Collider",
+"people": [
+"David Mitchell"
+],
+"published": "2026-12-11T14:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "David Mitchell returns for festive puzzle-solving.",
+"tags": [
+"Casting"
+],
+"title": "An Agatha Christie Icon Officially Joins the Mystery in the 'Ludwig' Christmas Special"
+},
 "1c723300f09c": {
 "first_seen": "2026-12-10T16:00:15+00:00",
 "id": "1c723300f09c",
@@ -16966,8 +16989,8 @@
 "Melissa Fumero"
 ],
 "published": "2026-12-10T18:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40208,7 +40231,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": false,
-"summary": "Rainn Wilson, who played Dwight Schrute in The Office, reflected on his show earnings and how it helped him get out of debt. He also expressed his thanks to the network for providing him with the opportunity to become famous and earn well.",
+"summary": "Rainn Wilson, who played Dwight Schrute in The Office, reflected on his show earnings and how they helped him get out of debt. He also expressed his thanks to the network for providing him with the opportunity to become famous and earn well.",
 "tags": [],
 "title": "The Office Got One of Its Main Leads Out of Debt"
 },
