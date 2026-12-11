@@ -1,6 +1,7 @@
 {
 "alerted": {
 "0190c23771dc": "2026-12-05T01:30:32+00:00",
+"0d615faf1f7c": "2026-12-11T02:00:36+00:00",
 "1024fc8b7187": "2026-12-05T01:30:32+00:00",
 "1b39dac32503": "2026-12-10T18:30:37+00:00",
 "25f3413a70ba": "2026-12-09T15:00:42+00:00",
@@ -12,6 +13,7 @@
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "5f79d7200f2e": "2026-12-09T17:00:46+00:00",
 "60521178116e": "2026-12-04T21:00:38+00:00",
+"669b40055b74": "2026-12-11T02:00:36+00:00",
 "6ba0f2e26a00": "2026-12-04T18:30:36+00:00",
 "6beb520e5b7c": "2026-12-05T06:33:25+00:00",
 "7686053f7697": "2026-12-10T19:00:45+00:00",
@@ -40,6 +42,7 @@
 "b109b15d4bc8": "2026-12-10T06:33:32+00:00",
 "b535c5b928fa": "2026-12-05T01:30:32+00:00",
 "ba094c5b76a2": "2026-12-09T17:33:28+00:00",
+"bf30fda159d3": "2026-12-11T02:00:36+00:00",
 "c225497b809a": "2026-12-04T19:30:38+00:00",
 "c45bdfaab728": "2026-12-04T16:30:49+00:00",
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
@@ -355,6 +358,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "\"It is hard to convey just how profoundly absurd this is,\" 'The Daily Show' host Jon Stewart says regarding Jensen Huang. (via AOL.com)"
+},
+"669b40055b74": {
+"at": "2026-12-11T02:02:05+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "The cast of 'The Office' reunited on stage for the first time in 13 years at the NBC100 live TV special. The reunion took place at the Dolby Theatre in Los Angeles to celebrate the network’s 100-year anniversary. (via Variety)"
 },
 "690d7aaf692d": {
 "at": "2026-12-04T06:35:01+00:00",
@@ -775,6 +784,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Hacks' star Hannah Einbinder and 'The Bear' star Ayo Edebiri are among the 72 presenters for The Black List 2026 announcement this Tuesday. The star-studded lineup will reveal 72 of Hollywood’s best unproduced screenplays. (via Deadline)"
+},
+"bf30fda159d3": {
+"at": "2026-12-11T02:01:32+00:00",
+"from_article": true,
+"model": "gemini-flash-latest",
+"text": "The cast of 'Parks and Recreation' reunited with Li’l Sebastian during NBC’s live 100th anniversary special, NBC100. (via Variety)"
 },
 "c0101fc388da": {
 "at": "2026-12-05T17:36:13+00:00",
@@ -6623,6 +6638,30 @@
 "summary": "",
 "tags": [],
 "title": "Netflix Gives Straight-to-Series Order to Kristen Wiig Comedy ‘Cover’"
+},
+"0d615faf1f7c": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "0d615faf1f7c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vX21zRDM0cjBJbVRYWGFEV2YxUXBERU5UcTJyRDZUcDI4Wk4yOGZNVlFzb0lZcG82TWZaVFBQV1U5Z0lKRzZPc2JaMWhaR25rTlZ6SmpmcE54c3ZYOFhGQVZTaTdkU3U5VW9PMlh3Z1JEWUh6dm5rRQ?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-11T01:43:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Reunion"
+],
+"title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100"
 },
 "0d64d246c80c": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -17232,6 +17271,28 @@
 "tags": [],
 "title": "Friday Night Dinner (2011)"
 },
+"308f43538e97": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "308f43538e97",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUp2RUQ5U3J3Q2RlYmdFSl9SVEJFQ1FmSXYyMGlxTGlCNk5hWEJ3R3dFR1c5T3RWQ3JmdTFvQmtaSGwwRnJtcFV6VE9CMkxmZDNsZ2d3UU1GRnA2cWRSUld3RE9ENHpuc21VNFVMRWNZdklWSVExVW5mSG4wUi0tY0ZWTQ?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-11T01:46:41+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Fallon and The Roots Break Out Classroom Instruments for NBC100"
+},
 "3099c8fe88fa": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "3099c8fe88fa",
@@ -18001,6 +18062,31 @@
 "Interview"
 ],
 "title": "Trevor Noah’s Ex Says She Helped Design His Penthouse, Then He Chose Another Agent to Sell It"
+},
+"335206bb0387": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "335206bb0387",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/georige-and-mandys-first-marriage-season-3-montana-jordan-emily-osment-ava-allan-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1325483/georgie-and-mandys-first-marriage-jana-return-apartment-montana-jordan/",
+"outlet": "TV Insider",
+"people": [
+"Montana Jordan"
+],
+"published": "2026-12-11T01:31:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Plus, he details a deleted scene from the midseason finale. Georgie & Mandy's First Marriage put Georgie (Montana Jordan) and Mandy's (Emily Omsent) relationship to the test in the fall finale, \"A Community Center and the Sexiest Kind of Tub.\" Warning: Spoilers for Georgie & Mandy's First Marriage...",
+"tags": [
+"Interview"
+],
+"title": "‘Georgie & Mandy’s First Marriage’: Montana Jordan Breaks Down Jana’s Return & Reveals Deleted Scene"
 },
 "336b1ce8afe2": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -34350,6 +34436,29 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy Doesn't Believe JonBenét Ramsey's Family Killed Her"
+},
+"669b40055b74": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "669b40055b74",
+"image": "https://variety.com/wp-content/uploads/2026/12/download-23-e1796953327728.jpeg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-11T01:43:13+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the three-hour, live TV special celebrating NBC’s 100-year anniversary.",
+"tags": [
+"Reunion"
+],
+"title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100"
 },
 "669caba66153": {
 "channel_kind": "talk",
@@ -61708,6 +61817,29 @@
 ],
 "title": "Amanda Seyfried Fans Thrilled Over Subtle Elizabeth Holmes Dig in ‘SNL’ Promo"
 },
+"bf30fda159d3": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "bf30fda159d3",
+"image": "https://variety.com/wp-content/uploads/2026/12/NBC100_-The-Live-Celebration-8_43_07-pm-2026-12-10.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/parks-and-recreation-cast-reunites-nbc-100-lil-sebastian-1236969319/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-11T01:56:24+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Parks and Recreation"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Pawnee’s most famous miniature horse, Li’l Sebastian, joined the stars of “Parks and Recreation” at NBC100, the live 100th anniversary special on Thursday night.",
+"tags": [
+"Reunion"
+],
+"title": "‘Parks and Recreation’ Cast Reunites With Li’l Sebastian for NBC’s 100th Anniversary: ‘The Greatest Star in NBC History’"
+},
 "bf31cc1fbd35": {
 "first_seen": "2026-12-07T17:30:14+00:00",
 "id": "bf31cc1fbd35",
@@ -64936,6 +65068,27 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Makes Rare Admission About Tom Holland’s Past Drinking and Their Future Together"
+},
+"ca5c027618ff": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "ca5c027618ff",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2309275770_616269.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/10/celebrity-news/mindy-kaling-shows-off-dramatic-weight-loss-days-after-glp-1-admission/",
+"outlet": "Page Six",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-11T01:53:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The actress turned heads in a plunging black gown days after opening up about the weight-loss medication she credits with transforming her health.",
+"tags": [],
+"title": "Mindy Kaling shows off dramatic weight loss days after GLP-1 admission"
 },
 "ca5e4c3a85e0": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -68251,6 +68404,27 @@
 "tags": [],
 "title": "Jenna Ortega Hits Historic Box Office Low For The Second Time In Six Weeks"
 },
+"d62b4b084f62": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "d62b4b084f62",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/11/newbalance.jpg",
+"kind": "article",
+"link": "https://www.usmagazine.com/shopping/news/amazon-winter-sale-best-deals/",
+"outlet": "Us Weekly",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-10T19:55:11+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Amazon’s winter sale is here, and it’s giving Us plenty of reasons to refresh our wishlists! We spotted impressive deals on Jennifer Aniston’s go-to sneaker brand and Meghan Markle’s Medicube collagen cream, with savings across fashion, beauty, home and more.",
+"tags": [],
+"title": "Amazon's Winter Sale Is Packed With 91+ Deals Starting at $7"
+},
 "d65745f2fb5d": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-06T06:30:12+00:00",
@@ -69932,6 +70106,29 @@
 "summary": "Heaven has spoken, and Adam isn't changing his mind. Hazbin Hotel is now streaming on Prime Video. » Watch Hazbin Hotel on Prime Video: https://amzn.to/47xogiW » SUBSCRIBE: http://bit.ly/PrimeVideoSubscribe About Hazbin Hotel: Charlie...",
 "tags": [],
 "title": "Adam's Most Iconic Musical Performance | Hazbin Hotel | Sing-Along | Prime Video"
+},
+"dbb7d6b1c4b7": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "dbb7d6b1c4b7",
+"image": "https://www.tvline.com/img/gallery/georgie-mandys-first-marriage-star-montana-jordan-unpacks-the-return-of-georgies-ex-girlfriend-could-veronica-be-next/l-intro-1796860492.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2341683/georgie-and-mandys-first-marriage-jana-return-veronica-montana-jordan/",
+"outlet": "TVLine",
+"people": [
+"Montana Jordan"
+],
+"published": "2026-12-11T01:30:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Montana Jordan breaks down the return of Georgie's ex-girlfriend Jana, weighs in on a potential Veronica return, and previews the January 14 midseason premiere.",
+"tags": [],
+"title": "Georgie & Mandy's First Marriage Star Montana Jordan Unpacks The Return Of Georgie's Ex-Girlfriend,  Could Veronica Be Next?"
 },
 "dbf662d884fe": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -74095,6 +74292,25 @@
 "summary": "The 2027 Golden Globes nominations are in and, as always, they are full of snubs and surprises. 'The Odyssey' leads the back with nine nods, including Best Motion Picture, Best Director for Christopher Nolan and for performances from Matt...",
 "tags": [],
 "title": "Golden Globes Nominations 2027: Biggest SNUBS and Surprises!"
+},
+"ea535375fa99": {
+"first_seen": "2026-12-11T02:00:15+00:00",
+"id": "ea535375fa99",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/barbara-eden-nbc100-december-2026-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1325643/barbara-eden-i-dream-of-jeannie-red-carpet-nbc100-event/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-11T01:25:49+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "The beloved sitcom star, 95, stepped out for NBC’s centennial celebration. At 95 years old, Barbara Eden is still working her magic on the red carpet. The beloved I Dream of Jeannie star made a rare red carpet appearance at NBC100: The Live Celebration on Thursday, December 10, at the Dolby Theatre...",
+"tags": [],
+"title": "’I Dream of Jeannie’s Barbara Eden Makes Rare Red Carpet Appearance at NBC100 Event"
 },
 "ea5ba6df9ff3": {
 "first_seen": "2026-12-04T06:30:11+00:00",
