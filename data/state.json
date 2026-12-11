@@ -11,6 +11,7 @@
 "35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "405bb6139049": "2026-12-11T17:33:26+00:00",
 "46c7303450cb": "2026-12-09T18:00:40+00:00",
+"4a638856c243": "2026-12-11T23:57:30+00:00",
 "4bd250af87db": "2026-12-09T17:00:46+00:00",
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "5f79d7200f2e": "2026-12-09T17:00:46+00:00",
@@ -310,6 +311,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Seinfeld' star Jerry Seinfeld and comedian George Wallace tried to rent their former $319 apartment again. (via Parade Magazine)"
+},
+"4a638856c243": {
+"at": "2026-12-11T23:58:15+00:00",
+"from_article": false,
+"model": "gemini-flash-latest",
+"text": "'Frasier' stars have reunited with Kelsey Grammer on NBC after skipping the Paramount+ revival. (via Comic Book Resources)"
 },
 "519694df616c": {
 "at": "2026-12-08T06:35:53+00:00",
@@ -16492,28 +16499,6 @@
 ],
 "title": "Inde Navarette is excited to explore Rogue's powers in the upcoming 'X-Men' reboot"
 },
-"2c7da7a7e8aa": {
-"first_seen": "2026-12-04T23:30:13+00:00",
-"id": "2c7da7a7e8aa",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGdFVFBQMHhHMi0tY2YxQkd3Z05SdHJnWENxWFRqR3hRTHF2VEUyRUxtN28yMEtjSXYzdzFzdkFJekE1UWhHQXg1cklQbkJaYnFEQzhpYU1jdGFMUGk3UGxDWkhUalhmTm5FYi1TbzcwY2ZPRzlkRnp4Q0EwX0dySlJsVEVscHNIQmgtdVVDMHFhdEVsMkE?oc=5",
-"outlet": "LateNighter",
-"people": [],
-"published": "2026-12-04T23:19:34+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Marcello Hernández Scores Two Critics Choice Nods as SNL Takes on Late-Night Talkers"
-},
 "2c856cf2aedd": {
 "first_seen": "2026-12-05T06:30:22+00:00",
 "id": "2c856cf2aedd",
@@ -25155,6 +25140,32 @@
 "summary": "Haley (Sarah Hyland) starts a new business venture as a club promoter, much to the dismay of Claire (Julie Bowen), who would love Haley to get a \"real\" job.",
 "tags": [],
 "title": "Haley's new \"job\" raises some eyebrows... #ModernFamily #SarahHyland #Hulu"
+},
+"4a638856c243": {
+"first_seen": "2026-12-11T23:57:04+00:00",
+"id": "4a638856c243",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yZUd0SUE2bExIcURTdzhQN0ZHUTlBeWxPeHNIMG1POHp2SnVtZl8tQjZaQ19relZDMVAxRjZkeXN1dVRzdWZqelhOdGNvNWQ1SG0zN2ZQSjZRRER5SVFlRFUzVzMtT0tnTUI5TDdrM3plbDE4LVIwRg?oc=5",
+"outlet": "Comic Book Resources",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-11T23:43:56+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Frasier"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Frasier Stars Reunite With Kelsey Grammer on NBC After Skipping Paramount+ Revival"
 },
 "4a773fc027ad": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -61295,32 +61306,6 @@
 "tags": [],
 "title": "‘Abbott Elementary’ at 100 Episodes: Showrunners and Cast Tell All on Disneyland, Changes and What’s Next"
 },
-"bb3f37f7bc1d": {
-"first_seen": "2026-12-04T23:30:13+00:00",
-"id": "bb3f37f7bc1d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ2lhTUhoVU0zTlhFN1Voc3lKMVBNUExMSTFKTlBfVEhoeWY2REw2UVBSRV8xenpCT2RTeDhQYXcxSjJkdVR0ZUtBY2htYWkteGkyRk53aHBYd3NiV1AyUG9lZTJPdENZRDhuMUwwN29hWkRBU2NvLXlGQ0l6eEEzV2xjbmRsdDNEWGNBb3dn0gGTAUFVX3lxTE44Vnl0bVNGcTN3dG9hWk9GOTNEeWE2RUhCZTFJUmpLblU4Y3VFOGZlWDdtUFRwcm14blphNW1ZTHRuc05WZDAwMUg1S3JidHFZTldFaThVQWlnSkNkMTZjb3RuM2F4cERiQ0hzSjVSd0tyd2RZZVNDdXVqOHYyNnVCalZuOVE5UGtyb3pCcl9hX1Jucw?oc=5",
-"outlet": "ComingSoon.net",
-"people": [
-"Jaime Pressly"
-],
-"published": "2026-12-04T19:13:42+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"My Name Is Earl"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Arrest"
-],
-"title": "My Name Is Earl Alum Jaime Pressly Arrested After Alleged L.A. Crash"
-},
 "bb5eb0b14eea": {
 "first_seen": "2026-12-06T17:30:15+00:00",
 "id": "bb5eb0b14eea",
@@ -70178,30 +70163,6 @@
 "tags": [],
 "title": "Emily Blunt flies solo on special night as husband John Krasinski makes rival Hollywood appearance"
 },
-"d9994cf324f4": {
-"first_seen": "2026-12-04T23:30:13+00:00",
-"id": "d9994cf324f4",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9COVljRC1hQlhmOGV6cEZhR25odGF3SERDSWFwcl9DUEkxODBTMTZsYUF3VUdpSF91eHhhY042WG5OYXJjYXQwT3JENTctZWh6NzRmNXh4M0c4VFZqZGhvdQ?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-04T21:15:24+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Death"
-],
-"title": "‘Cheers’ Actor Tim Cunningham Dies at 80: Remembering the Beloved Sitcom Star and Baseball Coach"
-},
 "d9bbdd11678f": {
 "first_seen": "2026-12-07T17:30:14+00:00",
 "id": "d9bbdd11678f",
@@ -73967,6 +73928,29 @@
 "summary": "",
 "tags": [],
 "title": "“The Simpsons vs The Future: The Movie”"
+},
+"e6f1af3d6b80": {
+"first_seen": "2026-12-11T23:57:04+00:00",
+"id": "e6f1af3d6b80",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261211/863164b0-44e9-42aa-a638-687263a54102_1797031118.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438782/dancing-with-the-stars-tatyana-ali-details-body-change-weight-loss?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Tatyana Ali"
+],
+"published": "2026-12-11T23:28:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Fresh Prince"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Tatyana Ali’s body has cha-cha-changed. Since competing on season 35 of Dancing With the Stars, the Fresh Prince of Bel-Air alum has noticed the impact the ballroom had on her physique. “My body...",
+"tags": [],
+"title": "Tatyana Ali Shares How DWTS Changed Her Body Amid Weight Loss"
 },
 "e6f34f0aad97": {
 "first_seen": "2026-12-09T19:00:13+00:00",
