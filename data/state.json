@@ -17828,6 +17828,27 @@
 "tags": [],
 "title": "Stephen Root Finds the Fun in Florida from GTA VI to “It’s Florida, Man.” | The Daily Show"
 },
+"30f6ae85f2ad": {
+"first_seen": "2026-12-11T16:30:12+00:00",
+"id": "30f6ae85f2ad",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Cameron-Diaz-1.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2243792-cameron-diaz-wild-new-comedy-netflix-today",
+"outlet": "ComingSoon",
+"people": [
+"Ben Schwartz"
+],
+"published": "2026-12-11T16:14:53+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Cameron Diaz is back with a new comedy that puts her in the middle of a chaotic adventure",
+"tags": [],
+"title": "Cameron Diaz & Ben Schwartz’s Wild New Netflix Movie Streams Today"
+},
 "310fca02915e": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "310fca02915e",
@@ -42940,8 +42961,8 @@
 "Conan O'Brien"
 ],
 "published": "2026-12-11T02:34:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
