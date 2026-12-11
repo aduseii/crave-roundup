@@ -26,11 +26,9 @@
 "832ed38d980f": "2026-12-09T18:00:40+00:00",
 "8a7b100aea9e": "2026-12-08T08:30:38+00:00",
 "8ae04527e9a3": "2026-12-05T01:30:32+00:00",
-"8b8b1b5557d7": "2026-12-04T19:30:38+00:00",
 "90aa33673e12": "2026-12-09T10:00:49+00:00",
 "94dd1865df70": "2026-12-06T15:30:42+00:00",
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
-"95e3ebc4e88b": "2026-12-04T19:30:38+00:00",
 "97934a327bea": "2026-12-06T20:00:32+00:00",
 "9a0ebb68e607": "2026-12-06T16:53:34+00:00",
 "9b052b745077": "2026-12-09T06:33:57+00:00",
@@ -43,11 +41,9 @@
 "b535c5b928fa": "2026-12-05T01:30:32+00:00",
 "ba094c5b76a2": "2026-12-09T17:33:28+00:00",
 "bf30fda159d3": "2026-12-11T02:00:36+00:00",
-"c225497b809a": "2026-12-04T19:30:38+00:00",
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
 "d304d4d3bba0": "2026-12-05T21:30:33+00:00",
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
-"d8e7cd8ac352": "2026-12-04T19:30:38+00:00",
 "e6f34f0aad97": "2026-12-09T19:00:34+00:00",
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
 "ec3018328271": "2026-12-08T23:30:34+00:00",
@@ -812,12 +808,6 @@
 "from_article": true,
 "model": "gemini-3.7-flash",
 "text": "'You Can See Everything' star Amanda Seyfried is set to host 'Saturday Night Live' this Saturday, with Don Toliver performing. (via TVLine)"
-},
-"c225497b809a": {
-"at": "2026-12-04T19:33:16+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Cheers' bar patron Tim Cunningham has passed away at 80. His death was reported after it was featured in the in memoriam section of SAG-AFTRA’s fall/winter magazine. 🕊️ (via Variety)"
 },
 "c247320b4e1b": {
 "at": "2026-12-07T06:38:34+00:00",
@@ -2414,10 +2404,6 @@
 "tmdbtv:saved by the bell": {
 "at": "2026-12-06T17:40:42+00:00",
 "u": "https://image.tmdb.org/t/p/w780/d0nAuGAH5EIQDLTs7dJcQOubpha.jpg"
-},
-"tmdbtv:scrubs": {
-"at": "2026-12-04T19:33:22+00:00",
-"u": "https://image.tmdb.org/t/p/w780/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
 },
 "tmdbtv:seinfeld": {
 "at": "2026-12-06T17:40:42+00:00",
@@ -11206,6 +11192,29 @@
 "summary": "",
 "tags": [],
 "title": "‘Harry Potter’ Stars John Lithgow and Nick Frost Defend “Genius” J.K. Rowling and Address Dumbledore Recasting"
+},
+"1b0f657d61a4": {
+"first_seen": "2026-12-11T20:00:15+00:00",
+"id": "1b0f657d61a4",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/My-Movie.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/features/2244104-lamorne-morris-garfield-interview",
+"outlet": "ComingSoon",
+"people": [
+"Lamorne Morris"
+],
+"published": "2026-12-11T19:44:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Garfield star Lamorne Morris spoke with ComingSoon’s Tyler Treese about the new television show. Morris spoke about putting his own spin on Garfield, the show’s tone, and more. It’s now streaming on Paramount+.",
+"tags": [
+"Interview"
+],
+"title": "Lamorne Morris Knows Imitating Lorenzo Music’s Garfield Would Be ‘Terrible’ | Interview"
 },
 "1b359d7c3ea1": {
 "first_seen": "2026-12-06T17:30:15+00:00",
@@ -27416,6 +27425,28 @@
 "tags": [],
 "title": "Is ‘Hannah Montana’ Making a Comeback? Billy Ray Cyrus Teases New Project"
 },
+"50b1b876f9aa": {
+"first_seen": "2026-12-11T20:00:15+00:00",
+"id": "50b1b876f9aa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY2U5TXFJLWxEQkNaT2NlWGUxc1dkSERZalpPSWtMZDNMS0pxcWQyWVBsNWJ6cEhPMTJBbVVTZVhqd1g4eWw5Y2dBWEZiMnpRWXNoTGJDQTFfXzJkcVMzaEk0VmJlSm91RngzSk1UT2lRaERQX2xRVm10c25qX1U?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-11T19:27:20+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert De Niro Hosts SNL : Five Storylines to Watch (S52 E8)"
+},
 "50bb808b8028": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "50bb808b8028",
@@ -32785,6 +32816,25 @@
 "Trailer"
 ],
 "title": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series"
+},
+"60db46f9f330": {
+"first_seen": "2026-12-11T20:00:15+00:00",
+"id": "60db46f9f330",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/kristian-alfonso-nbc100-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1325855/nbc100-days-of-our-lives-soap-snub-fans-react/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-11T19:50:30+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Viewers took to social media to voice their frustrations. NBC celebrated 100 years of television with the special presentation NBC100: The Live Celebration on Thursday (December 10). The honorees ranged from dramas and comedies to live sketch series to morning programming.",
+"tags": [],
+"title": "‘Days of Our Lives’ & Other Soap Fans Upset Over Apparent ‘NBC100’ Daytime Snub"
 },
 "60eb4e56bfa7": {
 "first_seen": "2026-12-11T13:00:17+00:00",
@@ -38250,6 +38300,27 @@
 "tags": [],
 "title": "From Travis Pastrana To Frankie Muniz: The Non-Racing Stars Who Have Raced In NASCAR"
 },
+"71c542cbf3df": {
+"first_seen": "2026-12-11T20:00:15+00:00",
+"id": "71c542cbf3df",
+"image": "https://www.thewrap.com/wp-content/uploads/2026/12/2.jpg?width=1024&height=576&fit=bounds",
+"kind": "article",
+"link": "https://www.thewrap.com/media-platforms/tv/nbc-100-what-you-missed-bts/",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-11T19:45:39+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "From Savannah Guthrie and Hoda Kotb embracing performer Lainey Wilson to the cue cards on hand for that \"Seinfeld\" sketch",
+"tags": [],
+"title": "‘NBC100’: 7 Things Cameras Didn’t Catch at the Network’s Star-Studded Birthday Party"
+},
 "71d634b8e91b": {
 "first_seen": "2026-12-05T01:41:34+00:00",
 "id": "71d634b8e91b",
@@ -38916,29 +38987,6 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Names the Two ‘Day Drinking’ Guests Who Outdrank Him"
-},
-"742a656d6a36": {
-"first_seen": "2026-12-04T20:00:13+00:00",
-"id": "742a656d6a36",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/GettyImages-2294192777-1-e1796412299971.jpeg?fit=970%2C550&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/who-was-tim-cunningham-cheers-actor-5588407/",
-"outlet": "Hollywood Life",
-"people": [],
-"published": "2026-12-04T19:45:43+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Cunningham was recognized for playing a bar patron on 'Cheers' for multiple episodes.",
-"tags": [
-"Death"
-],
-"title": "Who Was Tim Cunningham? 5 Things to Know About the ‘Cheers’ Actor Who Died"
 },
 "7458e1318cba": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -50893,7 +50941,7 @@
 "people": [
 "Kelsey Grammer"
 ],
-"published": "2026-12-10T15:31:00+00:00",
+"published": "2026-12-10T20:47:22+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -65723,27 +65771,6 @@
 "summary": "",
 "tags": [],
 "title": "How Law Roach Pulled Off the Red Carpet Moment of the Year: Zendaya in Archival Alexander McQueen for Dune: Part Three"
-},
-"ca73a5dcc5e5": {
-"first_seen": "2026-12-04T20:00:13+00:00",
-"id": "ca73a5dcc5e5",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/parks-and-recreation.jpg",
-"kind": "article",
-"link": "https://collider.com/parks-and-recreation-loungefly-backpack-lil-sebastian-wallet-images/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-04T20:00:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Parks and Recreation"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Get an exclusive look at Loungefly's new Parks and Recreation accessories featuring Leslie Knope, Burt Macklin and Li'l Sebastian.",
-"tags": [],
-"title": "Treat Yo’ Self With Loungefly’s New ‘Parks and Recreation’ Collection"
 },
 "caa8cbfcd924": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -80813,6 +80840,29 @@
 ],
 "title": "Zendaya revives Lady Gaga’s iconic Alexander McQueen look from ‘Bad Romance’"
 },
+"fd3d13653c22": {
+"first_seen": "2026-12-11T20:00:15+00:00",
+"id": "fd3d13653c22",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261211/8642dbb2-74a3-4109-8b91-2beaf3ad40af_1797017446.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438774/jimmy-fallon-reacts-to-justin-timberlake-documentary?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-11T19:38:48+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jimmy Fallon can't stop the feeling of being proud of Justin Timberlake. The Tonight Show Starring Jimmy Fallon host weighed in on the \"SexyBack\" singer's new Apple TV documentary Timberlake,...",
+"tags": [],
+"title": "Justin Timberlake’s BFF Jimmy Fallon Reacts to “Brutally Honest” Doc"
+},
 "fd62df398c5e": {
 "first_seen": "2026-12-05T06:30:22+00:00",
 "id": "fd62df398c5e",
@@ -81423,31 +81473,6 @@
 "summary": "",
 "tags": [],
 "title": "All the 'Dune: Part 3' press tour looks: Zendaya, Timothee Chalamet and more"
-},
-"ff79b66c7adb": {
-"first_seen": "2026-12-04T20:00:13+00:00",
-"id": "ff79b66c7adb",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/09/Jaime-Pressly-FanExpo-Chicago-2026-August-14-2026-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307302/jaime-pressly-arrested-suspicion-dui-hitting-parked-car/",
-"outlet": "TV Insider",
-"people": [
-"Jaime Pressly"
-],
-"published": "2026-12-04T19:31:16+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"My Name Is Earl"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Fresh trouble for the 'My Name Is Earl' actress. My Name is Earl star Jaime Pressly was arrested on suspicion of DUI on December 3 in Los Angeles, California. The actress allegedly hit a parked car and a wall.",
-"tags": [
-"Arrest"
-],
-"title": "Jaime Pressly Arrested on Suspicion of DUI After Allegedly Hitting a Parked Car"
 },
 "ff7a7cfdec3a": {
 "first_seen": "2026-12-07T06:30:17+00:00",
