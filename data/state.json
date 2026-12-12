@@ -41,6 +41,7 @@
 "bf30fda159d3": "2026-12-11T02:00:36+00:00",
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
 "d304d4d3bba0": "2026-12-05T21:30:33+00:00",
+"d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
 "e6f34f0aad97": "2026-12-09T19:00:34+00:00",
 "e9efdaf19c1f": "2026-12-06T12:00:38+00:00",
@@ -873,6 +874,12 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "A review of 'The Murder of JonBenét Ramsey' says Melissa McCarthy and Clive Owen 'can't save' the project, calling it a 're-enacted wiki page.' (via What's on Netflix)"
+},
+"d660bd984b4a": {
+"at": "2026-12-12T20:01:30+00:00",
+"from_article": true,
+"model": "gemini-flash-latest",
+"text": "Lamorne Morris stars as the voice of Garfield in a new animated series now streaming on Paramount+. (via Variety)"
 },
 "d6b9b1d77b19": {
 "at": "2026-12-11T00:31:01+00:00",
@@ -3664,27 +3671,6 @@
 ],
 "title": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy"
 },
-"03bd6f9e6e80": {
-"first_seen": "2026-12-05T20:00:12+00:00",
-"id": "03bd6f9e6e80",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/zendaya-berlin.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/05/zendaya-dune-part-three-berlin-premiere-leather-look/",
-"outlet": "Just Jared",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-05T19:43:49+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Zendaya is continuing to channel the world of Dune with her fashion choices! The 30-year-old actress stepped out alongside Timothee...",
-"tags": [],
-"title": "Zendaya Goes From Edgy Leather Look to Sculptural Gown at ‘Dune: Part Three’ Events in Berlin"
-},
 "03e5496bf822": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "03e5496bf822",
@@ -4631,7 +4617,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-11T22:44:11+00:00",
+"published": "2026-12-11T22:47:02+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -26316,6 +26302,27 @@
 ],
 "title": "Jimmy Kimmel says Donald Trump clips make him ‘ravenous to respond’"
 },
+"4e62d9e19009": {
+"first_seen": "2026-12-12T20:00:13+00:00",
+"id": "4e62d9e19009",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steve-martin-as-charles-haden-savage-leaning-against-a-bookcase-in-only-murders-in-the-building-season-6.jpg",
+"kind": "article",
+"link": "https://screenrant.com/only-murders-in-the-building-season-6-rotten-tomatoes-audience-score/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-12T19:52:27+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Only Murders in the Building season 6 moves the show from New York City to London, and it has now broken a Rotten Tomatoes audience score trend.",
+"tags": [],
+"title": "Only Murders In The Building Season 6 Breaks A Rotten Tomatoes Audience Trend"
+},
 "4e6d44ada255": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "4e6d44ada255",
@@ -31726,6 +31733,28 @@
 "tags": [],
 "title": "Eli Manning, ‘SNL’s’ Jane Wickline Take on ‘Reggie Dinkins’ Guest Roles (Exclusive)"
 },
+"5ef63b2e4dd3": {
+"first_seen": "2026-12-12T20:00:13+00:00",
+"id": "5ef63b2e4dd3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTGU3OVdJSndpUDJOSmphazV6WDc4dzFfM0RidGdqSWpYYlNmOG1SQ1ZwRF9vbVBtZVlOQzV1QjJtY0dFOG1QSloxMUhrSnBIdm84OHZOZ01aYTJ3LUJicThLVzRidw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Steve Carell"
+],
+"published": "2026-12-12T19:54:41+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Steve Carell Nearly Starred On A Hit Fox Sitcom 5 Years Before The Office"
+},
 "5f08a3d9bc1b": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "5f08a3d9bc1b",
@@ -32232,27 +32261,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel Trolls Trump’s Epstein Probe With Savage ‘Officer O.J.’ Zinger"
-},
-"604053204222": {
-"first_seen": "2026-12-05T20:00:12+00:00",
-"id": "604053204222",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/GettyImages-2266740821-e1796496893418.jpg?fit=3276%2C1848&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/ireland-baldwin-kids-5588545/",
-"outlet": "Hollywood Life",
-"people": [
-"Alec Baldwin"
-],
-"published": "2026-12-05T19:57:38+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Alec Baldwin's eldest daughter is officially a mom of two! Meet her adorable girls with RAC here.",
-"tags": [],
-"title": "Ireland Baldwin’s Kids: Meet Her Children With RAC"
 },
 "605e1c543031": {
 "channel_kind": "streamer",
@@ -64612,6 +64620,29 @@
 "tags": [],
 "title": "How Law Roach Pulled Off the Red Carpet Moment of the Year: Zendaya in Archival Alexander McQueen for Dune: Part Three"
 },
+"ca70fff62cb6": {
+"first_seen": "2026-12-12T20:00:13+00:00",
+"id": "ca70fff62cb6",
+"image": "https://www.tvline.com/img/gallery/steve-carell-nearly-starred-on-a-hit-fox-sitcom-5-years-before-the-office/l-intro-1796076706.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2331699/steve-carell-nearly-star-hit-fox-sitcom-titus-before-the-office/",
+"outlet": "TVLine",
+"people": [
+"Steve Carell"
+],
+"published": "2026-12-12T19:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Michael Scott is arguably Steve Carell's most character, but he almost landed a role on a different fan-favorite sitcom several years before \"The Office.\"",
+"tags": [],
+"title": "Steve Carell Nearly Starred On A Hit Fox Sitcom 5 Years Before The Office"
+},
 "caa8cbfcd924": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "caa8cbfcd924",
@@ -67684,6 +67715,29 @@
 "summary": "Florence Pugh chats with ET's Nischelle Turner at the LA premiere of 'Dune: Part 3,' in theaters on Dec. 18. The date is a big one for Florence, who will battle herself at the box office, also appearing in the highly anticipated 'Avengers:...",
 "tags": [],
 "title": "Florence Pugh Weighs In on 'DunesDay' Box Office Rivalry -- She's in Both! (Exclusive)"
+},
+"d660bd984b4a": {
+"first_seen": "2026-12-12T20:00:13+00:00",
+"id": "d660bd984b4a",
+"image": "https://variety.com/wp-content/uploads/2026/12/Garfield-S1-World-Premiere-in-LA-1000.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/",
+"outlet": "Variety",
+"people": [
+"Lamorne Morris"
+],
+"published": "2026-12-12T19:44:39+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Everybody’s favorite grumpy lasagna-loving cat Garfield is back in a new animated series on Paramount+, with Emmy-winning Lamorne Morris voicing the famous feline. “I played a clip for my daughter [Lily, who is 6], and she freaked out,” Morris told me at the show’s premiere on Dec.",
+"tags": [
+"Cancel/End"
+],
+"title": "Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’"
 },
 "d6641b43233b": {
 "channel_kind": "streamer",
