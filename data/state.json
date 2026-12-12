@@ -1,9 +1,7 @@
 {
 "alerted": {
-"0190c23771dc": "2026-12-05T01:30:32+00:00",
 "0d615faf1f7c": "2026-12-11T02:00:36+00:00",
 "0fd9261ec362": "2026-12-11T23:00:43+00:00",
-"1024fc8b7187": "2026-12-05T01:30:32+00:00",
 "1b39dac32503": "2026-12-10T18:30:37+00:00",
 "1c2530b7e739": "2026-12-11T17:33:27+00:00",
 "25f3413a70ba": "2026-12-09T15:00:42+00:00",
@@ -25,7 +23,6 @@
 "8201e084cb41": "2026-12-09T18:00:40+00:00",
 "832ed38d980f": "2026-12-09T18:00:40+00:00",
 "8a7b100aea9e": "2026-12-08T08:30:38+00:00",
-"8ae04527e9a3": "2026-12-05T01:30:32+00:00",
 "90aa33673e12": "2026-12-09T10:00:49+00:00",
 "94dd1865df70": "2026-12-06T15:30:42+00:00",
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
@@ -37,7 +34,6 @@
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
 "adf6d171cd45": "2026-12-08T22:30:43+00:00",
 "b109b15d4bc8": "2026-12-10T06:33:32+00:00",
-"b535c5b928fa": "2026-12-05T01:30:32+00:00",
 "ba094c5b76a2": "2026-12-09T17:33:28+00:00",
 "bf30fda159d3": "2026-12-11T02:00:36+00:00",
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
@@ -53,12 +49,6 @@
 "fc44bc4348c6": "2026-12-09T18:00:40+00:00"
 },
 "drafts": {
-"0190c23771dc": {
-"at": "2026-12-05T01:31:11+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Girl Meets World' star Sabrina Carpenter led a star-studded crowd at the Dior Fall 2027 fashion show at Trinity College in Dublin. Attendees included 'Atlanta' star Lakeith Stanfield, 'Russian Doll' star Greta Lee, and 'Catastrophe' star Sharon Horgan. (via Just Jared)"
-},
 "05fde6a7f4cb": {
 "at": "2026-12-06T06:35:53+00:00",
 "from_article": true,
@@ -538,12 +528,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Curb Your Enthusiasm' star Larry David joined Jimmy Kimmel for a Hanukkah bit 13 years in the making. (via LateNighter)"
-},
-"8ae04527e9a3": {
-"at": "2026-12-05T01:31:26+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Seinfeld' was nearly canceled before its premiere due to a negative research memo. The report claimed that \"no segment of the audience was eager to watch the show again\" and criticized the supporting cast. NBC executive Brandon Tartikoff also reportedly found the show to be \"too New York, too Jewish.\" (via TVLine)"
 },
 "8bf1ca9f5416": {
 "at": "2026-12-09T06:36:52+00:00",
@@ -2377,6 +2361,10 @@
 },
 "tmdbtv:parks and rec": {
 "at": "2026-12-10T06:35:44+00:00",
+"u": "https://image.tmdb.org/t/p/w780/v7FPlZuuwJZ6YwJggf3Jx5pZNAz.jpg"
+},
+"tmdbtv:parks and recreation": {
+"at": "2026-12-12T02:00:36+00:00",
 "u": "https://image.tmdb.org/t/p/w780/v7FPlZuuwJZ6YwJggf3Jx5pZNAz.jpg"
 },
 "tmdbtv:peep show": {
@@ -17562,7 +17550,7 @@
 "people": [
 "Jimmy Fallon"
 ],
-"published": "2026-12-11T01:47:55+00:00",
+"published": "2026-12-11T02:40:54+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -27439,7 +27427,7 @@
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY2U5TXFJLWxEQkNaT2NlWGUxc1dkSERZalpPSWtMZDNMS0pxcWQyWVBsNWJ6cEhPMTJBbVVTZVhqd1g4eWw5Y2dBWEZiMnpRWXNoTGJDQTFfXzJkcVMzaEk0VmJlSm91RngzSk1UT2lRaERQX2xRVm10c25qX1U?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-11T19:27:20+00:00",
+"published": "2026-12-11T19:31:57+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -38350,28 +38338,6 @@
 "tags": [],
 "title": "‘NBC100’: 7 Things Cameras Didn’t Catch at the Network’s Star-Studded Birthday Party"
 },
-"71d634b8e91b": {
-"first_seen": "2026-12-05T01:41:34+00:00",
-"id": "71d634b8e91b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOem53WThQQVFqTlVzYy1Ib3J2RXZwUTRUcUYyWTFIMDVZN2FrMi1scGZnMWdsaU5fQUJaUDdxdkRiYksyb1NlV0VybHVGbVJJUWhISkpFOEpMTnpmaENiYUxLVlZyOWhPb21UX3VTejh4Q1hMWUpXb3RtMnpLclpaaGFwSWJobTZhbGlkem1lOVlSS0ludXM4WmVjcw?oc=5",
-"outlet": "Deadline",
-"people": [
-"Olivia Colman"
-],
-"published": "2026-12-04T22:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Olivia Colman Unpacks 'Pride And Prejudice' Monologue That She Thanked Creator For"
-},
 "71db1e9921d5": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "71db1e9921d5",
@@ -49182,6 +49148,25 @@
 "tags": [],
 "title": "Stephanie Beatriz Launches Casting for Broadway-Style 'Encanto' Show on Disney Cruise Line"
 },
+"94a898973bf5": {
+"first_seen": "2026-12-12T02:00:13+00:00",
+"id": "94a898973bf5",
+"image": "https://www.tvline.com/img/gallery/classic-60s-sitcom-bewitched-had-a-crossover-with-a-hit-animated-series/l-intro-1796741080.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2339173/60s-sitcom-bewitched-crossover-animated-series-the-flintstones/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-12T01:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Once upon a time, Bewitched was able to use some of its spectacular sitcom magic to cross over with a downright iconic cartoon.",
+"tags": [],
+"title": "Classic '60s Sitcom Bewitched Had A Crossover With A Hit Animated Series"
+},
 "94bbcb4109f9": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "94bbcb4109f9",
@@ -56134,6 +56119,25 @@
 ],
 "title": "Dove Cameron Officially Joins Netflix’s Steamy ‘Yellowstone’ Replacement for Season 3"
 },
+"ac045446765c": {
+"first_seen": "2026-12-12T02:00:13+00:00",
+"id": "ac045446765c",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Family-Ties-Meredith-Baxter.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/family-ties-meredith-baxter-missed-nbc100-ill-1237248863/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-12T01:36:53+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "As generations of network stars returned to the screen for NBC100: The Live Celebration, at least one familiar face was missing. Family Ties alum Meredith Baxter, who played matriarch Elyse Keaton on the sitcom, missed the onstage reunion with her co-stars during Thursday’s special because she...",
+"tags": [],
+"title": "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”"
+},
 "ac104e2816ad": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "ac104e2816ad",
@@ -61073,6 +61077,26 @@
 "summary": "It’s time to light the lights for Hanukkah 2026! Hanukkah kicked off Friday, December 4, with many stars lighting their menorahs in celebration. “It’s the farthest to the right,” Ashton Kutcher explained of lighting the menorah in a TikTok video shared via actress Noa Tishby’s page.",
 "tags": [],
 "title": "Inside Hollywood Stars' Festive Hanukkah 2026 Celebrations: See Photos"
+},
+"bb82a4b19f41": {
+"first_seen": "2026-12-12T02:00:13+00:00",
+"id": "bb82a4b19f41",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjBEMVpJTXZveFRLYlV4dG56SW91eGpRVjZaNXo1R29ka1ZqREhiRzJuTWtrMXdiTVlodk40ZG9xSUdyLVFXdm5pbDNPSy01WnRjS3ZTdmdhb01JVHlwNHZoT19LZGxCUXplVlZLdWJ3cW5OZlZqcy00Ulp3SkU3aVRZSzdSTUdQOE9VSncwVnVGbkZIdkx2RlB3?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-12T01:52:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Classic '60s Sitcom Bewitched Had A Crossover With A Hit Animated Series"
 },
 "bb88827f021e": {
 "first_seen": "2026-12-11T06:30:13+00:00",
