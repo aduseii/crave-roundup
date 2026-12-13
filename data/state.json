@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1633,6 +1633,10 @@
 "tmdbperson:aubrey plaza": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ejtGfjOAvUHBdVc3xTIV1HtJBi9.jpg"
+},
+"tmdbperson:b.j. novak": {
+"at": "2026-12-13T20:42:16+00:00",
+"u": "https://image.tmdb.org/t/p/w300/o8Xf1khxhKGTz3QAplXD35opRA8.jpg"
 },
 "tmdbperson:ben feldman": {
 "at": "2026-12-12T17:42:56+00:00",
@@ -4632,7 +4636,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8363,8 +8367,8 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-12T22:33:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23755,7 +23759,7 @@
 "Steve Carell"
 ],
 "published": "2026-12-12T21:28:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24203,8 +24207,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-13T01:00:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26255,6 +26259,30 @@
 "summary": "Brand-new episodes come out Wednesdays at 10:30/9:30c.",
 "tags": [],
 "title": "Asking the important questions in an emergency. #BeavisandButtHead"
+},
+"4e0cb88b12ab": {
+"first_seen": "2026-12-13T20:41:46+00:00",
+"id": "4e0cb88b12ab",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1STDR3ZW5ROVViZVNOc25haUdqSU9MUDg3anJMWmpqQllXdFhlWFpxazU0R2xBUF83bzFsc0YyOFlYZ2g3b3JTVm1VaGVSdw?oc=5",
+"outlet": "IMDb",
+"people": [
+"B.J. Novak"
+],
+"published": "2026-12-13T07:25:48+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": false,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Nicolas Cage & Chris Pine to Star in Vegas Drama Series ‘American Epic’ from B.J. Novak & A24"
 },
 "4e111daf441f": {
 "channel_kind": "talk",
@@ -35358,7 +35386,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-13T13:54:56+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39662,7 +39690,7 @@
 "Reba McEntire"
 ],
 "published": "2026-12-12T22:59:55+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43776,8 +43804,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48353,7 +48381,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-13T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57258,7 +57286,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-12T22:46:35+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59801,7 +59829,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T11:12:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
