@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9299,8 +9299,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11532,7 +11532,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-13T00:32:18+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
