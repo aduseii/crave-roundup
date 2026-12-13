@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7472,8 +7472,8 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-13T00:13:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8315,8 +8315,8 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-12T22:33:47+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16185,6 +16185,32 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Helped Design Her Own Holographic Fishnet Glam"
+},
+"2b89928e1465": {
+"first_seen": "2026-12-13T20:29:00+00:00",
+"id": "2b89928e1465",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EMkxYT0s5cUh0bGg3MWxwcFBMcUlkcWFqMlFrdnhjNkxHVjdIZTFZU3ZndHZKZ2U1TWUyeTA2dG5iNG5TVWdGdktoaGFPaTBiNHRpTTZrYnpiVWpaY1NOTHVlVlY1YUF6OUN6NDRTa05kUkxuaV9Hbm9pWThyQQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Catherine O'Hara"
+],
+"published": "2026-12-13T12:12:25+00:00",
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Studio"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Seth Rogen Says 'The Studio' Season 2 Will Acknowledge Late Catherine O'Hara's Death: 'We Are a Little Anchorless'"
 },
 "2b8d6279e390": {
 "first_seen": "2026-12-09T06:30:16+00:00",
