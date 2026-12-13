@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2760,7 +2760,7 @@
 "Fran Drescher"
 ],
 "published": "2026-12-12T22:23:08+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6317,8 +6317,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T05:49:37+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9291,8 +9291,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -15933,8 +15933,8 @@
 "Damon Wayans"
 ],
 "published": "2026-12-12T22:36:24+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -20015,7 +20015,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33840,8 +33840,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34297,6 +34297,28 @@
 "summary": "He's eaten 4000+ wings for your enjoyment. Now Sean's taking a look back at all the ways to tackle the humble wing! Tomorrow at 11AM EST!",
 "tags": [],
 "title": "Sean Evans drops the ultimate WING knowledge"
+},
+"674c6458e379": {
+"first_seen": "2026-12-13T20:46:51+00:00",
+"id": "674c6458e379",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzY1bzBHVWRuZzQ1SUk3WE1uNk4xbGQ0SFpGTHdnMmVxZXR1ZENXY2FmajYwUU1pdE5nalRQSFpxanA2UU1zTWtVTWdzR1g4LXFLVC1Cd2NPTllyQnRRaVIwbFNONXoxN0ZfZmRsQU9PM05lc0hTUkt6YzJ4YXBvUkdOZU1LN2x6T2xuc1ROaVlZdw?oc=5",
+"outlet": "Deadline",
+"people": [
+"Jean Smart"
+],
+"published": "2026-12-13T18:22:00+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”"
 },
 "67539d3ffd3f": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -37833,6 +37855,30 @@
 "tags": [],
 "title": "Will Smith’s Bad Boys 5 Officially Dead on Arrival After Joe Carnahan’s AI Usage"
 },
+"73a8b889400a": {
+"first_seen": "2026-12-13T20:46:51+00:00",
+"id": "73a8b889400a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSHBUVHgyZExrZWY1cXpycHRvTHJYaXBSZ2ZfZFVCcDJfYnJ3U3NKTEhoQWdMWmhaaDBEQ1pMTHdneVh3b0hJenRLb3hKTHlTVTZZYWpfZkppMERaX3hud080WHZsV09QT1o1d3lKQTNtY0lINHAwZG9pblNwUnNRRGVDMmM1eWx6MnloQmtOaE5UUWZ0STQ2MkpvUXFxdmd2VU5fMUt3NEttUjNWdlE?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Raven-Symoné"
+],
+"published": "2026-12-13T18:15:38+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Raven-Symoné Explains Why She Got Emancipated At 16"
+},
 "73cb11a8d81f": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "73cb11a8d81f",
@@ -37902,7 +37948,7 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:01:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52281,7 +52327,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-12T21:01:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53143,7 +53189,7 @@
 "outlet": "Rolling Stone",
 "people": [],
 "published": "2026-12-13T05:16:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58637,6 +58683,28 @@
 "tags": [],
 "title": "Melissa McCarthy Gives ‘The Murder of JonBenét Ramsey’ Its Heartbeat"
 },
+"ba887b86d446": {
+"first_seen": "2026-12-13T20:46:51+00:00",
+"id": "ba887b86d446",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vWkdHVXhDLTZkdTZ0eFE0bG4yQTBZV3hGdFpVR3ZsYTJXN1FKWUl1aEJjNmxmbnpnRHFLUDVqRENoNzRaSjlyendzMWxOWnZiR19xMHozUDJSY2Q0RU5SZ29OSVE1cmlLRUxFX3VvSHpxQWJaNnl0RUlB?oc=5",
+"outlet": "Yahoo News UK",
+"people": [],
+"published": "2026-12-13T12:00:00+00:00",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The South East London palace used for Disney+ Only Murders in the Building"
+},
 "ba9ebfc18b32": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "ba9ebfc18b32",
@@ -64124,7 +64192,7 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-13T00:40:20+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70513,6 +70581,28 @@
 "tags": [],
 "title": "Taylor Swift, Zendaya and Robert Pattinson Among 2027 Golden Globe Nominees as “The Odyssey” Dominates"
 },
+"e3b8432f8ae4": {
+"first_seen": "2026-12-13T20:46:51+00:00",
+"id": "e3b8432f8ae4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDV4a05BSmtmbmd3azJlMVBXZjdGOXUtelp2OEV6c1RjZ1c4VzVqdEszNG5nUnNiUk1fSFR0eEZ2SnN2d2FnX2ZiM0NCWGV2eUhLdlp0WnlONWtQeFpfbVZaR1M5QXI0QTlDQnFNMUludThtSDFtaU96ejY4dWxoOUhFRDNpR3F5MjVNc3B3cThxOE5zN19uQ2xKTUw?oc=5",
+"outlet": "Variety Australia",
+"people": [],
+"published": "2026-12-13T08:25:33+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’"
+},
 "e3beea8185c2": {
 "first_seen": "2026-12-07T17:30:14+00:00",
 "id": "e3beea8185c2",
@@ -73269,6 +73359,28 @@
 "summary": "",
 "tags": [],
 "title": "JonBenét Ramsey Netflix series stars Melissa McCarthy & Clive Owen as parents Patsy & John Ramsey"
+},
+"ed738b742ff1": {
+"first_seen": "2026-12-13T20:46:51+00:00",
+"id": "ed738b742ff1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUx6dXdSY3RZZ29sZjBLMzNjR2x2WmVBc3QzNTE0T0xleEt3anlfUFlmbmNzdlhaSWJsaExydzB5N0gxTldUaUF2TVV0UV94ckhxNlJiR2xzTlFVTDRxLW1wU19RT2RvbThfWE1OWkpjdFY2aTd2c1IzekNJaWE1Z05pQjlKRk02enp6aVZEQ2VqVG9CTVdENGZCczZXQWc?oc=5",
+"outlet": "Variety",
+"people": [
+"Jean Smart"
+],
+"published": "2026-12-13T19:47:00+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jean Smart Calls ‘The Family Stone’ Sequel a ‘Big Fat Love Fest’ As Production Wraps: ‘It’s Extraordinary’"
 },
 "ed84d981dfa2": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -78677,8 +78789,8 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-12T22:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
