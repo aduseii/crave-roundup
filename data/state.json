@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3098,7 +3098,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-13T16:12:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6644,7 +6644,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T04:49:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11533,7 +11533,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-13T18:02:18+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15883,27 +15883,6 @@
 "tags": [],
 "title": "Jennifer Lopez, Selena Gomez and I love these ‘supremely soft’ pajamas"
 },
-"29e92904ad2f": {
-"first_seen": "2026-12-06T22:30:13+00:00",
-"id": "29e92904ad2f",
-"image": "https://www.tvline.com/img/gallery/before-the-orville-seth-macfarlane-appeared-in-two-star-trek-episodes/l-intro-1795205920.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2323592/the-orville-seth-macfarlane-star-trek-episodes/",
-"outlet": "TVLine",
-"people": [
-"Seth MacFarlane"
-],
-"published": "2026-12-06T21:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Seth McFarlane is a major \"Star Trek\" fan, and he actually managed to make it onto \"Enterprise\" long before making his own sci-fi space adventure.",
-"tags": [],
-"title": "Before The Orville, Seth MacFarlane Appeared In Two Star Trek Episodes"
-},
 "29eb7f94bf80": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "29eb7f94bf80",
@@ -15985,8 +15964,8 @@
 "Damon Wayans"
 ],
 "published": "2026-12-12T22:36:24+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29042,26 +29021,6 @@
 "tags": [],
 "title": "Elaine Hendrix and Lisa Ann Walter Returned to ‘The Parent Trap’ Set in Polished Pants That Are Easy to Copy"
 },
-"564b53d2d4df": {
-"first_seen": "2026-12-06T22:30:13+00:00",
-"id": "564b53d2d4df",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGdJdU1vU2V4Wnl6Y1BKZFp5VUdmNDZpTXBpa01SVVgwN0IwXzJQQkZxYkdwRGpPMnVHNlJLU0drM21RRmRiYUp4d29kUHVnc2RHQV93TTNpY1pIazk4YXNvMlhZdExONEVaUE1Lb0FlQU8xLW1Pa1RfRV9nNUlwM0VmNTBWdUs1eHVpdDBoNA?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-06T22:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Joseph Gordon-Levitt Guest-Starred In Four Episodes Of This Hit '90s Sitcom"
-},
 "564f9b74303b": {
 "first_seen": "2026-12-08T12:00:16+00:00",
 "id": "564f9b74303b",
@@ -35592,7 +35551,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-13T13:54:56+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39364,6 +39323,28 @@
 "summary": "",
 "tags": [],
 "title": "\"Another pretend award for Captain Kangaroo\": Jimmy Kimmel takes a swipe at Trump after POTUS receives honorary FBI special agent title"
+},
+"771bc6463b9e": {
+"first_seen": "2026-12-13T22:30:53+00:00",
+"id": "771bc6463b9e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkpiSnh1YURUWWxzdGhoUjE4MU95bS1NUTlnY1dUQ0JqdUx5UURhTjFST1dIMEpqV04xZXExdjQzZHdpMVZ2aEUycjdDXzJtbkNYajB5R0gxZDhWSnFTNC12bGoyYkdBMG93VlFYY3pNZkx5cUtrWnZxSFZaWEc2MVptZTBna1hPTG5JRVpFVmhLUFlnLXFMNVZ3LVl4ajRKcmc?oc=5",
+"outlet": "Deadline",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-13T22:25:00+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More"
 },
 "772df46b2008": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -51154,6 +51135,28 @@
 "tags": [],
 "title": "Author Robert Greene on guiding men away from the manosphere with a push to better themselves"
 },
+"9de24def6728": {
+"first_seen": "2026-12-13T22:30:53+00:00",
+"id": "9de24def6728",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmtOaFo4Q2NVaTZIb3N4XzFQb1NqSnplNkhHbm9vNWRNVFloNENIcjY3bWNUTndsSDFpOU9yNFlBTjFxQlpYY1liZEtnTEZ0VkxoYXgyb00tOWctSkNOLXh5T3V5R2hjWGRsODFEOVFMX3pVaHJoWUVqWlJrelNMZGNRUmlUV0kwRG12NjhBdV9CV1lwZ3dNaW5DMDlPRjZaT3NTc0VXTFJFc2hfS0FPNmM3NWppOE44aXc?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-13T22:15:31+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Katherine Schwarzenegger Wears Mom Maria Shriver's 27-Year-Old Dress to NBC Event With Chris Pratt"
+},
 "9e1382b976bb": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "9e1382b976bb",
@@ -52134,27 +52137,6 @@
 "summary": "Jon Stewart weighs in on the ongoing Jensen Huang and Nvidia investigation and the profit-obsessed AI race. Desi Lydic comments on conservative media's angry yet aroused reaction to AOC's Senate bid.",
 "tags": [],
 "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race | The Daily Show"
-},
-"a215e6be6e96": {
-"first_seen": "2026-12-06T22:30:13+00:00",
-"id": "a215e6be6e96",
-"image": "https://www.tvline.com/img/gallery/joseph-gordon-levitt-guest-starred-in-four-episodes-of-this-hit-90s-sitcom/l-intro-1796315185.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2334945/joseph-gordon-levitt-four-episodes-90s-sitcom-roseanne/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-06T22:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"3rd Rock from the Sun"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Before he hit the big time in Hollywood - and even before 3rd Rock From the Sun - Joseph Gordon-Levitt cut his teeth on another iconic sitcom.",
-"tags": [],
-"title": "Joseph Gordon-Levitt Guest-Starred In Four Episodes Of This Hit '90s Sitcom"
 },
 "a219d7efa86d": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -70576,7 +70558,7 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:58:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70740,7 +70722,7 @@
 "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVVVOSlU0VEo4eG5RRUtKYTl2SE94Wkt5UWttQW41azBUa0xnS2VGSmxFWmp1X0lGLXMtcGY1eHljMXZ1X0tITlp3ME4tOGVaU29aQlhEM1VvVnlRa3BMd0gyX01Sdy1MMjNNTHg4UFNreE5aaldjemhwaHpiaUt0MA?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-13T07:26:04+00:00",
+"published": "2026-12-13T07:26:28+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -74007,7 +73989,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T04:55:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76535,7 +76517,7 @@
 "people": [
 "Rob Lowe"
 ],
-"published": "2026-12-13T20:37:30+00:00",
+"published": "2026-12-13T20:41:56+00:00",
 "query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
