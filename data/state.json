@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1429,6 +1429,10 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/abbott-elementary-quinta-brunson-disneyland-janine-gregory-1236770479/": {
 "at": "2026-12-08T06:36:12+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FM1_4900.jpg?w=1440&h=810&crop=1"
+},
+"og:https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/": {
+"at": "2026-12-13T20:37:11+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Buce-Cambell-Lee-Majors-getty-H-2026.png?w=1296&h=730&crop=1"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/david-letterman-conan-obrien-joke-tonight-show-nbc-100-1236774589/": {
 "at": "2026-12-11T06:35:44+00:00",
@@ -3127,8 +3131,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -5355,8 +5359,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T06:03:59+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6309,8 +6313,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T05:49:37+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39656,7 +39660,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-13T02:52:25+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47833,6 +47837,27 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners"
+},
+"945ef522eb45": {
+"first_seen": "2026-12-13T20:36:40+00:00",
+"id": "945ef522eb45",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-13T20:34:36+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Majors, known for his roles in 'The Big Valley,' 'The Six Million Dollar Man' and 'The Fall Guy,' died Saturday at age 87.",
+"tags": [],
+"title": "Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: “The Man Earned His Stripes”"
 },
 "9467557da7ff": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -56372,8 +56397,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T10:30:18+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70048,8 +70073,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T07:26:04+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
