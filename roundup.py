@@ -46,6 +46,7 @@ FRESH_HOURS = 720      # default: stories published more than 30 days ago are ne
 BREAKING_ALERT_HOURS = 6   # default: only stories this new trigger a Telegram alert
 REPEAT_HOURS = 720     # a story shown in a roundup isn't shown again for 30 days
 BREAKING_PAGE_HOURS = 24
+LIVE_PAGE_HOURS = 12    # the Live tab: every comedy story first seen in this window, newest first
 SECTION_CAP = 40       # stories shown per section before "More"
 MAX_ALERTS = 5         # Telegram alerts per run; remaining stories retry next run
 
@@ -547,7 +548,7 @@ def watch_queries(wl: Watchlist, batch: int) -> list[str]:
     return [" OR ".join(names[i:i + batch]) for i in range(0, len(names), batch)]
 
 
-def collect(mode: str, cfg: dict, wl: Watchlist) -> tuple[list[dict], list[dict]]:
+def collect(mode: str, cfg: dict, wl: Watchlist, cursor: int = 0) -> tuple[list[dict], list[dict]]:
     items: list[dict] = []
     health: list[dict] = []
 
@@ -590,9 +591,15 @@ def collect(mode: str, cfg: dict, wl: Watchlist) -> tuple[list[dict], list[dict]
     pause = float(gn.get("pause_seconds", 1.0))
     # (query, topical): topical searches are comedy-specific, so every result counts
     queries = [(q, True) for q in gn.get("breaking_queries", [])]
+    rest = ([(q, True) for q in gn.get("queries", [])]
+            + [(q, False) for q in watch_queries(wl, int(gn.get("watchlist_batch", 6)))])
     if mode != "breaking":
-        queries = ([(q, True) for q in gn.get("queries", [])] + queries
-                   + [(q, False) for q in watch_queries(wl, int(gn.get("watchlist_batch", 6)))])
+        queries = rest[:len(gn.get("queries", []))] + queries + rest[len(gn.get("queries", [])):]
+    elif rest:
+        # Breaking checks also walk through the topical and watchlist searches a few at a time, so
+        # every show and name is searched several times an hour instead of only at the roundups.
+        n = min(len(rest), max(0, int(gn.get("breaking_rotation", 6))))
+        queries += [rest[(cursor + i) % len(rest)] for i in range(n)]
     log(f"Google News ({len(queries)} searches)")
     for q, topical in queries:
         record("search", q, lambda q=q, t=topical: fetch_gnews(gn, q, t))
@@ -1719,7 +1726,7 @@ body.has-sel #tray{transform:none}
 nav.bottom{display:none}
 @media (max-width:720px){
 .tabs{display:none}
-nav.bottom{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:11;height:calc(var(--nav) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--paper);border-top:1px solid var(--rule)}
+nav.bottom{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:11;height:calc(var(--nav) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--paper);border-top:1px solid var(--rule)}
 nav.bottom a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:var(--slate);font-size:11px;font-weight:700;-webkit-tap-highlight-color:transparent}
 nav.bottom a svg{width:24px;height:24px}
 nav.bottom a.on{color:var(--crave-ink)}
@@ -1799,6 +1806,7 @@ MAKER = """
 _SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>'
 ICONS = {
     "home": _SVG.format('<path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/>'),
+    "live": _SVG.format('<circle cx="12" cy="12" r="2"/><path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/>'),
     "bolt": _SVG.format('<path d="M13 3L5 14h6l-1 7 8-11h-6z"/>'),
     "pen": _SVG.format('<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
     "archive": _SVG.format('<rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v11a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8M10 12h4"/>'),
@@ -1849,7 +1857,7 @@ def chip_for(c: dict) -> str:
 
 
 DEFAULT_DESC = "Comedy TV news for Sitcom Crave, gathered every morning and evening."
-TABS = (("latest", "Latest", "Today", "index.html", "home"), ("breaking", "Breaking", "Breaking", "breaking.html", "bolt"),
+TABS = (("latest", "Latest", "Today", "index.html", "home"), ("live", "Live", "Live", "live.html", "live"), ("breaking", "Breaking", "Breaking", "breaking.html", "bolt"),
         ("captions", "Captions", "Captions", "captions.html", "pen"), ("archive", "Archive", "Archive", "archive.html", "archive"))
 
 
@@ -2178,12 +2186,53 @@ def breaking_clusters(state: dict, now: dt.datetime) -> list[dict]:
     return clusters
 
 
+def live_clusters(state: dict, now: dt.datetime) -> list[dict]:
+    """Every comedy story first seen in the last LIVE_PAGE_HOURS, newest first, between roundups."""
+    cutoff = now - dt.timedelta(hours=LIVE_PAGE_HOURS)
+    items = [it for it in state["items"].values()
+             if it.get("relevant") and not it.get("rehash")
+             and (parse_iso(it["first_seen"]) or now) >= cutoff and is_fresh(it, now, 72)]
+    clusters = build_clusters(items)
+    clusters.sort(key=lambda c: (c["first_seen"], c["time"]), reverse=True)
+    return clusters
+
+
+def write_live_page(clusters: list[dict], now: dt.datetime) -> None:
+    newest = iso(clusters[0]["first_seen"]) if clusters else ""
+    feed = [{"id": c["key"], "title": c["primary"]["title"], "url": c["sources"][0][1] if c["sources"] else "",
+             "outlet": c["sources"][0][0] if c["sources"] else "", "time": iso(c["time"]),
+             "seen": iso(c["first_seen"])} for c in clusters[:60]]
+    write_text(DOCS_DIR / "live.json", json.dumps({"checked": iso(now), "newest": newest, "stories": feed},
+                                                  ensure_ascii=False))
+    body = ['<div class="intro"><h1>Live</h1>',
+            f"<p>Every comedy story the moment it's picked up, newest first. Last checked {clock(now)} GMT. "
+            "Checks run every couple of minutes; this page refreshes itself when something new lands.</p></div>"]
+    if clusters:
+        rows = []
+        for c in clusters:
+            seen = c["first_seen"]
+            when = f"{ago(c['time'], now)} · seen {clock(seen)}"
+            rows.append(cluster_html(c, now, when=when))
+        inner = "\n".join(rows)
+    else:
+        inner = '<p class="empty">Nothing new in the last few hours.</p>'
+    body.append(section("live", f"Last {LIVE_PAGE_HOURS} hours", len(clusters), inner))
+    body.append("<script>(function(){var newest=" + json.dumps(newest) + ";"
+                "function check(){if(document.hidden||!window.fetch||document.querySelector('.item.sel'))return;"
+                "fetch('live.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null})"
+                ".then(function(d){if(d&&d.newest&&d.newest!==newest)location.reload()}).catch(function(){})}"
+                "setInterval(check,60000);document.addEventListener('visibilitychange',check);})();</script>")
+    write_text(DOCS_DIR / "live.html",
+               page("Live: Sitcom Crave Roundup", "\n".join(body), active="live", banner=True,
+                    desc=f"Every comedy TV story from the last {LIVE_PAGE_HOURS} hours, newest first."))
+
+
 def write_breaking_page(clusters: list[dict], now: dt.datetime) -> None:
     feed = breaking_feed(clusters)
     write_text(DOCS_DIR / "breaking.json", json.dumps({"checked": iso(now), "stories": feed}, ensure_ascii=False))
     body = ['<div class="intro"><h1>Breaking</h1>',
             f"<p>Deaths, renewals, cancellations, exits and revivals, newest first. "
-            f"Last checked {clock(now)} GMT. Target: checks every 5 minutes, subject to scheduler delays.</p></div>"]
+            f"Last checked {clock(now)} GMT. Checks run every couple of minutes.</p></div>"]
     if clusters:
         rows = []
         for c in clusters:
@@ -2412,7 +2461,12 @@ def run(mode: str) -> int:
     refilter(state, wl, cfg)
     log(f"{mode} run at {iso(now)}")
 
-    raw, health = collect(mode, cfg, wl)
+    cursor = int(state.get("gn_cursor", 0))
+    raw, health = collect(mode, cfg, wl, cursor)
+    if mode == "breaking":
+        gn = cfg.get("google_news", {})
+        total = len(gn.get("queries", [])) + len(watch_queries(wl, int(gn.get("watchlist_batch", 6))))
+        state["gn_cursor"] = (cursor + int(gn.get("breaking_rotation", 6))) % max(1, total)
     added = merge(state, raw, wl, now)
     prune(state, now)
     DRAFTS = state["drafts"]  # prune made a fresh dict; keep writing into the one that gets saved
@@ -2451,6 +2505,15 @@ def run(mode: str) -> int:
     if fresh or added or mode != "breaking" or not (DOCS_DIR / "breaking.html").exists():
         fill_images(clusters, limit=15)
     write_breaking_page(clusters, now)
+    live = live_clusters(state, now)
+    if added or mode != "breaking" or not (DOCS_DIR / "live.html").exists():
+        fill_images(live, limit=25)
+    write_live_page(live, now)
+    try:  # tells the workflow whether this check found anything worth publishing straight away
+        (Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "roundup_changed").write_text(
+            "1" if (added or sent or mode != "breaking") else "0")
+    except OSError:
+        pass
     write_text(DOCS_DIR / "status.json", json.dumps({"checked": iso(now_utc()), "mode": mode,
         "sources": len(health), "healthy": sum(1 for h in health if h["ok"]),
         "failed": [h["name"] for h in health if not h["ok"]], "fetched": len(raw),

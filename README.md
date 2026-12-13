@@ -4,7 +4,9 @@ A plain website that gathers comedy TV news for Sitcom Crave and hands picked st
 
 - **Morning roundup** around 7am GMT: overnight news, anniversaries (birthdays, death anniversaries, premieres, finales), upcoming premieres.
 - **Evening roundup** around 6pm GMT: only what's new since the morning.
-- **Breaking check** every 30 minutes: deaths, cancellations and endings, renewals, exits, arrests, revivals. Sends a Telegram alert if set up, and updates the Breaking page.
+- **Live checks every 2 minutes** (Dec 2026): cron-job.org starts a run every 30 minutes, and each run keeps checking every 2 minutes until the next one takes over. Each check reads every trade feed, the breaking Google News searches, and the next few topical and watchlist searches in rotation, so every show and name is searched several times an hour.
+- **Live tab:** every comedy story from the last 12 hours, newest first, the moment it's picked up. The page reloads itself when something new lands (unless you have stories ticked).
+- **Breaking alerts:** deaths, cancellations and endings, renewals, exits, arrests, revivals. Sends a Telegram alert if set up, and updates the Breaking page.
 
 Instagram, X and captions are handled by the Grok bot, not this site.
 
@@ -29,7 +31,7 @@ Posted marks and the header line are saved in your browser, so they're per devic
 
 ### On iPhone
 
-- The tab bar sits at the bottom: **Today**, **Breaking**, **Captions**, **Archive**.
+- The tab bar sits at the bottom: **Today**, **Live**, **Breaking**, **Captions**, **Archive**.
 - The action bar slides up above it once you tick a story: **Copy**, **Open Grok**, **Share**, **Posted**.
 - **Share** opens the iPhone share sheet, so you can send the packet straight to the Grok app.
 - To get it as an app: open the site in Safari, tap **Share → Add to Home Screen**. (Posted marks and hidden stories saved in the home-screen app are separate from the ones in Safari.)

@@ -27,7 +27,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
 
@@ -64,36 +64,54 @@ jobs:
           V_TMDB_API_KEY: ${{ vars.TMDB_API_KEY != '' }}
         run: env | grep -E '^(S|V)_' | sort
 
-      - name: Run the roundup
+      - name: Run the roundup, then keep checking every 2 minutes
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAMBOT || secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN || secrets.BOT_TOKEN || secrets.TELEGRAM }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
-        run: python roundup.py "${{ steps.mode.outputs.mode }}"
-
-      - name: Save pages and data
-        env:
           MODE: ${{ steps.mode.outputs.mode }}
         run: |
+          # cron-job.org starts this every 30 minutes. Instead of one check and done, an "auto" run
+          # keeps checking every 2 minutes until just before the next one starts, so a story is
+          # picked up (and alerted on Telegram) within minutes of being published.
           git config user.name "roundup-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data docs
-          if git diff --cached --quiet; then
-            echo "Nothing new to save"
-            exit 0
-          fi
-          git commit -m "$(cat "$RUNNER_TEMP/roundup_mode" 2>/dev/null || echo $MODE) roundup $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do
-            if git pull --rebase --quiet; then
-              git push && exit 0
-            else
-              # another run saved first while this one was working: keep theirs, drop this run's copy
-              git rebase --abort || true
-              git fetch --quiet origin main && git reset --hard --quiet origin/main
-              echo "Another run already saved newer results; nothing more to save."
-              exit 0
-            fi
-            sleep 5
+          INTERVAL=120
+          STOP_AT=$(( $(date +%s) + 26 * 60 ))
+          LAST_PUSH=0
+
+          save() {
+            git add -A data docs
+            if git diff --cached --quiet; then echo "Nothing new to save"; return 0; fi
+            git commit -q -m "$(cat "$RUNNER_TEMP/roundup_mode" 2>/dev/null || echo $MODE) roundup $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do
+              if git pull --rebase --quiet; then
+                git push -q && LAST_PUSH=$(date +%s) && return 0
+              else
+                # another run saved first while this one was working: keep theirs, drop this run's copy
+                git rebase --abort || true
+                git fetch --quiet origin main && git reset --hard --quiet origin/main
+                echo "Another run already saved newer results."
+                return 0
+              fi
+              sleep 5
+            done
+            return 1
+          }
+
+          RUN_MODE="$MODE"
+          while :; do
+            echo "::group::Check at $(date -u +%H:%M:%S) ($RUN_MODE)"
+            echo 0 > "$RUNNER_TEMP/roundup_changed"
+            python roundup.py "$RUN_MODE" || echo "This check failed; trying again next round"
+            CHANGED=$(cat "$RUNNER_TEMP/roundup_changed" 2>/dev/null || echo 1)
+            # publish at once when something new came in; otherwise refresh the "last checked" time every 10 minutes
+            if [ "$CHANGED" = "1" ] || [ $(( $(date +%s) - LAST_PUSH )) -ge 600 ]; then save || true; fi
+            echo "::endgroup::"
+            [ "$MODE" = "auto" ] || break
+            [ $(( $(date +%s) + INTERVAL )) -lt "$STOP_AT" ] || break
+            sleep $INTERVAL
+            RUN_MODE=auto
           done
-          exit 1
+          save || true
