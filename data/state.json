@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6640,8 +6640,8 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T04:49:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8031,8 +8031,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8324,7 +8324,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-13T01:00:12+00:00",
-"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8781,8 +8781,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T06:24:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38112,8 +38112,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:01:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39921,7 +39921,7 @@
 "Reba McEntire"
 ],
 "published": "2026-12-12T22:59:55+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43796,7 +43796,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "'Young Sheldon': Annie Potts Criticizes Media Coverage of Her Critiques"
+"title": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’"
 },
 "852d9a93ec3d": {
 "channel_kind": "talk",
@@ -48724,7 +48724,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-13T05:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57576,30 +57576,6 @@
 "tags": [],
 "title": "Taylor Swift, Zendaya and Robert Pattinson Among 2027 Golden Globe Nominees as The Odyssey Dominates"
 },
-"b4cc8ab44af3": {
-"first_seen": "2026-12-06T22:00:13+00:00",
-"id": "b4cc8ab44af3",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/06/snl-header.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/snl-kate-mckinnon-bowen-yang-jensen-huang-nvidia-scandal",
-"outlet": "AV Club",
-"people": [
-"Bowen Yang"
-],
-"published": "2026-12-06T15:09:57+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live",
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kate McKinnon and Bowen Yang were kind enough to swing by Studio 8H for last night's <i>Saturday Night Live</i> to lampoon Nvidia CEO Jensen Huang's recent Senate hearing.",
-"tags": [],
-"title": "Kate McKinnon gave Bowen Yang's Jensen Huang a grillin' on last night’s SNL"
-},
 "b522809b8351": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "b522809b8351",
@@ -57673,7 +57649,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-12T22:46:35+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58845,25 +58821,6 @@
 "Interview"
 ],
 "title": "Miley Cyrus’ sister reveals dramatic lengths singer took to avoid fallout at her wedding"
-},
-"b9a11a847107": {
-"first_seen": "2026-12-06T22:00:13+00:00",
-"id": "b9a11a847107",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/05/line-of-fire.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/line-of-fire-nbc-peter-krause-hope-davis-joshua-safran",
-"outlet": "AV Club",
-"people": [],
-"published": "2026-12-06T17:00:04+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Hope Davis and Peter Krause lead the fun, no-frills NBC procedural with a <I>Gossip Girl</I> pedigree.",
-"tags": [],
-"title": "Give Line Of Fire's blend of intense political drama and dysfunctional-family comedy a shot"
 },
 "b9db79811c18": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -60282,7 +60239,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T11:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64143,30 +64100,6 @@
 "tags": [],
 "title": "Ariana Grande Breaks Her Historic Tie With Justin Bieber And Rihanna"
 },
-"cb5b1d3531b7": {
-"first_seen": "2026-12-06T22:00:13+00:00",
-"id": "cb5b1d3531b7",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/GettyImages-2308186192-e1796589490304.jpg?fit=3000%2C1695&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/kelsey-grammer-health-addiction-recovery-5588664/",
-"outlet": "Hollywood Life",
-"people": [
-"Kelsey Grammer",
-"Jane Leeves"
-],
-"published": "2026-12-06T21:43:56+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Frasier"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kelsey Grammer has spoken openly about addiction and recovery. Learn more as Jane Leeves recalls the ‘Frasier’ cast’s intervention.",
-"tags": [],
-"title": "Kelsey Grammer’s Health: His Addiction History & Recovery Updates"
-},
 "cb6d22e4c0fa": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "cb6d22e4c0fa",
@@ -65017,30 +64950,6 @@
 "summary": "",
 "tags": [],
 "title": "Only Murders In London: 5 Reasons To Watch Selena Gomez, Steve Martin & Martin Short’s New Mystery"
-},
-"ce3508648e9a": {
-"first_seen": "2026-12-06T22:00:13+00:00",
-"id": "ce3508648e9a",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOHhqTTd1UXpkeWZFcW9BdndpdGZIVzlOZmF1TzhYWVY4VUNORE5Zc0x6MEh3a2I1aUVRRlpfUVdhV05qenBvN1VHRjd1eDJxai1yUWNnUWIxUFNaZk9YR2hkcUNyOUszUXl5T1FWcEZ2Yl90QVBXYnpOWXBPMkY2Nw?oc=5",
-"outlet": "Vulture",
-"people": [
-"Bowen Yang"
-],
-"published": "2026-12-06T21:51:29+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kate McKinnon and Bowen Yang Reunite in the SNL Cold Open"
 },
 "ce45669180de": {
 "channel_kind": "talk",
@@ -70574,8 +70483,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:58:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72339,8 +72248,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T06:08:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77744,8 +77653,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
