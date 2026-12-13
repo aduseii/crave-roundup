@@ -1,6 +1,7 @@
 {
 "alerted": {
 "0d615faf1f7c": "2026-12-11T02:00:36+00:00",
+"0f9c61929852": "2026-12-13T00:30:38+00:00",
 "0fd9261ec362": "2026-12-11T23:00:43+00:00",
 "1b39dac32503": "2026-12-10T18:30:37+00:00",
 "1c2530b7e739": "2026-12-11T17:33:27+00:00",
@@ -86,6 +87,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'New Girl' star Lamorne Morris will voice the lead character in the new Paramount+ series 'Garfield'. He discussed why he wanted the role during an appearance on 'CBS Mornings'. (via CBS News Entertainment)"
+},
+"0f9c61929852": {
+"at": "2026-12-13T00:31:25+00:00",
+"from_article": false,
+"model": "gemini-flash-latest",
+"text": "A new report explores whether 'The Office' is getting a reboot. (via Parade Magazine)"
 },
 "0fd9261ec362": {
 "at": "2026-12-11T23:02:36+00:00",
@@ -7395,6 +7402,30 @@
 "Interview"
 ],
 "title": "Jimmy Kimmel Addresses How Donald Trump Has Completely Changed His Retirement Plans"
+},
+"0f9c61929852": {
+"first_seen": "2026-12-13T00:30:12+00:00",
+"id": "0f9c61929852",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Rd19hazZnS0Y1SUY4SzVaNXhEQ0FfWFJKWkN0QjNQUXZfV2hxTFFBbVM4c3JrUFAwSFNHeGdqNEhEZVNBYzBNaDd4UFNmZVJhaFFWYUhqZHBpUjh6UXBoeVNR?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-13T00:13:00+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Is ‘The Office’ Getting a Reboot?"
 },
 "0fa4295da8e2": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -26859,25 +26890,6 @@
 "tags": [],
 "title": "I’m a Very Good Gift-Giver, and I Found the 27 Best Holiday Presents, Including Jennifer Aniston-Used Skin Care"
 },
-"4ff8a69e0dda": {
-"first_seen": "2026-12-06T00:27:05+00:00",
-"id": "4ff8a69e0dda",
-"image": "https://www.tvline.com/img/gallery/the-diplomat-star-keri-russell-had-a-brief-role-on-one-of-the-biggest-sitcoms-of-the-90s/l-intro-1796302151.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2334597/the-diplomat-keri-russell-beloved-90s-sitcom-boy-meets-world/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-05T23:52:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "The road from The Mickey Mouse Club to The Diplomat was a long one for Keri Russell - and it involved a stop-off at one of the most popular sitcoms of the '90s.",
-"tags": [],
-"title": "The Diplomat Star Keri Russell Had A Brief Role On One Of The Biggest Sitcoms Of The '90s"
-},
 "502e2ca19bbd": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -27035,6 +27047,30 @@
 "Upcoming"
 ],
 "title": "Timothée Chalamet & Zendaya premiere new 'Dune' in Paris"
+},
+"50a9985f58a4": {
+"first_seen": "2026-12-13T00:30:12+00:00",
+"id": "50a9985f58a4",
+"image": "https://deadline.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/joe-carnahan-ai-invaluable-writing-bad-boys-5-1237248992/",
+"outlet": "Deadline",
+"people": [
+"Will Smith",
+"Martin Lawrence"
+],
+"published": "2026-12-13T00:18:58+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "As Will Smith and Martin Lawrence await orders for their next Bad Boys mission, the franchise is turning to AI for some assistance. Joe Carnahan, who co-wrote the 2020 third installment Bad Boys for Life, recently revealed that he’s penning Bad Boys 5 and noted that AI “has been invaluable” in...",
+"tags": [
+"Interview"
+],
+"title": "Joe Carnahan Says AI Was “Invaluable” In Writing ‘Bad Boys 5’ In Less Than A Month, But Acknowledges “The Danger” Of AI"
 },
 "50b1b876f9aa": {
 "first_seen": "2026-12-11T20:00:15+00:00",
@@ -56704,30 +56740,6 @@
 "tags": [],
 "title": "The roast of Peter Griffin"
 },
-"aff2bab845b0": {
-"first_seen": "2026-12-06T00:27:05+00:00",
-"id": "aff2bab845b0",
-"image": "https://deadline.com/wp-content/uploads/2026/12/NUP_212487_00002.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-06T00:13:14+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live",
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "As Amanda Seyfried makes her Saturday Night Live hosting debut this weekend, she’s overcoming one of her biggest fears. Ahead of tonight’s episode of the NBC sketch comedy show, which also features musical guest Don Toliver, the Oscar nominee explained that she’s turned down the show “quite a bit...",
-"tags": [
-"Interview"
-],
-"title": "Amanda Seyfried Explains Why She Turned Down ‘SNL’ Hosting Spot “Quite A Bit Of Times”: “One Of My Biggest Fears”"
-},
 "b0008ccd0a34": {
 "first_seen": "2026-12-10T17:00:14+00:00",
 "id": "b0008ccd0a34",
@@ -73730,6 +73742,29 @@
 "tags": [],
 "title": "\"This is my GTA 6\": Kate McKinnon returns to SNL as Elizabeth Warren to grill Bowen Yang’s Jensen Huang"
 },
+"eb2a80e91a9d": {
+"first_seen": "2026-12-13T00:30:12+00:00",
+"id": "eb2a80e91a9d",
+"image": "https://www.tvline.com/img/gallery/before-ted-lasso-brett-goldstein-starred-in-david-hasselhoffs-british-comedy-show/l-intro-1796139914.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2317857/ted-lasso-brett-goldstein-david-hasselhoff-british-comedy-show-hoff-the-record/",
+"outlet": "TVLine",
+"people": [
+"Brett Goldstein"
+],
+"published": "2026-12-12T22:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ted Lasso"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Ted Lasso turned Brett Goldstein into a household name, but five years earlier, he was palling around with the Hoff himself in a hilarious mockumentary.",
+"tags": [],
+"title": "Before Ted Lasso, Brett Goldstein Starred In David Hasselhoff's British Comedy Show"
+},
 "eb2b5a324551": {
 "first_seen": "2026-12-08T08:30:15+00:00",
 "id": "eb2b5a324551",
@@ -78556,26 +78591,6 @@
 "summary": "Lily Collins explains why she didn't keep any of her 'Emily in Paris' costumes while chatting with ET's Emily Curl at the premiere of the shows final season, streaming Dec. 24 on Netflix.",
 "tags": [],
 "title": "Lily Collins DIDN'T Save Any 'Emily in Paris' Costumes for Her Daughter! (Exclusive)"
-},
-"fad966d21030": {
-"first_seen": "2026-12-06T00:00:13+00:00",
-"id": "fad966d21030",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2l0TGl3NzZHdFlGZW91eHdPTmxPazh5VFJiSkw1TDFFUU96YW5hWFIwaHdVb3ZQYWE1ZnR3bnVlTHU5R0o0bUIycVV2NUFualJyMWJaOUctMEtRbmlmNWVMX2pOeWlhRFpoMl9XRVlGT0FuZS13NTMyV0REdjBObmVFX3RUWmYtUmZTWHQ3UzNXYU9xa3dv?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-05T23:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "The Diplomat Star Keri Russell Had A Brief Role On One Of The Biggest Sitcoms Of The '90s"
 },
 "fae5ba0e5c5c": {
 "first_seen": "2026-12-11T06:30:13+00:00",
