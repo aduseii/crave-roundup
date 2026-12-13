@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9295,8 +9295,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11529,7 +11529,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-13T14:32:18+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69264,6 +69264,28 @@
 "tags": [],
 "title": "Ted Lasso (2020)"
 },
+"de555c7b436d": {
+"first_seen": "2026-12-13T21:00:19+00:00",
+"id": "de555c7b436d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm9GNGxnXzJfZ0Z1eW1tb2pQVTBXSFFnSFMzWm1mXzJ2SzdhWWFrNEp4bUh2cENHWUNqVnNjOFVFRFdDRWx3SHhDS2puUnV5MG53NjE5X25JcUFDOE5ObXB3Xy0xUEc0WERYaUROU3VmZUF3N3RLNEQ3NzZhZDl5NFV6aHBJT2hCVTRZUnhZM3d2d00?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Orlando Brown"
+],
+"published": "2026-12-13T18:43:39+00:00",
+"query": "\"Anneliese van der Pol\" OR \"Orlando Brown\" OR \"Kyle Massey\" OR \"Vincent Martella\" OR \"Imani Hakim\" OR \"Tequan Richmond\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Chiefs’ George Karlaftis Poised to ‘Feast’ Against Former Teammate Orlando Brown Jr."
+},
 "de5def89710a": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-07T06:30:17+00:00",
@@ -70591,28 +70613,6 @@
 "Interview"
 ],
 "title": "Zendaya Calls Tom Holland Her ‘Husband' for the First Time During Sweet Interview"
-},
-"e30ed64afb7e": {
-"first_seen": "2026-12-06T21:00:13+00:00",
-"id": "e30ed64afb7e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGZSTzk5MWxDV3VjY2Jvdll1N2hncC1pWDlmQ2lRLXJnZUlFMUFHdFhlMmVLOGpTNUQwdUVuMWdEV3FpdURQbFZnYUJZS1pGUU9XMkFjZ2lWQ2s2ajFPckd5VUIxN2ZzWERwN2xrX0ZuejNydEZSSjcyX3ozRkc3anZ6dUY?oc=5",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-06T20:30:12+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘The Pitt’ Meets ‘The Office’ in NBC’s Medical Series Officially Topping the Streaming Charts"
 },
 "e3368fc91068": {
 "channel_kind": "talk",
