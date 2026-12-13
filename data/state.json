@@ -1396,7 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9295,8 +9295,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -20041,7 +20041,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29870,7 +29870,7 @@
 "Fran Drescher"
 ],
 "published": "2026-12-12T21:53:27+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33934,8 +33934,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -58919,7 +58919,7 @@
 "outlet": "Yahoo News UK",
 "people": [],
 "published": "2026-12-13T12:00:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64444,7 +64444,7 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-13T00:40:20+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75790,6 +75790,28 @@
 "tags": [],
 "title": "Mick Jagger makes surprise SNL appearance as Virgin Mary’s disapproving mother"
 },
+"f4155356a3ee": {
+"first_seen": "2026-12-13T21:20:21+00:00",
+"id": "f4155356a3ee",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR09OVHVYZnRjWW5ERnpCWmRUYjhId05KVGRjWVBnWURYRmcxRUFabUJIOVc3X1pjMGdNazVsakdQUlVlWXJzVWo3RUpjOVVlaHQtSXFBU2ZBT09ReXZENF96YXF3RE4yV2RmTXFmOGRIZUZ4czU4WFNMOW1sWk1rWDRCOUdCT1lQZ29lVTRod0VUOFM0RUE?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-13T19:52:00+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why Gemma Joyce From Only Murders In The Building Looks So Familiar"
+},
 "f41c2f06e2a5": {
 "first_seen": "2026-12-10T04:30:12+00:00",
 "id": "f41c2f06e2a5",
@@ -79107,8 +79129,8 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-12T22:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
