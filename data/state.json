@@ -29,7 +29,6 @@
 "90aa33673e12": "2026-12-09T10:00:49+00:00",
 "92564c097eff": "2026-12-12T17:33:32+00:00",
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
-"97934a327bea": "2026-12-06T20:00:32+00:00",
 "9b052b745077": "2026-12-09T06:33:57+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
 "9f50bd515992": "2026-12-09T11:30:39+00:00",
@@ -43,6 +42,7 @@
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
 "e6f34f0aad97": "2026-12-09T19:00:34+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
+"ebee92cd3741": "2026-12-13T20:23:54+00:00",
 "ec3018328271": "2026-12-08T23:30:34+00:00",
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
 "f257ebd28eec": "2026-12-10T19:00:45+00:00",
@@ -603,12 +603,6 @@
 "model": "gemini-flash-lite-latest",
 "text": "‘Frasier’ star Kelsey Grammer suggests Americans struggling financially should “move” or “get a second job” to make ends meet. (via TV Insider)"
 },
-"97934a327bea": {
-"at": "2026-12-06T20:03:36+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "The 'Scrubs' revival will officially conclude its second season on ABC next week. There has currently been no announcement regarding a renewal for a third season. (via IMDb)"
-},
 "991b04ebfd5b": {
 "at": "2026-12-10T17:35:49+00:00",
 "from_article": false,
@@ -932,6 +926,12 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "Mick Jagger joined host Robert De Niro on 'Saturday Night Live' to portray the parents of the Virgin Mary, with the singer appearing in drag as Mary's mother. (via The Hollywood Reporter)"
+},
+"ebee92cd3741": {
+"at": "2026-12-13T20:24:17+00:00",
+"from_article": false,
+"model": "gemini-flash-latest",
+"text": "'Cheers' actor Tim Cunningham has passed away. He spent nearly half a century married to his wife Pat, who fought for him through his scariest health battle. 🕊️ (via Hollywood Life)"
 },
 "ec3018328271": {
 "at": "2026-12-08T23:31:17+00:00",
@@ -1396,6 +1396,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2029,6 +2030,10 @@
 "at": "2026-12-13T06:37:58+00:00",
 "u": "https://image.tmdb.org/t/p/w300/3uGfukaxCmow2EwvkiUm7xIBpcc.jpg"
 },
+"tmdbperson:nicola coughlan": {
+"at": "2026-12-13T20:24:23+00:00",
+"u": "https://image.tmdb.org/t/p/w300/bhbFv73vlUM0hXlDdAGDrBBb40x.jpg"
+},
 "tmdbperson:norman beaton": {
 "at": "2026-12-13T06:37:58+00:00",
 "u": "https://image.tmdb.org/t/p/w300/hhRi0WiHXqzEPujzuLPyrxnNQV8.jpg"
@@ -2288,6 +2293,10 @@
 "tmdbtv:curb your enthusiasm": {
 "at": "2026-12-11T17:39:34+00:00",
 "u": "https://image.tmdb.org/t/p/w780/u98PeujOJCXCowph9mxRzo9Nw1s.jpg"
+},
+"tmdbtv:designing women": {
+"at": "2026-12-13T20:24:23+00:00",
+"u": "https://image.tmdb.org/t/p/w780/n2g2XEvPYKpbo7MXvV6AoCG5OkA.jpg"
 },
 "tmdbtv:detectorists": {
 "at": "2026-12-13T06:37:57+00:00",
@@ -3065,6 +3074,28 @@
 "Upcoming"
 ],
 "title": "Ed O’Neill Joined by Wife Catherine Rusoff & Their 2 Daughters at ‘Bad Day’ Premiere In Rare Red Carpet Appearance Together"
+},
+"02319498ab66": {
+"first_seen": "2026-12-13T20:23:23+00:00",
+"id": "02319498ab66",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbl9hamxFRmpPWlh5QWx1SE9jYi03OF9Xc3M3MzVPX0lIV19sWFpJcC1SYUZGbFdHN090OHpJLXRfaTVHSDR5YVMxLTBMYVQtbjNQMEtzaUFMcHFxTUdfZlVfb2dXWGExNzdwcUlQVF90VXJza2xrTE50LVZtOEw0YTVLZ0RvN09iTkVR?oc=5",
+"outlet": "Vulture",
+"people": [],
+"published": "2026-12-13T20:02:36+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mother of God, Mick Jagger Is the Grandmother of God on SNL"
 },
 "02776424fe27": {
 "channel_kind": "outlet",
@@ -5280,7 +5311,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T06:03:59+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -6553,8 +6584,8 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T04:49:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -7412,6 +7443,27 @@
 ],
 "title": "Jimmy Kimmel Addresses How Donald Trump Has Completely Changed His Retirement Plans"
 },
+"0f8b83fc81f8": {
+"first_seen": "2026-12-13T20:23:23+00:00",
+"id": "0f8b83fc81f8",
+"image": "https://www.tvline.com/img/gallery/why-gemma-joyce-from-only-murders-in-the-building-looks-so-familiar/l-intro-1796915358.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2342041/gemma-joyce-only-murders-in-the-building-actress-nicola-coughlan/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-13T19:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The actress who plays Gemma Joyce in Season 6 of Only Murders in the Building is well known for her work on Netflix. Here's where you've seen her before.",
+"tags": [],
+"title": "Why Gemma Joyce From Only Murders In The Building Looks So Familiar"
+},
 "0f9c61929852": {
 "first_seen": "2026-12-13T00:30:12+00:00",
 "id": "0f9c61929852",
@@ -7923,8 +7975,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8216,8 +8268,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-13T01:00:12+00:00",
-"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8263,7 +8315,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-12T22:33:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -8673,8 +8725,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T06:24:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9187,7 +9239,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11555,7 +11607,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T12:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -15807,8 +15859,8 @@
 "Damon Wayans"
 ],
 "published": "2026-12-12T22:36:24+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24009,7 +24061,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-13T01:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -37567,8 +37619,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:01:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39352,8 +39404,8 @@
 "Reba McEntire"
 ],
 "published": "2026-12-12T22:59:55+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43423,7 +43475,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -45931,6 +45983,26 @@
 "summary": "No Christmas is complete without some classic Simpsons Christmas episodes. Here are all the show's holiday specials, in chronological order.",
 "tags": [],
 "title": "The Simpsons: Every Christmas Episode (In Chronological Order)"
+},
+"8fc2888189d4": {
+"first_seen": "2026-12-13T20:23:23+00:00",
+"id": "8fc2888189d4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51akJiYW04YXNMS1AxSGRIN3lLZUw4NktEYXhlR0RjQVJUT2pFTUp4NUF5VUxhMEh3SnBVWGlUaTVrZXhDelNRNjJ1V2RfVmVjZ1BvTG1GRGZ0ZE5JLXU5cQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-13T13:22:06+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "A Hit '60s Sitcom Inspired The Anime Series That Launched An Entire Genre"
 },
 "8fcf863a1c09": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -56025,7 +56097,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T10:31:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -69536,8 +69608,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:58:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69701,7 +69773,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T07:26:04+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -71279,8 +71351,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T06:08:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -76574,8 +76646,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -76664,7 +76736,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-12T21:01:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
