@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1569,6 +1569,10 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/the-daily-show-john-wayne-reaction-to-trump/": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/daily-show-john-wayne.jpg"
+},
+"og:https://www.thewrap.com/culture-lifestyle/culture/jake-reiner-denies-reports-rob-nick-reiner-fight-conan-obrien-holiday-party/": {
+"at": "2026-12-14T14:46:53+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/04/jake-rob-reiner.jpg"
 },
 "og:https://www.thewrap.com/culture-lifestyle/culture/jimmy-kimmel-trump-john-wayne-airport-renaming-video/": {
 "at": "2026-12-08T17:38:29+00:00",
@@ -3265,8 +3269,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -3992,6 +3996,27 @@
 "summary": "",
 "tags": [],
 "title": "How I Met Your Mother (2005)"
+},
+"0483f3a46d93": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "0483f3a46d93",
+"image": "https://ew.com/thmb/OBOKhUqglpSYFIfKe_mNk09ILLI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/delta-burke-1-df62310d5a0b4be796bcf2cf151c9988.jpg",
+"kind": "article",
+"link": "https://ew.com/delta-burke-designing-women-star-overcoming-tabloid-press-mental-health-exclusive-12270668",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-13T14:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Designing Women"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "In a rare interview, the “Designing Women” star tells EW about her struggles with fame and how she learned to take control of her own narrative.",
+"tags": [],
+"title": "Delta Burke details overcoming ‘nasty’ tabloid press to become mental health advocate (exclusive)"
 },
 "048cb0065e7c": {
 "first_seen": "2026-12-07T22:00:17+00:00",
@@ -4747,7 +4772,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6717,6 +6742,27 @@
 "tags": [],
 "title": "Miley Cyrus Gets Emotional Accepting CNN Award For Her ‘Hero’ Dolly Parton"
 },
+"0c551956ff19": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "0c551956ff19",
+"image": "https://ew.com/thmb/q6RuAtZHXuPqNjBss8YbamwDvzs=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Nick-Cannon-SiriusXM-Studios-121226-2a4836c856964e48b82f192a95668671.jpg",
+"kind": "article",
+"link": "https://ew.com/nick-cannon-trick-for-remembering-all-12-of-his-kids-names-12370953",
+"outlet": "Entertainment Weekly",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-12T16:26:49+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "He has a dozen children with six women.",
+"tags": [],
+"title": "This is Nick Cannon’s trick for remembering all 12 of his kids’ names"
+},
 "0c74c55ee72e": {
 "first_seen": "2026-12-13T03:30:15+00:00",
 "id": "0c74c55ee72e",
@@ -7524,6 +7570,27 @@
 "summary": "",
 "tags": [],
 "title": "Selena Gomez thought she'd get sick shooting this 'Only Murders' scene"
+},
+"0ef9d3a9f73e": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "0ef9d3a9f73e",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/culture-lifestyle/culture/jake-reiner-denies-reports-rob-nick-reiner-fight-conan-obrien-holiday-party/",
+"outlet": "TheWrap",
+"people": [
+"Conan O'Brien"
+],
+"published": "2026-12-14T14:44:33+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The 35-year-old son of the late filmmaker and Michele Singer Reiner speaks out one year after his parents’ death",
+"tags": [],
+"title": "Rob Reiner’s Son Jake Disputes Reports of Conan O’Brien Party Quarrel Involving Nick: ‘It Wouldn’t Happen’"
 },
 "0f09694380d4": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -13137,7 +13204,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-13T23:15:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20945,7 +21012,7 @@
 "Ed Helms"
 ],
 "published": "2026-12-14T05:20:57+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23254,7 +23321,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25635,7 +25702,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25921,6 +25988,25 @@
 "summary": "",
 "tags": [],
 "title": "‘Dune: 3’ World Press Tour: All the Wild Looks From Zendaya, Anya Taylor-Joy, Timothée Chalamet and More (Photos)"
+},
+"4cd21363ad2c": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "4cd21363ad2c",
+"image": "https://ew.com/thmb/PvILiiNUbqrd14hSL-aD0pkQmnU=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/cameron-diaz-1-26363e8c7e464827808fadbef5919d56.jpg",
+"kind": "article",
+"link": "https://ew.com/cameron-diaz-used-experience-motherhood-inform-new-movie-bad-day-12367719",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-13T16:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Diaz stars in the Netflix action comedy about a single mom trying to do it all.",
+"tags": [],
+"title": "Cameron Diaz shares how she channeled her own experience as a mom for “Bad Day ”"
 },
 "4cdab4f4b55f": {
 "first_seen": "2026-12-11T23:00:14+00:00",
@@ -28455,7 +28541,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-14T04:50:53+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30036,6 +30122,29 @@
 "Interview"
 ],
 "title": "'SNL' reveals host, musical guest ahead of tonight's show. Guess who?"
+},
+"58881be5b148": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "58881be5b148",
+"image": "https://ew.com/thmb/znypNARg6JtakC0RYPvGwM-Jh5w=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/annie-potts-01-092126-b68185cd3b154f338c538aac8f353dd4.jpg",
+"kind": "article",
+"link": "https://ew.com/annie-potts-clarifies-young-sheldon-finale-criticism-12250068",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-12T16:01:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "The actress says her praise of the hit sitcom’s ending was overshadowed: “It’s dirty business.”",
+"tags": [
+"Interview"
+],
+"title": "Annie Potts says ‘negative’ coverage of her “Young Sheldon” finale criticism was overblown: ‘If it bleeds, it leads’"
 },
 "588dacc7468b": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -32749,6 +32858,27 @@
 "summary": "Don’t miss the two-episode premiere event of the HBO Original Series Harry Potter and the Philosopher’s Stone, this Christmas on HBO Max.",
 "tags": [],
 "title": "One episode would hardly do for Christmas. #HarryPotterHBO"
+},
+"61421c176b25": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "61421c176b25",
+"image": "https://ew.com/thmb/aYUnsyPKNCRj1LMr_NKZMx1Jt1I=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Rob-Reiner-Michele-Reiner-Jake-Reiner-042426-2-ec7d8e556a824675bbfcd77f93ad7b6b.jpg",
+"kind": "article",
+"link": "https://ew.com/jake-reiner-denies-nick-fought-with-parents-conan-obrien-party-before-murders-12376663",
+"outlet": "Entertainment Weekly",
+"people": [
+"Conan O'Brien"
+],
+"published": "2026-12-14T02:13:19+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Rob and Michele Reiner were stabbed to death in their bed, allegedly by their son Nick who has pleaded not guilty to murder.",
+"tags": [],
+"title": "Jake Reiner denies brother fought with parents at Conan O’Brien’s party before double murder: ‘They knew better’"
 },
 "614b51509f0b": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -42608,7 +42738,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44206,6 +44336,27 @@
 "summary": "This year's class includes Phil Collins, Queen Latifah and more",
 "tags": [],
 "title": "How to Watch the 2026 Rock & Roll Hall of Fame Induction Ceremony"
+},
+"850d90ec8615": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "850d90ec8615",
+"image": "https://ew.com/thmb/y5PA_srE1KUEWGB0X44HCnc_PXY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/kate-flannery-tom-cruise-ew-121126-cc7a749d290446889d9369c1ff96d2f0.jpg",
+"kind": "article",
+"link": "https://ew.com/kate-flannery-played-piano-for-tom-cruise-practice-for-fame-audition-12368815",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-12T20:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The actress met Cruise while she was an extra in his movie “Taps.”",
+"tags": [],
+"title": "“The Office”’s Kate Flannery played piano to help Tom Cruise practice for “Fame” audition"
 },
 "851fb435e834": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -48267,7 +48418,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48741,7 +48892,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50283,7 +50434,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T09:04:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51433,7 +51584,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T04:31:01+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53018,7 +53169,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-13T15:15:18+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66244,7 +66395,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68830,7 +68981,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T09:57:59+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70555,8 +70706,8 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -70834,6 +70985,29 @@
 "Trailer"
 ],
 "title": "The Simpsons Vs. The Future: The Movie Trailer Brings America's Favorite Family Into The MCU (Sort Of)"
+},
+"df6ad5a8e3d5": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "df6ad5a8e3d5",
+"image": "https://ew.com/thmb/8OxOu1CHPsqI8TXgef7sC_Oe4ys=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Kelsey-Grammer-Camille-121326-dcf4bb9949fc48f0a693cfbc7748bfbb.jpg",
+"kind": "article",
+"link": "https://ew.com/kelsey-grammers-ex-addresses-doomsday-rumors-absolutely-tone-deaf-12375790",
+"outlet": "Entertainment Weekly",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-13T22:55:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Fans have been speculating that there was discord during production of the latest “Avengers” film, but Camille Meyer says don’t look at her ex.",
+"tags": [
+"Interview"
+],
+"title": "Kelsey Grammer’s ex-wife addresses those “Doomsday” rumors: ‘Is he tone-deaf? Absolutely’"
 },
 "df6dd3ae61ef": {
 "first_seen": "2026-12-14T06:18:57+00:00",
@@ -73834,7 +74008,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-14T12:15:22+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74326,7 +74500,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-14T04:56:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74492,6 +74666,29 @@
 "Death"
 ],
 "title": "Tim Cunningham’s Wife: All About Pat & Their Marriage Before the ‘Cheers’ Actor Died"
+},
+"ebfa87cfc8d9": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "ebfa87cfc8d9",
+"image": "https://ew.com/thmb/O9ZbD2NuB2-eEatdto0S_fYQj8Q=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Dolly-Parton-Jean-Smart-1-120926-fae52000f85944fc9117f54316fa2ef9.jpg",
+"kind": "article",
+"link": "https://ew.com/jean-smart-recalls-angelic-visit-dolly-parton-designing-women-exclusive-12361912",
+"outlet": "Entertainment Weekly",
+"people": [
+"Jean Smart"
+],
+"published": "2026-12-13T20:27:30+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Designing Women"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "The late country icon played the “Designing Women” star’s “Guardian Movie Star” on the hit sitcom.",
+"tags": [],
+"title": "Jean Smart details angelic visit from Dolly Parton (exclusive)"
 },
 "ebfac3e562b6": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -76165,7 +76362,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77163,6 +77360,27 @@
 "summary": "",
 "tags": [],
 "title": "Zach Braff Breaks Down ‘Scrubs’ Season 2 Finale and the Meaning(s) of Its Final Scene"
+},
+"f421928f9aa3": {
+"first_seen": "2026-12-14T14:46:17+00:00",
+"id": "f421928f9aa3",
+"image": "https://ew.com/thmb/BQE3TrYH84xSzt5Hv1zumjGYNi8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Robert-De-Niro-SNL-131226-046848f345bd454ea4a101ede12a4112.jpg",
+"kind": "article",
+"link": "https://ew.com/snl-recap-season-52-robert-de-niro-hosts-fourth-time-12368238",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-13T07:20:46+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The 83-year-old paired quizzically with Slayyyter, making her debut as musical guest.",
+"tags": [],
+"title": "“Saturday Night Live” recap: Living legend Robert De Niro teases bestiality in fourth stint hosting"
 },
 "f4278a8d1574": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -78479,7 +78697,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78753,7 +78971,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
