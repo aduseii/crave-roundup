@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1864,6 +1864,10 @@
 "tmdbperson:jennette mccurdy": {
 "at": "2026-12-08T17:38:29+00:00",
 "u": "https://image.tmdb.org/t/p/w300/cBG9ifemTBneYnjSBrWj3fDYi9c.jpg"
+},
+"tmdbperson:jennifer aniston": {
+"at": "2026-12-14T01:30:51+00:00",
+"u": "https://image.tmdb.org/t/p/w300/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
 },
 "tmdbperson:jim o'heir": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4655,7 +4659,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35755,7 +35759,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-13T13:54:56+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44284,8 +44288,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46009,7 +46013,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-13T05:39:34+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49036,7 +49040,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-13T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52802,7 +52806,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-13T15:15:18+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57095,6 +57099,28 @@
 "tags": [],
 "title": "Nine-Year-Old Zendaya Proves Falcons Fans Are Born, Not Made"
 },
+"b25514e41e84": {
+"first_seen": "2026-12-14T01:30:22+00:00",
+"id": "b25514e41e84",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yZWM3NFFZS2s2RkNJMHRGeFZMcFVUOExQVFVYRVF2MEt1Y2tEREEwMzNMS0FnZS1PTzRCRUpMbC1nZjUzUkZ5ZXNCUnZZTFBKOEdpVm5jRVo2WWJSUXlKNmJn?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-13T23:46:50+00:00",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennifer Aniston"
+},
 "b25aad85a715": {
 "first_seen": "2026-12-13T22:23:11+00:00",
 "id": "b25aad85a715",
@@ -60666,7 +60692,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T11:12:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61778,25 +61804,6 @@
 "summary": "",
 "tags": [],
 "title": "British Comic James Acaster Just Exposed The “Insulting” And Disrespectful Way He Was Treated By “Saturday Night Live” When He First Came To America"
-},
-"c247320b4e1b": {
-"first_seen": "2026-12-07T01:30:16+00:00",
-"id": "c247320b4e1b",
-"image": "https://www.tvline.com/img/gallery/80s-sitcom-guest-stars-who-completely-stole-the-show/l-intro-1796139759.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2332176/80s-sitcom-guest-stars-stole-show/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-07T01:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Sitcoms of the '80s had memorable guest stars playing iconic characters. Some of their appearances had a major influence on the shows and their own careers.",
-"tags": [],
-"title": "'80s Sitcom Guest Stars Who Completely Stole The Show"
 },
 "c24b92ac95a7": {
 "channel_kind": "streamer",
