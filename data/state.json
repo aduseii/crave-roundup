@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5377,7 +5377,7 @@
 "Malcolm-Jamal Warner"
 ],
 "published": "2026-12-14T03:30:00+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18341,6 +18341,28 @@
 "summary": "",
 "tags": [],
 "title": "Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang"
+},
+"312cc22dc227": {
+"first_seen": "2026-12-14T15:48:56+00:00",
+"id": "312cc22dc227",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ENGJ2anpwVTZ2Z0NPT2dmVzF4STBPcFc0SDF3NGZYQ0xvR1psdXZHTFF6SlJYLXV4eVMtdk5VbUVWVU5ZNW5GYmZDYm9veXBHdVZ3R3JoSWtnNDE0TlVhRU1iMTZtSEQ2OW5HQzV0eDBkMGotVkxuakE1Yw?oc=5",
+"outlet": "Variety",
+"people": [
+"Bill Burr"
+],
+"published": "2026-12-14T15:00:00+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Bill Burr Sets Two Nights at New York’s Beacon Theatre (EXCLUSIVE)"
 },
 "313fb6b3cbb2": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -34584,8 +34606,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -70444,6 +70466,28 @@
 ],
 "title": "Billie Eilish's Parents CRASH Her 10th Anniversary Vanity Fair Interview"
 },
+"db38ebf7dee9": {
+"first_seen": "2026-12-14T15:48:56+00:00",
+"id": "db38ebf7dee9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BbFVUR1dJZmMzTmc3ZFRuUklUNERzV2wwWVNWbktzblJIX1dzVzhObnMzdFlMTF9jWGVEcUktSkxBdFo3TVk4TXJsWFJRQUpnYUNWaFJoNUd6bnJpWGtGZDBlYkZIQQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Bill Burr"
+],
+"published": "2026-12-14T15:45:38+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Bill Burr Sets Two Nights at New York’s Beacon Theatre (Exclusive)"
+},
 "db6c66c473bf": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "db6c66c473bf",
@@ -77582,6 +77626,28 @@
 "summary": "",
 "tags": [],
 "title": "Denise Richards Makes Shocking Drug ‘Mule’ Confession From Charlie Sheen’s Past"
+},
+"f35110a6aa47": {
+"first_seen": "2026-12-14T15:48:56+00:00",
+"id": "f35110a6aa47",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ244MnphTzJZdXZqRHV1ejdjbGstNnJNdUdLMjhFT1pzanJUNFNKNjB2TE5fWTZMdDcyWTFLaGRFbkVkMGFmZ3lFSFlFSkRYVjJvaW1HT3JTX2xjUlhOakpuVnZSaHpKNlZCa2UtczV3bXltRXlhU1VGVEl3Q29MNTRYOXA?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-14T15:47:19+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Is Jimmy Kimmel Losing Money for Disney? It Depends Who You Ask"
 },
 "f399d75d2302": {
 "channel_kind": "talk",
