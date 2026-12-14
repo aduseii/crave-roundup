@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6350,8 +6350,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T05:49:37+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9367,8 +9367,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -12819,6 +12819,30 @@
 "summary": "",
 "tags": [],
 "title": "Here’s where to stream ‘Only Murders in the Building’ Season 6 for free"
+},
+"2054a073fe71": {
+"first_seen": "2026-12-14T02:23:36+00:00",
+"id": "2054a073fe71",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQc0FBa2I0dGxjdXZXQVFzaTNFdEhGcFg2dHhoWl9aSGFzNmxMTzh2ME9WdE9JSEE2WG9JVFM2NnQ2SkpRNjQtbFNPUmRzR2wzUGRqNVdDRGdvY2UwS1RUT0QxekZJNWx5TlJPSmo4ak1rRHVaZ2VtdW9Wb2xjcy1fTDFpcW1MTHZ2NnJFalYyZ2VzOTZGekRLbXM4N1dWMzlKOGlvNEh2RENRNU91SFRzYU5sTHlnN2pDZ3hQWGhQckF2eU9DUkxFTEllcXhPTkFmNVdpYUlfaUZPUEVsOWxfcDduNjA?oc=5",
+"outlet": "Just Jared",
+"people": [
+"Jean Smart"
+],
+"published": "2026-12-14T01:51:07+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Extraordinary"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘The Families Stone’ Wraps Filming, Dermot Mulroney Shares Photos with Cast & Jean Smart Calls Co-Stars ‘Extraordinary’"
 },
 "20703945aabf": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -20329,7 +20353,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34290,8 +34314,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -59650,7 +59674,7 @@
 "outlet": "Yahoo News UK",
 "people": [],
 "published": "2026-12-13T12:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
