@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2442,6 +2442,10 @@
 "at": "2026-12-09T06:37:13+00:00",
 "u": "https://image.tmdb.org/t/p/w500/AaBetH0Mcu4ULCkUBDEt9NDKhuG.jpg"
 },
+"tmdbtv:jimmy kimmel live": {
+"at": "2026-12-14T07:26:24+00:00",
+"u": "https://image.tmdb.org/t/p/w780/taqVKvEmMlI2hs2g364fXWzv0ia.jpg"
+},
 "tmdbtv:laverne & shirley": {
 "at": "2026-12-08T17:38:29+00:00",
 "u": "https://image.tmdb.org/t/p/w780/6BlEWrhG1MVfsxo42Isrl9QJupQ.jpg"
@@ -2632,6 +2636,30 @@
 }
 },
 "items": {
+"000d39364624": {
+"first_seen": "2026-12-14T07:25:49+00:00",
+"id": "000d39364624",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SVVFISGRWdng1X1Fqemc3NktKWTkxY1R4N2hkOXdJc1BqaEdrUjlPUlBMQm84QTJZejhUaHlhZ0tHaGRVaHRrQ21NLWJGZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-13T08:16:57+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘SNL’: Talk Show Host Robert De Niro Keeps Talk to a Minimum"
+},
 "00163289195a": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -3147,8 +3175,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4586,8 +4614,8 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6215,6 +6243,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Only Murders in the Building’ Season 5 Recap: What to Remember Before Season 6"
+},
+"0b78f774d063": {
+"first_seen": "2026-12-14T07:25:49+00:00",
+"id": "0b78f774d063",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGFmRU02T05TUU54WVBaSVI1YkM1ZS1vVV9aSU04cWNfdDBZN21mNENraEl5RDdjM0NpdEVZa25sUlNyS0xCb1FqRDcySC1EalY2c1VGbVh0a0ppOHg4SUFDb2JOSWJYRjFQbXdkYnJ1cF9xQ0tMT01XLUtRejl2OFpkaG9tUQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-13T12:53:19+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Fans Disappointed as ‘SNL’ Only Mentions Nicky Hilton's Lobster Salad Drama"
 },
 "0b7b765faee9": {
 "first_seen": "2026-12-13T05:30:13+00:00",
@@ -8001,8 +8051,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9213,8 +9263,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -14842,7 +14892,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-14T04:47:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23812,6 +23862,30 @@
 "tags": [],
 "title": "David Letterman, Conan O’Brien Joke About ‘Tonight Show’ Pasts at ‘NBC100’ Live Celebration"
 },
+"48996ff338db": {
+"first_seen": "2026-12-14T07:25:49+00:00",
+"id": "48996ff338db",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91eWtQdFZZd0hIeWplU2lNckZzTFFUbk5oMU1mNWtTMVRIdGxjWmZaSExPV1ZtQm9mcWhPaXprUzlBM1hJSEZSYWxRMVZyQTR2RXAxcEEyTHpzQ0NWcVROdUpHSnh1MXVUNXBr?oc=5",
+"outlet": "Mashable",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-14T05:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "How to watch 'Jimmy Kimmel Live!,' even if your ABC station isn't showing it"
+},
 "4899971416ec": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -25528,8 +25602,8 @@
 "outlet": "Rolling Stone Australia",
 "people": [],
 "published": "2026-12-13T08:37:17+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30834,7 +30908,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T15:25:06+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33434,8 +33508,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36156,7 +36230,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37583,7 +37657,7 @@
 "Sarah Sherman"
 ],
 "published": "2026-12-13T15:00:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39384,6 +39458,28 @@
 "summary": "Scrubs' Zach Braff joins Collider to break down the revival's first Christmas episode, including Donald Faison's stop motion and Season 3 storylines.",
 "tags": [],
 "title": "Zach Braff Teases What ‘Scrubs’ Season 2’s Finale Means for J.D. and Elliot"
+},
+"79b407f7f6e0": {
+"first_seen": "2026-12-14T07:25:49+00:00",
+"id": "79b407f7f6e0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WdXVCWWVHN0c2YXd0aTVZa2dYVkFwS1NFMElLSXo5d1VCcFdmNF9pQ2x1Ym93Z1ZwcW5NX2Z3MTBLbGZyekM1STM2SkgtZjM0M0tsbm8tcUVjTVZ2X3RGZA?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-14T04:12:57+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Simpsons Hit & Run Remake Is Real And Releasing In Summer 2027"
 },
 "79cea1aa4bf4": {
 "first_seen": "2026-12-07T22:00:17+00:00",
@@ -41491,7 +41587,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44922,7 +45018,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55953,8 +56049,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T10:33:53+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58055,6 +58151,28 @@
 "summary": "",
 "tags": [],
 "title": "Christina Applegate"
+},
+"b9e847f0ab44": {
+"first_seen": "2026-12-14T07:25:49+00:00",
+"id": "b9e847f0ab44",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEpldHY0cHhSUUJ0azE5RWlMRFBaOGRvazRsaE5qVlhlaHFSMzNWR0NESXdDYnU0d3NMZ1ROdUNoQl9SOU94S1RERHdjM2hQR3oyLWZ1akNLNkVrTzFENTROcWZQZk1hRktEdzZVZ1Q4czdwNHotSzNSWjZYTEZkeGx0TS02YkRsY3VXVzdxb1lTbmhuNndYWjlR?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-13T10:13:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Michael Che's SNL Joke About Netanyahu Earns Cheers from Live Audience"
 },
 "ba094c5b76a2": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -64439,8 +64557,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64936,7 +65054,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T20:29:23+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67653,7 +67771,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69667,8 +69785,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T07:31:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69976,7 +70094,7 @@
 "outlet": "Variety Australia",
 "people": [],
 "published": "2026-12-13T08:25:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73954,7 +74072,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76520,8 +76638,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
