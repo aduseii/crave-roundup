@@ -5,7 +5,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 1.65
+  "fetch_seconds": 0.06
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.06
+  "fetch_seconds": 0.05
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.14
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 30,
   "resolved": "TV Insider",
-  "fetch_seconds": 0.31
+  "fetch_seconds": 0.3
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TheWrap",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 12,
   "resolved": "IndieWire",
-  "fetch_seconds": 0.07
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -77,7 +77,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.26
+  "fetch_seconds": 0.31
  },
  {
   "type": "feed",
@@ -85,7 +85,7 @@
   "ok": true,
   "count": 25,
   "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -93,7 +93,7 @@
   "ok": true,
   "count": 29,
   "resolved": "AV Club",
-  "fetch_seconds": 0.56
+  "fetch_seconds": 0.63
  },
  {
   "type": "feed",
@@ -101,7 +101,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.23
  },
  {
   "type": "feed",
@@ -109,7 +109,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.82
+  "fetch_seconds": 0.07
  },
  {
   "type": "feed",
@@ -117,7 +117,7 @@
   "ok": true,
   "count": 50,
   "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.25
+  "fetch_seconds": 0.28
  },
  {
   "type": "feed",
@@ -125,7 +125,7 @@
   "ok": true,
   "count": 10,
   "resolved": "ScreenRant - TV",
-  "fetch_seconds": 0.36
+  "fetch_seconds": 0.3
  },
  {
   "type": "feed",
@@ -133,7 +133,7 @@
   "ok": true,
   "count": 10,
   "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 0.26
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -141,7 +141,7 @@
   "ok": true,
   "count": 20,
   "resolved": "ComingSoon.net \u2013 Movie Trailers, TV & Streaming News, and More",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.27
  },
  {
   "type": "feed",
@@ -149,7 +149,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Hollywood Life",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -157,7 +157,7 @@
   "ok": true,
   "count": 3,
   "resolved": "News",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -165,7 +165,7 @@
   "ok": true,
   "count": 12,
   "resolved": "TV",
-  "fetch_seconds": 0.06
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -173,7 +173,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.35
+  "fetch_seconds": 0.47
  },
  {
   "type": "feed",
@@ -181,13 +181,13 @@
   "ok": true,
   "count": 30,
   "resolved": "Entertainment - CBSNews.com",
-  "fetch_seconds": 0.06
+  "fetch_seconds": 0.14
  },
  {
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
   "ok": true,
-  "count": 15,
+  "count": 17,
   "resolved": ""
  },
  {
@@ -208,7 +208,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
   "ok": true,
-  "count": 24,
+  "count": 23,
   "resolved": ""
  },
  {
@@ -236,7 +236,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
   "ok": true,
-  "count": 23,
+  "count": 24,
   "resolved": ""
  },
  {
@@ -255,42 +255,42 @@
  },
  {
   "type": "search",
-  "name": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+  "name": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
   "ok": true,
-  "count": 5,
+  "count": 9,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-  "ok": true,
-  "count": 17,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-  "ok": true,
-  "count": 0,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
-  "ok": true,
-  "count": 1,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "\"Sharon Horgan\" OR \"Aisling Bea\" OR \"Dylan Moran\" OR \"Simon Pegg\" OR \"Nick Frost\" OR \"Phoebe Waller-Bridge\"",
+  "name": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
   "ok": true,
   "count": 3,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+  "name": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+  "ok": true,
+  "count": 8,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+  "ok": true,
+  "count": 4,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+  "ok": true,
+  "count": 7,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
   "ok": true,
   "count": 7,
   "resolved": ""
