@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2418,6 +2418,10 @@
 "at": "2026-12-09T06:37:12+00:00",
 "u": "https://image.tmdb.org/t/p/w780/6jHUh06P0AP3hUKs4b0jdIS9lUH.jpg"
 },
+"tmdbtv:family guy": {
+"at": "2026-12-14T17:16:54+00:00",
+"u": "https://image.tmdb.org/t/p/w780/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg"
+},
 "tmdbtv:foley square": {
 "at": "2026-12-11T06:35:57+00:00",
 "u": "https://image.tmdb.org/t/p/w500/uqg09DtvqidOs0Q0giBndTDP7I7.jpg"
@@ -3317,8 +3321,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6257,7 +6261,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24718,8 +24722,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34847,8 +34851,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37725,7 +37729,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40277,8 +40281,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43217,7 +43221,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45221,6 +45225,28 @@
 "tags": [],
 "title": "Eli Manning, SNL’s Jane Wickline Join Reggie Dinkins Killer Season 2 Guest Star Lineup"
 },
+"85906c09572e": {
+"first_seen": "2026-12-14T17:16:14+00:00",
+"id": "85906c09572e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLN2k1ZG83UUJVYVFRX3JFd0xrVE1malRJeWsxQldfSUFZMDB4X3hFbUlrcnFYVEhEMVFNMU01UThKTzJoaGNzRUJXVGtzNGhjRkkzRGJGNHp1YkpERFBnY2hpMHdLTDNycmRDc2g5RElwWEVkMWZqLUh4bUh5d2M?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-14T17:01:19+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert De Niro & Mick Jagger Are the Virgin Mary's Parents in SNL's \"Away in a Manger\""
+},
 "85c3d2f283e8": {
 "first_seen": "2026-12-12T17:30:19+00:00",
 "id": "85c3d2f283e8",
@@ -46959,7 +46985,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49212,7 +49238,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54650,7 +54676,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67486,7 +67512,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70940,7 +70966,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74750,6 +74776,32 @@
 "tags": [],
 "title": "Brad Pitt Gets Unexpected Mention From a US Senator After His SNL Parody"
 },
+"e81e845cc83f": {
+"first_seen": "2026-12-14T17:16:14+00:00",
+"id": "e81e845cc83f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnBOZnRTVDd4aXFTZTBKVnN5Q182RVlkUEdwYUE5OEdkUDJCbldvYWxFd2lyUG1Ib1oxekhEZ3MtTGMwWFE1anZjV3JUNUJPLWNZU053V1RMMldRMl9rQ2pTUFlHek9xc0hhZVp6eTd2eWdUY2phclpRV21mVlIydXhTSGpWNVFYdmpmMkdrNUd5VG8?oc=5",
+"outlet": "People.com",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-14T17:00:00+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Seth MacFarlane Reveals Which Character’s Voice Is the ‘Most Taxing’ for Him After 28 Years of Family Guy (Exclusive)"
+},
 "e83040f20a47": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "e83040f20a47",
@@ -77648,7 +77700,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77977,6 +78029,28 @@
 "Reunion"
 ],
 "title": "‘Parks and Recreation’ Cast Reunites With Li’l Sebastian for NBC’s 100th Anniversary: ‘The Greatest Star in NBC History’"
+},
+"f191d60453a3": {
+"first_seen": "2026-12-14T17:16:14+00:00",
+"id": "f191d60453a3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jdG5FTmxTbFNTc29qeDdUckF1QVdZWnM3b3ZhbVB2Q01rNHQ0MnU3T2pDSTJjZ29reE9qYUNfOUwxWjhoTHJoRjRJWDVlZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-14T14:20:13+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘SNL’ Taps Amanda Seyfried to Host Next Season 52 Episode"
 },
 "f19bd0441cc6": {
 "first_seen": "2026-12-11T17:30:15+00:00",
