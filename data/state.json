@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1417,6 +1417,10 @@
 "og:https://screenrant.com/netflix-cover-series-kristen-wiig-casting/": {
 "at": "2026-12-09T19:02:05+00:00",
 "u": ""
+},
+"og:https://www.cbsnews.com/video/behind-the-scenes-of-the-first-live-broadcast-of-the-price-is-right/": {
+"at": "2026-12-14T15:36:12+00:00",
+"u": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/14/3070ce42-014a-468c-b22e-52b17e840252/thumbnail/1200x630/02e3255a081e9bf744dafac48efa60b7/cbsn-fusion-behind-the-scenes-of-the-first-live-broadcast-of-the-price-is-right-thumbnail.jpg"
 },
 "og:https://www.cbsnews.com/video/lamorne-morris-on-why-he-wanted-to-be-the-voice-of-garfield/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3273,8 +3277,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -42794,7 +42798,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46304,6 +46308,27 @@
 "Interview"
 ],
 "title": "“Where Marcello at?”: Mikey Day reveals his son's hilarious obsession with 'SNL' star Marcello Hernández"
+},
+"8c8c4fda4ab5": {
+"first_seen": "2026-12-14T15:35:36+00:00",
+"id": "8c8c4fda4ab5",
+"image": "",
+"kind": "article",
+"link": "https://www.cbsnews.com/video/behind-the-scenes-of-the-first-live-broadcast-of-the-price-is-right/",
+"outlet": "CBS News Entertainment",
+"people": [
+"Drew Carey"
+],
+"published": "2026-12-14T15:19:30+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "\"The Price Is Right\" made history on Sunday with its first live broadcast in the show's 54-year history. On Tuesday, a special celebrates Drew Carey's 20 seasons as its host, and Jo Ling Kent sat down with Carey to discuss.",
+"tags": [],
+"title": "Behind the scenes of the first live broadcast of \"The Price Is Right\""
 },
 "8c90775bc09c": {
 "channel_kind": "talk",
