@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6128,7 +6128,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15361,7 +15361,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-14T04:47:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21528,7 +21528,7 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjkyWTJiYm1TcGVnN0t0VzluekI2SVd4a0VkZktoOXlKWW9seENzT240eTZmM19tSmdJeUpiUGhGRDhTbHhibW54VGc3b2IySUpKS24xMGZfMG5kT0Y1b1pTa3VlQmRZSWh6UGp1Q2VXSzhuM1VQZWpNNUQ4ZTk4Um1PSkt2NzR4anNFNFE5ZnZYMElqNmNCLTI1WjIyMmpPTGdpRnBoeXBMUkxQOTI0?oc=5",
 "outlet": "NBC News",
 "people": [],
-"published": "2026-12-13T23:02:00+00:00",
+"published": "2026-12-13T23:02:34+00:00",
 "query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
@@ -39910,8 +39910,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46529,7 +46529,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51279,8 +51279,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-14T20:33:19+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55723,6 +55723,28 @@
 "tags": [],
 "title": "Which Will Smith Character Had the Biggest Gap Between His Public Image and His True Self?"
 },
+"aa9d1ffef371": {
+"first_seen": "2026-12-14T21:05:34+00:00",
+"id": "aa9d1ffef371",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xV2tGcjNOcW1VVS1TU1NaNFIwcFhiSHhiS0d0SmNqeE02VnJ3Q1FwN0VKekhEZlpmNUlzZkNUbm9OY3IzTnZVY0xDdHYyVGcwZmd0TUUyNzBHVlcyblpzSDVaeXVMNHZ3bE83UnpLSTRXVGc?oc=5",
+"outlet": "ScreenRant",
+"people": [],
+"published": "2026-12-14T21:00:18+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "31 Years Later, South Park’s New Era Changes Kenny Forever"
+},
 "aaa5b1eb5e7f": {
 "first_seen": "2026-12-11T12:30:15+00:00",
 "id": "aaa5b1eb5e7f",
@@ -57552,6 +57574,28 @@
 "Interview"
 ],
 "title": "‘SNL UK’ Weekend Update Anchor Says British Viewers ‘Wanted Us to Fail’"
+},
+"b13b4fa508b2": {
+"first_seen": "2026-12-14T21:05:34+00:00",
+"id": "b13b4fa508b2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMVZPeUdadFNkWWdlRzdhZmFqUjByLU01b0I5Vkx0ZnUtNHVrdEpFMmpIOU5sNkRNMkR5UnJpTXA0Vk5WX1JyZXpBbGNUSmk5ZDZmU0xxWllQZEpHc3JoRHZjNVlvRmRWTVdvT3pfTlRaekt0elQ5UXd6RXBzckItWWhaOGdfdm82eE1lSHd1ck5aa3dqd21IRFU3UUZIamF3LW5laTZjZmRKNXhTTTdxSDhmQ3FvdVU?oc=5",
+"outlet": "Just Jared",
+"people": [],
+"published": "2026-12-14T20:49:55+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL’s Marcello Hernández & Ana Amelia Batlle Cabral Split After 2 Years of Dating"
 },
 "b157261cf75a": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -60020,7 +60064,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-14T18:04:14+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65018,6 +65062,28 @@
 "summary": "",
 "tags": [],
 "title": "Lucille Ball and Desi Arnaz’s Daughter Shares a Rare Look at What It Was Like Growing Up Behind the Scenes of ‘I Love Lucy’ (Exclusive)"
+},
+"c93508ccea0f": {
+"first_seen": "2026-12-14T21:05:34+00:00",
+"id": "c93508ccea0f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWNMcll0Z2pTR3VGNUZZc3Bvb1pJa3RPUldIdFZ4RzcxRVhRTWRraklGUUdCRG9icWp6ZVFVTEVBT0V6N24tVHYxcU9fRUhjTVpDcjdkRTdQNEl2ZWxzSVhCckpOWnpKN1ZYSFFhZkJlRGdtT1FTMUJsRWo2VFhWYWFhOHNia2t6X3NocTlKZjNiNmlsQVM4ajIzVVg?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-14T20:30:07+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘SNL’ Star Marcello Hernández and Ana Amelia Batlle Cabral Break Up (Exclusive Source)"
 },
 "c936eebf5f14": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -73505,7 +73571,7 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-14T17:43:56+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74021,7 +74087,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75886,7 +75952,7 @@
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMUlGM21HejNmODl0VVlQRFM0dlctZzlSNWlHTWRLeGduVmxvd0xEYmFwaFJyOEhoaWVPU1ZZTGEyVlBLcTg1Qm8zQ0F4Z0xGaUZmN1JwLXJyajdyY1AySzRyS2REZExCZWM1TFJNbkJHQ0dZM3BEVG9GTHR3YXBGZ0I4dGRjODUzUnc?oc=5",
 "outlet": "Parade Magazine",
 "people": [],
-"published": "2026-12-14T14:30:04+00:00",
+"published": "2026-12-14T15:30:43+00:00",
 "query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
