@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3154,8 +3154,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4655,7 +4655,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -5381,9 +5381,9 @@
 "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpV2tYclJkOERaYkVjRElDWkh1RnBsZUNTX1hOcWgtV2hadkduSFRNVV9uRmxtRXJzbHpoUHk0Um9jbjd4cGVpT2lFd2hBNDE4Zl94ZmpjdmJRRkNUbTRVOEdrUkRSR25lc2RkQWgwUng?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-13T06:53:01+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"published": "2026-12-13T06:50:25+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6358,8 +6358,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T05:49:37+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6677,8 +6677,8 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T04:49:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -7251,6 +7251,28 @@
 "summary": "",
 "tags": [],
 "title": "Kelsey Grammer reacts to backlash to his controversial advice for struggling Americans"
+},
+"0ee4ccd8f34f": {
+"first_seen": "2026-12-14T01:24:04+00:00",
+"id": "0ee4ccd8f34f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblpITFNNUFpybzE5Q1Q1WVNjbmZlZkI1d1NDLXRBM0hlMnUyZWlLc2xxT2hjNmpVSEZodkZESkp5X2dxN0hvdGZYbS1BNXp2Nms5RkxXdWc4dUNTT0t3UUMtcGdRemc4c3Mtc2R3TEFOZ3JwM1B3d3pjZG1HZ0ZWZHBqeVo2cm14M1l0RTBkTlVhQ1U0VlZlenZxU2lNQUkyY1NvT3ZVZlc?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-13T22:00:39+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mick Jagger Plays Jesus' Grandmother Alongside Robert De Niro in Surprise 'SNL' Appearance"
 },
 "0eeb82d62cdd": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -8068,8 +8090,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8818,8 +8840,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T06:24:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -20206,7 +20228,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36367,7 +36389,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T05:27:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36893,7 +36915,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38274,8 +38296,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:01:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43989,8 +44011,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46143,7 +46165,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-13T20:24:02+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57173,8 +57195,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T10:30:44+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58736,6 +58758,28 @@
 "tags": [],
 "title": "Zendaya Just Taught Me to Always Add a Sprinkle of This to Popcorn"
 },
+"b7e5887bf1e5": {
+"first_seen": "2026-12-14T01:24:04+00:00",
+"id": "b7e5887bf1e5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSjNXX2FSXy03SDJybUVhRlJ6ckVWWEhWdUFBbGZQNUVNY0hRMk1aOVZZMWNia1k0YjVlS1dfSG9tSndWdUxUbUhXMTNQRmtfeHUxTWZXSF8wVU14cm5QODlZNkwzMmpqNzRpYjNmdVhIT1Bxc3ZiOGdMODhtMGljSS1TTGVTOTgyNElhTVVn?oc=5",
+"outlet": "Yahoo Finance",
+"people": [],
+"published": "2026-12-13T12:31:57+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Is 'The Simpsons Hit & Run' the end of \"day one\" with Xbox Game Pass?"
+},
 "b7ea08fc1658": {
 "first_seen": "2026-12-12T17:00:13+00:00",
 "id": "b7ea08fc1658",
@@ -59395,7 +59439,7 @@
 "outlet": "Yahoo News UK",
 "people": [],
 "published": "2026-12-13T12:00:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63677,7 +63721,7 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-13T06:33:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65702,7 +65746,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67253,9 +67297,11 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUF2OXFuV1ZhdkxiRDBJRUJKejVKMHNLZE9xcVgyV3d2QUZIdERxckU3WjBFRmxtQXlHOXhzVkJ5QkRkeVNUdTRuUnlEOVVrNEdFMzlRQ0s0WFZ3bFFlZFFHbWctdmU4OWxmTTFzODRXVDl2NzNVemtpenNNODVVQXZJS2NiSUgxVjlXeEpWWThiVXhQNENETl85bjhCNVhBejdYSkNpZmNaWjlE?oc=5",
 "outlet": "The Independent",
-"people": [],
+"people": [
+"Aziz Ansari"
+],
 "published": "2026-12-13T16:12:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67267,7 +67313,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "SNL cold open: Pete Hegseth sobs over impeachment fears at White House holiday party"
+"title": "SNL cold open: Pete Hegseth sobs over impeachment fears at holiday party with Aziz Ansari’s Kash Patel"
 },
 "d4d2cd6f69a0": {
 "channel_kind": "outlet",
@@ -70934,8 +70980,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-13T05:58:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -71099,8 +71145,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T07:26:28+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72341,7 +72387,7 @@
 "outlet": "Yahoo News Singapore",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74409,7 +74455,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T04:55:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
