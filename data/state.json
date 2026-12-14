@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3273,8 +3273,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4776,8 +4776,8 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6169,7 +6169,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T19:42:42+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -7975,6 +7975,28 @@
 "summary": "",
 "tags": [],
 "title": "'Punky Brewster' Star Soleil Moon Frye Stuns in Strapless Dress 38 Years After Hit Show Ended"
+},
+"1018d8cb0767": {
+"first_seen": "2026-12-14T15:32:57+00:00",
+"id": "1018d8cb0767",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUlkYXp6WTh2SFI3YzJqSWdGQjhjR0FvMFNUcUtqcnhSUFVCRVRNRzAzcFo5SkZWNmVZdjlTLVZ6Ung5cjRPWWZkcFVpZEhmVE9OcFJkU2M3OEpsRjZldlN0OXRhS1k2VGJVWDBGemFkc1VQM2FYd0NoeGZielU1Uw?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-14T03:37:11+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'SNL' musical guest Morgan Wallen dropped over COVID concerns"
 },
 "10199cb9eed2": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -11332,6 +11354,28 @@
 "summary": "",
 "tags": [],
 "title": "Watch Robert De Niro's SNL Sketches & Scorsese-Style Monologue from December 12, 2026"
+},
+"1a77a66276d9": {
+"first_seen": "2026-12-14T15:32:57+00:00",
+"id": "1a77a66276d9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTJQb3c1T2RkV3NRajMyU0RmblFkR3B4OUI5MG9jUHhJNGhwMUJsTWUtZzlmUk1wU1J2SFpmeFFwaGMweVBsTjNxYmozMTVHT0xLWXFkZ1FzaFpuZThFUW5QWkcwcG9UMXhpdkg3b21uOU5nNDlFRlR1NkU0NDB4b3llbkVqUm44d0EwMm9fYVF0QVFVc2ItLVNQdHNpV1BoUHlaVG9yY1RtajhpZ2hWNmlZanRMZkE3Y2lrcnF4VTJiQ3o2Rk9kQ1ZRSUhXd2tTU2c?oc=5",
+"outlet": "primetimer.com",
+"people": [],
+"published": "2026-12-14T10:18:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "“They are the worst people”: Shane Gillis makes controversial remark while revisiting his SNL joke backlash"
 },
 "1a930269a4e9": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -24407,8 +24451,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30482,6 +30526,28 @@
 "tags": [],
 "title": "Slayyyter: brand new chanel$ (Live) - SNL"
 },
+"59660931441a": {
+"first_seen": "2026-12-14T15:32:57+00:00",
+"id": "59660931441a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLVA1U3d6b1dFVE1EUDJVRERsNE9XUGxDbHdkakZfaXJJTHJ0WGxvb3g0QXNnQnYwLU1VNGZVN3lQUnFJX2xVLUNIdGRZeVJrdlBXTmJFMDh5ZHJBVlItYXFVcnk0WHEwWGNRVUJDNGtRYzlSVkduRjcxQTFROWkwd2tPNXdqMWg0dWZV?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-13T22:00:02+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ashley Padilla's Makes Christmas Weirdly Sexy in SNL's Viral \"A Special Gift\" Sketch"
+},
 "596f2a438c6c": {
 "first_seen": "2026-12-08T06:30:15+00:00",
 "id": "596f2a438c6c",
@@ -34468,8 +34534,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37324,7 +37390,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42728,7 +42794,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46215,6 +46281,30 @@
 "tags": [],
 "title": "Milo Ventimiglia Remembers ‘Magnetic’ Hayden Panettiere (Exclusive)"
 },
+"8c6334291bdb": {
+"first_seen": "2026-12-14T15:32:57+00:00",
+"id": "8c6334291bdb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZDlNRGNyeHkxdEo2dGV4c3poT2ZYQ3F4Q3BfZ1FPd3Y2WlNJdkpwYnpHdDYyQkt3TDgzek9nRkVIRWVpNjFHWVIxNXlsRkZia3R1VUlNTS1qYlRwTlRPOGtGb1k3RTA2MzZSMjFWUkRnSUVoeDRKZV9CWU90c29heVRQYVVac0F1a0N5Ulo3S0VSd3FiRlNNMGNPQzZQQXZHTkVuQTNJa0l5c3FJc0RjWUZCTkpWYk4wWC1vcy12MWlMdUFNTG1rTw?oc=5",
+"outlet": "primetimer.com",
+"people": [],
+"published": "2026-12-14T08:38:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "“Where Marcello at?”: Mikey Day reveals his son's hilarious obsession with 'SNL' star Marcello Hernández"
+},
 "8c90775bc09c": {
 "channel_kind": "talk",
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -48520,7 +48610,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53801,7 +53891,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56022,6 +56112,28 @@
 "summary": "",
 "tags": [],
 "title": "Sharon Horgan: TV Has a Dating-in-Your-50s Problem"
+},
+"ac797129451e": {
+"first_seen": "2026-12-14T15:32:57+00:00",
+"id": "ac797129451e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV1lpMHBKTVRJakxxM0FBYVB4S0pXcExyZlhiemtQeF9kd3Itbm9UWk5YdFJtZk9fb2Vvd3lsbWh0V3RmSjZhZE9RZTdReTVoVHlfRE16ZFlUa3VCTmdTaENra2drR2N6VzNwVnRESDhtNEcwMVJSSGJDZkxvSjNheFlpMEE4WlZyYjVZZkk1S05RSXBJU2JCVXRiUQ?oc=5",
+"outlet": "Mashable India",
+"people": [],
+"published": "2026-12-13T18:59:06+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert De Niro Blasts Trump On 'SNL': 'What A Piece Of Crap'"
 },
 "ac864953d35f": {
 "first_seen": "2026-12-10T16:30:14+00:00",
@@ -61298,6 +61410,28 @@
 "tags": [],
 "title": "Kelly Rizzo Details Visiting Late Husband Bob Saget’s Grave With Boyfriend Breckin Meyer"
 },
+"be900e655349": {
+"first_seen": "2026-12-14T15:32:57+00:00",
+"id": "be900e655349",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONXlSTTdyS3dEblltWFU2QWw3MXoxdEhhb05yT1gtYkFUMDB4MG9qdXQ2XzIyamlQQ1k5QWtlcnRnVldVcDRFSndQeUFZd3hHcTEtSmx3UG1saHYzM0hjbUVZZGN6aXZ1dFktNjJ4S2tFR3lUdWhZTm1rSVBQM2J4M2txV1NaUTl3?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T13:50:57+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert De Niro Hosts ‘Saturday Night Live’ With Surprise Guest"
+},
 "be9d4761dc4d": {
 "first_seen": "2026-12-11T15:00:25+00:00",
 "id": "be9d4761dc4d",
@@ -66520,8 +66654,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69932,7 +70066,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76528,7 +76662,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79137,8 +79271,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
