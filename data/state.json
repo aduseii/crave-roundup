@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3183,8 +3183,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4644,8 +4644,8 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8103,8 +8103,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9315,8 +9315,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24040,8 +24040,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -29612,6 +29612,28 @@
 "tags": [],
 "title": "Paula Deen shares hilarious story about time on ‘The Ellen DeGeneres Show’"
 },
+"589740d688a6": {
+"first_seen": "2026-12-14T09:50:12+00:00",
+"id": "589740d688a6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBWSVRYMTktdFFtaWQxUnMydUQ5YmN5UWhqbUd1dWkyMDVLOEE5dXJTamdPejUxeER3ZkhiQVNRblZ5LThhUEVwbmVJUlQ1WXRudU9oSzRNMjMtRzZONmpMSDJCSEl1ZUEzZjh2R29IYmNid0tHX0JIaTVNdFIyZw?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-13T10:21:06+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Donald Trump missing from \"SNL\" cold open for third consecutive week"
+},
 "58dccdc9afc0": {
 "first_seen": "2026-12-08T06:30:15+00:00",
 "id": "58dccdc9afc0",
@@ -31164,7 +31186,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T15:25:06+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33811,8 +33833,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36555,7 +36577,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38005,7 +38027,7 @@
 "Sarah Sherman"
 ],
 "published": "2026-12-13T15:00:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41935,7 +41957,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45388,7 +45410,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56485,8 +56507,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T10:34:19+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65059,8 +65081,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -68295,7 +68317,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74596,7 +74618,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77162,8 +77184,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
