@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3211,8 +3211,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4693,8 +4693,8 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6062,7 +6062,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T19:42:42+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8177,8 +8177,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10794,6 +10794,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya's Dune Part 3 Glam was Her Idea"
+},
+"19011c8f4173": {
+"first_seen": "2026-12-14T12:14:30+00:00",
+"id": "19011c8f4173",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMmk5YWRONFNwcWFMTXlPb20zd2dwXy1WbEFsVVhRX3FMMlM3V1ZaWnZtNmpmMXZlMzd2cy1PV0JlY21GNktjX1JubG1hTVQzQlgxWERGc3M3R3ZRckt5MHBrMmNWXzIxUFE1ODd4NWpvSEs5VmRhRmNaSFp6Z2M?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-14T05:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Nick Jonas will do double-duty on 'SNL' as host and musical guest"
 },
 "1936e081df98": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -17824,7 +17846,7 @@
 "Ben Savage"
 ],
 "published": "2026-12-14T04:04:00+00:00",
-"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20121,7 +20143,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24184,8 +24206,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -31400,7 +31422,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T15:25:06+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36795,7 +36817,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37733,7 +37755,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T21:15:14+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38267,7 +38289,7 @@
 "Sarah Sherman"
 ],
 "published": "2026-12-13T15:00:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42199,7 +42221,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53001,7 +53023,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60737,7 +60759,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T03:55:35+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65587,8 +65609,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -68913,7 +68935,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72606,6 +72628,28 @@
 "tags": [],
 "title": "Who Is Maika Monroe? All About Dalton Gomez’s Fiancée"
 },
+"e84e0d33380a": {
+"first_seen": "2026-12-14T12:14:30+00:00",
+"id": "e84e0d33380a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONFBmd0VIb2k4bjJURDc5RGVhcVdzeThwYWZFNFBZS2JGVTIzMW44XzZ3d3h4Sk1EcUFQRFYzQjB1T0hCUVFXdEg2aXZpOExSc1FGbHdaTjdoZkZvenBVbWtEdlY0U1VKWTZQNklYSU1XbF8yTS01RFpUakUzaDRRWDExY1BwWktpZC1mWjQ0Y1F5UlJfOGNRUQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-13T20:28:42+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert De Niro & Mick Jagger Are the Virgin Mary's Parents in SNL's \"Away in a Manger\""
+},
 "e878aadfa35b": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "e878aadfa35b",
@@ -75258,7 +75302,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77846,8 +77890,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
