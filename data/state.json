@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6354,8 +6354,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T05:49:37+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9328,8 +9328,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10185,7 +10185,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-13T06:17:54+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11952,6 +11952,27 @@
 "summary": "",
 "tags": [],
 "title": "Peep Show (2008)"
+},
+"1d4c34cb8d45": {
+"first_seen": "2026-12-14T00:04:49+00:00",
+"id": "1d4c34cb8d45",
+"image": "https://www.tvline.com/img/gallery/dick-van-dykes-classic-60s-sitcom-got-an-animated-spin-off-nearly-40-years-later/l-intro-1797006903.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2343560/dick-van-dyke-60s-sitcom-animated-spin-off-the-alan-brady-show/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-13T23:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "How do you follow up a classic sitcom like The Dick Van Dyke Show? Apparently, with a CGI fever dream sourced straight from the depths of hell.",
+"tags": [
+"Revival"
+],
+"title": "Dick Van Dyke's Classic '60s Sitcom Got An Animated Spin-Off Nearly 40 Years Later"
 },
 "1d55c75e8563": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -34055,8 +34076,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62780,7 +62801,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-13T10:48:33+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74076,8 +74097,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T19:47:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
