@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -15561,7 +15561,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-14T04:47:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25036,8 +25036,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T17:18:17+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34000,7 +34000,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T04:56:07+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49279,6 +49279,30 @@
 "tags": [],
 "title": "“I am going to miss Steven Cheung”: Jimmy Kimmel takes a dig at Trump’s outgoing White House aide"
 },
+"9335469bfa50": {
+"first_seen": "2026-12-14T23:18:01+00:00",
+"id": "9335469bfa50",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6c1NRNHdJNlM1MFlidmI5VVloVTl5OHB6R3dqZDRGQlR2d29WT2ZLcVdDLUthS2ZtaTEwLTVWR2tKNFBfaEhRTDAxTldta3FLdTNjNHRhUk1BUjZmS2pIdVFIdjNuQQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-14T23:16:20+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Jimmy Fallon Admits Justin Timberlake’s Documentary Revealed Things Even He Didn’t Know About His Best Friend"
+},
 "933676a01c63": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "933676a01c63",
@@ -52819,7 +52843,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58824,6 +58848,28 @@
 ],
 "title": "Nick Frost reveals he based his Hagrid on own uncle affected by childhood illness"
 },
+"b2d7cede22f5": {
+"first_seen": "2026-12-14T23:18:01+00:00",
+"id": "b2d7cede22f5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mbkR4NmFqMUxlemh6eTZRVlU2OG1jNzA3bnJuWkpONlpGd2RVUHp0MTd1bDJ6Z3FVbkktSkdaeXU2ejg0ZzRaSFRGQndSbXNRU0MwZUdGYXA2cnNCSHMzWlNoVUk4UQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Nicola Coughlan"
+],
+"published": "2026-12-14T20:14:31+00:00",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Nicola Coughlan Defends 13-Year Age Gap with Younger Boyfriend Jake Dunn"
+},
 "b2ea1db105bc": {
 "first_seen": "2026-12-11T02:30:17+00:00",
 "id": "b2ea1db105bc",
@@ -60072,6 +60118,30 @@
 "summary": "",
 "tags": [],
 "title": "The Tonight Show with Jay Leno (1992)"
+},
+"b746e491e79a": {
+"first_seen": "2026-12-14T23:18:01+00:00",
+"id": "b746e491e79a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMF92T01UbmRWZklGU3BXZmRITjd2MjBGd2QzaEVhZkRWNWNGUWZwMjdldHY2dWNMcl9PX1piTHdpTWE2WFdnZXkyNmJUNDRoSmdfN21RQ3U0WGhjbHFna09ialhqZFNoOVJ2WUtzai0zcDN6bnY5MDg5ZnJNUVhJM0x3MGRia3I4NXcteElQV0I?oc=5",
+"outlet": "Just Jared",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-14T22:48:46+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Jimmy Fallon Admits Justin Timberlake’s Documentary Revealed Things Even He Didn’t Know About His Best Friend"
 },
 "b7701feb3020": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -71159,7 +71229,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:32:07+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78753,8 +78823,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:48:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -82390,8 +82460,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"Maggie Lawson\" OR \"James Roday Rodriguez\" OR \"Dulé Hill\" OR \"Zach Braff\" OR \"Donald Faison\" OR \"Sarah Chalke\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
