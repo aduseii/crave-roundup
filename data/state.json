@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -24832,8 +24832,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T17:18:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25914,7 +25914,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45260,6 +45260,27 @@
 "tags": [],
 "title": "Aaron Taylor-Johnson on Filming Naked in the Cold for Werwulf & Family Gingerbread Competition"
 },
+"872ea92e15b9": {
+"first_seen": "2026-12-14T21:40:17+00:00",
+"id": "872ea92e15b9",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Chris-Pratts-Navy-SEAL-Movie-Extends-Its-Streaming-Reign-Despite-Bad-Reviews.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2244988-chris-pratt-navy-seal-movie-streaming-reign",
+"outlet": "ComingSoon",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-14T21:38:19+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Chris Pratt‘s latest Navy SEAL film continues to dominate the streaming charts weeks after its debut on Apple TV. The film continues to attract viewers despite its poor reviews from critics. Way of the Warrior Kid ranks No.",
+"tags": [],
+"title": "Chris Pratt’s Navy SEAL Movie Extends Its Streaming Reign Despite Bad Reviews"
+},
 "8737bd178cad": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "8737bd178cad",
@@ -60174,7 +60195,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-14T18:04:14+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74196,7 +74217,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77945,8 +77966,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
