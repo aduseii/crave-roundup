@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2406,6 +2406,10 @@
 "tmdbtv:girls on top": {
 "at": "2026-12-11T06:35:57+00:00",
 "u": "https://image.tmdb.org/t/p/w780/8BKPM7k2F2iYQGRMIclUAarEtqx.jpg"
+},
+"tmdbtv:hacks": {
+"at": "2026-12-14T20:30:44+00:00",
+"u": "https://image.tmdb.org/t/p/w780/bbAR4qKxjnjyKAt4YMrL725Mtfw.jpg"
 },
 "tmdbtv:hangin' with mr. cooper": {
 "at": "2026-12-09T06:37:05+00:00",
@@ -10093,8 +10097,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36071,7 +36075,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37073,7 +37077,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-14T12:00:47+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51191,6 +51195,30 @@
 ],
 "title": "Miley Cyrus’ sister says she alerted wedding planner about guest in yellow who broke all-black dress code"
 },
+"9b562f9e54d8": {
+"first_seen": "2026-12-14T20:30:13+00:00",
+"id": "9b562f9e54d8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbVEwMW85Ylh0SjlxZmF5NGJRbkhGRUdfZzdRbG5PTEdhWVNnVlhWR1Jlb25UTWtqN3JlYWF2NDZQdHZFNWVoam94ZE1EZWFwd0lpRkpNMjNYMWkydzhJLXhxY0tHb3o0ZGJhREZlNGE4aFNCbl9IaDlwbHAtNkxuZTI3X29fN3ltZFE?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Raven-Symoné"
+],
+"published": "2026-12-14T20:10:56+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Raven-Symoné Reflects on Being Emancipated at 16, Says It Was 'Probably a Good Thing' Given Her Family Dynamics"
+},
 "9b6460e44bb2": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "9b6460e44bb2",
@@ -52824,7 +52852,7 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-14T05:27:29+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71872,6 +71900,28 @@
 "Upcoming"
 ],
 "title": "'A Different World' Stars Lisa Bonet and Marisa Tomei Reunite at 'Dune 3' Premiere"
+},
+"e1f1433392f8": {
+"first_seen": "2026-12-14T20:30:13+00:00",
+"id": "e1f1433392f8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSHdCWXFXVmkxRVZYcG94RE1xN3d5Y2RaRHFmRWJXMmF2YWs5cmdxZHJHSGZVNnFzZERqOVBHblZSUmpaaVhEWWp5UXZHREJJRjR2cHM4QTdHeFdvSW9QbWRsUVBMZm9XS3diQ0I3SF9UMWJTS2JQM2MzcGtrdXM0TU5QZklwRlJSNTRBY2dUVFRWYWVCRVdGRTFIUjdGckY0LXF3YkFyZVZaQlRORWc?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-14T00:43:43+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Hacks"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Hacks’ Stars React to Their First Scenes & More “Iconic” Show Moments Amid Final Season | THR Video"
 },
 "e211d81bec78": {
 "first_seen": "2026-12-10T06:30:13+00:00",
