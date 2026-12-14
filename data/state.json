@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -40374,8 +40374,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -51835,8 +51835,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-14T20:33:19+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72664,6 +72664,27 @@
 "summary": "",
 "tags": [],
 "title": "Robert Carlock on Writing SNL, Friends & Reggie Dinkins, and His Fave 30 Rock Cutaway"
+},
+"e1007cbab2c5": {
+"first_seen": "2026-12-14T22:46:15+00:00",
+"id": "e1007cbab2c5",
+"image": "https://ew.com/thmb/8e1D8RdAjOWGpAOtnEWIjZjPiYA=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Molly-Sims-Paige-DeSorbo-121426-0bc71c0b00674e038755931549fbb4fd.jpg",
+"kind": "article",
+"link": "https://ew.com/paige-desorbo-molly-sims-making-movie-together-12379434",
+"outlet": "Entertainment Weekly",
+"people": [
+"Amy Poehler"
+],
+"published": "2026-12-14T22:43:29+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The “Summer House” alum also breaks down her upcoming Netflix comedy series produced by Amy Poehler in the EW exclusive clip from Sims’ “Lick the Rim” podcast.",
+"tags": [],
+"title": "Paige DeSorbo and Molly Sims are making a movie together: ‘“Uptown Girls” meets Meredith Blake energy’ (exclusive)"
 },
 "e114c1bc14fe": {
 "first_seen": "2026-12-08T06:30:15+00:00",
