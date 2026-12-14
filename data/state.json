@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3187,8 +3187,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4669,8 +4669,8 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6061,7 +6061,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-13T19:42:42+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8176,8 +8176,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-13T13:11:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9388,8 +9388,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -16651,6 +16651,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Bares Her Hips in a Sculptural Knit Cutout Dress With a Dramatic Backless Design"
+},
+"2bf6069fe050": {
+"first_seen": "2026-12-14T10:40:23+00:00",
+"id": "2bf6069fe050",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSXJGUEVUclFjeDJsTUFldTRpNU95c3ljdmM5bnlFNFFTUHNYc0w5SzQ3MGVnYTkwUUU0dXpualpoYVVoZjQxRU96ZXVzOGZUVkZUbTlfSFIxdFdpTmkzVWpYOGRNdzVzS2t2czlUeXJQeTlvUXJ5WXRDNzBvdUVmS0tiM3hSSWpKcWpYUXZNNFNWU3l6T2k3YWtqclhpWlVmRzcxd296TnZ4UnJDeXR0TlVyT0FWd3c?oc=5",
+"outlet": "The Independent",
+"people": [],
+"published": "2026-12-14T08:39:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mick Jagger crashes Robert De Niro’s Nativity scene in hilarious SNL sketch"
 },
 "2c55f9f69a05": {
 "first_seen": "2026-12-07T17:00:12+00:00",
@@ -24137,8 +24159,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -31331,7 +31353,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T15:25:06+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33978,8 +34000,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36547,6 +36569,30 @@
 ],
 "title": "Maestro in Blue: Season 4 | Official Teaser | Netflix"
 },
+"6eb79737b15a": {
+"first_seen": "2026-12-14T10:40:23+00:00",
+"id": "6eb79737b15a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaVk5QUmlWQV92SWQ0SThLUmFGbm5nRmtPUHdtcVlfQ1RlQVNPM093RVc3UkVXN1RhTnZuVmloeW5aU01TbFNKRWhWZDdkcEl2ckFxR2d1M1Y2eGlJSGQ3WkV1cUJJdGZuR045MEltY2hJOGlqbmc3Zw?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-14T10:20:19+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "'SNL' mocks Anthropic CEO Dario Amodei with deeply awkward parody interview"
+},
 "6ebc4ed74ce2": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "6ebc4ed74ce2",
@@ -36722,7 +36768,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37005,6 +37051,28 @@
 "Exit"
 ],
 "title": "John Higgins Shares Emotional Moment After Leaving SNL: 'I Was Crying in the Bathroom'"
+},
+"7058ed5e7135": {
+"first_seen": "2026-12-14T10:40:23+00:00",
+"id": "7058ed5e7135",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxVmRHY1l4TWJJdkRzcjQ4aVFETklyMGVlUmdrQktRNm1TaEV0eUNQQU5UdmtMOE1WZXE1clRISVlSRzNhd0prbUV0VEI5M0pab2FsRzRGdU9kc2thTm1RcA?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-14T08:29:43+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Simpsons: Hit & Run (Video Game 2027)"
 },
 "7078b2f14cc7": {
 "first_seen": "2026-12-14T09:00:01+00:00",
@@ -38172,7 +38240,7 @@
 "Sarah Sherman"
 ],
 "published": "2026-12-13T15:00:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42083,7 +42151,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45536,7 +45604,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52797,7 +52865,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64098,6 +64166,28 @@
 "tags": [],
 "title": "Ariana Grande Breaks Her Historic Tie With Justin Bieber And Rihanna"
 },
+"cb24308d33ae": {
+"first_seen": "2026-12-14T10:40:23+00:00",
+"id": "cb24308d33ae",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFVQX05xeE9HWFl2a0dPZHBIYnhsaWV6UGlBX2xLOEttdzY4S0ZuMVRrc0pPcEFqcnYxdFdqMjdjY09FMHplb21OT185M0ZUUjhYLWZpb0h0bE5MZTNBOFdydk0xazl4V1lEakgxZzdpRmxMeHktLVl1Ri1nellSSUdQcDZxRUJ2c214aEVaVUk2MGJYZFhieGxRTWdDNVFlVEZ3cg?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-13T22:00:02+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ashley Padilla's Makes Christmas Weirdly Sexy in SNL's Viral \"A Special Gift\" Sketch"
+},
 "cb6d22e4c0fa": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "cb6d22e4c0fa",
@@ -65229,8 +65319,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65657,7 +65747,7 @@
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzQydy11UWNHVG5fb3VaX2tCOXVNWEVKMjE5eDRDblpCbXFCdzRIUGppaHhyZGtOVm44c0lZcWdqV0dmMTFlaUlpTFJWdElMeU1PdGtEajJrNEZ1Wjg0WXhnaTdMSFN6Z05uNkRRalBWOUQ4LTAySVRKRWticUNPYU9TcmxBbGhLRVBJdzNFblBEREJONTF4RGlTSUw3cDJWZFk0XzlTTkc2MkdrSlY4?oc=5",
 "outlet": "The Guardian",
 "people": [],
-"published": "2026-12-13T14:54:00+00:00",
+"published": "2026-12-13T14:52:00+00:00",
 "query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
@@ -68465,7 +68555,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74788,7 +74878,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77354,8 +77444,8 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
