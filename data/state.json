@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6753,8 +6753,8 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-14T17:20:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9925,6 +9925,27 @@
 "summary": "",
 "tags": [],
 "title": "Oobah Butler breaks down how he investigated scams in his new series, \"Scams For A Better Tomorrow”"
+},
+"15de02fb8ba0": {
+"first_seen": "2026-12-14T21:02:55+00:00",
+"id": "15de02fb8ba0",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/sergeant-yates-and-kenny-in-south-park.jpg",
+"kind": "article",
+"link": "https://screenrant.com/south-park-season-29-finale-kenny-new-era/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-14T21:00:18+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "A season-long absence and a supernatural twist turn an old gag into an unsolved mystery as South Park season 29 makes its oldest story new again.",
+"tags": [],
+"title": "31 Years Later, South Park’s New Era Changes Kenny Forever"
 },
 "15df367f33c7": {
 "channel_kind": "streamer",
@@ -18630,6 +18651,28 @@
 "tags": [],
 "title": "Kristen Wiig & A24’s New Netflix TV Show Is Jason Bourne With a Hilarious Twist"
 },
+"32654c05b484": {
+"first_seen": "2026-12-14T21:02:55+00:00",
+"id": "32654c05b484",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdWdGOEg1eVhvQjlEbWEtdVhWUWdUUUFNTDJzdTVPVENGb0hzVXMwZFo1Z1VobUJvQmFPb3dvT1FBZExPUUNnbnh0WUZCbVBTODJBeHE3d3BmdlJiVFVDb2pqWmFmQ3Y0YkhidHFLcnBaeVRpc1NMNllVUkd0Y0xKS3BEYU5tczdNSXJvUTBUdHp4UlNSblVEV3NvZ1ZRc0hwR1NtYUpB?oc=5",
+"outlet": "Decider",
+"people": [],
+"published": "2026-12-14T20:14:00+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Only Murders in the Building’ Season 6 release schedule, rollout revealed"
+},
 "327e2600da1b": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "327e2600da1b",
@@ -26514,7 +26557,7 @@
 "Ben Savage"
 ],
 "published": "2026-12-14T04:04:00+00:00",
-"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38298,7 +38341,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T21:15:14+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63034,7 +63077,7 @@
 "Martin Short"
 ],
 "published": "2026-12-14T13:55:39+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
