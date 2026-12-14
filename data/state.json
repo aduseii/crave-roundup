@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5292,7 +5292,7 @@
 "Malcolm-Jamal Warner"
 ],
 "published": "2026-12-14T03:30:00+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -9439,8 +9439,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -31604,7 +31604,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T15:25:06+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34275,8 +34275,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38537,7 +38537,7 @@
 "Sarah Sherman"
 ],
 "published": "2026-12-13T15:00:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71650,6 +71650,30 @@
 "summary": "",
 "tags": [],
 "title": "Emily Blunt Jokes That Matt Damon’s Nemesis Jimmy Kimmel Has ‘Terrible Herpes’"
+},
+"e3d0044f2356": {
+"first_seen": "2026-12-14T13:18:58+00:00",
+"id": "e3d0044f2356",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOMER2Q3JtQ0t6QV9KZkdaMFBjbDdMejRtd2NjM3J4MUdxbFdid1UtbWpoMTZOejAwZ1BBQWprMllDME41VWhrdE95cmxXZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jake Johnson",
+"Damon Wayans",
+"Damon Wayans Jr."
+],
+"published": "2026-12-13T22:37:01+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Hulu Cuts the Cord on The Cable Guy TV Series Starring Jake Johnson and Damon Wayans Jr."
 },
 "e3faad322ee0": {
 "first_seen": "2026-12-12T17:30:19+00:00",
