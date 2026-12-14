@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -25957,7 +25957,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54575,7 +54575,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71105,6 +71105,27 @@
 "tags": [],
 "title": "Bill Burr Sets Two Nights at New York’s Beacon Theatre (Exclusive)"
 },
+"db652d81580f": {
+"first_seen": "2026-12-14T17:03:00+00:00",
+"id": "db652d81580f",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/woody-harrelson-missed-the-nbc100.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/14/why-woody-harrelson-missed-cheers-reunion-nbc100/",
+"outlet": "Just Jared",
+"people": [],
+"published": "2026-12-14T16:57:09+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cheers"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Woody Harrelson missed the Cheers reunion at NBC100: The Live Celebration due to a prior commitment. The 65-year-old actor was...",
+"tags": [],
+"title": "Why Woody Harrelson Didn’t Attend the ‘Cheers’ Reunion at NBC’s 100th Anniversary Celebration"
+},
 "db6c66c473bf": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "db6c66c473bf",
@@ -78323,8 +78344,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
