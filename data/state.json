@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2160,6 +2160,10 @@
 "tmdbperson:sarah hyland": {
 "at": "2026-12-12T06:37:16+00:00",
 "u": "https://image.tmdb.org/t/p/w300/rEZqLqm9OiIyb5VWRbtVt1tCwFF.jpg"
+},
+"tmdbperson:sarah sherman": {
+"at": "2026-12-14T04:53:16+00:00",
+"u": "https://image.tmdb.org/t/p/w300/sPLNz5GGee26tZDFv4eZeyVng6d.jpg"
 },
 "tmdbperson:sebastian spence": {
 "at": "2026-12-09T06:37:13+00:00",
@@ -9427,8 +9431,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34531,8 +34535,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63569,7 +63573,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-13T10:48:33+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70836,6 +70840,28 @@
 "tags": [],
 "title": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons"
 },
+"df3d3ab8caac": {
+"first_seen": "2026-12-14T04:52:48+00:00",
+"id": "df3d3ab8caac",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYzRPbDkzTFRfQmhCd093Vkp6NFpvVkl6b2VDVDduRHVVWkl0VVczLU9pN1ZlaEg1c1hLd2ZSb21Xcm5PSURJSy1GS2I2VG4xNFZJUEZwWUxFbjJtdTY1WTc4WnhHanJiMk1abVV3eHhUWlJlOUMtOS05al9KR2s?oc=5",
+"outlet": "IMDb",
+"people": [
+"Sarah Sherman"
+],
+"published": "2026-12-14T02:16:59+00:00",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sarah Sherman"
+},
 "df4bd1e89fd9": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "df4bd1e89fd9",
@@ -71795,8 +71821,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T07:31:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
