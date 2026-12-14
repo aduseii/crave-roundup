@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4521,7 +4521,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4830,7 +4830,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4944,7 +4944,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-14T00:44:57+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6700,8 +6700,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10342,8 +10342,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -26231,6 +26231,28 @@
 "tags": [],
 "title": "Senator Kennedy Has Some Thoughts About Who Played Him On SNL And The A-Listers He Wanted"
 },
+"4caac281bf60": {
+"first_seen": "2026-12-14T16:37:54+00:00",
+"id": "4caac281bf60",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnBHYVNEbnQzYWZHa2JXOU44d0dBX0JhaVUyZExUOUtVdzlxRnYzNGNLblROYWpGakZURVB6eW1EVFZXVHZsczd3bnV4WkQxTzVlZUdFX05qZC1rMEhVa3NTRGZEMk05LTFaRGVxZGtYWXpNbFpmSEN6b3d5VmVRVHhCRldMT0ZTemlMdzd3dlRoN2drTWxibnVPbGozaVV1dHRJVERWUFpySERW?oc=5",
+"outlet": "E! News",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T15:42:00+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Camille Grammer Defends Ex Kelsey Grammer From Rumors He Caused Tension on Avengers: Doomsday Set"
+},
 "4cb32ebba5f3": {
 "first_seen": "2026-12-09T21:00:15+00:00",
 "id": "4cb32ebba5f3",
@@ -30396,7 +30418,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37689,7 +37711,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45406,6 +45428,28 @@
 "tags": [],
 "title": "Hilary Duff and 11,000+ Amazon Shoppers Swear by This Tinted Moisturizer That Gives a ‘Healthy, Radiant Glow’"
 },
+"86b067e1c756": {
+"first_seen": "2026-12-14T16:37:54+00:00",
+"id": "86b067e1c756",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LTjkyeXhENHlyT2Vwa2RQeXpoS2oweTNrV05KX0RiWjdkMmE2MjhOUmVCSWh1aEx2YzYxUS1zRGJfMHF1OUx0aXhzLVRnd3g1YzVwamg0d2xpaFBEXy1CWnBKMzZyWTYwamFDTVEtOUFOWkdLTHNGMGtCWHdMVE0?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T15:03:26+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kelsey Grammer’s Ex-Wife’s Defense Comes With Several Personal Digs"
+},
 "86b5d5d74d15": {
 "channel_kind": "talk",
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -46105,6 +46149,28 @@
 ],
 "title": "Ed O’Neill Reveals He’s Heard ‘Rumors’ of a “Modern Family” Reboot and Shares What It Could Look Like (Exclusive)"
 },
+"8a430b201589": {
+"first_seen": "2026-12-14T16:37:54+00:00",
+"id": "8a430b201589",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG9rZXhQQ09TUkRNZzlUNjkweW5yMG1IY2NrU0J4R2tXUjI4VVpwdGVubnM5YXRoMldUYWpPaGJhdDdwMlpGY2FEUFBiOW10dUk2QWdEamx0YzhjSElCRzBET3cxNUdXU3RzOE9oZFc2NVhRU2NoRVZfaldaU09LaHBNT3JEdmFnWnh3RFVuVk5KVzBtSGsxWEQ0c24wQnl6c0NrX05nMERFbVU?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-13T20:24:02+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor"
+},
 "8a47ee1a4ae6": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "8a47ee1a4ae6",
@@ -46647,6 +46713,28 @@
 "summary": "",
 "tags": [],
 "title": "#JohnCena deadlifts Jimmy! #FallonFlashback"
+},
+"8c28cc07f852": {
+"first_seen": "2026-12-14T16:37:54+00:00",
+"id": "8c28cc07f852",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTBEbHZSdXRaQk1sR04wWTBoRmFZN0NDTGF4NU9yRWVBMW5wbGwzb1dLVTEtNlNSUmlMNDU2emZOWmNZeTlBcWI4a0pjdUVPSTRzVWFZTXd3T3dpYXBBTF9ld3htbHZZZTlCNHpvVl92WVJXZ0t3Ulg0djBUOHIxQg?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Sofia Vergara"
+],
+"published": "2026-12-14T12:08:31+00:00",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sofia Vergara’s Plunging Lace Top Literally Hangs by Just 2 Strings"
 },
 "8c337d199321": {
 "channel_kind": "streamer",
@@ -64649,6 +64737,28 @@
 "tags": [],
 "title": "Camille Grammer Weighs in on Rumors Her Ex-Husband Kelsey Grammer Caused Tension on ‘Avengers: Doomsday’ Set"
 },
+"c6ed795dfae1": {
+"first_seen": "2026-12-14T16:37:54+00:00",
+"id": "c6ed795dfae1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TS3I3MHBjVUs2YmMzOWtUekc4VDRudS1pNHVGNDlYQV8tLTdNVkt1WlFLbTNCY3RtS0F5OTREWEhNZEJGcDZ6UnhOaVBUeHNBT0VzNWhfMDR0Z1VZSkdCVW1Ka1JuUQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T15:45:48+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kelsey Grammer’s Ex-Wife Defends Him Against ‘Avengers: Doomsday’ Co-Stars’ Shade: ‘Is He Tone-Deaf? Absolutely’"
+},
 "c6f0330324bf": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "c6f0330324bf",
@@ -79634,7 +79744,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
