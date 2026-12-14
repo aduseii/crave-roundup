@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5310,7 +5310,7 @@
 "Malcolm-Jamal Warner"
 ],
 "published": "2026-12-14T03:30:00+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6554,8 +6554,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8458,27 +8458,6 @@
 "Trailer"
 ],
 "title": "‘Sonic The Hedgehog 4’ Trailer: Jim Carrey, Ben Schwartz & Kristen Bell Return To Animated Series"
-},
-"118d077af22c": {
-"first_seen": "2026-12-07T21:00:14+00:00",
-"id": "118d077af22c",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/chevy-chase-randy-quaid-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307665/chevy-chase-health-concerns-randy-quaid-christmas-vacation/",
-"outlet": "TV Insider",
-"people": [
-"Chevy Chase"
-],
-"published": "2026-12-07T20:50:14+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The comedian has battled health issues in recent years. Chevy Chase's health is a topic of concern among fans following a reunion with his National Lampoon's Christmas Vacation costars.",
-"tags": [],
-"title": "Chevy Chase Reunites With ‘Christmas Vacation’ Costars Amid Ongoing Health Concerns"
 },
 "119baeec8d43": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -39845,8 +39824,8 @@
 "people": [
 "Erika Alexander"
 ],
-"published": "2026-12-11T10:01:30+00:00",
-"query": "\"Brandy Norwood\" OR \"Jackée Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+"published": "2026-12-14T20:37:36+00:00",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41694,7 +41673,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44536,8 +44515,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -53943,6 +53922,27 @@
 "Interview"
 ],
 "title": "Lamorne Morris Knows Imitating Lorenzo Music’s Garfield Would Be ‘Terrible’ | Interview"
+},
+"a49feed24c14": {
+"first_seen": "2026-12-14T21:00:16+00:00",
+"id": "a49feed24c14",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Kissing-Cowboys-k.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-14T21:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Nobody Wants This"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys.",
+"tags": [],
+"title": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing"
 },
 "a4ad1f44450b": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -67829,27 +67829,6 @@
 "tags": [],
 "title": "Colin Jost Names His Three Least Favorite SNL Hosts, Including an Oscar-Winning Actor"
 },
-"d3a160c982d1": {
-"first_seen": "2026-12-07T21:00:14+00:00",
-"id": "d3a160c982d1",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151329171.jpg?w%3D768",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/07/style/lori-loughlin-62-credits-a-good-doctor-with-her-youthful-appearance/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-07T20:40:35+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Full House"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "\"I just want to be transparent. But I do take care of myself,\" the \"Full House\" actress shared.",
-"tags": [],
-"title": "Lori Loughlin, 62, credits skin care and a ‘good doctor’ with her youthful appearance"
-},
 "d3b772a4a5ae": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "d3b772a4a5ae",
@@ -81295,8 +81274,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
