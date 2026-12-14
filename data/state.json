@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9439,8 +9439,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9916,29 +9916,6 @@
 "Trailer"
 ],
 "title": "The Body at the Mansion | Official Trailer | Netflix"
-},
-"15f81b63af4d": {
-"first_seen": "2026-12-07T13:30:27+00:00",
-"id": "15f81b63af4d",
-"image": "https://www.tvline.com/img/gallery/quote-of-the-day-by-hannah-waddingham-one-of-the-greatest-acting-jobs-in/l-intro-1796408838.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2336405/quote-of-the-day-hannah-waddingham-motherhood/",
-"outlet": "TVLine",
-"people": [
-"Hannah Waddingham"
-],
-"published": "2026-12-07T09:25:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted Lasso"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Best known for her role on Ted Lasso, Hannah Waddingham lets us know that being a single mother and major TV star takes up a tremendous amount of energy.",
-"tags": [],
-"title": "Quote Of The Day By Hannah Waddingham: 'One Of The Greatest Acting Jobs In...'"
 },
 "1610f4530a99": {
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -11806,7 +11783,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-14T00:02:19+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17486,28 +17463,6 @@
 "tags": [],
 "title": "Longtime Late Night Scribe Matt Goldich Taping New Standup Special"
 },
-"2ea8be5db634": {
-"first_seen": "2026-12-07T13:30:27+00:00",
-"id": "2ea8be5db634",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/wanda-sykes-deon-cole-lil-kev-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307487/lil-kev-season-2-wanda-sykes-deon-cole-interview/",
-"outlet": "TV Insider",
-"people": [
-"Kevin Hart",
-"Wanda Sykes"
-],
-"published": "2026-12-07T12:51:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Plus, the actors speak on what it's like in the recording studio and the state of comedy. Wanda Sykes and Deon Cole were happy to jump back into the recording booth for Season 2 of Lil Kev. The adult animated show is loosely based on their pal Kevin Hart’s upbringing in 1993’s North Philadelphia.",
-"tags": [],
-"title": "‘Lil Kev’: Wanda Sykes & Deon Cole on Young Kevin Hart’s Season 2 Police Troubles"
-},
 "2ec7b1fbd658": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "2ec7b1fbd658",
@@ -18006,7 +17961,7 @@
 "Ben Savage"
 ],
 "published": "2026-12-14T04:04:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52303,7 +52258,7 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-14T05:27:29+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60050,6 +60005,27 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Star Savages Tech Billionaire Who Slammed Impression"
+},
+"bc67dc3df3b0": {
+"first_seen": "2026-12-14T13:32:07+00:00",
+"id": "bc67dc3df3b0",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Kelsey-Grammer.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2244647-kelsey-grammer-ex-wife-defends-husband-from-avengers-doomsday-rumors",
+"outlet": "ComingSoon",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T13:29:51+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Kelsey Grammer’s ex-wife, Camille Meyer, has come to his defense amid rumors of a feud on the set of Avengers: Doomsday. Her comments come after reports of tension between Grammer and several cast members during production.",
+"tags": [],
+"title": "Kelsey Grammer’s Ex Breaks Silence on Rumored Avengers: Doomsday Feud: ‘Is He Tone-Deaf?’"
 },
 "bc6a3c201bdd": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -70255,7 +70231,7 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Elizabeth Gillies\" OR \"Avan Jogia\" OR \"Leon Thomas III\" OR \"Matt Bennett\" OR \"Josh Peck\" OR \"Drake Bell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
