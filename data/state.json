@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6500,7 +6500,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -6699,8 +6699,8 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-14T17:20:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10031,7 +10031,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -23926,8 +23926,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -27421,8 +27421,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-14T03:54:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -28277,6 +28277,28 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Critics Cry Bias After White House Holiday Sketch Takes Aim At Trump Cabinet"
+},
+"547cf734e54c": {
+"first_seen": "2026-12-14T18:20:36+00:00",
+"id": "547cf734e54c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1Z3R5WGxIN0RtUFBKNEhvMUZzQndCRVZpaDlhcnc1a3c4ZlZPYTd1OE5WcFJhc2pxWFAza1k4dTlQSzIyV184eDYwSlNOdUNoYTY0WmRmaWs0T0ItWUVrNEFLSGZ2d00?oc=5",
+"outlet": "IMDb",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-14T17:13:41+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears"
 },
 "547ea36c7372": {
 "first_seen": "2026-12-13T20:57:47+00:00",
@@ -33831,7 +33853,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -35478,8 +35500,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39122,7 +39144,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -43681,7 +43703,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -64175,7 +64197,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T23:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -69832,8 +69854,8 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "\"Elizabeth Gillies\" OR \"Avan Jogia\" OR \"Leon Thomas III\" OR \"Matt Bennett\" OR \"Josh Peck\" OR \"Drake Bell\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72051,8 +72073,8 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -76358,7 +76380,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
