@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4665,7 +4665,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30288,7 +30288,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36325,7 +36325,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37467,7 +37467,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44860,8 +44860,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -63254,6 +63254,28 @@
 ],
 "title": "Anthropic CEO Dario Amodei Doesn’t Like ‘SNL’ Impression but Says Tech Billionaires ‘Have Thin Skin’ Regarding Media Portrayal: ‘You Need to Be a Grown-Up About It’"
 },
+"c45475227ac8": {
+"first_seen": "2026-12-14T05:40:19+00:00",
+"id": "c45475227ac8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNajFyY0lnYndNZ1c4NG1TZWI4Vm05ZDFYT1ozUVl6REQxNmR3T0tBUXRVbkszOHhFUWJtc3daU2UycnU2WnhTckZ3dGgyLS1iRDRlZ0JYbFliTE5OUlJnS3NFTzNpTGJFMzl4RlVXNXQ2eVpqWnUzT21SUkVoRk9hNQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T01:14:00+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kelsey Grammer's Ex-Wife Camille Meyer Defends Him Against Avengers: Doomsday Rumors"
+},
 "c45c77de08d6": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "c45c77de08d6",
@@ -63780,7 +63802,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-13T10:48:33+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64018,6 +64040,28 @@
 "Casting"
 ],
 "title": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy"
+},
+"c6eb05de1d00": {
+"first_seen": "2026-12-14T05:40:19+00:00",
+"id": "c6eb05de1d00",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnJSdlFSaldQQmZJZ05pQjluWDRCZUhWWk9vVmluSWpuYU5VU3hDZlRoMlNlckM5SjdycW5BeDN2cWdrMjJoN2VTRFFXdlF3MWlDSW5vaDVnNHBCX1BhNjE4ZTB2cDdnZ0R2WkctMzFmZzNwNnRXSEplRl9wZ0hUTktZNXFjdkVfbDdkRldyeC1BMEpvWGF0RWFyQjJjNzhBdTR3Sy1B?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T01:06:00+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Camille Grammer Weighs in on Rumors Her Ex-Husband Kelsey Grammer Caused Tension on ‘Avengers: Doomsday’ Set"
 },
 "c6f0330324bf": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -78941,7 +78985,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
