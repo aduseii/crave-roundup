@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -25036,8 +25036,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T17:18:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25740,6 +25740,32 @@
 ],
 "title": "Zendaya Wore 3 Dune Looks In 1 Day, Ending With A Dramatic Schiaparelli Gown At The Paris Premiere"
 },
+"4b3f110af6da": {
+"first_seen": "2026-12-14T23:20:34+00:00",
+"id": "4b3f110af6da",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalhnNHNCT2JSUGliMnBHMUNjUFZ3T09SMFZ3bU1RYndQMEdoWU52ajBjSm1nZjA1bW0tQjJ4R3FoelU5ZjJlVEhlZ3JyUXFrVmpueHlJYTBVck5UMEY3LVZ6cVZaa29IZGVDeGZTWUpzZi1PNGFlZXJWV29hTTFLOTZCODloQXNQTkZuZzEtcw?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-14T18:04:14+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Seth MacFarlane Reveals Challenges Voicing Quagmire and Carter After 28 Years on Family Guy"
+},
 "4b46eb7a896e": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "4b46eb7a896e",
@@ -26140,7 +26166,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75028,7 +75054,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78823,8 +78849,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:48:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
