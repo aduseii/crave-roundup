@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4669,7 +4669,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20416,6 +20416,30 @@
 "tags": [],
 "title": "Ryan Fitzpatrick and Vince Wilfork recount Tom Hanks' reaction to Vince's wedding guest attire 🎩"
 },
+"39c1d0ba62e8": {
+"first_seen": "2026-12-14T10:50:40+00:00",
+"id": "39c1d0ba62e8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX181OFBCdDNXaFF0UXVJLXdVZVZ0YVFuNzFIdVVaR21tZUJyOHZXUnRZNVhBUHNjQWN1UHpKeVdjMFpDN1FreEowV0tWa3F2Rll1LW54dThsOHRZTlpoSndNelF4OEQzdzl0ZXlDaGVJdVEzRlllcVBuY04xQUk2blc0MA?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-13T15:30:50+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Kelsey Grammer Sparks Outrage Online After He Tells Americans To 'Get A Second Job' Or 'Move' If They're Struggling Financially"
+},
 "39c423cb3a21": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "39c423cb3a21",
@@ -29697,7 +29721,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35671,7 +35695,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36768,7 +36792,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44053,8 +44077,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77192,7 +77216,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
