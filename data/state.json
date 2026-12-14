@@ -21,9 +21,9 @@
 "7ad676b15510": "2026-12-10T18:30:37+00:00",
 "7f0537982d78": "2026-12-09T17:33:27+00:00",
 "7f3138843553": "2026-12-12T06:33:44+00:00",
-"8189e9ff824b": "2026-12-07T17:33:33+00:00",
 "8201e084cb41": "2026-12-09T18:00:40+00:00",
 "832ed38d980f": "2026-12-09T18:00:40+00:00",
+"865d92fe292d": "2026-12-14T17:52:10+00:00",
 "8a7b100aea9e": "2026-12-08T08:30:38+00:00",
 "8f34849ac082": "2026-12-12T17:33:32+00:00",
 "90aa33673e12": "2026-12-09T10:00:49+00:00",
@@ -63,12 +63,6 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "Jodie Foster starred in the short-lived 1974 ABC sitcom 'Paper Moon', an adaptation of the Oscar-winning 1973 movie. The series was canceled after just 13 episodes, leading Foster to take a nearly 50-year break from television. (via TVLine)"
-},
-"081ede1697f4": {
-"at": "2026-12-07T17:35:49+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "UK Prime Minister Andy Burnham says 'Saturday Night Live UK' represents a \"new era\" for political satire after the show parodied his 'Celebrity Gogglebox' appearance. (via Deadline)"
 },
 "092e439a1bbe": {
 "at": "2026-12-12T06:34:10+00:00",
@@ -178,12 +172,6 @@
 "model": "gemini-flash-latest",
 "text": "'The Dick Van Dyke Show' received a CGI-animated spin-off pilot titled 'The Alan Brady Show' on TV Land in 2003.\n\nThe project, which featured Carl Reiner alongside voice cameos from Dick Van Dyke and Rose Marie, failed to become a full series and is now largely considered lost media. (via TVLine)"
 },
-"1f21ac39fd91": {
-"at": "2026-12-07T17:34:44+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "'The Simpsons' is returning to theaters with a new movie titled 'The Simpsons vs. The Future: The Movie', which hits theaters and Imax in September 2027. (via TheWrap)"
-},
 "21544998790f": {
 "at": "2026-12-10T17:35:27+00:00",
 "from_article": false,
@@ -243,12 +231,6 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "'Charlie's Angels' star Farrah Fawcett’s final television role was playing herself in the first episode of Tori Spelling’s 2006 sitcom 'So Notorious'. Fawcett passed away in 2009. (via TVLine) 🕊️"
-},
-"2b480df38188": {
-"at": "2026-12-07T17:35:20+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "The nominations for the 84th annual Golden Globes have been announced, with 'The Diplomat' and 'Beef' scoring nods while Selena Gomez and Mahershala Ali were left out. The ceremony airs January 10 on CBS and Paramount+. (via Deadline TV)"
 },
 "2b7458212537": {
 "at": "2026-12-12T06:36:32+00:00",
@@ -472,18 +454,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'Scrubs' star Zach Braff addresses the open ending for J.D. and Elliot in the series finale. (via TV Insider)"
 },
-"7192881665e5": {
-"at": "2026-12-07T17:35:35+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "Zendaya, Kate O’Flynn, and three other women have received double Golden Globe acting nominations. (via IMDb)"
-},
-"720dc8d97982": {
-"at": "2026-12-07T17:34:31+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "The cast of 'Frasier' staged an intervention for star Kelsey Grammer during his struggles with addiction, according to 'Frasier' star Jane Leeves. She shared that the actor later sought treatment and put in the work to heal. (via Page Six)"
-},
 "742a656d6a36": {
 "at": "2026-12-12T19:01:25+00:00",
 "from_article": false,
@@ -550,12 +520,6 @@
 "model": "gemini-flash-latest",
 "text": "The multi-cam comedy 'Good Neighbor Club' will feature Roz as a series regular. (via IMDb)"
 },
-"8189e9ff824b": {
-"at": "2026-12-07T17:34:19+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "Sabrina Carpenter attended the Dior show in Dublin. (via Yahoo)"
-},
 "829af0d545f1": {
 "at": "2026-12-12T06:35:55+00:00",
 "from_article": true,
@@ -573,6 +537,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Saturday Night Live U.K.', 'FIFA World Cup', and 'House of the Dragon' are among the winners of the Royal Television Society Craft & Design Awards. The BBC led the ceremony with 15 awards across scripted and unscripted categories. (via Variety)"
+},
+"865d92fe292d": {
+"at": "2026-12-14T17:53:32+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Brooklyn Nine-Nine' star Andy Samberg used his fame to find the truth about his mother’s birth parents. She was previously told that they passed away in a car crash. (via Yahoo)"
 },
 "892ac95fa308": {
 "at": "2026-12-10T06:34:56+00:00",
@@ -772,12 +742,6 @@
 "model": "gemini-flash-latest",
 "text": "'Gavin and Stacey' star Rob Brydon says he is \"touched\" to receive an honorary degree. (via Yahoo)"
 },
-"b707556f1666": {
-"at": "2026-12-07T17:35:14+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "Jeff Hays says he will have to break the habit of using his script as a crutch for the live-action 'Dungeon Crawler Carl' series produced by Seth MacFarlane's Fuzzy Door production studio. \"I'm not switching. I'm sticking to one. And I'm so used to, as soon as the line is done, being back to me, or being the next character,\" he says. (via Screen Rant)"
-},
 "b72bebedcf86": {
 "at": "2026-12-14T06:36:49+00:00",
 "from_article": true,
@@ -789,12 +753,6 @@
 "from_article": true,
 "model": "gemini-3.8-flash",
 "text": "“I have a rib popping out of my chest; my legs can’t f, ing move,” Ariana Grande says in her new Peacock documentary, detailing the brutal physical toll of preparing for her ‘Eternal Sunshine’ tour. (via Page Six)"
-},
-"b88152896a0e": {
-"at": "2026-12-07T17:36:18+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "'Only Murders in the Building' has updated its title sequence for Season 6 to reflect the show's move to London, featuring a British version of the theme song and animated guest stars including Olivia Colman, David Tennant, and Nicola Coughlan. (via Decider)"
 },
 "b942f18a360c": {
 "at": "2026-12-14T17:40:19+00:00",
@@ -819,12 +777,6 @@
 "from_article": false,
 "model": "gemini-3.8-flash",
 "text": "Camille Meyer has come to the defense of her ex-husband Kelsey Grammer amid rumors of a feud on the set of 'Avengers: Doomsday'.\n\nHer comments follow reports of tension between Grammer and several cast members during production. (via ComingSoon)"
-},
-"be08682ce2b2": {
-"at": "2026-12-07T17:35:57+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'Guardians of the Galaxy' star Chris Pratt says he \"would love\" if James Gunn made another movie in the franchise following his DC exit. (via IMDb)"
 },
 "be9d4761dc4d": {
 "at": "2026-12-11T17:39:29+00:00",
@@ -927,12 +879,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'The Office' star Kate Flannery has joined the fight to save a Philadelphia church. \"There is no respect,\" Flannery says. (via CBS News)"
-},
-"dc084be3f069": {
-"at": "2026-12-07T17:36:29+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "\"J.K. Rowling is a genius, and her genius has got to be honored,\" John Lithgow says about defending the author ahead of his role as Albus Dumbledore in HBO's upcoming 'Harry Potter' adaptation. (via The Hollywood Reporter)"
 },
 "dea9647cf8ff": {
 "at": "2026-12-09T17:35:41+00:00",
@@ -1059,12 +1005,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "Netflix has given a straight-to-series order to the new comedy series 'Cover' starring 'Palm Royale' star Kristen Wiig. The show follows a CIA desk clerk with amnesia who is convinced her unremarkable life is actually a secret cover. (via TheWrap)"
-},
-"f61ce52d17f3": {
-"at": "2026-12-07T17:36:12+00:00",
-"from_article": true,
-"model": "gemini-flash-lite-latest",
-"text": "'Only Murders in the Building' season 6 heads to London for a new mystery featuring guest stars Martin Freeman, Jennifer Saunders, David Tennant, Olivia Colman, and more. (via Screen Rant)"
 },
 "f7051d201a2a": {
 "at": "2026-12-13T06:35:57+00:00",
@@ -1473,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1495,17 +1435,9 @@
 "at": "2026-12-11T17:39:34+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Best-TV-Performances-2026-MAIN-Publicity-H-2026.jpg?w=1296&h=730&crop=1"
 },
-"og:https://www.hollywoodreporter.com/tv/tv-features/harry-potter-john-lithgow-nick-frost-interview-jk-rowling-1236764856/": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-30T164546.142.jpg?w=1440&h=810&crop=1"
-},
 "og:https://www.hollywoodreporter.com/tv/tv-features/only-murders-in-the-building-season-6-london-calling-1236771382/": {
 "at": "2026-12-08T17:38:29+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/182292_0696R2-H-2026.jpg?w=1296&h=730&crop=1"
-},
-"og:https://www.hollywoodreporter.com/tv/tv-features/sharon-horgan-youth-interview-1236769953/": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/THR_Sharon-Horgan_062-H-2026.jpg?w=1296&h=730&crop=1"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/abbott-elementary-quinta-brunson-disneyland-janine-gregory-1236770479/": {
 "at": "2026-12-08T06:36:12+00:00",
@@ -1535,10 +1467,6 @@
 "at": "2026-12-09T17:36:46+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/NUP_212567_00085_MS_Edit.jpg?w=1440&h=810&crop=1"
 },
-"og:https://www.hollywoodreporter.com/tv/tv-news/reggie-dinkins-eli-manning-jane-wickline-guest-stars-1236769870/": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Eli-Manning-Jane-Wickline-Jon-Glaser-Jim-Downey-and-Vanessa-Williams-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1"
-},
 "og:https://www.hollywoodreporter.com/tv/tv-news/snl-jon-rudnitsky-netflix-documentary-special-boy-1236772004/": {
 "at": "2026-12-09T06:37:05+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2199720117.jpg?crop=0px%2C278px%2C5000px%2C2798px&resize=1440%2C810"
@@ -1562,10 +1490,6 @@
 "og:https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/": {
 "at": "2026-12-09T15:04:07+00:00",
 "u": "https://www.indiewire.com/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-05-53-PM-503.jpg?w=650"
-},
-"og:https://www.indiewire.com/features/commentary/globes-horror-nominations-inde-navarrette-hannah-einbinder-1235233702/": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://www.indiewire.com/wp-content/uploads/2026/12/scream-queen-comedy.png?w=650"
 },
 "og:https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/": {
 "at": "2026-12-12T06:37:15+00:00",
@@ -1699,9 +1623,9 @@
 "at": "2026-12-11T06:35:45+00:00",
 "u": "https://image.tmdb.org/t/p/w300/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg"
 },
-"tmdbperson:amy poehler": {
-"at": "2026-12-07T17:36:35+00:00",
-"u": "https://image.tmdb.org/t/p/w300/rwmvRonpluV6dCPiQissYrchvSD.jpg"
+"tmdbperson:andy samberg": {
+"at": "2026-12-14T17:53:37+00:00",
+"u": "https://image.tmdb.org/t/p/w300/1IMFL7zYX793TsKOeGbIrlB0uiZ.jpg"
 },
 "tmdbperson:annie murphy": {
 "at": "2026-12-09T06:37:06+00:00",
@@ -1891,10 +1815,6 @@
 "at": "2026-12-11T06:35:57+00:00",
 "u": "https://image.tmdb.org/t/p/w300/2OMGg61nszlGw3ZCNJAQnTcWlSW.jpg"
 },
-"tmdbperson:graham linehan": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/1N8cWaH2m0vQOdx7a99k63NoIwP.jpg"
-},
 "tmdbperson:greg collins": {
 "at": "2026-12-08T06:36:21+00:00",
 "u": "https://image.tmdb.org/t/p/w300/42p7hsOck2OzIkr4b9Wtp0HckkG.jpg"
@@ -1906,10 +1826,6 @@
 "tmdbperson:greg hemphill": {
 "at": "2026-12-14T06:42:27+00:00",
 "u": "https://image.tmdb.org/t/p/w300/juE0ZmdUbxfMBhtOz9LBV8MiLKH.jpg"
-},
-"tmdbperson:hannah einbinder": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/iWMeyJAghUYP3zxmOxzcYLU5G8Z.jpg"
 },
 "tmdbperson:hasan minhaj": {
 "at": "2026-12-09T17:36:46+00:00",
@@ -2035,10 +1951,6 @@
 "at": "2026-12-14T06:42:27+00:00",
 "u": "https://image.tmdb.org/t/p/w300/cd0iFjqA9ApfA91oj08FcMs0tJS.jpg"
 },
-"tmdbperson:kate berlant": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/92oeTjtorA37KdfzmHanoTF5HD3.jpg"
-},
 "tmdbperson:kate williams": {
 "at": "2026-12-12T06:37:22+00:00",
 "u": "https://image.tmdb.org/t/p/w300/2wvVIbJXKDwQ1QchS0mk6FF9cJO.jpg"
@@ -2046,10 +1958,6 @@
 "tmdbperson:kelsey grammer": {
 "at": "2026-12-08T17:33:21+00:00",
 "u": "https://image.tmdb.org/t/p/w300/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg"
-},
-"tmdbperson:ken jeong": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/dfuDZ2m2A8nBb0TdyeqmlPOobJA.jpg"
 },
 "tmdbperson:kenan thompson": {
 "at": "2026-12-14T06:34:23+00:00",
@@ -2143,10 +2051,6 @@
 "at": "2026-12-09T17:36:47+00:00",
 "u": "https://image.tmdb.org/t/p/w300/vL9VSJEor1AEVwcAeKYnvnZdXMF.jpg"
 },
-"tmdbperson:mike epps": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/kDI4E3ALm2rVkF38GwhWwXmDq0a.jpg"
-},
 "tmdbperson:miley cyrus": {
 "at": "2026-12-13T06:37:43+00:00",
 "u": "https://image.tmdb.org/t/p/w300/7slnMlDLR1O65U3Hr8gcOmxDlZz.jpg"
@@ -2207,10 +2111,6 @@
 "at": "2026-12-08T06:36:13+00:00",
 "u": "https://image.tmdb.org/t/p/w300/bedZmTFMkTLmXwbSn2z0IQqQE02.jpg"
 },
-"tmdbperson:patricia heaton": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/wC8h2Wd4xz77ndHajCA7czDz43W.jpg"
-},
 "tmdbperson:paula wilcox": {
 "at": "2026-12-13T06:37:58+00:00",
 "u": "https://image.tmdb.org/t/p/w300/tIdjY65tl4Kq8BaywuzfGXW7hRS.jpg"
@@ -2218,10 +2118,6 @@
 "tmdbperson:peter michael goetz": {
 "at": "2026-12-10T06:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/b2a1VpVWLCp1Ux9ipo1SVormkW7.jpg"
-},
-"tmdbperson:queen latifah": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg"
 },
 "tmdbperson:quinta brunson": {
 "at": "2026-12-12T17:42:56+00:00",
@@ -2258,10 +2154,6 @@
 "tmdbperson:rick reynolds": {
 "at": "2026-12-13T06:37:58+00:00",
 "u": ""
-},
-"tmdbperson:rob brydon": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w300/xoKLZVwzaUgTUEvPX4vymXpC1fU.jpg"
 },
 "tmdbperson:rob lowe": {
 "at": "2026-12-13T17:38:32+00:00",
@@ -2443,10 +2335,6 @@
 "at": "2026-12-08T06:36:21+00:00",
 "u": "https://image.tmdb.org/t/p/w780/w0kHwuuNYHcL77Ny8cuBnrRset3.jpg"
 },
-"tmdbtv:cheers": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w780/5U7NIuRK836GutAlo7TLPfmVtGW.jpg"
-},
 "tmdbtv:childrens hospital": {
 "at": "2026-12-08T06:36:21+00:00",
 "u": "https://image.tmdb.org/t/p/w780/dRryTOPbS4bnN8Kfp8rEzuh7XyJ.jpg"
@@ -2462,10 +2350,6 @@
 "tmdbtv:community": {
 "at": "2026-12-09T17:36:47+00:00",
 "u": "https://image.tmdb.org/t/p/w780/1xRfgONYmK3T6FSmbtcuo8eyxVt.jpg"
-},
-"tmdbtv:cougar town": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w780/xhsb33U6yTkKimzAVVrJTLd3pfS.jpg"
 },
 "tmdbtv:curb your enthusiasm": {
 "at": "2026-12-11T17:39:34+00:00",
@@ -2514,10 +2398,6 @@
 "tmdbtv:girls on top": {
 "at": "2026-12-11T06:35:57+00:00",
 "u": "https://image.tmdb.org/t/p/w780/8BKPM7k2F2iYQGRMIclUAarEtqx.jpg"
-},
-"tmdbtv:golden girls": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w500/12j7nDOFf4uuuSo2hIaEdQMazTS.jpg"
 },
 "tmdbtv:hangin' with mr. cooper": {
 "at": "2026-12-09T06:37:05+00:00",
@@ -2595,10 +2475,6 @@
 "at": "2026-12-13T06:37:58+00:00",
 "u": ""
 },
-"tmdbtv:my name is earl": {
-"at": "2026-12-07T17:34:24+00:00",
-"u": "https://image.tmdb.org/t/p/w780/rd52cDIGTREhYeASRYycOzdrdTB.jpg"
-},
 "tmdbtv:my wife next door": {
 "at": "2026-12-12T06:37:22+00:00",
 "u": "https://image.tmdb.org/t/p/w780/41zJjUWMfJBZOUZC61ZS9qVghHY.jpg"
@@ -2627,17 +2503,9 @@
 "at": "2026-12-12T02:00:36+00:00",
 "u": "https://image.tmdb.org/t/p/w780/v7FPlZuuwJZ6YwJggf3Jx5pZNAz.jpg"
 },
-"tmdbtv:peep show": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w780/pYEFwZj6YDR8OhX9tyO78IoJADe.jpg"
-},
 "tmdbtv:pete versus life": {
 "at": "2026-12-09T06:37:13+00:00",
 "u": "https://image.tmdb.org/t/p/w780/f6Qus7diddtFQMfmP4JsDXBJVPB.jpg"
-},
-"tmdbtv:raising hope": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w780/45hDcAQdlNxHLPX07ZMC33ISfXq.jpg"
 },
 "tmdbtv:real husbands of hollywood": {
 "at": "2026-12-13T06:37:58+00:00",
@@ -2739,10 +2607,6 @@
 "at": "2026-12-10T06:35:44+00:00",
 "u": "https://image.tmdb.org/t/p/w780/8Il5j5hPlsBfSX9jKPCRHoAiA9p.jpg"
 },
-"tmdbtv:the thick of it": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w780/rReAn187hBmmk5YoWA7I3amfaUK.jpg"
-},
 "tmdbtv:the tony danza show": {
 "at": "2026-12-10T06:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w780/A7aDmZ3noniWpkaEu3QMPEumQQS.jpg"
@@ -2774,10 +2638,6 @@
 "tmdbtv:working it out": {
 "at": "2026-12-12T06:37:22+00:00",
 "u": "https://image.tmdb.org/t/p/w500/tcozW12xh94f4HzVu4pZJZXMulV.jpg"
-},
-"tmdbtv:young sheldon": {
-"at": "2026-12-07T17:36:34+00:00",
-"u": "https://image.tmdb.org/t/p/w780/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg"
 }
 },
 "items": {
@@ -3267,6 +3127,28 @@
 "tags": [],
 "title": "Peacock's Amy Poehler comedy Dig is headed to NBC for one night only"
 },
+"01f2dd66f26f": {
+"first_seen": "2026-12-14T17:51:34+00:00",
+"id": "01f2dd66f26f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3VMLUVjVk0yY2pHZjMyM2JBckp2ZVlCNTUxTkRiYy01OEVyUC1kS18xbEF3R0VHQnJpWjA3UW1EY296cEtvQlpBWU8wcHJZbGNuQmJ5V2tIMVg5RUN2ckt2U3d3ZmlDVEt0OFh6WGJZSEJvLTg3Y1d5b1VtV1V4M3F0TDZmVEJiN0VfdkFwbkdwUFN6ZGcyNXE0QnRUbWZZNWJJbk5LWQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T15:55:33+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cheers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why Woody Harrelson skipped the “Cheers” reunion at NBC100"
+},
 "01f516ec8ad2": {
 "first_seen": "2026-12-13T20:34:07+00:00",
 "id": "01f516ec8ad2",
@@ -3320,8 +3202,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6614,8 +6496,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9033,6 +8915,27 @@
 "tags": [],
 "title": "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman"
 },
+"13670f54b1a3": {
+"first_seen": "2026-12-14T17:51:34+00:00",
+"id": "13670f54b1a3",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/raising-the-cannons-nick-cannon-bre-tiesi-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/swooon/1326124/nick-cannon-bre-tiesi-still-together-relationship-son-legendary-love/",
+"outlet": "TV Insider",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-14T17:42:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The 'Selling Sunset' star shares a four-year-old son with Cannon. Nick Cannon is getting more candid than ever before about his 12 kids and his relationships with their mothers in his new Netflix reality series, Raising the Cannons, which premieres on December 18.",
+"tags": [],
+"title": "Inside Nick Cannon’s Relationship With Bre Tiesi Ahead of ‘Raising the Cannons’"
+},
 "136f5a548ff7": {
 "first_seen": "2026-12-13T01:30:14+00:00",
 "id": "136f5a548ff7",
@@ -10151,7 +10054,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30885,6 +30788,27 @@
 ],
 "title": "The Simpsons Movie Sequel Lands New Title And Release Date,  Watch Avengers: Doomsday-Themed Teaser"
 },
+"5c929e707eed": {
+"first_seen": "2026-12-14T17:51:34+00:00",
+"id": "5c929e707eed",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/mia-knight-the-voice-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326169/who-is-mia-knight-the-voice-singer-contestant-facts/",
+"outlet": "TV Insider",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-14T17:38:21+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The singer from New Jersey will be representing Team Queen Latifah in the finale. Mia Knight is officially a finalist on The Voice. The singer is the only artist representing Queen Latifah's team in the December 14 finale, going up against Connor Closs (Team Adam Levine), Joe Henley (Team Riley...",
+"tags": [],
+"title": "‘The Voice’: Get to Know Season 30 Finalist Mia Knight"
+},
 "5c9543c663bf": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "5c9543c663bf",
@@ -33932,8 +33856,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36742,7 +36666,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39245,8 +39169,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40030,6 +39954,27 @@
 "summary": "» Watch The Man with the Bag on Prime Video: https://amzn.to/48Wcmlz » SUBSCRIBE: http://bit.ly/PrimeVideoSubscribe About The Man with the Bag: When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at...",
 "tags": [],
 "title": "The Man with the Bag - Christmas Spectacular | Prime Video"
+},
+"79d591b83687": {
+"first_seen": "2026-12-14T17:51:34+00:00",
+"id": "79d591b83687",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsnl-wp.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://pagesix.com/video/colin-jost-shades-nicky-hiltons-lobster-salad-snl-slammed-for-controversial-bestiality-sketch/",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-14T17:43:56+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "“SNL” is in the dog house. While “Weekend Update” co-host Colin Jost threw shade at hotel heiress Nicky Hilton for her out-of-touch podcast comments about lobster salad, it was another sketch, starring host Robert De Niro and a dog puppet named Astro, that drew accusations of bestiality from...",
+"tags": [],
+"title": "Colin Jost shades Nicky Hilton’s lobster salad, ‘SNL’ slammed for controversial ‘bestiality’ sketch"
 },
 "79e3ef235ea7": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -43783,8 +43728,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -44201,6 +44146,30 @@
 "summary": "",
 "tags": [],
 "title": "Jennifer Aniston, 57, and Martha Stewart, 85, Agree These Pull-On Pants Are Way Comfier Than Jeans After Age 50"
+},
+"865d92fe292d": {
+"first_seen": "2026-12-14T17:51:34+00:00",
+"id": "865d92fe292d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56SzZCT3p3WXVjSDRTUTRELVBuTTZSMGRWa0psVlM2a2hkWERnajZxTU9vSDBuXzFuTGM3WWJzZ2d5MnFudHF6TmdhV2dDTlVfSWxjT0FfOVgza0d4WFQwQXR1YlBKR3QwM1Rxa1lqS09XOS1tLWNKVXZmRUo?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Andy Samberg"
+],
+"published": "2026-12-14T17:16:49+00:00",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death"
+],
+"title": "Andy Samberg’s mom was told her birth parents died in a car crash. He used his fame to find the truth."
 },
 "8671fd35a4cd": {
 "first_seen": "2026-12-14T06:30:26+00:00",
@@ -71349,7 +71318,7 @@
 "Damon Wayans Jr."
 ],
 "published": "2026-12-13T22:37:01+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72018,7 +71987,7 @@
 "Melissa Fumero"
 ],
 "published": "2026-12-14T07:48:47+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76181,6 +76150,28 @@
 "tags": [],
 "title": "Abby De La Rosa on Letting Nick Cannon Out of the ‘Doghouse’ (Exclusive)"
 },
+"f2e1c08bcd99": {
+"first_seen": "2026-12-14T17:51:34+00:00",
+"id": "f2e1c08bcd99",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT0x5T3RyU0YtNUVnLXVPTU5NeDRNRGtpTWdoWU85al9SQ21UM0dCZktORm96S3VHUzNNSGZoS2MtYTZpcFJkcHRWMDcycnVUQW5yUUg2SUZiT0RZVC1fZndSSjFScWJNRWd2bVZLaE1XYm5xSU1NTjdvc3dDUG14Yg?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Sofia Vergara"
+],
+"published": "2026-12-14T12:10:00+00:00",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sofia Vergara’s Plunging Lace Top Literally Hangs by Just 2 Strings"
+},
 "f2eec8b6d6e9": {
 "channel_kind": "talk",
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -76281,8 +76272,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -79804,8 +79795,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"Maggie Lawson\" OR \"James Roday Rodriguez\" OR \"Dulé Hill\" OR \"Zach Braff\" OR \"Donald Faison\" OR \"Sarah Chalke\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
