@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5290,7 +5290,7 @@
 "Malcolm-Jamal Warner"
 ],
 "published": "2026-12-14T03:30:00+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6534,8 +6534,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15041,6 +15041,25 @@
 "tags": [],
 "title": "David Letterman, Conan O’Brien Joke About ‘Tonight Show’ Pasts at ‘NBC100’ Live Celebration"
 },
+"265ba639382e": {
+"first_seen": "2026-12-14T19:18:54+00:00",
+"id": "265ba639382e",
+"image": "https://www.tvline.com/img/gallery/slow-horses-star-saskia-reeves-believes-one-key-ingredient-makes-the-show-a-success/l-intro-1796937649.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2342821/slow-horses-star-saskia-reeves-ingredient-show-success/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-14T19:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Saskia Reeves, who plays Catherine Standish in Apple TV's acclaimed spy thriller-meets-black-comedy, explains what she believes sets the show apart.",
+"tags": [],
+"title": "Slow Horses Star Saskia Reeves Believes One Key Ingredient Makes The Show A Success"
+},
 "265ea78fdf16": {
 "first_seen": "2026-12-10T02:00:18+00:00",
 "id": "265ea78fdf16",
@@ -16261,7 +16280,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T15:28:09+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26116,7 +26135,7 @@
 "Ben Savage"
 ],
 "published": "2026-12-14T04:04:00+00:00",
-"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34023,8 +34042,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35392,6 +35411,28 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Predicts Trump Shows Up to 2028 Republican Presidential Debates ‘Just to F–k With Their Heads’"
+},
+"6a6c69f78abd": {
+"first_seen": "2026-12-14T19:18:54+00:00",
+"id": "6a6c69f78abd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Xenk2LTlBREEtY19DSGt0dTJ3ZVgxb2hXOVAxdGdSUjlGRzZlNS1yQkltRWw1ODRmbnpDbmNHbHNCUU9oM1NVdlpzMTBWWDYwZTBLNnEyaVpacklJOW9CSjVVc2dXd2pNNS1GdVNfX1lYUHFfQU1XMmR0azFadw?oc=5",
+"outlet": "Yahoo News Canada",
+"people": [],
+"published": "2026-12-14T15:51:19+00:00",
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Designing Women"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Delta Burke Told ‘Designing Women’ Writer They Needed to Address Her Getting ‘Heavier and Heavier’"
 },
 "6a8482497f4c": {
 "first_seen": "2026-12-13T20:34:07+00:00",
@@ -36857,7 +36898,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37769,7 +37810,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T21:15:14+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41121,7 +41162,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43941,8 +43982,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64430,7 +64471,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T00:22:34+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70848,7 +70889,7 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-14T18:43:00+00:00",
-"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80396,8 +80437,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
