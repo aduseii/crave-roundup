@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3305,8 +3305,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24245,6 +24245,27 @@
 "tags": [],
 "title": "Zendaya’s Hyper-Gloss Makeup Proves Your Skin Needs More Sheen This Summer"
 },
+"472274c6cad3": {
+"first_seen": "2026-12-14T16:30:15+00:00",
+"id": "472274c6cad3",
+"image": "https://www.thewrap.com/wp-content/uploads/2026/11/ArianaGrandeEternalSunshine.jpg?width=1024&height=576&fit=bounds",
+"kind": "article",
+"link": "https://www.thewrap.com/media-platforms/tv/how-ariana-grandes-eternal-sunshine-tour-became-a-corrective-experience/",
+"outlet": "TheWrap",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-14T16:25:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Christian Breslauer says the “Supernatural” singer trusted him to direct his first arena tour because he saw “past the limitations” of a typical concert",
+"tags": [],
+"title": "How Ariana Grande’s ‘Eternal Sunshine’ Tour Became a ‘Corrective’ Experience"
+},
 "47376b168e9f": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "47376b168e9f",
@@ -25048,25 +25069,6 @@
 "summary": "",
 "tags": [],
 "title": "he’s not impressed"
-},
-"49fb7929ba01": {
-"first_seen": "2026-12-07T16:30:12+00:00",
-"id": "49fb7929ba01",
-"image": "https://www.tvline.com/img/gallery/robin-williams-got-his-tv-start-in-a-70s-sketch-comedy-show-starring-richard-pryor/l-intro-1796319271.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2336956/robin-williams-tv-start-70s-the-richard-pryor-show/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-07T16:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Robin Williams appeared on the show early in his career. In it, he got to act alongside a few other stars that would become legends down the line.",
-"tags": [],
-"title": "Robin Williams Got His TV Start In Richard Pryor's '70s Sketch Comedy Show"
 },
 "4a0e6d81bc2d": {
 "channel_kind": "talk",
@@ -38589,31 +38591,6 @@
 "tags": [],
 "title": "Disney considers slashing Jimmy Kimmel’s budget by 20% as it seeks to cut costs: report"
 },
-"720dc8d97982": {
-"first_seen": "2026-12-07T16:30:12+00:00",
-"id": "720dc8d97982",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwatch-happens-live-andy-cohen-151318200.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/07/celebrity-news/kelsey-grammers-frasier-co-star-recalls-staging-intervention-during-actors-addiction-struggles/",
-"outlet": "Page Six",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-07T16:28:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Frasier"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Grammer publicly struggled with drugs and alcohol before entering rehab.",
-"tags": [
-"Interview"
-],
-"title": "Kelsey Grammer’s ‘Frasier’ co-star recalls staging ‘intervention’ during actor’s addiction struggles"
-},
 "722a506a6716": {
 "first_seen": "2026-12-13T21:46:53+00:00",
 "id": "722a506a6716",
@@ -40211,6 +40188,28 @@
 "summary": "",
 "tags": [],
 "title": "Retta shares Dr. Gladys Kalema-Zikusoka’s story"
+},
+"76c0574e5b11": {
+"first_seen": "2026-12-14T16:30:15+00:00",
+"id": "76c0574e5b11",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkRja1NsSDI2bDlNYjlwRGloMXpWdHpOQlBTSnVwWTlodGRWYjdXVVZSM0ZvVEVzR1NmWG9CSEdBMUstMDZsVGFiZGVqRkE0U3U3aEZ2R0FoMEtaVGcxcU9kVkhPXy1lWTM0OVgza0RhX1AyajJsVDl4TmMtTkVVMC1CTms5NElDdmNnYkg1bUZjWUhiRzVtcTVmdw?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-14T16:25:22+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mick Jagger Makes Surprise Appearance in Saturday Night Live Nativity Sketch as Mary’s Mother with Robert De Niro"
 },
 "76d86848446d": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -43134,7 +43133,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60077,27 +60076,6 @@
 "tags": [],
 "title": "Bob Saget’s Daughter Lara Has a Special Guest at Her Art Show: One of Her Dad’s Former Co-Stars"
 },
-"b88152896a0e": {
-"first_seen": "2026-12-07T16:30:12+00:00",
-"id": "b88152896a0e",
-"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2Fomitb-6-intro-.jpg?quality%3D90%26strip%3Dall",
-"kind": "article",
-"link": "https://decider.com/2026/12/07/only-murders-in-the-building-season-6-title-sequence-see-the-new-intro/",
-"outlet": "Decider",
-"people": [],
-"published": "2026-12-07T16:30:11+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The new Only Murders in the Building intro is feeling very... posh!",
-"tags": [],
-"title": "See how ‘Only Murders in the Building’ changed its iconic intro for Season 6"
-},
 "b8976a672954": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "b8976a672954",
@@ -61742,27 +61720,6 @@
 "summary": "",
 "tags": [],
 "title": "The Simpsons: Hit & Run Remaster Officially Releasing Spring 2027"
-},
-"bdce0961c509": {
-"first_seen": "2026-12-07T16:30:12+00:00",
-"id": "bdce0961c509",
-"image": "",
-"kind": "article",
-"link": "https://www.indiewire.com/features/commentary/globes-horror-nominations-inde-navarrette-hannah-einbinder-1235233702/",
-"outlet": "IndieWire",
-"people": [
-"Hannah Einbinder"
-],
-"published": "2026-12-07T16:13:25+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Hannah Einbinder (\"Teenage Sex and Death at Camp Miasma\") and Inde Navarrette (\"Obsession\") were nominated for horror in a race that's long forced the genre to choose between drama and comedy.",
-"tags": [],
-"title": "Two Scream Queens Just Got Golden Globe Noms for Comedy: Does Horror Need Its Own Category?"
 },
 "bdf547844cdc": {
 "channel_kind": "outlet",
