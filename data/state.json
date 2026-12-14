@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3214,8 +3214,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6108,7 +6108,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -14628,6 +14628,28 @@
 "summary": "",
 "tags": [],
 "title": "James Acaster takes aim at US comedy industry over ‘insulting’ SNL meeting"
+},
+"251af0446d96": {
+"first_seen": "2026-12-14T19:21:33+00:00",
+"id": "251af0446d96",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWDhRQkhmY2pETjFJOXoxdmtYNFp2OUFZSGk4a1hyZ05LZ3dUVEN3SHJuX040VlZSN3c2bFJGNFhiZkQ4VmJhT0NXS01kSEFmLUhUV3N4SjJycnhDNy1kMG1YMlVLOXk2ZU4ycndLTkZyMEJ0MDFPMzBKLUs2R01fR2ZZQU9kOF9jNjlOZjlORkQtWjhtbmVabURRdXFRaTAyenFrQjBZZkoyMXVoNlhGQg?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T17:44:37+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Dario Amodei Weighs In On THAT Brutal 'SNL' Impression"
 },
 "252333592960": {
 "first_seen": "2026-12-13T20:26:27+00:00",
@@ -23746,6 +23768,27 @@
 "summary": "",
 "tags": [],
 "title": "‘The Office’ Cast Transformations: Photos of Steve Carell & More"
+},
+"4750462e7aab": {
+"first_seen": "2026-12-14T19:21:33+00:00",
+"id": "4750462e7aab",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/nicola-coughlan-age-gap-with-jake-dunn.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/14/nicola-coughlan-defends-13-year-age-gap-with-younger-boyfriend-jake-dunn/",
+"outlet": "Just Jared",
+"people": [
+"Nicola Coughlan"
+],
+"published": "2026-12-14T19:13:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nicola Coughlan is responding to criticism of the age gap between herself and boyfriend Jake Dunn. If you didn’t know,...",
+"tags": [],
+"title": "Nicola Coughlan Defends 13-Year Age Gap with Younger Boyfriend Jake Dunn"
 },
 "475095b0a988": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -34042,8 +34085,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36898,7 +36941,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39379,8 +39422,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45932,7 +45975,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54430,6 +54473,29 @@
 "tags": [],
 "title": "Shrek 5: Why Cameron Diaz Feels PRESSURE Starring Alongside Zendaya (Exclusive)"
 },
+"a8548f9c803c": {
+"first_seen": "2026-12-14T19:21:33+00:00",
+"id": "a8548f9c803c",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/brie-tiesi-nick-cannon-open-relationship.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/14/bre-tiesi-nick-cannon-open-relationship-rule/",
+"outlet": "Just Jared",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-14T19:16:32+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Bre Tiesi is getting candid about the importance of honesty in her open relationship with Nick Cannon, although she admits...",
+"tags": [
+"Interview"
+],
+"title": "Bre Tiesi Reveals the Rule in Her Open Relationship With Nick Cannon, Admits He’s Not Always Honest"
+},
 "a860fc56c64b": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -59258,7 +59324,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-14T18:04:14+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65856,7 +65922,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69279,7 +69345,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73169,7 +73235,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76014,7 +76080,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
