@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6354,8 +6354,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T05:49:37+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9371,8 +9371,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -20357,7 +20357,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34362,8 +34362,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73794,6 +73794,30 @@
 "summary": "Bad Monkey is an Apple TV comedy from Bill Lawrence, starring Vince Vaughn as a former Miami cop turned health inspector investigating a bizarre Florida murder mystery.",
 "tags": [],
 "title": "The one and only Andrew Yancy. #BadMonkey,  Now Streaming"
+},
+"eaf2b7dcee1c": {
+"first_seen": "2026-12-14T03:12:51+00:00",
+"id": "eaf2b7dcee1c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91VzJkWFJBSmp3eEtlN3NnRmJrWk5fRnRXeC04RGtjek4yZ21wcHNtV21Ucy05R1BKRV9yOGgyQ1lQeU55S25QZmhQbjA0UFdIOElkczNfb2I1RWJDaTRoTGwwdkNUZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jean Smart"
+],
+"published": "2026-12-14T02:18:48+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Extraordinary"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘The Families Stone’ Wraps Filming, Dermot Mulroney Shares Photos with Cast & Jean Smart Calls Co-Stars ‘Extraordinary’"
 },
 "eaf465f38e99": {
 "first_seen": "2026-12-10T06:30:13+00:00",
