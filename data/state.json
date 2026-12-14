@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1729,6 +1729,10 @@
 "tmdbperson:conan o'brien": {
 "at": "2026-12-14T00:21:24+00:00",
 "u": "https://image.tmdb.org/t/p/w300/deRbViPut0t80miscBpP2DhBJU5.jpg"
+},
+"tmdbperson:courteney cox": {
+"at": "2026-12-14T11:36:05+00:00",
+"u": "https://image.tmdb.org/t/p/w300/cSOORhCRPJiwKghozXVXrOBi3Tp.jpg"
 },
 "tmdbperson:daisy may cooper": {
 "at": "2026-12-13T17:38:33+00:00",
@@ -3195,8 +3199,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4677,7 +4681,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20056,7 +20060,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T21:25:46+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20717,7 +20721,7 @@
 "Ed Helms"
 ],
 "published": "2026-12-14T05:20:57+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23049,7 +23053,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25430,7 +25434,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28228,7 +28232,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-14T04:50:53+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42182,7 +42186,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44084,8 +44088,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -44622,29 +44626,6 @@
 "summary": "",
 "tags": [],
 "title": "A Certain Kind of Performer Excels at Hosting SNL. Amanda Seyfried Is Further Proof of It."
-},
-"88f8dfd23a23": {
-"first_seen": "2026-12-07T11:30:14+00:00",
-"id": "88f8dfd23a23",
-"image": "https://ew.com/thmb/qskxG9DhTTtO5f3B2TD6NDopntY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/WTW-120726-Tout-6a65f3de79b845aea1f37ef026840fc8.jpg",
-"kind": "article",
-"link": "https://ew.com/what-to-watch-this-week-movies-tv-shows-schedule-11777263",
-"outlet": "Entertainment Weekly",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-11-30T11:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Plus, Melissa McCarthy and Clive Owen star as Patsy and John Ramsey in “The Murder of JonBenét Ramsey.”",
-"tags": [
-"Upcoming"
-],
-"title": "What to Watch this week: Julianne Moore makes Oscar-worthy turn in “The Debut”, “Only Murders” heads to London"
 },
 "890c91b836ce": {
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -49759,6 +49740,28 @@
 "tags": [],
 "title": "Twice nominated, never a winner: Melissa McCarthy lands the Golden Globes’ Carol Burnett Award"
 },
+"995628ad18b1": {
+"first_seen": "2026-12-14T11:35:36+00:00",
+"id": "995628ad18b1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNUkVnVEtoSi1HS3FLdVNwekRZQzFWYkRvQW9uYnRhZGxFeHgwSkVQWS10eGJhNEdhRFpIQnN1RS1oN1RjekJkYWFOcnphYV9sU2lEdUNTT2d0Y3RqMFlaQkZjTF9NN2ZtMVo3RTN1NkJPRGNvZ19fSzJWUlQwRUIzMHpFMkphU3ZmQ0UwZ1I1V1NENl9kT1JUNDltZmRRZ2w5OXN4MjUxSEJ3bXdBeGlkdHJzQnJUbnhfdVdza1RIdmZLVXFvaXNQZmVWQUFnaHd2N25aWTFDVlRuYmt0cGN0a215T09kNEVFYV9J?oc=5",
+"outlet": "primetimer.com",
+"people": [],
+"published": "2026-12-14T09:04:00+00:00",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "A shocking Young Sheldon cameo immediately ruins Georgie and Mandy’s fresh start as season 3 hits its mid-season hiatus"
+},
 "9959e97df53a": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-07T17:30:14+00:00",
@@ -50871,7 +50874,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T04:31:01+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52435,7 +52438,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-13T15:15:18+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64758,6 +64761,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Slams 'Diaper Czar' Natalie Harp After Wild Email To Federal Reserve"
 },
+"cd4015ff3a56": {
+"first_seen": "2026-12-14T11:35:36+00:00",
+"id": "cd4015ff3a56",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1rWk1uS3R6UnozcU8tRHJOSXY2X3NUTVpITzVyc3NqV0hmWWc3eUtlUXlaeTZMWGRSUGZEdlpSTFczS3ZQd1RKMkNWcDZZV3pzdE1OUHpwdlpDSldNMG83RGdjRWdrdUFrZkRKTnQxaU1hRkE2dHJOSjQ0UzY?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Courteney Cox"
+],
+"published": "2026-12-13T13:51:16+00:00",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Courteney Cox, 62, ditches her signature style after sharing regrets about getting fillers"
+},
 "cd538db2c277": {
 "first_seen": "2026-12-09T21:30:12+00:00",
 "id": "cd538db2c277",
@@ -65440,7 +65465,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67960,7 +67985,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T09:57:59+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69663,8 +69688,8 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73252,7 +73277,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-14T04:56:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75067,7 +75092,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76825,7 +76850,7 @@
 "Drew Carey"
 ],
 "published": "2026-12-14T04:49:49+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77359,7 +77384,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77633,7 +77658,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-13T15:41:44+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
