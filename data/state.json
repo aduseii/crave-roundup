@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10008,8 +10008,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11514,6 +11514,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Catches Trump, 80, in Stunning ‘Broken’ Brain Moment"
 },
+"1b97756f4366": {
+"first_seen": "2026-12-14T18:05:22+00:00",
+"id": "1b97756f4366",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMS00LXdKUFVRYWplTmRoZHQ2MTRoa0JiRk9oQk4yRTNfcGhFcktMQ1E1czFGcHVCTnNSRERMYUpTVy1BMHZ2akVNVzV0TjZlaFdmUFZ4NFQ3V2lsM29wd044Z1pBdlVGVTQ2cFFicGhZVGtBaEhWMTBKQkV5YzBJai0tbzFyVjBGb0E?oc=5",
+"outlet": "InStyle",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-14T17:38:04+00:00",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Hilaria and Alec Baldwin Pose With Their 7 Kids in Festive Holiday Looks"
+},
 "1bb383814303": {
 "first_seen": "2026-12-11T01:00:16+00:00",
 "id": "1bb383814303",
@@ -11710,7 +11732,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-14T00:32:21+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51049,7 +51071,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
