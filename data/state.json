@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4433,7 +4433,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4810,7 +4810,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-14T00:44:57+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6534,8 +6534,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10089,8 +10089,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -21501,6 +21501,28 @@
 ],
 "title": "'Abbott Elementary' Officially Recruits 2 TV Veterans for a Major Fall Finale Reveal"
 },
+"3d9e700dfa6e": {
+"first_seen": "2026-12-14T19:35:19+00:00",
+"id": "3d9e700dfa6e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVkFMVUEzWktieF9ra0VfcnFkYmpZMV9mQXpGYWsyRWVMZGgxdGpScThXYlQxb1FFaUE1TUJFTmRFQnpWZzRfcWxFZTV5dk9nb1BmWEkyWG1INUMyUllEbEFYVlpiM3Jqa01rR3Ytb3dhOHpmeU1DVUhYa3FLWlphUTZhTTB3VnEyaWFKNXZGbzR6ZFBaeDhrM2hXSjJ6Zm1pMVNQRVdoWXU?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T19:05:53+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Camille Grammer Tried To Defend Kelsey Grammer, And Every Sentence Is Funnier Than The Last"
+},
 "3dd50367b3ae": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "3dd50367b3ae",
@@ -29888,7 +29910,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37031,7 +37053,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38626,28 +38648,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Boy Meets World’ Star Ben Savage Shares Sweet Holiday Family Photos With Wife and 1-Year-Old Daughter: ‘Tis the Season’"
-},
-"7475a92a8a18": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "7475a92a8a18",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBySlF5TzBXczU4VFp4QldvMDgyUTVXUWl5NFNwVkIyYTNlR1dhMXRCUHUzS1BkSWk3US1aNkFWUlBjemlfLVdCeS0xeGdaRFM0bDZoVmEwZWIwbEN2ejlyZTdzanJEa0xaRDVMV2VQT2pzRU83SEc5dnM1OA?oc=5",
-"outlet": "LateNighter",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-07T19:04:15+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Fallon and The Roots Set for Musical Number at NBC100 Special"
 },
 "7478c89f102d": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -43677,7 +43677,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53406,25 +53406,6 @@
 "tags": [],
 "title": "Monster School: A New Sitcom (2014)"
 },
-"a4b039712118": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "a4b039712118",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/https-cdn.sanity.io-images-xq1bjtf4-production-a26e3c053595836be66c068632fb39ae2929c03b-3996x2160-2.jpeg?fit=3996%2C2160&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/the-invite-movie-streaming-details-5588871/",
-"outlet": "Hollywood Life",
-"people": [],
-"published": "2026-12-07T19:08:27+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Rogen. Cruz. Norton. Wilde. Four of Hollywood's best stars deliver a timely comedy in A24's 'The Invite.' Here's where you can watch it now that its theatrical run is over.",
-"tags": [],
-"title": "Where Is ‘The Invite’ Movie Streaming? How to Watch Details"
-},
 "a4c4badf7709": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "a4c4badf7709",
@@ -55452,27 +55433,6 @@
 "tags": [],
 "title": "Ariana Grande makes jab at ex-Nickelodeon exec’s rumored feet fixation in new documentary"
 },
-"abd00e7f5dd5": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "abd00e7f5dd5",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/movies/dave-franco-alison-brie-team-up-again-for-universal-horror-film-resolution/",
-"outlet": "TheWrap",
-"people": [
-"Alison Brie"
-],
-"published": "2026-12-07T19:22:54+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The actor couple who starred in \"Together\" teams up with \"Happy Death Day\" director-actor team of Christopher Landon and Jessica Rothe",
-"tags": [],
-"title": "Dave Franco, Alison Brie Team Up Again for Universal Horror Film ‘Resolution’"
-},
 "abe2f2a16daf": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "abe2f2a16daf",
@@ -56576,27 +56536,6 @@
 ],
 "title": "Miley Cyrus Recalls Final Phone Call With ‘Forever Hero' Dolly Parton in Emotional Tribute: ‘I'll Cherish That Forever'"
 },
-"af690a5a5126": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "af690a5a5126",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Harry-Potter-John-L.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/news/2239569-harry-potter-john-lithgow-nick-frost-jk-rowling-publicly-disagreeing",
-"outlet": "ComingSoon",
-"people": [
-"Nick Frost"
-],
-"published": "2026-12-07T19:08:10+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "John Lithgow and Nick Frost have addressed the ongoing controversy surrounding J.K. Rowling",
-"tags": [],
-"title": "Harry Potter’s John Lithgow & Nick Frost Defend J.K. Rowling After Publicly Disagreeing With Her"
-},
 "af6a25756d9e": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "af6a25756d9e",
@@ -57123,6 +57062,28 @@
 "summary": "",
 "tags": [],
 "title": "Jim Parsons"
+},
+"b1a7e2bcb150": {
+"first_seen": "2026-12-14T19:35:19+00:00",
+"id": "b1a7e2bcb150",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY2RETjNqTjNNMTdEQ0JPODB4cXl5UDcyUUp3RjlmbDE2dUVGODI5TVVBc1ZKbU1uR1k5UzZOZ2h0dTM2cGZGd2VRRWM4Y3pYMURlclR6UGtGR0ZKRkFyck85cTV5ajVXekZsTG9LM0VqTngwbGFHVGh0ZmE5eDAwVVp4dnNMU25DZlRKbnlua2lJaGJVUzQ00gGcAUFVX3lxTE9jdjhwZXJ4OF82ZHhUbDJpbjA5Y0I3aS1lQmNLSHh4ODlkTDlVRHdzb0RxWTF6SVROeTlCd09WQmNSRC1oWVFzanRhZ2VVa1dHVDhyaFRkczVlU29MVy1CR2hZYlRLdW54Vk5zOXB0UjNRRVlQQTl0aWsxQkladXdrc0JCbEtfVW1nMEJFX1VpaHFWVmRRWFVOdzk4bA?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T18:58:04+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kelsey Grammer Nearly Spoils Avengers: Doomsday for Fans Ahead of Release"
 },
 "b1bed919f111": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -60933,7 +60894,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T16:21:11+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61031,30 +60992,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Trump Is Destroying This Country!’ Robert De Niro Trashes President on SNL"
-},
-"bed97b34c8b2": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "bed97b34c8b2",
-"image": "https://deadline.com/wp-content/uploads/2026/12/Riz-Ahmed-Hannah-Einbinder-Andrew-Garfield-Javier-Bardem-Carrie-Coon-Ayo-Edebiri.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/black-list-2026-presenters-list-1237242974/",
-"outlet": "Deadline",
-"people": [
-"Hannah Einbinder",
-"Ayo Edebiri"
-],
-"published": "2026-12-07T19:01:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Don’t know who is announcing what, but looks like The Black List 2026 announcement Tuesday is going to be pretty star-studded and pretty full of newly minted Golden Globe nominees.",
-"tags": [
-"Trailer"
-],
-"title": "The Black List 2026: Golden Globe Nominees Riz Ahmed, Hannah Einbinder, Andrew Garfield, Javier Bardem, Carrie Coon & Ayo Edebiri Among Presenters For Tuesday Drop – Watch Teaser Video"
 },
 "bee309adfe5f": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -61640,7 +61577,7 @@
 "Jim O'Heir"
 ],
 "published": "2026-12-14T00:08:49+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71649,28 +71586,6 @@
 "tags": [],
 "title": "Jimmy Kimmel Lists Insults Aimed at Him by White House Communications Director"
 },
-"e247d237b5d7": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "e247d237b5d7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNU5GaUt2UFVRVnR2R3ZRNFpPRmJxcW1sQjAyQmctODZQNzk1dDJLUERieHJjYW9IbGxhV0E5MFFHVXc4UXpVaXpiNTB1TVB0ZjJoU3pESU1EejRUc2kyUzhrcjM5Z2RrM3dRcFhfaWhaV1NpT1hwNkRmdU56RWhid09YVHJTOXdRSXM0a1Y1cEd6TE1i?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [],
-"published": "2026-12-07T19:21:03+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Simpsons"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘The Simpsons’ movie sequel trolls the Avengers as it unveils official title"
-},
 "e249d3a8d894": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -72011,8 +71926,8 @@
 "Damon Wayans Jr."
 ],
 "published": "2026-12-13T22:37:01+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -78137,27 +78052,6 @@
 "tags": [],
 "title": "CBS Entertainment | The Price Is Right: 20 Seasons of Drew Carey | Primetime Special"
 },
-"f701469d1c3a": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "f701469d1c3a",
-"image": "https://deadline.com/wp-content/uploads/2026/12/Zac-Efron-and-Michelle-Randolph.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
-"outlet": "Deadline",
-"people": [],
-"published": "2026-12-07T19:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "EXCLUSIVE: While we are still a year and a half away from the summer games in Los Angeles, Netflix is in the olympic spirit as it has come on to the comedy Winter Games tapping Zac Efron and Michelle Randolph to star. Paul Downs Colaizzo is directing the pic based on a script he co-wrote...",
-"tags": [
-"Casting"
-],
-"title": "Zac Efron And ‘Landman’s Michelle Randolph To Star In Olympic Rom-Com ‘Winter Games’ For Netflix"
-},
 "f7051d201a2a": {
 "first_seen": "2026-12-13T05:00:13+00:00",
 "id": "f7051d201a2a",
@@ -78616,7 +78510,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79271,27 +79165,6 @@
 "summary": "",
 "tags": [],
 "title": "‘The Murder of JonBenét Ramsey’ Review: Melissa McCarthy and Clive Owen Can’t Save This Re-Enacted Wiki Page"
-},
-"fb12114edcb8": {
-"first_seen": "2026-12-07T19:34:05+00:00",
-"id": "fb12114edcb8",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/extracted-season-3.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/07/extracted-season-3-cast-contestants-nick-cannon-brothers-cirie-fields/",
-"outlet": "Just Jared",
-"people": [
-"Nick Cannon"
-],
-"published": "2026-12-07T19:15:09+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The cast of Extracted Season 3 has been revealed, and there are quite a few familiar faces competing on the...",
-"tags": [],
-"title": "‘Extracted’ Season 3 Cast Revealed: Nick Cannon’s Brothers, Cirie Fields & More Reality TV Stars Compete on Fox"
 },
 "fb44a0221b13": {
 "channel_kind": "talk",
