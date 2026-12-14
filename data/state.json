@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6467,7 +6467,7 @@
 "Megan Mullally"
 ],
 "published": "2026-12-14T21:41:20+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10179,8 +10179,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36415,7 +36415,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37417,7 +37417,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-14T12:00:47+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45972,7 +45972,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-14T21:04:14+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53305,7 +53305,7 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-14T05:27:29+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73204,6 +73204,30 @@
 "summary": "Craig Gillespie has lined up his next directorial project after Supergirl. The director will be joining forces with A24 for a new series starring Kristen Wiig. According to Variety, Gillespie will direct Cover. His previous credits also include I, Tonya and Your Friends & Neighbors.",
 "tags": [],
 "title": "Supergirl Director Finds New A24 Project to Direct After DCU Movie Bombed in Theaters"
+},
+"e49bad14dd6f": {
+"first_seen": "2026-12-14T22:08:08+00:00",
+"id": "e49bad14dd6f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoVXdjZUhMVC1DajdXa2FMaEVGSkRPUWt3NFc5RTNBREs3bzMweWRGcG1LcEpCYlNnUEJQQTlpanUzWmF4anhwcmlhR0twUnBLcUZJVkRnaHdwamE4ckNTSQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Eric McCormack"
+],
+"published": "2026-12-14T19:16:03+00:00",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "AMC’s Dan McDermott Reveals 3 New ‘The Walking Dead’ Series & Eric McCormack Acorn TV Show, Talks Netflix Deal & Being “Studio-Driven” Company"
 },
 "e4a44c3e67f6": {
 "channel_kind": "outlet",
