@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6580,7 +6580,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -6779,8 +6779,8 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-14T17:20:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10200,7 +10200,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -27275,8 +27275,8 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T21:57:19+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -28327,8 +28327,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-14T03:54:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -29216,8 +29216,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29872,6 +29872,29 @@
 "Renewal"
 ],
 "title": "Scrubs' Zach Braff And Showrunner Unpack J.D. And Elliot Finale Cliffhanger As Season 3 Renewal Remains Uncertain"
+},
+"567ebcd8fff1": {
+"first_seen": "2026-12-14T22:32:54+00:00",
+"id": "567ebcd8fff1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTYxNHA5d3pDRW1GQlVwdDAyWUd1UkJXWndXN0ZLSTV3Y20wcWZmTG1UZHZ1Z0dxOV9GM3VpOVM2Ump1ck5iRERjQ21JNHdKRC04QlVqSG9rWl9VYkdrMktvWmhxakdYUGFMS3k1QVJLN0V4R01ZZmJfdDQ1dzAyZ0JoOGdVQk8zX3M5TVk4MlFnbVRGamU2Vm9QSk01STlqUUF0ZmpB?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-14T22:17:48+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office",
+"Parks and Rec"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Beloved ‘The Office’, ‘Parks and Rec’ Stars to Reprise Roles for Sweet Reason"
 },
 "56896bf8a55c": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -33628,8 +33651,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36574,8 +36597,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36761,6 +36784,28 @@
 "Upcoming"
 ],
 "title": "First look at Ruth Jones and Steve Speirs comedy '35 years in the making'"
+},
+"6c0d686663f8": {
+"first_seen": "2026-12-14T22:32:54+00:00",
+"id": "6c0d686663f8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT25MY0Z2Z3hKZi1oYUJXcmxEbk9lOGNpY0dlWXpPUjIxY2FacU5HZFNoZzFZRlVQcHY3SkZoZ2NhOEdWRDJQTWtCeHRySEJ5Z1JYc0dWMWpONzdYbTNBeE95dHJOQzlyWGdXNFBpWUdTWUQxejlKS0diQUtMZjZDa3hhd0hPSmRZOVhURkFBTUM?oc=5",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-14T22:18:22+00:00",
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Brooklyn Nine-Nine"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘High Potential’ Meets ‘Brooklyn Nine-Nine’ in CBS’ New Procedural"
 },
 "6c38e9b7f2b7": {
 "first_seen": "2026-12-11T05:00:14+00:00",
@@ -37997,27 +38042,6 @@
 "summary": "",
 "tags": [],
 "title": "Niecy Nash-Betts Plans Her First Gay Bar Visit in 2027"
-},
-"702650abd4bf": {
-"first_seen": "2026-12-07T22:30:23+00:00",
-"id": "702650abd4bf",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2275383328-Stars-Who-Have-Spoken-About-Weight-Loss-Trend.jpg?crop=0px%2C0px%2C1334px%2C754px&resize=1000%2C563&quality=40&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-body/pictures/celebrities-whove-spoken-about-ozempic-for-weight-loss/",
-"outlet": "Us Weekly",
-"people": [
-"Mindy Kaling"
-],
-"published": "2026-12-07T16:15:16+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "GLP-1s have become a hot topic when it comes to weight loss,  with some stars confirming they have used the drug while others denied it. Chelsea Handler admitted during a January 2023 episode of the “Call Her Daddy” podcast that she unknowingly took the Type 2 diabetes medication, which is...",
-"tags": [],
-"title": "Celebs Who've Spoken About GLP-1s for Weight Loss Trend: Mindy Kaling, More"
 },
 "7031f0e0a51f": {
 "first_seen": "2026-12-13T21:22:57+00:00",
@@ -40264,7 +40288,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -47733,29 +47757,6 @@
 "tags": [],
 "title": "Star Trek's Leonard Nimoy Played Himself In A Cameo On A Classic '90s Animated Sitcom"
 },
-"8f2b09434f54": {
-"first_seen": "2026-12-07T22:30:23+00:00",
-"id": "8f2b09434f54",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fparis-france-cast-crew-pose-151345393.jpg?w%3D683",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/07/photos/dune-part-3-paris-premiere-see-zendaya-anya-taylor-joy-timothee-chalamet-and-more-on-the-red-carpet/",
-"outlet": "Page Six",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-07T22:27:17+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"Dune: Part 3\" is due for release on Dec. 18,  but its stars have already brought plenty of drama with their red carpet looks.",
-"tags": [
-"Upcoming"
-],
-"title": "‘Dune: Part 3’ Paris premiere: Zendaya, Anya Taylor-Joy, Timothee Chalamet lead dazzling red carpet appearances"
-},
 "8f3000dd27d5": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -54682,8 +54683,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -66012,7 +66013,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T23:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -71757,8 +71758,8 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "\"Elizabeth Gillies\" OR \"Avan Jogia\" OR \"Leon Thomas III\" OR \"Matt Bennett\" OR \"Josh Peck\" OR \"Drake Bell\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72737,27 +72738,6 @@
 ],
 "title": "Jimmy Kimmel says Donald Trump has made late-night job ‘easier’ and ‘harder’"
 },
-"e1b043b5e167": {
-"first_seen": "2026-12-07T22:30:23+00:00",
-"id": "e1b043b5e167",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-08T030749.938.png?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2239723-dave-franco-alison-brie-jessica-rothe-blumhouse-horror-movie",
-"outlet": "ComingSoon",
-"people": [
-"Alison Brie"
-],
-"published": "2026-12-07T22:02:27+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Dave Franco and Alison Brie are teaming up again for another horror movie after starring together in Together. The married actors will lead Resolution, a new project from Blumhouse Atomic and Universal Pictures, alongside Happy Death Day star Jessica Rothe.",
-"tags": [],
-"title": "Dave Franco & Alison Brie Score New Horror Movie After Together With Jessica Rothe & More"
-},
 "e1c1105e50a4": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "e1c1105e50a4",
@@ -73259,7 +73239,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T20:48:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -74066,8 +74046,8 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -78464,7 +78444,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:48:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
