@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5390,7 +5390,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T06:53:01+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -5889,26 +5889,6 @@
 "summary": "",
 "tags": [],
 "title": "Bill Lawrence Shares a Rare Crossover Idea for 'Bad Monkey' and 'Rooster' (Exclusive)"
-},
-"0a43271b15eb": {
-"first_seen": "2026-12-07T02:00:15+00:00",
-"id": "0a43271b15eb",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE93WDgzeHc0SV9VakNud2dVSVdqMDlCTjBLallORVdfSUxMOFdQbmpXa3JqcVRfdFdFazRRb0JjcHM2N0VVM3JGT3hTdzI5ejZGYjFmVHk3WnB1aFNuY1k4RFNmWnhSalo3aG9PVTVmb0JfQlU?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-07T01:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "'80s Sitcom Guest Stars Who Completely Stole The Show"
 },
 "0a58f3d229f6": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -9362,7 +9342,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11751,7 +11731,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T12:52:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -29922,7 +29902,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34241,7 +34221,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -44129,8 +44109,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -44402,7 +44382,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -46885,29 +46865,6 @@
 ],
 "title": "Zendaya Channels Desert-Goddess Glamour in Mugler Leather Gown and Christian Louboutin So Kate Pumps at Dune: Part Three Premiere"
 },
-"8f5e9905c557": {
-"first_seen": "2026-12-07T02:00:15+00:00",
-"id": "8f5e9905c557",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/tea-friends.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/06/tea-leoni-reveals-friends-role-she-was-up-for-says-she-would-have-ruined-hit-show-if-cast/",
-"outlet": "Just Jared",
-"people": [],
-"published": "2026-12-07T01:28:57+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Friends"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Tea Leoni is opening up about one role that she didn’t get cast in. The 60-year-old actress, who currently stars...",
-"tags": [
-"Interview"
-],
-"title": "Tea Leoni Reveals ‘Friends’ Role She Was Up For, Says She Would Have ‘Ruined’ Hit Show If Cast"
-},
 "8f76864bcc0f": {
 "first_seen": "2026-12-07T06:30:17+00:00",
 "id": "8f76864bcc0f",
@@ -49154,7 +49111,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-13T05:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52942,7 +52899,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-13T15:15:18+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57357,7 +57314,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T10:30:44+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -60851,7 +60808,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T11:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64654,7 +64611,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T23:52:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -71374,7 +71331,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-13T07:27:08+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -78208,6 +78165,30 @@
 "summary": "",
 "tags": [],
 "title": "Cameron Diaz & Ben Schwartz’s Wild New Netflix Movie Streams Today"
+},
+"f8eb37b5131b": {
+"first_seen": "2026-12-14T02:02:51+00:00",
+"id": "f8eb37b5131b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeUpIYzJ6ZUZibmhNRkVuSTAzT0JLSlNXMVlCVGxZSGFPQjM0SUlhT2FYS3VMWS1DX0lhRHVpRm1QMjcwUlc2TTZvUFhPbVNObmd4dTkxS1VnZHB1TzhJMmRiOXVQeHh0ZHRra1VKSy1FU3k4cVRfSERVT1NGUWhaam5PMV9lLS0wR1VDLURtSllSeWRlTWRLQkZyNTBJUmdxcDB6aDcxUQ?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T01:56:44+00:00",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘RHOBH’ Alum Camille Grammer Responds to Ex-Husband Kelsey Grammer’s Alleged ‘Doomsday’ Set Drama"
 },
 "f8f34d604a30": {
 "first_seen": "2026-12-10T06:30:13+00:00",
