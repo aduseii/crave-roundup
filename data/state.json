@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6110,7 +6110,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10179,8 +10179,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -13354,7 +13354,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-13T23:15:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41954,7 +41954,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46812,7 +46812,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52413,7 +52413,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62009,6 +62009,28 @@
 "summary": "",
 "tags": [],
 "title": "Rick and Morty (2013)"
+},
+"bf003b6e8865": {
+"first_seen": "2026-12-14T22:15:41+00:00",
+"id": "bf003b6e8865",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcWRFNVBzOTdNc20zQmxSUGRJZlgtZjNHTGhUeGM1cTNDcm4ya0s2ZTRYY3VqVnVtUkxsVEJoQ3lnR2VEUGs4dC1Wbi1oaEZyRTdGc3NZQU9EVjBfVlB5dFNfYkx5bnRXOGVLRmtnVXd5NWZqbko4TFBMbEU4anpuX2RYQldKUm9NZDgyWE1NUlhWSGhmb0ltZ0lkMzV2MktHbUFENjdMM3UwQTNORFM2dUdJOG1VMVNrRnhpbEJraVlnYWJ1aGFwczB2dDRzcnlkUllNQWdfd0VGQ0RHWUlMOEVPX2UyN2hzYkl5V2pVeUV4TTA?oc=5",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-14T17:43:56+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Colin Jost shades Nicky Hilton’s lobster salad, 'SNL' slammed for controversial ‘bestiality’ sketch"
 },
 "bf18844826d9": {
 "first_seen": "2026-12-14T01:42:58+00:00",
@@ -73795,7 +73817,7 @@
 "Melissa Fumero"
 ],
 "published": "2026-12-14T07:48:47+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75279,6 +75301,30 @@
 "summary": "",
 "tags": [],
 "title": "What To Watch Saturday: Robert De Niro Hosts SNL, New Hallmark Movie, And More"
+},
+"ead7429cb5ac": {
+"first_seen": "2026-12-14T22:15:41+00:00",
+"id": "ead7429cb5ac",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX1RkRUtQV3NwZkxhbEdTNDNLaEpxM1BPY3ZBcUVtT1BaUXZNWnlRZkhPSGp1WC1YTktfTlhoUGprNnRfZDl6anhBRTFSSDdrMWV4WFdJaHNzM0tRWFZNRG1EVkR5Wnk0RHNablFVbkpFYXNMU1JRLTJnODRwOWtXMVpta2RpbEpPZmdZVDNxZTlHTWx2a0RzeENB?oc=5",
+"outlet": "People.com",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-14T21:10:29+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Chris Pratt Says He’s ‘Constantly in Awe’ of Wife Katherine Schwarzenegger in Sweet Birthday Tribute"
 },
 "eae931884dbe": {
 "first_seen": "2026-12-10T23:30:20+00:00",
