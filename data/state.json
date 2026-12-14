@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3305,8 +3305,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -4830,8 +4830,8 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6223,7 +6223,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18127,6 +18127,30 @@
 "tags": [],
 "title": "Minor royals: Only Murders In The Building guest-star power rankings, week 1"
 },
+"301b584ec4e1": {
+"first_seen": "2026-12-14T16:23:41+00:00",
+"id": "301b584ec4e1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd181LVJmZm1iVWFMLTZTWnBXU2hhNVNzR25PbVBwNnB1TEpnc1ZWeFBtVGFpMjk4SklDbzE2UDRBVC1SMi1FVHVXSmlpY2JQdXU2ZjhJT2Q0THdsRnAzbDJvd001S3JiT21wNUtzM2JZMFpCSGVJVy0tT0dNUzE5aFFfWHM5TUk2bllqYkhXSFhvVVJpOUk4Y1Y3VWJoYmRQOFhpNk5VaDg?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-14T16:14:23+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Happy Days"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘Happy Days’ Star Recalls ‘Dying’ in Lee Majors’ Arms in First-Ever TV Role 55 Years Ago"
+},
 "306e3c95db19": {
 "first_seen": "2026-12-14T05:35:15+00:00",
 "id": "306e3c95db19",
@@ -19596,6 +19620,28 @@
 "summary": "The cast of ‘Dune: Part Three’ proves one look just isn’t enough. Over the past three days, Zendaya has rocked four different outfits, pairing a mullet and bleached brows with a revealing gown.",
 "tags": [],
 "title": "Zendaya Ups the Fashion Game With Mid-Red Carpet Wardrobe Changes Alongside ‘Dune’ Cast"
+},
+"35164b4d83d8": {
+"first_seen": "2026-12-14T16:23:41+00:00",
+"id": "35164b4d83d8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlJCUnNCRGZQOGtMQ1dQWmpQWWVnNjA1cnNTM2x2SjE5T3NrLUFFNFJNWDNkYzFUdlVIcVVjZEZiS3N6Rk1zdnZMS3BIdnE5VFFFMXgtN1VkOExJaVV3YkQ0RWxTd2Y5NEFtVzkwTGFuMFRrbFJRSkdJT2ZnTllhZ3FxNl9UOGJfY3R0Z3ZuUTZYSUZHU3NTZ1g4WnB6QmJfdlNWQTl3?oc=5",
+"outlet": "Mashable India",
+"people": [],
+"published": "2026-12-13T16:39:35+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mick Jagger Crashes 'SNL' To Play Jesus's Disappointed Grandmother"
 },
 "3531c037d6a2": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -24658,8 +24704,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34763,8 +34809,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37619,7 +37665,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38013,6 +38059,28 @@
 "summary": "",
 "tags": [],
 "title": "\"Superstore\" Season 2"
+},
+"709536663622": {
+"first_seen": "2026-12-14T16:23:41+00:00",
+"id": "709536663622",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3R0MC12NFBncHRYeVJiS04yVGNELUhsMlFTS1pTUExzWjd3ZFRDS3BYeEFUSm5PTlNaSElpYU0zalVkY2l4T25aUFlPcnBIbkJxa0w1VTIyUkU0aTRuUVdXellYaXJkaC1tQXFTZ0xoTlVJLWVGUFRqdFNOdDh6OFN1SUlsOTR0SjFvTEIxOGJoMENG?oc=5",
+"outlet": "Esquire",
+"people": [],
+"published": "2026-12-14T16:12:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "I Can’t Believe Robert De Niro Let ‘SNL’ Smother Him in Peanut Butter"
 },
 "70a7cc31bf09": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -43066,7 +43134,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T04:25:15+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46742,7 +46810,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48971,7 +49039,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54343,7 +54411,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67110,8 +67178,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70564,7 +70632,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:42:36+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75768,6 +75836,28 @@
 "tags": [],
 "title": "‘SNL U.K.’ and ‘FIFA World Cup’ Among Royal Television Society Craft and Design Award Winners"
 },
+"ecafd2f0770a": {
+"first_seen": "2026-12-14T16:23:41+00:00",
+"id": "ecafd2f0770a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbE0yMWNacGVkLUFILVl6M3VrQXRoUmNmUWpyd1I4N3VuNHk3Q3JaR2tBdGxHc19TbUlvSDZUZnIyU0NueldfMlBJa0lLR09nNDQ0N29BT1R5cnhaS2hYRnU5VEo4RkhGbzdjOXpFUDYxWGtSdG1DMFRERXdPdFhWZExBTXVxMF9JekpmQWhUQ1BoTnpQVVVhTVMxX00yazBHVWQ1WkhOQTlVY3JnT3dtQzlHczJZNHRUZ0tJRHFNa0pKWUhjVzZmVXlha0pQTlJ2bGFHbTh3c3ZlbEY2OGFjcTRPMDBGLUl2cVdxMDBn?oc=5",
+"outlet": "primetimer.com",
+"people": [],
+"published": "2026-12-13T22:59:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "“America: where our president hibernates”: SNL’s Weekend Update jokes about Jensen Huang’s repeated congressional testimonies"
+},
 "ecc41c8376e4": {
 "first_seen": "2026-12-10T01:00:15+00:00",
 "id": "ecc41c8376e4",
@@ -77185,7 +77275,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
