@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6576,7 +6576,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -6775,8 +6775,8 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-14T17:20:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10196,7 +10196,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -28166,8 +28166,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-14T03:54:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -29055,8 +29055,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36349,8 +36349,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40017,7 +40017,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -57479,6 +57479,27 @@
 "tags": [],
 "title": "Ariana Grande Manages A Career First As She Returns To No. 1"
 },
+"b0980b812bcb": {
+"first_seen": "2026-12-14T21:42:50+00:00",
+"id": "b0980b812bcb",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Judy-Greer-Joshua-Malina-Esai-Morales-Dascha-Polanco-Daniel-Gillies-Duff-Goldman-Sam-Daly-Tone-Bell-Beth-Grant-Michael-ONeill.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/high-potential-season-3-judy-greer-esai-morales-tone-bell-1237249920/",
+"outlet": "Deadline TV",
+"people": [
+"Kaitlin Olson"
+],
+"published": "2026-12-14T21:42:32+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "High Potential is expanding its Season 3 cast. The popular series starring Kaitlin Olson has added 10 as guest stars. They are Judy Greer, Joshua Malina, Esai Morales, Dascha Polanco, Daniel Gillies, Duff Goldman, Sam Daly, Tone Bell, Beth Grant and Michael O’Neill.",
+"tags": [],
+"title": "‘High Potential’ Adds Judy Greer, Esai Morales, Tone Bell & More To Season 3"
+},
 "b0a4d342d41b": {
 "first_seen": "2026-12-14T03:32:47+00:00",
 "id": "b0a4d342d41b",
@@ -65608,7 +65629,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T23:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -71329,8 +71350,8 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "\"Elizabeth Gillies\" OR \"Avan Jogia\" OR \"Leon Thomas III\" OR \"Matt Bennett\" OR \"Josh Peck\" OR \"Drake Bell\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72809,7 +72830,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T20:48:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -72903,8 +72924,8 @@
 "Damon Wayans Jr."
 ],
 "published": "2026-12-13T22:37:01+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "\"comedy series\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73592,8 +73613,8 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77966,7 +77987,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
