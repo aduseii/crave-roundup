@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5336,7 +5336,7 @@
 "Malcolm-Jamal Warner"
 ],
 "published": "2026-12-14T03:30:00+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6580,8 +6580,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12161,6 +12161,27 @@
 "summary": "",
 "tags": [],
 "title": "‘DWTS’: Alfonso Ribeiro Reacts to Julianne Hough’s ‘Thanks, Alfonso’ Going Viral"
+},
+"1c9bad5fd539": {
+"first_seen": "2026-12-14T22:38:15+00:00",
+"id": "1c9bad5fd539",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/only-murders-in-the-building.jpg",
+"kind": "article",
+"link": "https://collider.com/mystery-shows-like-only-murders-in-the-building-but-better/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-14T22:37:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "From David Lynch’s Twin Peaks to the HBO miniseries Mare of Easttown, these mystery shows are even better than Only Murders in the Building.",
+"tags": [],
+"title": "Forget 'Only Murders in the Building,' These 7 Mystery Shows Are Better"
 },
 "1c9bf62c34d5": {
 "first_seen": "2026-12-13T13:00:14+00:00",
@@ -20838,6 +20859,27 @@
 "summary": "What else? Maxton Hall Season 3 is releasing weekly on Prime Video. About Maxton Hall: Ruby is on the brink: she's been suspended from Maxton Hall College, and her dream of attending Oxford is in danger of shattering.",
 "tags": [],
 "title": "James surprises Ruby with Oxford #MaxtonHall #DamianHardung #PrimeVideo"
+},
+"391c1238d2e5": {
+"first_seen": "2026-12-14T22:38:15+00:00",
+"id": "391c1238d2e5",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flucas-bravo-c-attends-siriusxms-151712219.jpg?w%3D683",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/14/society/lucas-bravos-new-girlfriend-hilary-duff-crashes-drag-brunch-jd-vances-emily-in-paris-obsession-and-more/",
+"outlet": "Page Six",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-14T22:36:24+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Read all the exclusives from the Page Six column.",
+"tags": [],
+"title": "JD Vance’s ‘Emily in Paris’ obsession, Lucas Bravo’s new girlfriend, Hilary Duff crashes drag brunch, and more"
 },
 "39399722a121": {
 "channel_kind": "outlet",
@@ -40246,7 +40288,7 @@
 "Erika Alexander"
 ],
 "published": "2026-12-14T19:50:00+00:00",
-"query": "\"Brandy Norwood\" OR \"Jackée Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42117,7 +42159,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82126,8 +82168,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
