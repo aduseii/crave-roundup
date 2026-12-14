@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3193,7 +3193,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T15:55:33+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4458,7 +4458,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4835,7 +4835,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-14T00:44:57+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6559,8 +6559,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10179,8 +10179,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30374,7 +30374,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38756,6 +38756,28 @@
 ],
 "title": "‘Smiling Friends’ Co-Creator Michael Cusack’s Netflix Comedy ‘Dad’s House’ Gets First Trailer"
 },
+"72fc549729ac": {
+"first_seen": "2026-12-14T22:05:35+00:00",
+"id": "72fc549729ac",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS0tteHdNREZTM1RZUVBuRmpxVFpVRTJwTHo4MHZOT2t2SUE3aENVTkdkR1pQVnpCZTQyVFdlWll4RU1PVXdpczVqX0lWcC1TZGhGTVJTZmg4S0ZwVnN5WmhRTVZVNDVBUnhzMXBBSzFyTmZkSXFXTk5vOHZHaV9mTDNoQzZwU0Y4bnExTDFMX3FVeFVwTmMxdg?oc=5",
+"outlet": "Cosmopolitan",
+"people": [
+"Tracee Ellis Ross"
+],
+"published": "2026-12-14T21:43:00+00:00",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tracee Ellis Ross’s ‘Merry Red’ Manicure and Matching Lip Is Peak Holiday Beauty Inspiration"
+},
 "72ff66e1a0ba": {
 "first_seen": "2026-12-11T07:30:15+00:00",
 "id": "72ff66e1a0ba",
@@ -43361,6 +43383,27 @@
 ],
 "title": "Tina Fey admits her post-Charlottesville cake joke fell short"
 },
+"815b083e28d8": {
+"first_seen": "2026-12-14T22:05:35+00:00",
+"id": "815b083e28d8",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/08/Jake-Dunn-and-Nicola-Coughlan-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/swooon/1326286/nicola-coughlan-update-relationship-boyfriend-jake-dunn-age-gap/",
+"outlet": "TV Insider",
+"people": [
+"Nicola Coughlan"
+],
+"published": "2026-12-14T21:53:45+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Coughlan reflected on falling love while promoting 'Bridgerton.'. Nicola Coughlan is giving rare insight into falling in love while promoting Bridgerton, as well as her relationship status with fellow actor Jake Dunn. In a new interview, Coughlan shared that her romantic life is going well.",
+"tags": [],
+"title": "Nicola Coughlan Shares Rare Update About Relationship With Jake Dunn"
+},
 "81695ed1774a": {
 "first_seen": "2026-12-14T15:05:31+00:00",
 "id": "81695ed1774a",
@@ -44292,7 +44335,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61780,7 +61823,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T16:21:11+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79099,6 +79142,28 @@
 ],
 "title": "Dave Franco, Alison Brie & Jessica Rothe To Star In 'Resolution' Movie"
 },
+"f66a6a2209e3": {
+"first_seen": "2026-12-14T22:05:35+00:00",
+"id": "f66a6a2209e3",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261214/428279bb-8ebf-44c1-9c02-ab7e35bd621e_1797283472.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438827/modern-familys-aubrey-anderson-emmons-19-makes-rare-red-carpet-outing?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Eric Stonestreet",
+"Aubrey Anderson-Emmons"
+],
+"published": "2026-12-14T22:03:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Seeing Aubrey Anderson-Emmons after all these years might feel like running into family. The Modern Family star who portrayed Lily, the adopted daughter of Eric Stonestreet's Cam and Jesse Tyler...",
+"tags": [],
+"title": "See Modern Family's Aubrey Anderson-Emmons at Rare Red Carpet Outing"
+},
 "f698fc02f2c3": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "f698fc02f2c3",
@@ -79669,7 +79734,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
