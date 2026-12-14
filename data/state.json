@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2021,6 +2021,10 @@
 "tmdbperson:maria mcerlane": {
 "at": "2026-12-09T06:37:13+00:00",
 "u": "https://image.tmdb.org/t/p/w300/zzYleepEcq4v1RyIVVwwnVL4b41.jpg"
+},
+"tmdbperson:martin short": {
+"at": "2026-12-14T14:21:10+00:00",
+"u": "https://image.tmdb.org/t/p/w300/vWoZIOk7K8TSKu1IN90akswsWjZ.jpg"
 },
 "tmdbperson:matt leblanc": {
 "at": "2026-12-09T17:36:47+00:00",
@@ -4743,7 +4747,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-13T16:39:35+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -9463,8 +9467,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11807,7 +11811,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-14T00:32:20+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24391,7 +24395,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26322,7 +26326,7 @@
 "Ben Savage"
 ],
 "published": "2026-12-14T04:04:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37029,6 +37033,28 @@
 ],
 "title": "Nick Cannon Reveals the Special Jingle He Uses to Remember All 12 of His Children’s Names"
 },
+"6ecdd8d31637": {
+"first_seen": "2026-12-14T14:20:39+00:00",
+"id": "6ecdd8d31637",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYTlRM0JOR05BQWZQVl9lUjBhZmdXYjlvUjdEWmVhaUZFaExtMUVLMXRXSG94UmtzSml0YVZzdk1ZWFlHQ1pwWkRhelFuMzBPeG5GMEVUai1ScE44RXVwRHowNTBYTFdpdndXLW9ONWlKQ1FLNG4xcUpxdzllNlJDbFdEZ29SOHVReHBWbzlKdEFDSGpTUlVBY2ZpZnF0UXotR1d3Ug?oc=5",
+"outlet": "Cinemablend",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-14T13:33:24+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Fallon's Support Of Pal Justin Timberlake's Doc Arrives Amidst Some Wild Rumors"
+},
 "6ecf8f9fb75c": {
 "first_seen": "2026-12-14T13:16:13+00:00",
 "id": "6ecf8f9fb75c",
@@ -37200,7 +37226,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38138,7 +38164,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T21:15:14+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46346,7 +46372,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-13T20:24:02+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51611,7 +51637,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52509,7 +52535,7 @@
 "Brett Goldstein"
 ],
 "published": "2026-12-14T05:27:29+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62675,6 +62701,30 @@
 ],
 "title": "Jimmy Kimmel says it's 'natural' for Donald Trump to defend 'racist' John Wayne"
 },
+"c36ffb3b8561": {
+"first_seen": "2026-12-14T14:20:39+00:00",
+"id": "c36ffb3b8561",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUk5CRDlVX25SdjVmWWpRRVdYN3JXSXRkWk1RRWRGVlJmT3pObi1OSUtnZXE2Uk5qZDk5XzRCb1pWYkNBZFhKU0hIaEM0RG9uZ09rNUVPZmphVWdDNXZ5dUllNTE3MVNId1JqV1hQaG11c0JidVZ0QWJ4YURJbnZUeDVTaGs?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Martin Short"
+],
+"published": "2026-12-14T13:55:39+00:00",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Martin Short Says Acting Alongside Meryl Streep 'Is a Dream Come True' Amid Dating Rumors"
+},
 "c3a0f058c33f": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -70526,7 +70576,7 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Elizabeth Gillies\" OR \"Avan Jogia\" OR \"Leon Thomas III\" OR \"Matt Bennett\" OR \"Josh Peck\" OR \"Drake Bell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
