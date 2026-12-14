@@ -16,6 +16,7 @@
 "5f79d7200f2e": "2026-12-09T17:00:46+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
 "742a656d6a36": "2026-12-12T19:00:39+00:00",
+"75ec1a6d4094": "2026-12-14T23:30:52+00:00",
 "7686053f7697": "2026-12-10T19:00:45+00:00",
 "769ab8e85b22": "2026-12-13T06:33:11+00:00",
 "7ad676b15510": "2026-12-10T18:30:37+00:00",
@@ -459,6 +460,12 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "'Cheers' actor Tim Cunningham has passed away. He was recognized for playing a bar patron across multiple episodes of the series. 🕊️ (via Hollywood Life)"
+},
+"75ec1a6d4094": {
+"at": "2026-12-14T23:31:44+00:00",
+"from_article": false,
+"model": "gemini-flash-latest",
+"text": "Zendaya has playfully responded to fan speculation suggesting her as Robert Pattinson’s Bond girl following his casting as the next James Bond. (via ComingSoon)"
 },
 "76403c6c1c97": {
 "at": "2026-12-10T06:34:19+00:00",
@@ -1413,7 +1420,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5336,7 +5343,7 @@
 "Malcolm-Jamal Warner"
 ],
 "published": "2026-12-14T03:30:00+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6580,8 +6587,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16320,29 +16327,6 @@
 "tags": [],
 "title": "Clive Owen’s Family: All About the Actor’s Wife & Daughters"
 },
-"297b37f9b00d": {
-"first_seen": "2026-12-07T23:30:10+00:00",
-"id": "297b37f9b00d",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261207/198ed49b-21d2-4b47-bd2a-dd272946b546_1796681520.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438675/dylan-sprouse-details-incest-fallout-about-his-twin-cole-sprouses-family?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [],
-"published": "2026-12-07T23:05:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Suite Life of Zack & Cody"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Dylan Sprouse is checking out of the incest discourse. Though the Suite Life of Zack & Cody alum initially thought it was \"funny\" that there was a history of incest within his and twin brother...",
-"tags": [
-"Interview"
-],
-"title": "Dylan Sprouse Reveals “Weirdest Fallout” of Incest Confession"
-},
 "2990994e93f7": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-08T06:30:15+00:00",
@@ -17889,6 +17873,28 @@
 "summary": "",
 "tags": [],
 "title": "Why 'Happy's Place' Isn't On Tonight,  And Why Reba McEntire's Sitcom Is on Break Until January"
+},
+"2f3e0729b14b": {
+"first_seen": "2026-12-14T23:30:15+00:00",
+"id": "2f3e0729b14b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV1dMVk5CaDhLQUYzNU11QlRmMHd6RTJQaFJWZTZRUGVNZV9QTlBtSEVYUENSVlR4UFRWdnVmMUItNTJtajVCMkF5VVYzUS1veGZhUzkxZUhuTDVzRDFDLUEyN2tOM0E0T1B1dzJINEUtak13ck1tY1VhV0toclVPNFdobw?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-14T15:55:33+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cheers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why Woody Harrelson skipped NBC100’s ‘Cheers’ reunion"
 },
 "2f3f027409c3": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -23584,29 +23590,6 @@
 "summary": "Activision‘s The Simpsons: Hit & Run remaster has fans questioning its graphic visuals. The game was officially announced during The Game Awards 2026 along with brief gameplay footage. While many gamers appreciated the game’s updated visuals, some fans say the new look falls short.",
 "tags": [],
 "title": "‘Plastic Looking Graphics’: The Simpsons Hit & Run Remaster Isn’t Winning Over Fans"
-},
-"43ee019ff124": {
-"first_seen": "2026-12-07T23:30:10+00:00",
-"id": "43ee019ff124",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWdDd1BYYm4xRDBpNFBlckVTN1BWMHpSU1FIeURVeEN0UDRHNTBmb2t4T3JnZzEtZ2pDV3hMc09yeFJzUGp3NWJ0X1hmVlpvQXVLWjBydmxwRHc0aGRiSjZ6VTA2WmM1ZWptNmdBZGt2WWNoTkZmbGtWQUlSYzY0UUU3OGhDdWNneWYtQUtUc0lCYXdvWjExQ2xQVWRDdF90cUNFdV9EZjFaNUU?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-07T23:18:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"title": "Kat Dennings Reunites with 2 Broke Girls Costar Beth Behrs in Shifting Gears First Look 9 Years After Sitcom Ended"
 },
 "43ff47acbe74": {
 "first_seen": "2026-12-10T22:00:16+00:00",
@@ -40214,6 +40197,29 @@
 ],
 "title": "Ed O’Neill Joined by Wife Catherine Rusoff & Their 2 Daughters at ‘Bad Day’ Premiere In Rare Red Carpet Appearance Together"
 },
+"75ec1a6d4094": {
+"first_seen": "2026-12-14T23:30:15+00:00",
+"id": "75ec1a6d4094",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/12_62a68d.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2245170-zendaya-james-bond-response-robert-pattinson",
+"outlet": "ComingSoon",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T23:27:43+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Zendaya has playfully responded to fan speculation that she could be Robert Pattinson‘s Bond girl. Fans have suggested the actress for the role following Pattinson’s casting as the next James Bond.",
+"tags": [
+"Casting"
+],
+"title": "Zendaya Reacts to Robert Pattinson’s James Bond Girl Fan Casts After Dune: Part Three"
+},
 "75f3756afdc7": {
 "first_seen": "2026-12-08T06:30:15+00:00",
 "id": "75f3756afdc7",
@@ -40470,7 +40476,7 @@
 "Erika Alexander"
 ],
 "published": "2026-12-14T19:50:00+00:00",
-"query": "\"Brandy Norwood\" OR \"Jackée Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42341,7 +42347,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82533,8 +82539,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
