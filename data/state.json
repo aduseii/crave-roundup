@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2528,6 +2528,10 @@
 "tmdbtv:roseanne": {
 "at": "2026-12-12T06:37:16+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hwCKVqEAoPQK91I3ewx64N1zLhS.jpg"
+},
+"tmdbtv:running point": {
+"at": "2026-12-14T02:56:36+00:00",
+"u": "https://image.tmdb.org/t/p/w780/xY3RLTXgV0IHmyPAE97p3ePWY1R.jpg"
 },
 "tmdbtv:saturday night live": {
 "at": "2026-12-08T17:38:29+00:00",
@@ -9367,8 +9371,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -20353,7 +20357,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T13:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34336,8 +34340,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37128,7 +37132,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46378,7 +46382,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-13T20:24:02+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60398,6 +60402,30 @@
 "summary": "",
 "tags": [],
 "title": "Courteney Cox Just Ditched Her Signature Black Hair, And She Looks SO Different"
+},
+"bcdd6d1f47a2": {
+"first_seen": "2026-12-14T02:55:59+00:00",
+"id": "bcdd6d1f47a2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXRqeFYyV1pURjdoUWZDWkk3VUNLcjVRY1ZKaEl1Q0RHTEVUdERsOUkyTnZBSFh5WHJibU45TUhpYXp5ZmtpdldOUDloWW1ka2sxLW5aaEp4OFREb0NRUVVPWU53LTVlYWsybjEtX19PdFBTNUQ1N1UzYVN4OTFkdjBpUnJJd1lhb2tDWTRUWGc0WHV5ekZZeGZRekFSNm1JdHlwUE1xMXhMME9DbThDZ3J0NkpTOWJSMUE?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-14T02:10:00+00:00",
+"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Running Point"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Goldie Hawn Reveals the One Thing That Would Convince Her to Join Kate Hudson on ‘Running Point’"
 },
 "bcdf79394251": {
 "first_seen": "2026-12-08T06:30:15+00:00",
