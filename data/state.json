@@ -1403,7 +1403,7 @@
 "time": "2026-12-13T17:30:13+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9328,8 +9328,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-13T14:30:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11561,7 +11561,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-13T00:32:18+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15650,6 +15650,27 @@
 "summary": "Hulu Fred Armisen is joining the Hulu show for its second season.",
 "tags": [],
 "title": "‘Deli Boys’ Season 2: Everything To Know About The Beloved Hulu Comedy’s Return"
+},
+"28cb9d1e2bc0": {
+"first_seen": "2026-12-14T00:15:52+00:00",
+"id": "28cb9d1e2bc0",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jimmy-Fallon-and-Justin-Timberlake-GettyImages-177696959.jpg?crop=0px%2C152px%2C1331px%2C753px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/jimmy-fallon-reacts-to-bff-justin-timberlakes-docuseries/",
+"outlet": "Us Weekly",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-13T18:09:38+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jimmy Fallon and Justin Timberlake have been close friends for years, so it’s no surprise that the talk show host has already watched the musician’s eponymous docuseries. “It’s unbelievable.",
+"tags": [],
+"title": "Jimmy Fallon Shares His Candid Reaction to Justin Timberlake's 'Raw' Doc"
 },
 "28ecb10085c6": {
 "first_seen": "2026-12-10T19:00:22+00:00",
