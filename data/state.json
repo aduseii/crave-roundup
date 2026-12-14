@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5242,6 +5242,27 @@
 "Interview"
 ],
 "title": "Timberlake: Britney Spears, Janet Jackson and More REVEALS From First Drop of Justin's Apple TV Doc"
+},
+"08aafd23f504": {
+"first_seen": "2026-12-14T22:30:13+00:00",
+"id": "08aafd23f504",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmaury-povich-connie-chung-attend-152163199.jpg?w%3D723",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/14/celebrity-news/maury-povich-claims-david-letterman-fell-in-love-with-his-wife-connie-chung-as-he-reveals-truth-about-their-feud/",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-14T22:26:35+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The TV personality also revealed why his wife's relationship with the late-night host soured beyond repair.",
+"tags": [
+"Interview"
+],
+"title": "Maury Povich sensationally claims David Letterman ‘fell in love with’ his wife Connie Chung as he reveals truth about their ‘feud’"
 },
 "08ae4a6d3e80": {
 "first_seen": "2026-12-09T23:30:14+00:00",
@@ -18588,6 +18609,32 @@
 "tags": [],
 "title": "it’s grandpa!"
 },
+"31db5680f139": {
+"first_seen": "2026-12-14T22:30:13+00:00",
+"id": "31db5680f139",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX2JwSkNlQ1cySk96R3NhMHdzUnNnLTNnQ3dJRms5Q3h6a1RfVEwtendpM3lLQ0U0TENQOXJ1VUxaTFEzMEZDODZkV1UyTks1SFJnaHl5WEJpeDg3S0JJSnNyU1J6LXlYVVIybDlqSVVDb1Bwc2FkWjJpM1d4Ymxva2RoZHhScllZZUxKZlg5SEk4WnUweURoNzZlY1QxV3ZxSVkzbjQ2S0g5anJSOFU3VXhZbEVGU3dnbk1WbzNYamY?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-14T18:04:14+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Seth MacFarlane Reveals Challenges Voicing Quagmire and Carter After 28 Years on Family Guy"
+},
 "32004b4f8819": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -24902,8 +24949,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T17:18:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26006,7 +26053,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72418,6 +72465,28 @@
 "tags": [],
 "title": "‘Only Murders in the Building’ Season 6 Episode 1 & 2 Recap: Does Mabel Literally Become the Next Cinda Canning Post Poisoning?"
 },
+"e0e18cf1655c": {
+"first_seen": "2026-12-14T22:30:13+00:00",
+"id": "e0e18cf1655c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUFBNZEJDMFdqQ2dMbGwwRFQ0NUM0ckpIbWluVU81c0hZdDhZMHp3c0RvdzVMZ3NZWDBHa2hDaUlpRkJJUmJ6QWRQSnlXcnNFY29JZUdnUGpjdGlLV0FVQ2NVSTh5SGhpVDAyU3k5T3RCSERJajh3WXNWc0NTTGZPbXRyempFbzg?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-14T22:26:01+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane’s The Orville Season 4 Gets Encouraging New Status Update"
+},
 "e0ecfba9950d": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "e0ecfba9950d",
@@ -74622,7 +74691,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78395,8 +78464,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:48:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81022,6 +81091,27 @@
 "summary": "Walker Scobell and Mckenna Grace might have more in common than they think: the internet thinks their dads are hot. 😂",
 "tags": [],
 "title": "Walker Scobell Reacts to the Internet Calling His Dad Hot"
+},
+"fce182881c21": {
+"first_seen": "2026-12-14T22:30:13+00:00",
+"id": "fce182881c21",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/seth-macfarlane-in-the-orville.jpg",
+"kind": "article",
+"link": "https://screenrant.com/the-orville-season-4-status-update-alive-seth-macfarlane/",
+"outlet": "Screen Rant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-14T22:26:01+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The Orville season 4 is not dead yet as Seth MacFarlane offers a brief-yet-encouraging status update on his sci-fi show's planned return.",
+"tags": [],
+"title": "Seth MacFarlane’s The Orville Season 4 Gets Encouraging New Status Update"
 },
 "fce8220801fa": {
 "first_seen": "2026-12-13T20:57:47+00:00",
