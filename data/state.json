@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -21324,6 +21324,27 @@
 "tags": [],
 "title": "Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award"
 },
+"3c7c813b124d": {
+"first_seen": "2026-12-14T20:16:04+00:00",
+"id": "3c7c813b124d",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/focker-in-law-ben-stiller-ariana-grande-2.jpg",
+"kind": "article",
+"link": "https://collider.com/ben-stiller-focker-in-law-removed-from-134-theaters/",
+"outlet": "Collider",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-14T20:15:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The legacy sequel Focker In-Law, starring Ben Stiller and Ariana Grande, has officially been removed from more than 100 theaters.",
+"tags": [],
+"title": "Ben Stiller’s ‘Focker In-Law’ Officially Removed From More Than 100 Theaters"
+},
 "3c8a03b85c04": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "3c8a03b85c04",
@@ -37340,6 +37361,27 @@
 "tags": [],
 "title": "Jenna Ortega Movie Removed From Almost 500 Theaters After Bad Reviews & Low Box Office"
 },
+"6fee4ae95e19": {
+"first_seen": "2026-12-14T20:16:04+00:00",
+"id": "6fee4ae95e19",
+"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F11%2Fomitb-6.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://decider.com/2026/12/14/only-murders-in-the-building-season-6-release-schedule-rollout-revealed/",
+"outlet": "Decider",
+"people": [],
+"published": "2026-12-14T20:14:22+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "We need more Only Murders in the Building Season 6 in our lives and you do, too!",
+"tags": [],
+"title": "‘Only Murders in the Building’ Season 6 release schedule, rollout revealed"
+},
 "70128e86d6df": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "70128e86d6df",
@@ -39628,8 +39670,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
