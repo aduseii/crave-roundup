@@ -1408,7 +1408,7 @@
 "time": "2026-12-14T06:30:26+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2637,6 +2637,10 @@
 "tmdbtv:the league": {
 "at": "2026-12-09T06:37:12+00:00",
 "u": "https://image.tmdb.org/t/p/w780/4MRgkPa85umPuvNpahlQo1JtzMP.jpg"
+},
+"tmdbtv:the mindy project": {
+"at": "2026-12-14T17:14:11+00:00",
+"u": "https://image.tmdb.org/t/p/w780/Anedep7H7KwaakxhLc1TA6GfWHb.jpg"
 },
 "tmdbtv:the office": {
 "at": "2026-12-14T06:47:40+00:00",
@@ -26667,7 +26671,7 @@
 "Ben Savage"
 ],
 "published": "2026-12-14T04:04:00+00:00",
-"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34843,8 +34847,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-13T20:27:30+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37054,6 +37058,28 @@
 ],
 "title": "Not Alone Trailer: Timothée Chalamet and Selena Gomez Star in Illumination’s New Sci-Fi Romance"
 },
+"6d4416623941": {
+"first_seen": "2026-12-14T17:13:35+00:00",
+"id": "6d4416623941",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWU9qWThXNDJtNlJPQzBkb2U5YjF3djZ4MXBuUDN5VWRFbHp0Skhrd2dENXZfYm9WLWRhZy1XY0hJQmRLRjBYRHJCbE15NFlnLWJjN3NoSkI0VUdBd2FFZ3R4WEk0YWxa?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-14T10:00:00+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Mindy Project"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'The Mindy Project' suggests taking heartache days. Should we?"
+},
 "6d466efdf4ca": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "6d466efdf4ca",
@@ -37699,7 +37725,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T19:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38656,7 +38682,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T21:15:14+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48624,6 +48650,30 @@
 "Interview"
 ],
 "title": "Denise Richards Recalls a ‘Terrifying’ Christmas Trip to Mexico With Charlie Sheen; ‘I Can’t Believe You Don’t Remember This’"
+},
+"91cc6af6f71a": {
+"first_seen": "2026-12-14T17:13:35+00:00",
+"id": "91cc6af6f71a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnpEaEIyZ0JSWjNiSnoxbUJ5dTB0cHE3LUtNRDZSa0VmdHhxTm1ab3BBNnpFakt2MnlrQWluSWJXZUFDSVVlaDBqMHY5M1ZlU3JVZVpLZEhZTVgzWmJBNlhVWDlQS3gyNkQxM0xJQVRkR2Z5bTZ2OG15N3pqMElEN2I0UEkzT1ducHJ4UnE0N0ZUaXdDRVp2aHgxNi0tS19CVGRUemRpR29sRmc?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T02:10:07+00:00",
+"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Running Point"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Goldie Hawn Says She'd Join Kate Hudson on 'Running Point' for a Great Script"
 },
 "91d6b82a198f": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -62496,7 +62546,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T03:55:35+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66001,7 +66051,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T00:22:34+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
