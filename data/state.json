@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -24521,8 +24521,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T17:18:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25603,7 +25603,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50791,6 +50791,27 @@
 "tags": [],
 "title": "Roc and Roe are putting their dad, #nickcannon, to the test! 🤣"
 },
+"9a8885463ab0": {
+"first_seen": "2026-12-14T20:00:14+00:00",
+"id": "9a8885463ab0",
+"image": "https://deadline.com/wp-content/uploads/2026/12/CMB_CarolineHirsch_Thumbnail.png",
+"kind": "article",
+"link": "https://deadline.com/2026/12/caroline-hirsch-interview-comedy-means-business-podcast-1237249818/",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-14T20:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "In a career spanning more than four decades, Caroline Hirsch has made an impact on the New York comedy scene that no one could match through the formation of two institutions.",
+"tags": [
+"Interview"
+],
+"title": "Caroline Hirsch On 40+ Years Of Comedy: Inflated Ticket Prices, Memories Of Late Icons & The Special Every Young Comic Should Watch – Comedy Means Business Podcast"
+},
 "9a89cceea1f5": {
 "first_seen": "2026-12-13T19:30:11+00:00",
 "id": "9a89cceea1f5",
@@ -59599,7 +59620,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-14T18:04:14+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63671,6 +63692,27 @@
 "Trailer"
 ],
 "title": "Poser | Official Trailer | Netflix"
+},
+"c69528c65978": {
+"first_seen": "2026-12-14T20:00:14+00:00",
+"id": "c69528c65978",
+"image": "https://ew.com/thmb/IAwZ18qN9RfpH-tVmS2w_7U7PPA=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/robert-pattinson-james-bond-zendaya-the-drama-121426-23bd474cc57d4ff8aeaddbb1060a8edd.jpg",
+"kind": "article",
+"link": "https://ew.com/zendaya-dodges-question-robert-pattinson-james-bond-girl-12379015",
+"outlet": "Entertainment Weekly",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T19:58:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Fans have voiced interest in the “Drama” and “Dune: Part Three” costars teaming up once again for Denis Villeneuve’s upcoming Bond film.",
+"tags": [],
+"title": "Zendaya dodges questions about potentially playing frequent costar Robert Pattinson’s Bond girl"
 },
 "c6bad630ac82": {
 "channel_kind": "outlet",
@@ -73486,7 +73528,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77235,8 +77277,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
