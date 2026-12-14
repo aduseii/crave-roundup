@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2323,6 +2323,10 @@
 "at": "2026-12-12T17:42:56+00:00",
 "u": "https://image.tmdb.org/t/p/w780/2AVPwdHJsF044jT39akgLxxv2zx.jpg"
 },
+"tmdbtv:bojack horseman": {
+"at": "2026-12-14T18:38:22+00:00",
+"u": "https://image.tmdb.org/t/p/w780/81BCTObfPk0EvarJpUgnGXHvM9x.jpg"
+},
 "tmdbtv:boy meets world": {
 "at": "2026-12-14T04:18:56+00:00",
 "u": "https://image.tmdb.org/t/p/w780/7mgf8w8xPyLnIln0kFo6qH2OEGh.jpg"
@@ -2482,6 +2486,10 @@
 "tmdbtv:my wife next door": {
 "at": "2026-12-12T06:37:22+00:00",
 "u": "https://image.tmdb.org/t/p/w780/41zJjUWMfJBZOUZC61ZS9qVghHY.jpg"
+},
+"tmdbtv:mythic quest": {
+"at": "2026-12-14T18:38:22+00:00",
+"u": "https://image.tmdb.org/t/p/w780/cP82Jtvn7DwVt0mWaDFm7QhWHez.jpg"
 },
 "tmdbtv:new girl": {
 "at": "2026-12-12T06:37:16+00:00",
@@ -3206,8 +3214,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-13T20:02:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -17665,7 +17673,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-14T04:05:45+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19920,6 +19928,28 @@
 "summary": "",
 "tags": [],
 "title": "Chris Pratt’s Charming Hollywood Journey and Family Life"
+},
+"374691e32036": {
+"first_seen": "2026-12-14T18:37:52+00:00",
+"id": "374691e32036",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyQ0Zrbjg2bDdMb1l3Um1NTDJfTk04dlZ6QjFNby1Ud2cxMDh1am9oX0w2aGV4ajJQNXRBMFl2dmh4TU11YzJsbk1uNE1xZ3BJMDZTMUhDR2M0LS0tSjZHcG1mUDJ4clM0N3VWRV83cw?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-14T05:00:00+00:00",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Mythic Quest"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'Mythic Quest' review: Something truly special comes to Apple TV+"
 },
 "37535cd26a46": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -28086,7 +28116,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "This year marks the 20th anniversary since AMC entered the original scripted space with the 2006 limited series Broken Trail. AMC was not the first basic cable network to do so but it was the quickest learner, launching two of the most acclaimed series of the last two decades within its first two...",
+"summary": "EXCLUSIVE: This year marks the 20th anniversary since AMC entered the original scripted space with the 2006 limited series Broken Trail. AMC was not the first basic cable network to do so but it was the quickest learner, launching two of the most acclaimed series of the last two decades within its...",
 "tags": [
 "Interview"
 ],
@@ -39216,8 +39246,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47863,7 +47893,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63722,6 +63752,27 @@
 "tags": [],
 "title": "‘SNL’ Cold Open Skewers Donald Trump’s Cabinet Members in Holiday Party Roast"
 },
+"c88c48e605e4": {
+"first_seen": "2026-12-14T18:37:52+00:00",
+"id": "c88c48e605e4",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Kiernan-Shipka-Brittany-OGrady-Owen-Thiele-Markella-Kavenagh-Chloe-Troast-Louise-Jiang-and-Parker-Seaman.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/kiernan-shipka-brittany-ogrady-owen-thiele-youve-changed-1237249754/",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-14T18:37:03+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "EXCLUSIVE: Parker Seaman has wrapped on the New Zealand shoot for You’ve Changed, a new horror comedy starring Kiernan Shipka (Industry), Brittany O’Grady (Little Voice), Owen Thiele (Adults), Markella Kavenagh (The Lord of the Rings: The Rings of Power), Chloe Troast (SNL) and Louise Jiang (Sweet...",
+"tags": [],
+"title": "Kiernan Shipka, Brittany O’Grady, Owen Thiele, Chloe Troast & More Wrap On Horror Comedy ‘You’ve Changed’ From Parker Seaman"
+},
 "c88db78a8174": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "c88db78a8174",
@@ -65520,7 +65571,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-13T20:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69025,6 +69076,29 @@
 ],
 "title": "Seth Meyers Says Trump ‘Finally’ Brought Country Together as Fears of Bipartisan Impeachment Over Nvidia Grow"
 },
+"dafc6e57ada0": {
+"first_seen": "2026-12-14T18:37:52+00:00",
+"id": "dafc6e57ada0",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/jon-cryer-and-charlie-sheen-two-and-a-half-men.jpg",
+"kind": "article",
+"link": "https://screenrant.com/charlie-sheen-happy-jack-update-amc-dan-mcdermott/",
+"outlet": "Screen Rant",
+"people": [
+"Charlie Sheen"
+],
+"published": "2026-12-14T18:32:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Two and a Half Men"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Charlie Sheen's return to television, after his run on Two and a Half Men, gets an early and glowing review from a top network executive.",
+"tags": [],
+"title": "Charlie Sheen’s New Two & A Half Men Replacement Gets Glowing Early Update From Studio Boss"
+},
 "dafd29548d76": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -72139,7 +72213,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75586,7 +75660,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-13T19:33:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76186,6 +76260,28 @@
 "Upcoming"
 ],
 "title": "Only Murders' Selena Gomez, Nicola Coughlan, And Showrunner Break Down London-Set Season 6 Premiere"
+},
+"f24de5a3d03e": {
+"first_seen": "2026-12-14T18:37:52+00:00",
+"id": "f24de5a3d03e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5HNUhpTjRFTmNER0lzbUN1VU1vY0cxZVcxS19sR2NySVA3aDduU0cxbHdESFZOQlZTSm1TR3JSTkxYYjhpeF9pa0RxOWFtd0hGYkFmeVAtckMtTlk0WXg5cF9VVk5Hc1lQVzN5Y2R5U1NiMEFqQkkwYw?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-14T05:00:00+00:00",
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"BoJack Horseman"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "7 of the most heart-crushingly sad moments from 'BoJack Horseman' Season 5"
 },
 "f2506d297ec1": {
 "first_seen": "2026-12-10T19:00:22+00:00",
