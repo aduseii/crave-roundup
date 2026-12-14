@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2547,6 +2547,10 @@
 "at": "2026-12-08T17:38:29+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg"
 },
+"tmdbtv:seinfeld": {
+"at": "2026-12-14T20:56:11+00:00",
+"u": "https://image.tmdb.org/t/p/w780/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
+},
 "tmdbtv:shifting gears": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w780/mDJgsLw4ZNkIRhXySfHr7hDyMXK.jpg"
@@ -2662,6 +2666,10 @@
 "tmdbtv:working it out": {
 "at": "2026-12-12T06:37:22+00:00",
 "u": "https://image.tmdb.org/t/p/w500/tcozW12xh94f4HzVu4pZJZXMulV.jpg"
+},
+"tmdbtv:young sheldon": {
+"at": "2026-12-14T20:56:11+00:00",
+"u": "https://image.tmdb.org/t/p/w780/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg"
 }
 },
 "items": {
@@ -3250,7 +3258,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T03:09:00+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4445,7 +4453,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6546,8 +6554,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10147,7 +10155,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11464,7 +11472,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-14T18:47:48+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21162,7 +21170,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T19:17:28+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23468,6 +23476,27 @@
 "tags": [],
 "title": "Phoebe Bridgers with Punch Brothers – Kill Me"
 },
+"453a80fc01ac": {
+"first_seen": "2026-12-14T20:55:40+00:00",
+"id": "453a80fc01ac",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/marcello-hernandez-split.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/14/snls-marcello-hernandez-ana-amelia-batlle-cabral-split-after-2-years-of-dating/",
+"outlet": "Just Jared",
+"people": [],
+"published": "2026-12-14T20:48:40+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "SNL star Marcello Hernández and girlfriend Ana Amelia Batlle Cabral have broken up. The 29-year-old comedian and his partner of...",
+"tags": [],
+"title": "SNL’s Marcello Hernández & Ana Amelia Batlle Cabral Split After 2 Years of Dating"
+},
 "457455c13061": {
 "first_seen": "2026-12-08T17:30:12+00:00",
 "id": "457455c13061",
@@ -24150,7 +24179,7 @@
 "Iain Armitage"
 ],
 "published": "2026-12-14T13:00:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25115,7 +25144,7 @@
 "John Krasinski"
 ],
 "published": "2026-12-14T10:45:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25776,7 +25805,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28028,8 +28057,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-14T03:54:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -28863,6 +28892,28 @@
 "tags": [],
 "title": "Netflix’s ‘Bad Day’ Review: Cameron Diaz Is a Joy, but This Screwball Comedy Has No Bite"
 },
+"545accc17cb6": {
+"first_seen": "2026-12-14T20:55:40+00:00",
+"id": "545accc17cb6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lNEs0eUg0dXZhQWhxS3dyLWxpS1hwamgyY0MwY2prRUNHaVJoc29tdTVrV1B2bGh4RUNQTU1uRVd3VnduS0QwOTJWN1NSaXVhRGJZNXhMMzBwNDUzTTdEX3VB?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-14T16:12:53+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Did Young Sheldon Sacrifice Its Own Ending For The Big Bang Theory Nostalgia? Annie Potts’ Comments Reopen The Debate"
+},
 "546d4dd5c543": {
 "first_seen": "2026-12-14T03:00:13+00:00",
 "id": "546d4dd5c543",
@@ -28895,8 +28946,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30149,7 +30200,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36170,8 +36221,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T03:54:37+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39837,7 +39888,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -44047,7 +44098,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44485,8 +44536,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-13T21:28:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50609,7 +50660,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T09:04:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51108,6 +51159,30 @@
 "summary": "",
 "tags": [],
 "title": "The Simpsons: Hit & Run Remaster Is Officially Happening,  And It’s Coming Summer 2027"
+},
+"9ac61f714f79": {
+"first_seen": "2026-12-14T20:55:40+00:00",
+"id": "9ac61f714f79",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMTExRVRpSEZxYV9wcXh2ZnJ5d0ZyNzdES1RvYjBXVzBaTU5VcThoN1dDeEk5bzQ3a2lyaHhxYjVqb3RrckJoV1o2VmNDanBiYm1PZ2FRMmdmRWw1b0tVUWM0NXg3RlowOUNlMjZBU0gtRjdiZUlKRUxwbGxtWGNNNFdGUk56amFnWnJ4dUVTQzhaTTc0NzZWcWRBWTF4RFRPMEwyeTFuVVYzYi1fQ25YVVlTUzdNSU1u?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T16:55:00+00:00",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Armin Shimerman Reveals Why His 'Seinfeld' Role Was His Worst Experience Ever"
 },
 "9acb82d58795": {
 "first_seen": "2026-12-13T11:30:18+00:00",
@@ -51850,7 +51925,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T04:31:01+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52054,7 +52129,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54095,7 +54170,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61421,7 +61496,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T16:21:11+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63692,7 +63767,7 @@
 "Larry David"
 ],
 "published": "2026-12-14T19:48:34+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65314,7 +65389,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-13T23:52:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -72516,7 +72591,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T20:48:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -73299,8 +73374,8 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -74441,7 +74516,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-14T12:15:22+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74977,7 +75052,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-14T04:56:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77673,7 +77748,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:45:42+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -79240,7 +79315,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81220,8 +81295,8 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T11:29:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
