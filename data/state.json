@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3772,7 +3772,7 @@
 "Sabrina Carpenter"
 ],
 "published": "2026-12-14T11:00:00+00:00",
-"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6108,7 +6108,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10089,8 +10089,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11857,7 +11857,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-14T00:32:21+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13175,7 +13175,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-13T23:15:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31373,6 +31373,28 @@
 "tags": [],
 "title": "‘NBC100’ tactfully crops out Bill Cosby while still honoring ‘The Cosby Show’"
 },
+"5d351c9f866d": {
+"first_seen": "2026-12-14T19:47:56+00:00",
+"id": "5d351c9f866d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQmRUU1NTcDBzaHJUekxzLXkybk01NHhiN1A1aE9kb2N3OWZyU29aSjBUOXJiMjNDQkItMjNfWUNZYlBPTzJoUHhwY1lYV1RtQS0yYWtLZXFPbnRCTWNBYkVPc3NNYnZTVGZCZkVCN3J5UHZOUE1MSEZic3lrRjB4SnBBaG5DcEROZWNkZFBYaVRleDA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T18:57:10+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya is 'sat' for Robert Pattinson's Bond"
+},
 "5d3790a69ac9": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "5d3790a69ac9",
@@ -38010,7 +38032,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-13T21:15:14+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41340,7 +41362,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46110,7 +46132,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47445,6 +47467,30 @@
 "Revival"
 ],
 "title": "CBS Officially Doubles Up on a ‘Big Bang Theory’ Spin-Off For 2027"
+},
+"90cd717166c5": {
+"first_seen": "2026-12-14T19:47:56+00:00",
+"id": "90cd717166c5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRm13cHVnM3ExWXc1d3YyYURqMEoxY3I3X0hnb3pCRE1POHVmTHBiVXF6cF9VSE9SQmJ6blJMdHIydEFkWnZqOW1HbDBpc3RPVFRqZGN6RnduVlpIZ2s0THpvQ2d2RnlKWERoNzhBZ0dvVkUzOVpqZV9QX1RxbDFTc3VFbjRkdFBSUk14UUpUbXlYaG1uemtyUXMtMHg3UTJUcWlNQWh6ZXkxLXhDWm5qanZKVGdQaTJXeU5ncXRtQW1vYnpGTWY0THhn?oc=5",
+"outlet": "Just Jared",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T19:44:49+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Zendaya Rocks Full Leather Look as She Arrives at ‘Dune: Part Three’ Q&A Screening in NYC (Photos)"
 },
 "90de7be5de60": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -50440,7 +50486,7 @@
 "people": [
 "Zendaya"
 ],
-"published": "2026-12-14T14:07:31+00:00",
+"published": "2026-12-14T14:06:38+00:00",
 "query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
@@ -51617,7 +51663,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52987,6 +53033,28 @@
 "summary": "",
 "tags": [],
 "title": "Academy Women's Luncheon Presented by Chanel: See looks from Eva Longoria, Tracee Ellis Ross, Carrie Coon, more"
+},
+"a32500b9fa57": {
+"first_seen": "2026-12-14T19:47:56+00:00",
+"id": "a32500b9fa57",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPazJVUU93c1d2cUg0V1JUZzVpaXJTMmtFTHAyalBJYUppUGZVMXdWVVZGVTBvMkI5VG5RN1JoVlpwMlptYUt0LUxyakFadXJTdGJBSkVORTdzd1pJdUppTEJlRUdPeG82cW5XY1JfcVNBU1JDekVDQW12Y0xrRmtoQ1JyMkszdXNLeWttRXpBNlc0RGd0MVl4MTB2SFc?oc=5",
+"outlet": "Page Six",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T19:36:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya lends one of her memorable ‘Dune’ red carpet looks to her on-screen daughter"
 },
 "a329be91bf9c": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -61170,6 +61238,28 @@
 "tags": [],
 "title": "Favorite Creed Bratton Quote from \"The Office\""
 },
+"bf7264ef3861": {
+"first_seen": "2026-12-14T19:47:56+00:00",
+"id": "bf7264ef3861",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFZPenFXdzdZSDRmaHBqRUh6cFV6OVF4eTlFLWFVZHBpc3ZyRVdWOWFXOXBnOU5PaGxfX0FNdVE1Y0h6OERFb2NzalpkOWpiNWE1cUdEaWJtUmk1UVZGVEozbzRhTTJiQk1wTkRSZTlQSFpoOVlkcnJRSW5ZRnN1NURsTHpVRF84ZnZTaUx5MzFiWW1qWXkybW54VDVVT1F1YzBkaUFCVzBaTlU?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T18:04:45+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya’s ‘Dune: Part Three’ Press Tour Boots Defy Gravity Again"
+},
 "bf7670f35dea": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "bf7670f35dea",
@@ -61622,7 +61712,7 @@
 "Jim O'Heir"
 ],
 "published": "2026-12-14T00:08:49+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64609,7 +64699,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T00:22:34+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72769,7 +72859,7 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-14T17:43:56+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
