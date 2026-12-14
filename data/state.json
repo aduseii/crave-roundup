@@ -1413,7 +1413,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3193,7 +3193,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T15:55:33+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4458,7 +4458,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4835,7 +4835,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-14T00:44:57+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6580,8 +6580,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10222,8 +10222,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -29448,6 +29448,28 @@
 "tags": [],
 "title": "Multimillionaire Kelsey Grammer’s advice to struggling Americans: ‘Move or get a second job’"
 },
+"54d9a5ea0a59": {
+"first_seen": "2026-12-14T22:54:09+00:00",
+"id": "54d9a5ea0a59",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbU9PUk5CaUJBd2ptUDZRX0JDakZVMDZva3RUVmNockZZQUF6UlMwSF9LdTlCYlRSQjFEbXFlaTJaMjM0djV4Rjdlc0doaGNtZlVmZWU1bXd6QUJKM1pUWFYtUncxREZPRzFHVWp1U1BKOWhTZkxEVmhQRkhvVjZVX09QcFNRTTZqMHNYWFJOTHZLVlRQRllvaWdvT2o0d19rVk5HMExoR2RiXzkxczVCR3pfdkFCZTFKSWpsSzNSb0VCUy1oWEZWUENKTW9yS3VyaGUwZTg5OE5qRWs?oc=5",
+"outlet": "Page Six",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-14T22:36:00+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "JD Vance’s ‘Emily in Paris’ obsession, Lucas Bravo’s new girlfriend, Hilary Duff crashes drag brunch, and more"
+},
 "54dfdcd1b0e8": {
 "first_seen": "2026-12-09T20:30:13+00:00",
 "id": "54dfdcd1b0e8",
@@ -30599,7 +30621,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-13T22:55:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37907,6 +37929,28 @@
 "tags": [],
 "title": "Why Gemma Joyce From Only Murders In The Building Looks So Familiar"
 },
+"6f612cee5b04": {
+"first_seen": "2026-12-14T22:54:09+00:00",
+"id": "6f612cee5b04",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tVHpsVlowQjB1R2FXbHpqRm5jVzFjVXdfVG1pQV9CZkotdjZENDh5ZXR4TWdYeTRFMDhxcEh0T0VvaUNCd3RTX3cwRnctOHRIY3YxNy1HZk43VEFtbzcxa2F0djFZOEV4S0w2ZUxWOUdyZEd0Y2s0?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Tracee Ellis Ross"
+],
+"published": "2026-12-14T21:43:31+00:00",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tracee Ellis Ross’s ‘Merry Red’ Manicure and Matching Lip Is Peak Holiday Beauty Inspiration"
+},
 "6f768c567d0b": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "6f768c567d0b",
@@ -44651,7 +44695,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62208,7 +62252,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T17:14:41+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62935,7 +62979,7 @@
 "Jim O'Heir"
 ],
 "published": "2026-12-14T00:08:49+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65968,7 +66012,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:06:39+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73036,7 +73080,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-14T00:43:43+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74224,7 +74268,7 @@
 "Melissa Fumero"
 ],
 "published": "2026-12-14T07:48:47+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80277,7 +80321,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T01:56:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80824,6 +80868,28 @@
 "summary": "The comedian at the center of the Everybody Loves Rasmus scandal has said the program left him “angry” and “embarrassed,” as a review into the situation published this week.",
 "tags": [],
 "title": "Danish Comedian Speaks Of “Anger” Over ‘Truman Show’-Style Prank Series As TV2 Report Finds “Serious Errors And Failures”"
+},
+"fac584cbcb84": {
+"first_seen": "2026-12-14T22:54:09+00:00",
+"id": "fac584cbcb84",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNXzNOaTE3MjNyNFROaTZqcHQ5cmZJb0JmUzU1QUR5QzlTUjVsWlZCaVhFV0VYMDlDeE8xZkJtVGtqclJsTnQtanBOWldRaENuN2Y5MnFEenNzNXdfY0N6Mm9lWkdRWV8xLUIxOVl5UlJRZVFtWVRNNDJFWjdwa2N5SzFR?oc=5",
+"outlet": "Yahoo News Canada",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T19:05:53+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Camille Grammer Tried To Defend Kelsey Grammer, And Every Sentence Is Funnier Than The Last"
 },
 "fad0fdfea2f4": {
 "first_seen": "2026-12-09T17:30:16+00:00",
