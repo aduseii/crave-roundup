@@ -1443,7 +1443,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10496,6 +10496,29 @@
 "tags": [],
 "title": "for me it's just F*$#%#^ spicy! 🔥🔥"
 },
+"17b161a16216": {
+"first_seen": "2026-12-15T18:30:14+00:00",
+"id": "17b161a16216",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-goodmorningamerica-com-culture-story-152243068.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/15/entertainment/zendaya-coyly-addresses-rumors-shell-play-bond-girl/",
+"outlet": "Page Six",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T18:28:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Last month, the \"Batman\" star was named the newest 007 after a years-long search.",
+"tags": [
+"Interview"
+],
+"title": "Zendaya coyly addresses rumors she’ll play Bond Girl opposite Robert Pattinson"
+},
 "17b3c918653b": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "17b3c918653b",
@@ -11994,8 +12017,8 @@
 "Rashida Jones",
 "Chris Rock"
 ],
-"published": "2026-12-15T09:32:25+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"published": "2026-12-15T06:32:25+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23200,8 +23223,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24884,29 +24907,6 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya’s ‘Dune: Part Three’ Press Tour Boots Defy Gravity Again"
-},
-"4af7ff4ef520": {
-"first_seen": "2026-12-08T18:30:13+00:00",
-"id": "4af7ff4ef520",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261208/87c5bfb7-1e9d-4f9d-9fa7-81dc136b0a1d_1796751789.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438692/raven-symone-was-emancipated-from-parents-at-16-for-tax-purposes?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Raven-Symoné"
-],
-"published": "2026-12-08T17:58:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Raven-Symoné is sharing a new revelation about her past. The Disney Channel alum revealed that she emancipated herself from parents Lydia Gaulden and Christopher B. Pearman at age 16, sharing how...",
-"tags": [
-"Interview"
-],
-"title": "Raven-Symoné Reveals Why She Was Emancipated at 16"
 },
 "4b12a931327d": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -30658,25 +30658,6 @@
 "tags": [],
 "title": "See Zendaya, Anya Taylor-Joy, Florence Pugh's stunning 'Dune 3' looks"
 },
-"5b64219c054a": {
-"first_seen": "2026-12-08T18:30:13+00:00",
-"id": "5b64219c054a",
-"image": "https://variety.com/wp-content/uploads/2026/08/Dig.1.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-08T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "NBC will air the pilot of the new Peacock comedy “Dig” in the coming week. The first episode of the series will air on the broadcast network on Dec. 17 at 9:15 p.m. ET/PT immediately after the “Rudolph the Red-Nosed Reindeer” telecast, which begins at 8 p.m. ET/PT.",
-"tags": [],
-"title": "‘Dig’ Pilot to Get Special Airing on NBC"
-},
 "5ba59ac853b2": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "5ba59ac853b2",
@@ -33748,8 +33729,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36018,7 +35999,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:18:22+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36588,28 +36569,6 @@
 "summary": "Chad and his wife, Kim Painter, confirmed their \"smart\" and \"creative\" 13-year-old's heartbreaking passing in a statement on Sept. 29.",
 "tags": [],
 "title": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’"
-},
-"6da9e7a3c33b": {
-"first_seen": "2026-12-08T18:30:13+00:00",
-"id": "6da9e7a3c33b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV3pub1o3WF9LWVNmZV9td0ZOWEZpTDh5NmxmOXlwR3VzTWRBTEVpeDQxTEZDd1BMTEpkNmZCaGFKdmxzZjJVcWNRSWpTenY5VXhHdDBqa21nX2VUUHlrU1RLdTdwem1GV05oQlNwaV91UnBIanlSUllaRHhBRUNtVGZ0UjVDYWxOT2c?oc=5",
-"outlet": "Deadline",
-"people": [
-"Amy Poehler"
-],
-"published": "2026-12-08T18:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Peacock’s Amy Poehler Comedy ‘Dig’ To Get NBC Airing"
 },
 "6dac972b8bc1": {
 "channel_kind": "streamer",
@@ -48963,7 +48922,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Rob Lowe speaks out after 13-year-old niece Fiona’s death by suicide"
+"title": "Rob Lowe makes first comment about late niece Fiona after the 13-year-old’s death by suicide"
 },
 "9645114ac637": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -51619,27 +51578,6 @@
 "tags": [],
 "title": "Jon Stewart Critiques Jensen Huang’s ‘Profoundly Absurd’ Congressional Hearing"
 },
-"9e41a997cda3": {
-"first_seen": "2026-12-08T18:30:13+00:00",
-"id": "9e41a997cda3",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flate-night-seth-meyers-episode-151427368.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/08/celebrity-news/comedian-slams-snl-execs-over-insulting-meeting/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-08T18:17:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "“I think sometimes British stand-up is dismissed by US comedy fans,\" the comedian said in an interview with Vulture.",
-"tags": [],
-"title": "Comedian slams ‘SNL’ execs over ‘insulting’ meeting: ‘Why am I here?’"
-},
 "9e528f115d77": {
 "channel_kind": "talk",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -53774,6 +53712,28 @@
 "summary": "",
 "tags": [],
 "title": "Hotel App Revisit Taps ‘The Suite Life of Zack & Cody’ Star Phill Lewis to Front Launch Campaign"
+},
+"a5a401243612": {
+"first_seen": "2026-12-15T18:30:14+00:00",
+"id": "a5a401243612",
+"image": "https://variety.com/wp-content/uploads/2026/12/Dimension-20-Heroless.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/dimension-20-heroless-cast-release-date-trailer-1236975330/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-15T18:30:15+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Dropout’s popular Dungeons & Dragons actual-play TV series “Dimension 20” has unveiled the cast, trailer and release date for its next season, “Heroless.” The new batch of six episodes will debut Jan. 13 on the comedy streaming service and roll out installments weekly on Mondays.",
+"tags": [
+"Trailer",
+"Upcoming"
+],
+"title": "Dropout’s ‘Dimension 20’ Sets ‘Heroless’ Season: Mainly First-Timer Cast, Trailer and Release Date Revealed (EXCLUSIVE)"
 },
 "a5f656f3c56f": {
 "channel_kind": "talk",
@@ -62030,27 +61990,6 @@
 "summary": "",
 "tags": [],
 "title": "“Bad Day” Stars Cameron Diaz, Ed O’Neill, Danielle Brooks, John Higgins and Rhenzy Feliz"
-},
-"c0f7be02c00c": {
-"first_seen": "2026-12-08T18:30:13+00:00",
-"id": "c0f7be02c00c",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/snl-jon-rudnitsky-netflix-documentary-special-boy-1236772004/",
-"outlet": "The Hollywood Reporter",
-"people": [],
-"published": "2026-12-08T18:08:32+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Presented by John Mulaney and Mike Birbiglia, 'Jon Rudnitsky: Special Boy' follows him as he hits the stage at some not so glamorous places like generic ballrooms, haunted opera houses and seafood chain conferences.",
-"tags": [],
-"title": "Life as a Struggling Stand-Up Can Be Rough. Jon Rudnitsky Stars in New Netflix Doc About How Hard It Can Really Be (Especially After Losing ‘SNL’ Gig)"
 },
 "c0fe277a15b2": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -76494,29 +76433,6 @@
 "summary": "",
 "tags": [],
 "title": "NHL star Will Smith’s interest in Kai Trump adds twist to Rylee Arnold dating rumors"
-},
-"efd94de1a171": {
-"first_seen": "2026-12-08T18:30:13+00:00",
-"id": "efd94de1a171",
-"image": "https://deadline.com/wp-content/uploads/2026/08/NUP_209611_00893_RF.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/peacock-amy-poehler-comedy-dig-nbc-airing-1237244181/",
-"outlet": "Deadline TV",
-"people": [
-"Amy Poehler"
-],
-"published": "2026-12-08T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The Parks & Recreation duo of Amy Poehler and Mike Schur are returning to NBC for a short visit. The pilot episode of Dig, Peacock’s new comedy series co-created by Poehler and Schur which stars the Saturday Night Live alumna, will get a special airing on sibling broadcast network NBC on December...",
-"tags": [],
-"title": "Peacock’s Amy Poehler Comedy ‘Dig’ To Get NBC Airing"
 },
 "efd979d5c09a": {
 "first_seen": "2026-12-14T23:15:28+00:00",
