@@ -1418,7 +1418,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1931,6 +1931,10 @@
 "tmdbperson:john roberts": {
 "at": "2026-12-11T06:35:45+00:00",
 "u": "https://image.tmdb.org/t/p/w300/s2cF0TVUTPWUaGKfM2ADZQdkypc.jpg"
+},
+"tmdbperson:johnny galecki": {
+"at": "2026-12-15T13:51:01+00:00",
+"u": "https://image.tmdb.org/t/p/w300/5zTHvvKpR9VUkzHxGnbrdB51Kyc.jpg"
 },
 "tmdbperson:jolene purdy": {
 "at": "2026-12-09T06:37:13+00:00",
@@ -6604,8 +6608,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -11004,7 +11008,7 @@
 "Megan Mullally"
 ],
 "published": "2026-12-14T21:33:48+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11463,7 +11467,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-14T18:47:48+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21101,7 +21105,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T19:16:16+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24914,8 +24918,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T12:30:02+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -27790,7 +27794,7 @@
 "Larry David"
 ],
 "published": "2026-12-14T19:48:34+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28687,7 +28691,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33094,7 +33098,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35072,6 +35076,28 @@
 ],
 "title": "Hilaria Baldwin Opens Up About Large Age Gap with Husband Alec Baldwin"
 },
+"684f32162ca0": {
+"first_seen": "2026-12-15T13:50:32+00:00",
+"id": "684f32162ca0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NYnk3ZlY4NFZSbVRSZmtlUUh3VU5HNzBIMDZmWEwwd2lwSklaLTh0UUlqWTMySXcwREVjODAtaWotOVhKZ3Uyb1ZvZ3hYcE5GdFo0UTVqeUJiQ2h2Tm5NUWEwYXdzakpGbml3R2JnX0NjdkU4SHlWTTNsMA?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Johnny Galecki"
+],
+"published": "2026-12-15T09:45:00+00:00",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why The Big Bang Theory's Johnny Galecki Had His Lines Removed From A 2008 Superhero Movie"
+},
 "68775dd1f45d": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "68775dd1f45d",
@@ -36422,6 +36448,30 @@
 "summary": "The Planet Express ship is modified to be used in a street race. Vroom vroom! Stream Futurama on Hulu and Hulu on Disney+ SUBSCRIBE TO HULU'S YOUTUBE CHANNEL Subscribe to our YouTube for the latest shows & updates.",
 "tags": [],
 "title": "Fast and the Futurious | Futurama | Hulu"
+},
+"6c7d7795291d": {
+"first_seen": "2026-12-15T13:50:32+00:00",
+"id": "6c7d7795291d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXQ4WDFRUkZFUzhRSWwxeFhicUVSNUdLYllsYWFuVHhpcnhnSnBTbUZSWml4Ty13Y1AtR09OOHRzWHhFUHR5N1JaX2Ezb0VxZ3VISG5UVDUyRi13dkFKUFpGMTBTVjVyLWZrMFJBWGh4RlZFdFdVcXhIWEp5V05GUXI4YjRKR1BCTU9hOE56T3dpc3g4cGRRYzIxeWtEVU1pVU4wMzBiZEgwWjFBTXNv?oc=5",
+"outlet": "Cinemablend",
+"people": [],
+"published": "2026-12-15T13:03:39+00:00",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "I Just Learned How Seinfeld Was Saved From Cancellation (Before It Even Aired)"
 },
 "6c8177f00179": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -39772,8 +39822,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40455,7 +40505,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-15T01:06:43+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50922,8 +50972,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-14T21:14:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52731,7 +52781,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-15T02:18:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53704,7 +53754,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70360,7 +70410,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:32:07+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73547,7 +73597,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-14T16:33:49+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
