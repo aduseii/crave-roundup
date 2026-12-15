@@ -1443,7 +1443,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -18701,7 +18701,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21384,8 +21384,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:42:03+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23451,8 +23451,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26771,7 +26771,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T21:57:19+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71878,6 +71878,28 @@
 "summary": "",
 "tags": [],
 "title": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons"
+},
+"deef2136ebd5": {
+"first_seen": "2026-12-15T19:18:18+00:00",
+"id": "deef2136ebd5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ySFloWFF5cTdtZEYyeEw0Y25WeEtGdXJseEVQVHhMaFRxUXVHUlVmMGdnNnd4QzNob0Fha1dOTVBzdTNfaWhTdkhpcTRVMzlZYTlkdXAwYzk4UGdvSnRVNjJpTmgxNDV1N2pIQldwSEF0Mzgtc0E?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Drew Carey"
+],
+"published": "2026-12-15T13:40:00+00:00",
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Drew Carey Shares 3 Key Numbers to Win at 'The Price Is Right' Game Show"
 },
 "df1e4829906a": {
 "channel_kind": "outlet",
