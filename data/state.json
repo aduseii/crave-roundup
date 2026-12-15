@@ -1425,7 +1425,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1442,6 +1442,10 @@
 "og:https://www.cbsnews.com/video/lamorne-morris-on-why-he-wanted-to-be-the-voice-of-garfield/": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/5e40bb1a-e30f-47d6-869e-758212af1d13/thumbnail/1200x630/eb1a988429494b25ac626405b10eccb4/cbsn-fusion-lamorne-morris-on-why-he-wanted-to-be-the-voice-of-garfield-thumbnail.jpg"
+},
+"og:https://www.cbsnews.com/video/regina-king-on-starring-in-children-of-blood-and-bone/": {
+"at": "2026-12-15T15:34:18+00:00",
+"u": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/5cfc4231-b191-4930-bf54-376ca9d88740/thumbnail/1200x630/497f521e388efb01f8d8fa51996cf507/cbsn-fusion-regina-king-on-starring-in-children-of-blood-and-bone-thumbnail.jpg"
 },
 "og:https://www.hollywoodreporter.com/lists/best-tv-performances-2026/": {
 "at": "2026-12-11T17:39:34+00:00",
@@ -1550,6 +1554,10 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/larry-david-jerry-seinfeld-pitch-nbc-100-sketch/": {
 "at": "2026-12-11T06:35:44+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/nbc100-jerry-seinfeld-larry-david-nbc.png"
+},
+"og:https://www.thewrap.com/creative-content/tv-shows/mrbeast-handcuffed-to-jimmy-fallon-tonight-show-beast-games-challenge/": {
+"at": "2026-12-15T15:34:18+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/12/mrbeast-jimmy-fallon.jpg"
 },
 "og:https://www.thewrap.com/creative-content/tv-shows/rupauls-drag-race-season-19-trailer-guest-judges-hilary-duff-mtv/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7011,6 +7019,27 @@
 "tags": [],
 "title": "‘The Office’ star Kate Flannery played piano to help Tom Cruise practice for an audition"
 },
+"0d0a981a2c5f": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "0d0a981a2c5f",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/mrbeast-handcuffed-to-jimmy-fallon-tonight-show-beast-games-challenge/",
+"outlet": "TheWrap",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-15T15:31:35+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "\"I'm going to ask you three questions, and if you don't get them right, you've got to be handcuffed to me for the next 24 hours,\" the YouTuber tells the late night host",
+"tags": [],
+"title": "MrBeast Handcuffs Himself to Jimmy Fallon for a ‘Tonight Show’ Challenge Straight Out of ‘Beast Games’"
+},
 "0d370d64fa34": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "0d370d64fa34",
@@ -10196,8 +10225,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11127,7 +11156,7 @@
 "Megan Mullally"
 ],
 "published": "2026-12-14T22:15:57+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11848,7 +11877,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-15T08:04:47+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23813,6 +23842,28 @@
 "summary": "",
 "tags": [],
 "title": "#DominicMcLaughlin, #ArabellaStanton, and #AlastairStout teach Jimmy how to play Fives! #HarryPotter"
+},
+"463f128c770b": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "463f128c770b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpZnV3MHFLSmNFRkJmUjloZG5IY0ZMSWpnZ09vY05tUjBDN0RMYlg0ajRxelRyb1FsTXcyQWhQTEtGeGJ5SmZmb1pCT2hCaWRibTQ5dDhmcVpabXZ3dERWOU4wb2FNRDc4QVpuSjRLSTh5NEgzLS1hOURR?oc=5",
+"outlet": "Yahoo Life UK",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-15T14:32:00+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Aged 50, Will Smith's half marathon time puts him in the ‘beginner’ category – how do you compare?"
 },
 "46406017f8d9": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -36434,6 +36485,28 @@
 "tags": [],
 "title": "‘High Potential’ Meets ‘Brooklyn Nine-Nine’ in CBS’ New Procedural"
 },
+"6c3620d92b67": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "6c3620d92b67",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWtMVE9TWjJwWEx6Z01rMnlDc2Vmb2JHNVB2dUFvWm1JY19KS2hiNVNkNWluV05CaTUxdTdQOXJMWWhMTFNkbV9sc094WVhEWnJ6QllvM2lPcWhybXY3bk40cVNYLWxDYXV1SC1LMnNKUk1WUUFiRTljbjFfa3JWN1E4RnRzNXc0YzctdS1TMDFyUQ?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-15T14:29:54+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ivar Stenberg glad to play alongside Sharks stars Macklin Celebrini, Will Smith"
+},
 "6c38e9b7f2b7": {
 "first_seen": "2026-12-11T05:00:14+00:00",
 "id": "6c38e9b7f2b7",
@@ -37791,7 +37864,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-15T11:16:58+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39879,6 +39952,28 @@
 "Trailer"
 ],
 "title": "Robert De Niro, 83, Has a Hilarious Mic-Drop Moment in New ‘SNL’ Promo Using Gen-Z Slang"
+},
+"766b8b89c961": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "766b8b89c961",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOXl3UnZDSmhfMFpBOTZZRVl5VWtiRWpCaW1tOC1GLTFWYmtaV2Zwei10aTJUcnRoTEFRWXNSQWNyMFpCblFpOU5DM1kwOEctbHRzd0JxVU11SFFBb3ZERUlVOEE1RzQtQmVMRFZQQnZLYUZGWlAwS2NZVC1DY2hWa2hFU016N1p0Wi1DU3FvSTBPRjJkYTRrMGRraFJGZjFwV1F3NHQwdVdUOHdSNDd0c001Ymw1WmVSNFE?oc=5",
+"outlet": "TVLine",
+"people": [
+"Eric McCormack"
+],
+"published": "2026-12-15T15:22:58+00:00",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Casting News: Eric McCormack's Acorn TV Mystery, High Potential Season 3 Guest Stars, And More"
 },
 "7686053f7697": {
 "first_seen": "2026-12-10T18:30:15+00:00",
@@ -45790,6 +45885,30 @@
 "tags": [],
 "title": "Did ‘Bridgerton’ Fame Complicate Nicola Coughlan’s Romance? The Actress Gets Candid"
 },
+"8a1a7b60fd51": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "8a1a7b60fd51",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVIwakRlbzFILVR3bWdzU3dMYllpSEFKTF9VOTVpRVpTRUFFVndwa0p1elpHRXk5MnI4R0g0RjRoODBhRWkxaXBXWXJRUy1tZ1REUzQ3RHg3cEpKQlc1ZC1JUTZHZkYwQU1CSS1YaUdfQ05PbmhwMnA3T2ZHVGp0a0Y2Sk1DYTRobWVTUW1LVk1jeUdHSlVj?oc=5",
+"outlet": "People.com",
+"people": [
+"Jason Sudeikis"
+],
+"published": "2026-12-15T15:24:51+00:00",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Jason Sudeikis Makes Rare Red Carpet Appearance with Son Otis Alexander, 12, at Avengers: Doomsday Premiere"
+},
 "8a35605fa79c": {
 "first_seen": "2026-12-14T21:50:24+00:00",
 "id": "8a35605fa79c",
@@ -45800,7 +45919,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-14T21:04:14+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49628,6 +49747,28 @@
 ],
 "title": "Ariana Grande Admits She Could Barely Move During Grueling Tour Rehearsals!"
 },
+"9668fa3c4af2": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "9668fa3c4af2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXhTZFQ1cUFRNFhlZnBhN2FJUFRyTWJHV0tTd3FDLVBkaUE4M2d1R3lOV1ptWG50SVJjZUdwckF6U256ZHRMdTRvVUpGY1BtSDIycHJFSjU4RG51YjVSMUg2dzFVa3FBZUdqdkRsMHQtb0xjWjRpZHFYSlFHM1ozOGhLRDVjb0Y2d2NZaTI5Yw?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-15T14:34:22+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Will Smith shares key to success for Sharks' top line after big win vs. Canucks"
+},
 "9678041d3450": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "9678041d3450",
@@ -49860,7 +50001,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-14T23:10:05+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53565,7 +53706,7 @@
 "Eric McCormack"
 ],
 "published": "2026-12-15T13:41:59+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61629,6 +61770,27 @@
 "tags": [],
 "title": "Kelly Rizzo Details Visiting Late Husband Bob Saget’s Grave With Boyfriend Breckin Meyer"
 },
+"be686df8b501": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "be686df8b501",
+"image": "https://www.tvline.com/img/gallery/casting-news-eric-mccormacks-acorn-tv-mystery-high-potential-season-3-guest-stars-and-more/l-intro-1797346792.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2346603/eric-mccormack-pack-rat-acorn-tv-high-potential-season-3-cast-judy-greer-joshua-malina/",
+"outlet": "TVLine",
+"people": [
+"Eric McCormack"
+],
+"published": "2026-12-15T15:22:58+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Here's everything we know so far about Eric McCormack's forthcoming Pack Rat - plus, who's heading to High Potential this season?",
+"tags": [],
+"title": "Casting News: Eric McCormack's Acorn TV Mystery, High Potential Season 3 Guest Stars, And More"
+},
 "be6b0eaad5f7": {
 "first_seen": "2026-12-14T19:13:34+00:00",
 "id": "be6b0eaad5f7",
@@ -65198,7 +65360,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:37:12+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70619,6 +70781,27 @@
 "summary": "",
 "tags": [],
 "title": "Modern Family’s Aubrey Anderson-Emmons Is Radiant During Rare Outing"
+},
+"da0f4dcca1a1": {
+"first_seen": "2026-12-15T15:33:47+00:00",
+"id": "da0f4dcca1a1",
+"image": "",
+"kind": "article",
+"link": "https://www.cbsnews.com/video/regina-king-on-starring-in-children-of-blood-and-bone/",
+"outlet": "CBS News Entertainment",
+"people": [
+"Regina King"
+],
+"published": "2026-12-15T15:16:17+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Regina King joins \"CBS Mornings\" to discuss her latest role in \"Children of Blood and Bone.\"",
+"tags": [],
+"title": "Regina King on starring in \"Children of Blood and Bone\""
 },
 "da133bbd3f39": {
 "channel_kind": "streamer",
