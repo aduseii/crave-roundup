@@ -1420,7 +1420,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4107,27 +4107,6 @@
 "tags": [],
 "title": "he said what he said"
 },
-"04c6e73446c1": {
-"first_seen": "2026-12-08T00:00:15+00:00",
-"id": "04c6e73446c1",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/omitb-oliver-charles-mabel-casino.jpg",
-"kind": "article",
-"link": "https://collider.com/only-murders-in-the-building-season-5-recap-hulu/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-07T23:41:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "We recap the most important events of Only Murders in the Building Season 5 before the show heads to London for its latest mystery.",
-"tags": [],
-"title": "'Only Murders in the Building' Season 5 Recap: What To Remember Before Hulu's Mystery Series Goes to London"
-},
 "04d37d9db8d1": {
 "first_seen": "2026-12-10T16:00:15+00:00",
 "id": "04d37d9db8d1",
@@ -6184,7 +6163,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10275,8 +10254,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -15979,30 +15958,6 @@
 "Interview"
 ],
 "title": "Seth Meyers reveals the 2 ‘Day Drinking’ guests who drank him under the table: ‘We come from a drinking stock’"
-},
-"27b04cab767f": {
-"first_seen": "2026-12-08T00:00:15+00:00",
-"id": "27b04cab767f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVluZ2pQT2pQRHl6M0dBM3ZBTzdtY2xIcDE5WDZGX1hKSTN2azBIOEZuY2J2WmJ6cHhnNXV3SW9oZjMxWTVzcFNvTjk2dDBPY3J2WDFWNzIzaV81eFowczNGd3NXbjJteDBJZE1xMWt1RlFxcU15MzV5R0VWZXo5Z1A1bzNnamliR3NGVGU1MWN2NV9pRjRucTEycUtlQQ?oc=5",
-"outlet": "Deadline",
-"people": [
-"Hannah Waddingham"
-],
-"published": "2026-12-07T23:40:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted Lasso"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom"
 },
 "27cefad450eb": {
 "channel_kind": "streamer",
@@ -22718,29 +22673,6 @@
 "tags": [],
 "title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue"
 },
-"400e943915f7": {
-"first_seen": "2026-12-08T00:00:15+00:00",
-"id": "400e943915f7",
-"image": "https://deadline.com/wp-content/uploads/2026/08/Ted_Lasso_Photo_040106.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
-"outlet": "Deadline TV",
-"people": [
-"Hannah Waddingham"
-],
-"published": "2026-12-07T23:40:52+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted Lasso"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Hannah Waddingham received a Golden Globes nomination this morning for Ted Lasso Season 4, marking her first as a lead actress. Previously, she won an Emmy in 2022 with two more nominations and received two Golden Globe nominations for her role as Rebecca Welton in the Apple TV soccer comedy...",
-"tags": [],
-"title": "Hannah Waddingham Praises ‘Ted Lasso’ Writers Room For “Wonderful Twist” That Challenged Rebecca In Season 4,  Golden Globe Reactions"
-},
 "400f9bee7dac": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -24915,6 +24847,25 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya’s Plunging Schiaparelli Dress Hugs Her Curves Like No Other"
+},
+"486f3c439089": {
+"first_seen": "2026-12-15T00:00:23+00:00",
+"id": "486f3c439089",
+"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/10/NUP_211580_00014-e1792258521913.jpeg?fit=798%2C448&quality=89&ssl=1",
+"kind": "article",
+"link": "https://hollywoodlife.com/feature/crystal-lake-season-2-friday-the-13th-prequel-5566579/",
+"outlet": "Hollywood Life",
+"people": [],
+"published": "2026-12-14T23:57:15+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The ‘Dead to Me’ star traded comedy for camp terror as Pamela Voorhees in Peacock’s ‘Crystal Lake,’ and fans are already craving more! Here’s what we know so far.",
+"tags": [],
+"title": "‘Crystal Lake’ Season 2: Will the ‘Friday the 13th’ Prequel Return?"
 },
 "487d5285931b": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -42439,7 +42390,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47319,7 +47270,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55427,27 +55378,6 @@
 "Interview"
 ],
 "title": "Alec Baldwin Says Americans Must Become “One Among Many” in a Global World"
-},
-"a6b93b8a3ccf": {
-"first_seen": "2026-12-08T00:00:15+00:00",
-"id": "a6b93b8a3ccf",
-"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2Fmeryl-streep-option-1.png",
-"kind": "article",
-"link": "https://decider.com/2026/12/07/only-murders-in-the-building-boss-credits-meryl-streep-for-season-6-stars/",
-"outlet": "Decider",
-"people": [],
-"published": "2026-12-07T23:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Everything comes back to Meryl Streep!",
-"tags": [],
-"title": "‘Only Murders in the Building’ boss credits Meryl Streep for Season 6 stars"
 },
 "a6c4ffe99f57": {
 "channel_kind": "outlet",
@@ -67001,25 +66931,6 @@
 "summary": "",
 "tags": [],
 "title": "Video Hulu’s ‘Only Murders in the Building’ travels to London"
-},
-"ccc1e80af0f3": {
-"first_seen": "2026-12-08T00:00:15+00:00",
-"id": "ccc1e80af0f3",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Home-Alones-Streaming-Resurgence-Cant-Overpower-This-Jacob-Elordi-Movie.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2239928-home-alone-streaming-resurgence-jacob-elordi-movie",
-"outlet": "ComingSoon",
-"people": [],
-"published": "2026-12-07T23:36:22+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Home Alone is enjoying its annual streaming comeback, but its holiday popularity hasn’t been enough to secure the top spot on Disney+’s movie rankings. The 1990 Christmas comedy and its sequel, Home Alone 2: Lost in New York, are drawing viewers again as the holiday season approaches.",
-"tags": [],
-"title": "Home Alone’s Streaming Resurgence Can’t Overpower This Jacob Elordi Movie"
 },
 "ccc41073c3a9": {
 "first_seen": "2026-12-13T06:30:12+00:00",
