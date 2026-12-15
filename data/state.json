@@ -1420,7 +1420,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3379,6 +3379,28 @@
 "tags": [],
 "title": "'Modern Family' Actress Aubrey Anderson-Emmons Shines at KALH Honors Event in Elegant Black Dress"
 },
+"026eec055423": {
+"first_seen": "2026-12-15T01:45:29+00:00",
+"id": "026eec055423",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzlYT21QS0M2aGh1Q1dXNUtBUWdoODY3cllvdWxzOUxjNm51MWIwSVJ1ZkM2a2xmR0ZtbFIySzU0WG43UTIzV2cyTjgtTWNDNmYwMHRnRGlfZzB0SGhRWmVpelJESnhiQmVZaVNPSHlMVjZIVU55eEN2NW5hdDNyOHl4Y1c0akxZeXlMUlo4QW1LVDg4Z2ZIWERVVGI4LVFsR1A2NGVpdkNITU9rOVRwc29PV1pfUQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-14T23:17:07+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya, Timothee Chalamet, & Anya Taylor-Joy Go High Fashion for ‘Dune: Part Three’ Photocall in NYC"
+},
 "02776424fe27": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -3899,7 +3921,7 @@
 "Sabrina Carpenter"
 ],
 "published": "2026-12-14T11:00:00+00:00",
-"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6213,7 +6235,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10304,8 +10326,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -37347,7 +37369,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:18:22+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42782,7 +42804,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47640,7 +47662,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48524,7 +48546,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53355,7 +53377,7 @@
 "Andre Braugher"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56594,6 +56616,30 @@
 "summary": "Netflix‘s new crime thriller with Melissa McCarthy and Clive Owen is based on a real 1996 murder. Fans can stream all six episodes of The Murder of JonBenét Ramsey on Netflix from today. Episode 1 has the shortest runtime at 46 minutes, while the finale is the longest at 1 hour and 13 minutes.",
 "tags": [],
 "title": "Melissa McCarthy & Clive Owen Star in Netflix’s New True-Crime Show Streaming Today"
+},
+"a8ec434cc99a": {
+"first_seen": "2026-12-15T01:45:29+00:00",
+"id": "a8ec434cc99a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0Ewb2ZqWXc4a3hBXzhSY19qdWdhZVZaU3NvcnNoSnFUQmZxSHhvME5QVjZnempHSV81OEQtUE1mWUt1eUdJRHJhS2dZc2w1d0VJV3NBS2hFLTdZanRHcy1adFJER2l5RzFERnNESF9veWFXeHo1WlM3bm1YMHVmZ3dybm05dU5fdmVkbUpkdHdfQQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T00:44:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Zendaya made sure to give Robert Pattinson his flowers 💐 👏 Zendaya at premiere of 'Dune: Part Three'"
 },
 "a8f0565defbf": {
 "first_seen": "2026-12-10T18:00:15+00:00",
@@ -66461,7 +66507,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:37:12+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
