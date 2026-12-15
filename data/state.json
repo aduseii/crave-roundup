@@ -1411,7 +1411,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2340,6 +2340,10 @@
 "tmdbtv:california dreams": {
 "at": "2026-12-14T06:42:26+00:00",
 "u": "https://image.tmdb.org/t/p/w500/m2pFSd4HkkTOwVoBj6ticBCwOLJ.jpg"
+},
+"tmdbtv:cheers": {
+"at": "2026-12-15T13:03:25+00:00",
+"u": "https://image.tmdb.org/t/p/w780/5U7NIuRK836GutAlo7TLPfmVtGW.jpg"
 },
 "tmdbtv:ciao bella": {
 "at": "2026-12-09T06:37:12+00:00",
@@ -4484,7 +4488,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6308,6 +6312,28 @@
 "tags": [],
 "title": "Fox News: Kelsey Grammer Has Blunt Advice for Struggling Americans"
 },
+"0b1a16260e6d": {
+"first_seen": "2026-12-15T13:02:50+00:00",
+"id": "0b1a16260e6d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kTDBRX0dtbHNKdFJtWWctcldsNDBpT2N1Yno2alY5MjYxRXc4ZTJsXzR4OGs2eGtzQ2hsZ2dQa1pub01pU1g0Ymt0bXlHV0VPTjdZQk5rRFFoT1o4WTNCaDdTTjhyR19yM2xPLXdXS3o3c1U1OHhROW1B?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Sofia Vergara"
+],
+"published": "2026-12-15T11:53:25+00:00",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sofia Vergara’s Low-Cut Body-Hugging Dress Literally Hangs by 2 Thin Strings"
+},
 "0b27f644b51f": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "0b27f644b51f",
@@ -6518,8 +6544,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9987,8 +10013,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -18691,7 +18717,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23196,8 +23222,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T03:07:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25750,7 +25776,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:42:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43576,7 +43602,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45236,7 +45262,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-14T15:33:25+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57342,6 +57368,28 @@
 "tags": [],
 "title": "Would Andy Richter Join ‘Conan O’Brien Must Go’?"
 },
+"b2a4b9f0b2d7": {
+"first_seen": "2026-12-15T13:02:50+00:00",
+"id": "b2a4b9f0b2d7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXhnSjF4WUxyVnEyT0xYd19uLVo5ajViRHZOMHQ5bXBnVzFVRmx0MUNENmN0dzBHRkRaS0M3Wms2N09tazRBeV9VaEZaM0dxanY2ZlZ4eUMyM3BGMkwtTGZZVFg1V2VkV21taHJyRVU4enZ2Z1VvdkxWT2VFMFpEZXRDallVODFu?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-14T15:32:02+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor"
+},
 "b2bf886612e7": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "b2bf886612e7",
@@ -60859,7 +60907,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T17:14:41+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64900,6 +64948,28 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy & Clive Owen Star in Netflix’s New True-Crime Show Streaming Today"
+},
+"cabd07cd6911": {
+"first_seen": "2026-12-15T13:02:50+00:00",
+"id": "cabd07cd6911",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2ZBZnVlRVVYT1NSZF9DbnZrMk1IY1VveVdGSy1HSWtueHVzaEJfLVJ4V2hrUFpUNW03LWkwOUUxV3A0S1RhMlFwMDYtZnFtZXdYbHNsWkk3aWtXLUZfTThBRmRXXzA5M2YxTnhaVWF4Ym5RSFh1VGllZFlheEprUw?oc=5",
+"outlet": "Yahoo News UK",
+"people": [],
+"published": "2026-12-14T15:55:33+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cheers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why Woody Harrelson skipped the “Cheers” reunion at NBC100"
 },
 "cade360894f0": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -72672,28 +72742,6 @@
 "summary": "",
 "tags": [],
 "title": "Cameron Diaz Braces for Red Carpet Showdown With Zendaya"
-},
-"e54474bd9902": {
-"first_seen": "2026-12-08T13:00:23+00:00",
-"id": "e54474bd9902",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX21sUFRvQ2ZUNHM2Nm9QbEVkdVhHVG9pQ3Q2TldKNGNJR3RRRHN0M0ZTZzNjdGw1WWhObXVvZWEwblNuMDdHdDViclA2MWpsdmhGRkJJVzRBWm5tanF4MmZHSjlQOFgtU24zcjVvNzVKY1JxZjRXcjN3c2NOWFJYTURabDE1ZDBqRVcyV2pyRUIzdXBFUlg4?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-08T12:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "See the Famous Faces Joining ‘Only Murders In the Building’ Season 6"
 },
 "e548fbf451af": {
 "first_seen": "2026-12-11T06:30:13+00:00",
