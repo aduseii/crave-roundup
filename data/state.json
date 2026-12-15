@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -18393,6 +18393,29 @@
 "tags": [],
 "title": "Miley Cyrus Has Hannah Montana to Thank for an Unexpected Career First"
 },
+"31773aa62614": {
+"first_seen": "2026-12-15T21:15:42+00:00",
+"id": "31773aa62614",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Jason-Sudeikis.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2246139-jason-sudeikis-alison-brie-more-a-listers-charlie-day-comedy-movie",
+"outlet": "ComingSoon",
+"people": [
+"Charlie Day",
+"Jason Sudeikis",
+"Alison Brie"
+],
+"published": "2026-12-15T21:13:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Charlie Day is bringing together several familiar faces for his next comedy project",
+"tags": [],
+"title": "Jason Sudeikis, Alison Brie, & More A-Listers Lead Charlie Day’s New Comedy Movie"
+},
 "318b76aa00a2": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "318b76aa00a2",
@@ -21235,7 +21258,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22587,8 +22610,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -80896,7 +80919,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
