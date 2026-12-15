@@ -1436,7 +1436,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1661,6 +1661,10 @@
 "tmdbperson:arthur mullard": {
 "at": "2026-12-11T06:35:58+00:00",
 "u": "https://image.tmdb.org/t/p/w300/iowdnfPEEM140KRDTsmRIaSy1yT.jpg"
+},
+"tmdbperson:ashton kutcher": {
+"at": "2026-12-15T18:11:05+00:00",
+"u": "https://image.tmdb.org/t/p/w300/qJlM29jTncF9GpmE0PPVwbp5iPB.jpg"
 },
 "tmdbperson:aubrey anderson-emmons": {
 "at": "2026-12-15T08:36:27+00:00",
@@ -9290,7 +9294,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-15T16:45:20+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10199,7 +10203,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T14:11:26+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10956,7 +10960,7 @@
 "Megan Mullally"
 ],
 "published": "2026-12-14T22:15:57+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11375,7 +11379,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-14T18:47:48+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11757,6 +11761,28 @@
 "tags": [],
 "title": "‘South Park’ Season 29 Grows 21% in Ratings and 3% in Multiplatform Viewership"
 },
+"1bc8fd793726": {
+"first_seen": "2026-12-15T18:10:36+00:00",
+"id": "1bc8fd793726",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNajJJdzQxN3dwSkw3QTJyQ1dfUzlCNlYxNXZoaGJzSnpOemtVVEs2QjR5YUpjYzRrX2ppTHJJU1prVTdwaG9TRVljWjB2b1JldWhzQWRvRGxtN2wzUFZaZGZCWVJyb25xakNSMjhKakV4LS1HZC1RRnNhUDA0cS1ybDRZaHYtWWNsQ0VOSVFB?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-15T17:00:00+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mindy Kaling's Dream Cast for 'Inside Out' of Her Own Emotions!"
+},
 "1bd0f7509a03": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "1bd0f7509a03",
@@ -11812,7 +11838,7 @@
 "people": [
 "Trevor Noah"
 ],
-"published": "2026-12-15T12:00:55+00:00",
+"published": "2026-12-15T12:02:50+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -21046,8 +21072,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:42:03+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24454,8 +24480,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T12:53:57+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -27369,7 +27395,7 @@
 "Larry David"
 ],
 "published": "2026-12-14T19:48:34+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28890,6 +28916,28 @@
 "summary": "",
 "tags": [],
 "title": "I Asked Zendaya’s Hairstylist How He Preps Her Hair for Red Carpets, the Secret Is This Shine-Boosting Leave-In"
+},
+"561f91e3837d": {
+"first_seen": "2026-12-15T18:10:36+00:00",
+"id": "561f91e3837d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NVJKX3FtT1QyRWxvNjE4alJkSE9abjU1T1JTblBXNnNPdTY0a2lFY0JjNDJBSnhMV1l5VG5vcVlkZFp3MHZRZ1JnaVZoVGFfQ0lZNW0tc0dVdjBoQ2hHal9NbjI5Q1B6NEs5WDZDN0V5UQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-12-15T02:38:44+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ashton Kutcher"
 },
 "562f33cb480a": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -32215,7 +32263,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:01:38+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -32321,8 +32369,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32796,7 +32844,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34673,7 +34721,7 @@
 "Johnny Galecki"
 ],
 "published": "2026-12-15T09:45:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36066,7 +36114,7 @@
 "outlet": "Cinemablend",
 "people": [],
 "published": "2026-12-15T13:03:39+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40057,8 +40105,8 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjRFLWZGQWw0ZllnRUxueWhzSDNqUlZSaldpUUxZTVkzckxVc05ZWHd5ZndEZG44eExJV0FuVW5fUzQ1dHRRdl9EZl9hWXZLZGU0SWc2TGZFYm15TmFLQmRkUC0welJXQWV2WnpPY0pEd1VFb2d2T2QzVHpOcHcxZ3hFWXVLMnBzamdHZU9DalU4R29Hbmc?oc=5",
 "outlet": "Cartoon Brew",
 "people": [],
-"published": "2026-12-15T07:06:43+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"published": "2026-12-15T01:06:43+00:00",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48623,8 +48671,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:56:47+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50530,8 +50578,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-14T21:21:53+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52034,8 +52082,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52413,7 +52461,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-15T02:18:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53410,7 +53458,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58159,7 +58207,7 @@
 "strong": true,
 "summary": "The Oscar nominee was cast in Denis Villeneuve's epic sci-fi adaptation at age 22",
 "tags": [],
-"title": "Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 8 Years Later: ‘Time Flies’"
+"title": "Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 7 Years Later: ‘Time Flies’"
 },
 "b664773b2bc7": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -68216,8 +68264,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:09+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
