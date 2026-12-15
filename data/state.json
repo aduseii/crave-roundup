@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12347,8 +12347,8 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -18225,6 +18225,27 @@
 "Interview"
 ],
 "title": "‘Happy Days’ Star Recalls ‘Dying’ in Lee Majors’ Arms in First-Ever TV Role 55 Years Ago"
+},
+"3032b67347e2": {
+"first_seen": "2026-12-15T22:10:41+00:00",
+"id": "3032b67347e2",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/9_bae220.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2246273-zendaya-chani-role-dune-3",
+"outlet": "ComingSoon",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T22:09:43+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Timothée Chalamet is taking fans back to where his journey with Zendaya in the Dune franchise began. The 30-year-old actor recently shared footage of their first recorded reading. Chalamet posted the video on social media, revealing that it was filmed in 2019.",
+"tags": [],
+"title": "Timothée Chalamet Shares His & Zendaya’s First Dune Line Reading Together, Watch Video"
 },
 "306e3c95db19": {
 "first_seen": "2026-12-14T05:35:15+00:00",
@@ -27022,6 +27043,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya and the ‘Dune: Part Three’ Cast Answer Fan Mail | InStyle"
+},
+"4dd45f593585": {
+"first_seen": "2026-12-15T22:10:41+00:00",
+"id": "4dd45f593585",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQVhaVzJZWFFMenE3MGlOUlZXSmFCV2ozeUlDcjF6SFMyTzF0UmIzOUxNcVdVajgzN2VMTEVDdDhMNHZQWHM3SmtqQzRDLWcyNERlZ05OUzl4eW1uZ0RySUpGQXlOQmJHbEp4SWNVVjhYTVQ1WWsyRjhza2R2bjM1X2JFcE9UNWJXMUxHbThR?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-15T21:45:06+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane's New Ted Series Maintains 1 Major Rule From The $773M Franchise"
 },
 "4ddad58f985a": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -61582,8 +61625,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
