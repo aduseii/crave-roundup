@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -16843,7 +16843,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-15T05:45:44+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18807,7 +18807,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23579,8 +23579,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24175,7 +24175,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "00017052 - I’m All In On Bad Day’s Epic Bus Chase Scene. Ed O’Neill’s Reason For Loving It Too Cracked Me Up MASTER"
+"title": "I’m All In On Bad Day’s Epic Bus Chase Scene. Ed O’Neill’s Reason For Loving It Too Cracked Me Up MASTER"
 },
 "4780e6afa70f": {
 "channel_kind": "talk",
@@ -26902,7 +26902,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T21:57:19+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34133,8 +34133,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35453,7 +35453,7 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-15T16:08:00+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43904,6 +43904,30 @@
 "Interview"
 ],
 "title": "Bad Day’s Danielle Brooks & John Higgins Already Have a Spin-off Idea | Interview"
+},
+"83c968a90bf8": {
+"first_seen": "2026-12-15T20:13:34+00:00",
+"id": "83c968a90bf8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNmVKbTlaU1lHNFRTYlFLOWVLemNpUzhTSF9udkpjeFBtQjVUTE9ET1pSSWVpOVNiNWhzVE9KWGJOSHFVRGoyMS1fRHh1TlM4X3hQZ25HNHExTGhKSnV1bk0xT0ZKNnlKTDF1Z0hGRDdMa2oxV3J0eExzRWNQMFBOSXlfV2FQTDVNWFZkYmVnUjUyQjRCbExOQnkxNG1zSmE1T2Q0QXJQSWZiLWx5eVN3aXUyYUwxbS1uY1BNNjE2RERzdDQ?oc=5",
+"outlet": "Page Six",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-15T19:46:00+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate admits she wakes up ‘screaming’ in pain amid MS misdiagnosis"
 },
 "83e69e3b3e34": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -56543,8 +56567,8 @@
 "Kevin Hart"
 ],
 "published": "2026-12-15T02:34:39+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65973,7 +65997,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:30+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69296,8 +69320,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:09+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -75918,6 +75942,30 @@
 "summary": "Hulu is not proceeding with its comedy pilot starring and executive produced by Jake Johnson and Damon Wayans Jr., which was inspired by the 1996 Jim Carrey movie The Cable Guy, Deadline has confirmed.",
 "tags": [],
 "title": "‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu"
+},
+"eb1fcabeb052": {
+"first_seen": "2026-12-15T20:13:34+00:00",
+"id": "eb1fcabeb052",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTFyS2xYZFNwVkxyWnJkOExtSlBVSkp4NkJPVDQ4TjVqVFMtZUZsX3BtLVEtYW9ScDBsZU11S24wZFpZbFZ1ZjFXWEE2bjlKd2JEVWZ6cV8xQnhqVG9zcHRjRUFYckZhVEVLT1FVNGhiR2M2X0VSd1lpTk14Z2xoY2tzSFRRV2M?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-15T19:46:36+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate admits she wakes up ‘screaming’ in pain amid MS misdiagnosis, reveals why she’s delaying key new test"
 },
 "eb2647aa7c92": {
 "first_seen": "2026-12-14T05:18:37+00:00",
