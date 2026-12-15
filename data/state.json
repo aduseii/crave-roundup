@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5729,7 +5729,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T12:39:07+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -5978,8 +5978,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T15:31:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8165,7 +8165,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T14:22:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10847,7 +10847,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T15:52:54+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12347,8 +12347,8 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19460,6 +19460,28 @@
 "tags": [],
 "title": "Watch Mick Jagger crash SNL sketch alongside Robert De Niro"
 },
+"347ecf175935": {
+"first_seen": "2026-12-15T22:08:07+00:00",
+"id": "347ecf175935",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUjBTdjJoU1hYVzNUcFVwZGJqcHZIZW9SQzhPOG9vdm5GVlE3SFV5NEVVcXRudlhXQ2FzM0dlQTRaOVlKOWhpWlJaR1V3VXNCcm54WVVVYzItbHk0Q0lOaWlkeHl4VHM3aW9qN2Z0Zm5zdkhWNUE1VW5PWVBwaE5zTXBKbUhhUjl4ekgxVmYwZF9WWmlBZjBBcU40em9nRVlmMXRYTDNB?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-15T16:43:35+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel mocks Donald and Melania Trump's marriage after awkward White House moments"
+},
 "347fdff4c2cc": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "347fdff4c2cc",
@@ -20805,7 +20827,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:20:45+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42764,7 +42786,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T16:12:43+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45319,7 +45341,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T05:37:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45629,6 +45651,28 @@
 "summary": "",
 "tags": [],
 "title": "'Modern Family' Actress Aubrey Anderson-Emmons Shines at KALH Honors Event in Elegant Black Dress"
+},
+"867702bebe3b": {
+"first_seen": "2026-12-15T22:08:07+00:00",
+"id": "867702bebe3b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczRrNjFGeXZyTjNrWHFKcmNhMHpaOTEtVlJKOHZLWXlaX3ZUQmJVQ0JIc2J4WmR6WVIxM3NISGluNEptVXBNUzM1LWFMbksyQnZpZmJsc3RLT25Kc1pkMktuODZoMEFZRlJfTS1WM1BvNk41Q2VKQjR0UW9hNXR5dWIwMDdycjFzNWZLemJtZ2s?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Nicola Coughlan"
+],
+"published": "2026-12-15T21:41:19+00:00",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Bridgerton’ Actor Nicola Coughlan Defends Her 13-Year Age Gap With Boyfriend"
 },
 "867cc541d15b": {
 "first_seen": "2026-12-15T17:23:24+00:00",
@@ -50502,7 +50546,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T08:48:23+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51056,7 +51100,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T16:34:45+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52977,7 +53021,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T07:01:08+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54680,7 +54724,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T05:04:01+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55472,7 +55516,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T10:15:38+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58177,7 +58221,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T10:20:00+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60720,7 +60764,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:48:29+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61538,8 +61582,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63681,7 +63725,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T09:22:00+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67608,8 +67652,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T07:04:55+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67961,7 +68005,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T09:34:04+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82669,6 +82713,32 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy Answers the Bridesmaids Question That Still Haunts Her"
+},
+"fd2244692ee4": {
+"first_seen": "2026-12-15T22:08:07+00:00",
+"id": "fd2244692ee4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObjEyS09Cam1IZmVoN0JQRHM5b1luR2hMa1RyVEFIZUpTdEZtLWxCUF9pNWpQVVAzaXdPUEt5aERxTkpfV3FXR0RVd2xYRl9NMUhEYzg5TkM0MTVkSXFnM2Y2M21sZTJHZDFSRW8zR0ZYbW9mMXRqMjFqTjNzTmpWcEFLZWhlc1NrajQ0Z21UeXNDZEUxd1h5NnpOZEhqZEVtUXU5S0ZXeXEzSDhV0gGyAUFVX3lxTE1EODRTZ0lUMHdPQndiODRXU2doWnhrRVNScXd0NXZmTXkzRmk3WVVOaHFTZGdEN0pCQ216Wm1NM2pCNTJXMy01TGhIa3lFVzN2ZVNWWDVJTTZRblNlMzN4Z3RMbDBadEc1dHpzeHY4WGs4RjNkZjB6YjlMM2tHYVNjdmw0T3lqYkI0SHplREVtOWRZYlNZMkFaZnZLN2RQWTJDa0ZMaW41WFU0RmsteUNiemc?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-15T10:04:08+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Guillermo Rodriguez of 'Jimmy Kimmel Live!' joins 'Dancing with the Stars' season 35 cast"
 },
 "fd2b0a52129e": {
 "first_seen": "2026-12-11T17:30:15+00:00",
