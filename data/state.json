@@ -1420,7 +1420,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6185,7 +6185,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15683,7 +15683,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-14T04:47:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18093,6 +18093,30 @@
 "tags": [],
 "title": "TV’s Most Offensive Sitcom Is Officially a 500-Day Streaming Juggernaut"
 },
+"2fbb8d8b3763": {
+"first_seen": "2026-12-15T00:30:11+00:00",
+"id": "2fbb8d8b3763",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVhqcjNNbmhJbjlsOEMwcmREWDhNRmxpQzBTZTE3d1RGUjZxLTNXaXk0b2lweEhjYmR2cXc5VHFJamtXeG85cW8td2RqZEQwbEgtbVZFZ3c2Q3RGSEh6R3d1Q0F2U1JpMnExVUQzdXNYZURQYzB6OEdhaW11dVNOVGpEb3FoUG0yWUtF?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T22:49:34+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "De Niro Says Trump Is Destroying the Country on SNL"
+},
 "2fbc9947e014": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "2fbc9947e014",
@@ -19017,6 +19041,28 @@
 "summary": "",
 "tags": [],
 "title": "Lily Tomlin and George Schlatter on the Legacy of ‘Laugh-In,’ ‘SNL,’ and Donald Trump"
+},
+"32b8e5c9c5e1": {
+"first_seen": "2026-12-15T00:30:11+00:00",
+"id": "32b8e5c9c5e1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSDNwZDFQLVJCRlBnNmVBV3BYRHBCZE9vcy00c3AzVjg1d0xMbklMbVJFRHRoWDRqZUVPZExSRndJQ2Y4RVkyZVdkam9vLXdvNGdPZWZPMFNwbmQwc3NwanNvY1c3eUZuNjNXbng0ZUVIRjZIWkI0MWVrQXM3X2kzN3lfTml4dGxVRWc?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-14T23:51:41+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ashley Padilla Reacts to the ‘Hate’ Directed at ‘SNL’"
 },
 "32c3bf56e167": {
 "first_seen": "2026-12-12T05:00:17+00:00",
@@ -40651,8 +40697,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47360,7 +47406,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-14T04:19:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52181,8 +52227,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-14T20:33:19+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -59069,7 +59115,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-14T20:14:31+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -75375,7 +75421,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81844,6 +81890,28 @@
 "summary": "Walker Scobell and Mckenna Grace might have more in common than they think: the internet thinks their dads are hot. 😂",
 "tags": [],
 "title": "Walker Scobell Reacts to the Internet Calling His Dad Hot"
+},
+"fccdcf05e84d": {
+"first_seen": "2026-12-15T00:30:11+00:00",
+"id": "fccdcf05e84d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05bjBBNEVud05tOGJNSGQzMHVZY1NLVDVhaHpWWnpnMi1fdG1FUFRjRXJwZGN5ajNQaXMyQUJGYWpHTHpMUURKdFYwM3BZdXVGT3ViUjAyS0RlTlhrXzRQNlJ4MjUxTUh3VmhBXy1aLUE3b3E2cDdV?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-14T07:56:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "\"Not Good, Joe\": Robert De Niro and Mick Jagger turn SNL's nativity into a savage roast"
 },
 "fce182881c21": {
 "first_seen": "2026-12-14T22:30:13+00:00",
