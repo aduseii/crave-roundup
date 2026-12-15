@@ -1411,7 +1411,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4484,7 +4484,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6739,8 +6739,8 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-14T17:20:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11377,7 +11377,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-14T18:47:48+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15209,7 +15209,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:00+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18691,7 +18691,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20949,7 +20949,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T19:16:16+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22861,6 +22861,28 @@
 ],
 "title": "Sonic the Hedgehog 4 Teaser Reveals Trailer Release Date for Kristen Bell Movie"
 },
+"432b43b6f9cc": {
+"first_seen": "2026-12-15T12:43:19+00:00",
+"id": "432b43b6f9cc",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/The-Price-Is-Right-20-Seasons-of-Drew-Carey-special-CBS-December-15-2026-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326266/the-price-is-right-20-seasons-of-drew-carey-my-next-guest-needs-no-introduction-only-murders-in-london-sunshine-girls/",
+"outlet": "TV Insider",
+"people": [
+"Drew Carey",
+"Jimmy Kimmel"
+],
+"published": "2026-12-15T12:00:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "A curated critical checklist of notable Tuesday TV. The Price Is Right celebrates the first 20 years of host Drew Carey's reign on the long-running game show. David Letterman's talk show My Next Guest Needs No Introduction returns with guests including Julia Roberts, Matt Damon, and Jimmy Kimmel.",
+"tags": [],
+"title": "Drew Carey’s 20 Years on ‘Price Is Right,’ Letterman’s Next Guests, New ‘Murders’ Suspects"
+},
 "438e5fbdcdf4": {
 "first_seen": "2026-12-11T17:00:16+00:00",
 "id": "438e5fbdcdf4",
@@ -23174,8 +23196,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T03:07:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23871,7 +23893,7 @@
 "Iain Armitage"
 ],
 "published": "2026-12-14T13:00:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25728,7 +25750,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:42:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26613,7 +26635,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T21:57:19+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27571,7 +27593,7 @@
 "Larry David"
 ],
 "published": "2026-12-14T19:48:34+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28468,8 +28490,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32831,7 +32853,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35948,8 +35970,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:18:22+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -37274,7 +37296,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-15T11:16:58+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39445,7 +39467,7 @@
 "Erika Alexander"
 ],
 "published": "2026-12-15T11:37:36+00:00",
-"query": "\"Brandy Norwood\" OR \"Jackée Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41198,7 +41220,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43554,7 +43576,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45214,7 +45236,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-14T15:33:25+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53394,7 +53416,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55720,8 +55742,8 @@
 "Kevin Hart"
 ],
 "published": "2026-12-15T02:34:39+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -60837,7 +60859,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T17:14:41+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63765,8 +63787,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T08:01:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65474,8 +65496,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T07:04:55+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73081,7 +73103,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
