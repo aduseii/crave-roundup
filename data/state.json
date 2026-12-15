@@ -32,6 +32,7 @@
 "9b052b745077": "2026-12-09T06:33:57+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
 "9f50bd515992": "2026-12-09T11:30:39+00:00",
+"a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
 "adf6d171cd45": "2026-12-08T22:30:43+00:00",
@@ -652,6 +653,12 @@
 "from_article": false,
 "model": "gemini-3.7-flash",
 "text": "Jimmy Kimmel and ABC remain in contract limbo a year after his last renewal. (via LateNighter)"
+},
+"a25ee87c5cf7": {
+"at": "2026-12-15T18:16:53+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'It's Always Sunny in Philadelphia' star Kaitlin Olson gets fired in the trailer for 'High Potential' Season 3. (via People)"
 },
 "a2c910c1d620": {
 "at": "2026-12-09T06:36:43+00:00",
@@ -1436,7 +1443,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1969,6 +1976,10 @@
 "tmdbperson:judith jacob": {
 "at": "2026-12-13T06:37:58+00:00",
 "u": ""
+},
+"tmdbperson:kaitlin olson": {
+"at": "2026-12-15T18:16:58+00:00",
+"u": "https://image.tmdb.org/t/p/w300/z84SKRCVl9zPhP9AINVS8Bx8dRO.jpg"
 },
 "tmdbperson:kaley cuoco": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -8736,7 +8747,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-15T14:40:32+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18411,7 +18422,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31568,6 +31579,28 @@
 "tags": [],
 "title": "NBC Turns 100, With a Legacy Forged in Late Night"
 },
+"5e8d1f4c0e34": {
+"first_seen": "2026-12-15T18:13:08+00:00",
+"id": "5e8d1f4c0e34",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDJiMEFnUzBXTXRGWFdCbXRQVllyZndLbzh3YUltLWFDQjBiSURfTFNqeFhUSkhJeDBaVlR1ZlNKQmJKRk1fTDRRT2Y0amxnUXlibnpoRE9MNXkwSmVvTk9mV2J3dFMxNW51eG5VUlY2U3JkQV9tYUQtdE9yMzZ5NW4yWUN3dXdEUFNVVFp2bjd5bS1xZ1hYVtIBngFBVV95cUxNTzZwLXNDOXkyZHZIUUJORV9IR1prbkV4NVhRMldNajBvWnVUcnloeTdQVllLX2tFcDJxWmc4OGhaazNQRDhUZlB5OE9pb0Z6dFpEMkpBY2xzVnFWMmNtTlNrTzJNQVBtc3F2MXhhd3dnT01DQUJVVnBtSGFZSzFtc1hBMFlVRFRERmJEdlk3ek1ob1JodmZkLUhsTjM2Zw?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Kristen Bell"
+],
+"published": "2026-12-15T16:15:00+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Keke Palmer Takes Over For Kristen Bell in Rare Hollywood Hosting Switch"
+},
 "5e8f01622679": {
 "first_seen": "2026-12-11T03:30:15+00:00",
 "id": "5e8f01622679",
@@ -32369,8 +32402,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -46813,7 +46846,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52082,8 +52115,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52428,6 +52461,31 @@
 "Exit"
 ],
 "title": "ABC’s 'High Potential' Replacement Officially Won’t Return in 2026"
+},
+"a25ee87c5cf7": {
+"first_seen": "2026-12-15T18:13:08+00:00",
+"id": "a25ee87c5cf7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkFXZlBGaFJsNEQ3cTNvTl9Zb0hNeDRwbldXYmY0OHBpNHlpcmMzQmx4WDVKcXRtWDYwQV9jdnllYkh1ZjFVbmM5TnZMX2djSktsN2Q2ZlNIdUJlcGU1bGJzVmxzaU9wNVF2NDVpMjlnemhYRFFqeUhLUFk0WHZxZ3ZteFYyclFpWklUT1FLQVgtYWJCWmc?oc=5",
+"outlet": "People.com",
+"people": [
+"Kaitlin Olson"
+],
+"published": "2026-12-15T18:00:00+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit",
+"Trailer"
+],
+"title": "Kaitlin Olson Gets Fired in ‘High Potential’ Season 3 Trailer (Exclusive)"
 },
 "a274e6c2d358": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -64351,6 +64409,28 @@
 "tags": [],
 "title": "Tiffani Thiessen Gives Fans ‘Heart Palpitations’ with Ageless Looks in Fun Holiday Video"
 },
+"c886f46d4d26": {
+"first_seen": "2026-12-15T18:13:08+00:00",
+"id": "c886f46d4d26",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEhlb0dqWmhERnlxd2M4RkRWOE9qZUIyZW1tQVhGLVd4NEowQklzYVVkNVJvNEdweTdJcXJmZXktdGt6Z21BbEUwV045QXkybldYX0QzSEV6MGEwQlJ1NjhPTkJudGI0WW1URk9TNTF4eEJibWczVHJnVjltY1NPNkwzOGZ3bmpLZGVNOA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-15T17:30:00+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Relive the Magic: Hilary Duff's \"Last Christmas\" at Jingle Ball"
+},
 "c88b530194e0": {
 "first_seen": "2026-12-13T14:00:17+00:00",
 "id": "c88b530194e0",
@@ -67571,6 +67651,28 @@
 "summary": "",
 "tags": [],
 "title": "Colin Jost Names His Three Least Favorite SNL Hosts, Including an Oscar-Winning Actor"
+},
+"d3846b400eca": {
+"first_seen": "2026-12-15T18:13:08+00:00",
+"id": "d3846b400eca",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGFESkEtT1BkaDNLNS00WUZyOGc1aTRRblE2Qmc3RGJjdy04YzRVOVR0MVk0Z0t6TjNYeFJBVVNNLWNVT2pIX0JLZnVMYnA0bG9HSUs4b0NYQWxndVdja01qSFJPTlBQSzNSa21KVkVqeDFsekdSV3FCbjdwT2N3Y0pkanZ4Rmx1b2xsX0xwOVJkLU0tc2tnVkFn?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Ted Danson"
+],
+"published": "2026-12-14T20:02:45+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Cheers Cast Reunited at NBC100 with Ted Danson Behind the Bar & Surprise Guests"
 },
 "d3b772a4a5ae": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -72790,7 +72892,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-15T15:53:35+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
