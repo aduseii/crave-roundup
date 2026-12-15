@@ -1444,7 +1444,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5761,8 +5761,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T12:39:07+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -6010,8 +6010,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T15:31:35+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12449,7 +12449,7 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -13558,6 +13558,28 @@
 "Interview"
 ],
 "title": "Nicola Coughlan Says Selena Gomez Put Her ‘at Ease’ on “Only Murders in the Building” Set: ‘A Real Safe Person’ (Exclusive)"
+},
+"1f5708251daf": {
+"first_seen": "2026-12-15T23:54:18+00:00",
+"id": "1f5708251daf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MQUtnbjlpYzFWa1Bvd09RYkpscXdfaktoaVdCTGpZdl9VYWxSc3hXUEZKNlNlSXZRSEZrVlhtbVJNelZBeTdTSFR6NnYyNUtPTWt1RzdzRzg4Uno2QjNGUlJBZ2d4QQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-15T23:35:09+00:00",
+"query": "\"comedy series\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Tim Baltz, Tom Segura and Luke Wilson to Star in Fox Comedy Series ‘Layover’"
 },
 "1f6231c12b11": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -21018,8 +21040,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:20:45+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23030,7 +23052,7 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -24237,7 +24259,7 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -32204,7 +32226,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-15T22:13:34+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -33764,7 +33786,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -48282,7 +48304,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:34:41+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -54201,7 +54223,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -57529,7 +57551,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "\"comedy series\"",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -62201,7 +62223,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -68346,8 +68368,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T07:04:55+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75950,7 +75972,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:48:55+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
