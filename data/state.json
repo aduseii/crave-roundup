@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6253,6 +6253,29 @@
 "tags": [],
 "title": "Bill Lawrence Shares a Rare Crossover Idea for 'Bad Monkey' and 'Rooster' (Exclusive)"
 },
+"0a45d0bdeb69": {
+"first_seen": "2026-12-15T21:45:29+00:00",
+"id": "0a45d0bdeb69",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/hp_d0c4ac.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/trailers/2245994-kaitlin-olson-abc-show-returns-high-potential-season-3-trailer-delay",
+"outlet": "ComingSoon",
+"people": [
+"Kaitlin Olson"
+],
+"published": "2026-12-15T21:43:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "ABC has dropped the trailer for Kaitlin Olson's fan-favorite crime show.",
+"tags": [
+"Trailer"
+],
+"title": "Kaitlin Olson’s ABC Show Finally Returns in High Potential Season 3 Trailer Following Delay"
+},
 "0a58dcab80ea": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -9036,7 +9059,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-15T14:40:32+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17096,6 +17119,27 @@
 ],
 "title": "Inde Navarette is excited to explore Rogue's powers in the upcoming 'X-Men' reboot"
 },
+"2ccaf6ab909b": {
+"first_seen": "2026-12-15T21:45:29+00:00",
+"id": "2ccaf6ab909b",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/03/ted-looking-engaged-at-cleric-talking-in-ted-season-2.jpg",
+"kind": "article",
+"link": "https://screenrant.com/seth-macfarlane-ted-animated-series-franchise-rule-maintained/",
+"outlet": "Screen Rant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-15T21:45:06+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Exclusive: The showrunners behind Seth MacFarlane's new Ted series confirm that it will maintain the franchise's main rule even while changing format.",
+"tags": [],
+"title": "Seth MacFarlane's New Ted Series Maintains 1 Major Rule From The $773M Franchise"
+},
 "2cf274d66fc8": {
 "first_seen": "2026-12-11T18:00:17+00:00",
 "id": "2cf274d66fc8",
@@ -19005,7 +19049,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21331,7 +21375,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33213,8 +33257,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34512,8 +34556,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -48110,7 +48154,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53447,8 +53491,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -60747,7 +60791,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-15T19:00:12+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66709,7 +66753,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:30+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78490,7 +78534,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80795,7 +80839,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T19:41:13+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
