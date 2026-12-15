@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2251,6 +2251,10 @@
 "tmdbperson:selena gomez": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
+},
+"tmdbperson:seth macfarlane": {
+"at": "2026-12-15T20:33:31+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8oQJqM51Z0Qtdb7sE6ZfX1peNCB.jpg"
 },
 "tmdbperson:seth meyers": {
 "at": "2026-12-12T17:42:56+00:00",
@@ -12147,8 +12151,8 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -55920,6 +55924,30 @@
 "tags": [],
 "title": "Zendaya Is All Wrapped Up in Brown Leather for a “Dune” Appearance"
 },
+"aa7511a54483": {
+"first_seen": "2026-12-15T20:33:01+00:00",
+"id": "aa7511a54483",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83eW1sNXZtUXRzZEVTTmtNaTFCQk9KaDNaRko5ZnZ2Z2ZtTm9yVTdNLU0wQmxHaEVOWG1oWmZvLUFsb0J0XzhLaEwyZmRwLXh1Slo0YjVvOU1GLU5ZbVJfWWp5aEtyNmc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-15T18:50:44+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Seth MacFarlane Says Season 4 of The Orville is “Very Much Alive”"
+},
 "aa7b0f945073": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "aa7b0f945073",
@@ -60758,8 +60786,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
