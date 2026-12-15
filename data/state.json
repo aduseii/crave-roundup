@@ -1,5 +1,6 @@
 {
 "alerted": {
+"05f51887f972": "2026-12-15T23:03:23+00:00",
 "0d615faf1f7c": "2026-12-11T02:00:36+00:00",
 "0f9c61929852": "2026-12-13T00:30:38+00:00",
 "0fd9261ec362": "2026-12-11T23:00:43+00:00",
@@ -14,6 +15,7 @@
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "5f79d7200f2e": "2026-12-09T17:00:46+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
+"6b846b000672": "2026-12-15T23:03:23+00:00",
 "742a656d6a36": "2026-12-12T19:00:39+00:00",
 "75ec1a6d4094": "2026-12-14T23:30:52+00:00",
 "7686053f7697": "2026-12-10T19:00:45+00:00",
@@ -425,6 +427,12 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "'Young Sheldon' star Annie Potts is clarifying comments she made expressing disappointment in how the show ended. (via Variety)"
+},
+"6b846b000672": {
+"at": "2026-12-15T23:03:58+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "Tim Baltz, Tom Segura, and Luke Wilson are set to star in the new Fox comedy series 'Layover'. The half-hour series is set at a bar and grill in the Milwaukee Airport and follows the employees and travelers whose lives collide. (via TheWrap)"
 },
 "6f612cee5b04": {
 "at": "2026-12-15T06:35:16+00:00",
@@ -1443,7 +1451,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1604,6 +1612,10 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/the-daily-show-john-wayne-reaction-to-trump/": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/daily-show-john-wayne.jpg"
+},
+"og:https://www.thewrap.com/creative-content/tv-shows/tim-baltz-tom-segura-luke-wilson-fox-comedy-series-layover/": {
+"at": "2026-12-15T23:04:03+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/12/Tim-Baltz-Tom-Segura-and-Luke-Wilson.jpg"
 },
 "og:https://www.thewrap.com/culture-lifestyle/culture/jake-reiner-denies-reports-rob-nick-reiner-fight-conan-obrien-holiday-party/": {
 "at": "2026-12-14T14:46:53+00:00",
@@ -2696,6 +2708,10 @@
 "tmdbtv:the daily show": {
 "at": "2026-12-15T13:43:24+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg"
+},
+"tmdbtv:the king of queens": {
+"at": "2026-12-15T23:04:03+00:00",
+"u": "https://image.tmdb.org/t/p/w780/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg"
 },
 "tmdbtv:the last man on earth": {
 "at": "2026-12-13T17:38:32+00:00",
@@ -4674,6 +4690,28 @@
 ],
 "title": "Chris Evans & Hemsworth Reveal Privileges They Got on Avengers: Doomsday Over New Actors"
 },
+"05f51887f972": {
+"first_seen": "2026-12-15T23:02:46+00:00",
+"id": "05f51887f972",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQelVyVi1GN0pzTG51cHFuQ0Vic2JyQ0o3V2hVY3dzUTJRbmRhN2dIXzVNcE52emFVa2VDN3Y4Q0EyRWNPRFozWEpNYlZWWElJVmc1TlZYak9xVEZTWU9kU1lGN3E0Z1hsUi1acWRyT1VmM2tJY2hNSkhlZzRYWHpqbXl6WXdhMnVfTXZNTGlNOFNkYzRvZ1I5QzZrQTJ5R1lrZ0tNOGtmTV9IaVlFV1E?oc=5",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-15T23:00:00+00:00",
+"query": "\"comedy series\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Tim Baltz, Tom Segura and Luke Wilson to Star in Fox Comedy Series ‘Layover’"
+},
 "05fb54dfd052": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "05fb54dfd052",
@@ -5726,8 +5764,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T12:39:07+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -5975,8 +6013,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T15:31:35+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12344,7 +12382,7 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -20890,8 +20928,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:20:45+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22902,7 +22940,7 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -23953,8 +23991,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T19:35:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24109,7 +24147,7 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -32006,7 +32044,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-15T22:13:34+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -33566,7 +33604,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -37037,6 +37075,27 @@
 "summary": "",
 "tags": [],
 "title": "Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration"
+},
+"6b846b000672": {
+"first_seen": "2026-12-15T23:02:46+00:00",
+"id": "6b846b000672",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/tim-baltz-tom-segura-luke-wilson-fox-comedy-series-layover/",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-15T23:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The half-hour series is set at a bar and grill at the Milwaukee Airport",
+"tags": [
+"Casting"
+],
+"title": "Tim Baltz, Tom Segura and Luke Wilson to Star in Fox Comedy Series ‘Layover’"
 },
 "6b8707de2628": {
 "first_seen": "2026-12-14T18:45:28+00:00",
@@ -48041,7 +48100,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:34:41+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -53936,7 +53995,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -57210,6 +57269,26 @@
 "tags": [],
 "title": "Michael Schur"
 },
+"ab9b2dad15b6": {
+"first_seen": "2026-12-15T23:02:46+00:00",
+"id": "ab9b2dad15b6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVEN0Tzd2RGFlYkUzSklHcmlhd3pBTjl5N2lrSlV6aE9BbWE4SjgzMEJZVm1NaEZScWJrVzZWdW9JTHF4YWw2Z1MwZl9NTTYxQ19BejRfMFVMNjhkNzduMlFFVFp2SFNyVFVoRlpveUdSTXhpaG1FYTNGQUkzU3kzdDdzaXlJeGIwdlluWkpZZnIwNElFc2pKbFdUVzdVak94?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-15T23:00:00+00:00",
+"query": "\"comedy series\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura"
+},
 "ab9b76048ea1": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "ab9b76048ea1",
@@ -57366,6 +57445,28 @@
 "Upcoming"
 ],
 "title": "‘Dune: Part Three’ Stars Robert Pattinson, Zendaya, Timothée Chalamet Spice Up London Premiere"
+},
+"abffc2b662e8": {
+"first_seen": "2026-12-15T23:02:46+00:00",
+"id": "abffc2b662e8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WVkFLb0RMa0NpMnF2cmtLYXFubFZpODVOWl82aGxTUUJvVGZxYk1Cb2hHbW9yTmFoa21jS3JiYV8ydUJneVNXaW9VdWdMdGZGNV9LZnpmalpGd1dk?oc=5",
+"outlet": "Netflix",
+"people": [],
+"published": "2026-12-15T17:29:35+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The King of Queens"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Watch The King of Queens"
 },
 "ac045446765c": {
 "first_seen": "2026-12-12T02:00:13+00:00",
@@ -57770,8 +57871,8 @@
 "Kevin Hart"
 ],
 "published": "2026-12-15T02:34:39+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61869,7 +61970,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -67968,8 +68069,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T07:04:55+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75527,7 +75628,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:48:55+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
