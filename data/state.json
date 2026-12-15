@@ -1418,7 +1418,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2271,6 +2271,10 @@
 "tmdbperson:zendaya": {
 "at": "2026-12-10T08:00:45+00:00",
 "u": "https://image.tmdb.org/t/p/w300/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
+},
+"tmdbperson:zooey deschanel": {
+"at": "2026-12-15T09:43:51+00:00",
+"u": "https://image.tmdb.org/t/p/w300/30KQyjsXfrdm4Dcori7bDFTg9Le.jpg"
 },
 "tmdbtv:30 rock": {
 "at": "2026-12-11T17:39:34+00:00",
@@ -4433,7 +4437,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6445,8 +6449,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9893,8 +9897,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -18598,7 +18602,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23016,8 +23020,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T03:07:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25547,7 +25551,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:42:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43196,7 +43200,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44812,7 +44816,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-14T15:33:25+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46311,6 +46315,30 @@
 "Interview"
 ],
 "title": "Hilary Duff’s Makeup Artist Says This Serum Is Behind Her “Timeless” Skin, Shoppers Call It “Magic in a Bottle”"
+},
+"8fae7a2ab02a": {
+"first_seen": "2026-12-15T09:43:18+00:00",
+"id": "8fae7a2ab02a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNblJQNlBFc3Qwb1Z6ODVLU1drbGZaSG9aMEUyVXI0ckRRb1N5WE81Rll1dmh0dk9ZcXo1VE1FeGM5TVZsbF9uWkRhVnlTdHlMRGM4T0VLX1psUVVxODgtQnVTU3ZfbXI4TjhEVzRQa2x4dUk0N2JwbG5sdEl1VFBSeXVjbDNTVm1nY2xoOVl5Y3VhSEttUU9qTFlwUkY4Z2VKZDBacjhYQmpqNXQteWlSOVZOOEk1eHpadkJ5cjBJbE5YMUdPLUUybTV2STdBYUk1TE9SMzhlWFJxenAtNE9OeTRLYUxqYUxMaXhPcQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-15T01:28:00+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Kelsey Grammer says struggling Americans should 'get a second job.' But is that enough to make ends meet?"
 },
 "8fb7e2d96408": {
 "first_seen": "2026-12-09T19:00:13+00:00",
@@ -55491,6 +55519,28 @@
 "tags": [],
 "title": "Trump Mispronounces David Foster's Name Before Calling Him a Good Friend"
 },
+"ae6671927985": {
+"first_seen": "2026-12-15T09:43:18+00:00",
+"id": "ae6671927985",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUQktZd1hoUnNEVWZHQ3B2bnVlV08zTnAxWnNtSDlYV1cwNGxjVUR6cldYNHA3VGtUQUVYODVWdnMtV2RCRGp1WG9zYWhIbURlVThid1RtZDQ4NUlFOTE4azFITkw4ak51a1R6WkhCd2d6eVpG?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zooey Deschanel"
+],
+"published": "2026-12-14T15:44:16+00:00",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zooey Deschanel"
+},
 "ae6e4c423d7a": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "ae6e4c423d7a",
@@ -60253,7 +60303,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T17:14:41+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64215,7 +64265,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:30+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
