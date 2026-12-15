@@ -36,7 +36,6 @@
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
-"adf6d171cd45": "2026-12-08T22:30:43+00:00",
 "b109b15d4bc8": "2026-12-10T06:33:32+00:00",
 "b842d9959a10": "2026-12-15T13:33:07+00:00",
 "ba094c5b76a2": "2026-12-09T17:33:28+00:00",
@@ -1450,7 +1449,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4552,8 +4551,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:24:09+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -6796,7 +6795,7 @@
 "Nick Offerman",
 "Megan Mullally"
 ],
-"published": "2026-12-14T21:41:20+00:00",
+"published": "2026-12-14T22:45:50+00:00",
 "query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
@@ -9711,7 +9710,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-15T16:45:20+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10827,7 +10826,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35900,7 +35899,7 @@
 "Johnny Galecki"
 ],
 "published": "2026-12-15T09:45:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37293,7 +37292,7 @@
 "outlet": "Cinemablend",
 "people": [],
 "published": "2026-12-15T13:03:39+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48886,7 +48885,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T17:13:19+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53783,8 +53782,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -54211,7 +54210,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-15T02:18:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66925,6 +66924,30 @@
 "Upcoming"
 ],
 "title": "Jason Sudeikis and Ex Olivia Wilde’s Son Otis Makes Rare Public Appearance at ‘Avengers’ Premiere"
+},
+"c9fe204ce27a": {
+"first_seen": "2026-12-15T22:32:50+00:00",
+"id": "c9fe204ce27a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1BOMzBHZW9EU3ZaM2Y0bEc5MkFqaGlqRGRLN01pTlFITHhPMTcxRWhVd1Y3b1RmYWQ5aWhKaWU1YU9NMVUzZGhSRHFydmdVd3lMZk15Qm1JakJSTUhITlZsZmE3R011SkJCelhmVEF6Y1hyZXRqR0VNZEtScU5xQXhPWTFQOXFmZlpnTVRxQU3SAZYBQVVfeXFMT1dDWmhBNmdTZDIzU0wtZUwxNjZRODVhakdjMzl2MFdNVlN0enFtZFJNUUJnRDJPNnRvNkZrQjRuU0VxRjZ0OGVvNjB3a0oxLWVVTWp5VFJhbmxTSEI1QlRWNzY0VEtuSFMwNXNReDFxOWpYX1hxMFdxQUNYRXdIMzdQWHRzcGNGUmZiRTNySktmem5ValRn?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"John Krasinski"
+],
+"published": "2026-12-15T22:13:50+00:00",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Emily Blunt Reveals How John Krasinski Made Her Feel ‘Not Crazy’ Amid Bad Panic Attacks"
 },
 "ca1ae993d611": {
 "first_seen": "2026-12-15T20:35:34+00:00",
