@@ -714,12 +714,6 @@
 "model": "gemini-flash-latest",
 "text": "Broadway’s 'Other Desert Cities' stars Julia Louis-Dreyfus, Ed Harris, and Allison Janney are billed above the title, while Joe Keery and Lily Rabe are billed below.\n\nAlthough billing normally determines Leading and Featured Tony Awards categories, Janney has noticeably less stage time than Rabe. (via Deadline)"
 },
-"adf6d171cd45": {
-"at": "2026-12-08T22:34:03+00:00",
-"from_article": false,
-"model": "gemini-3.7-flash",
-"text": "'Modern Family' star Ed O’Neill reveals he has heard rumors of a reboot of the series and shared what it could look like. (via People)"
-},
 "afba94864cb0": {
 "at": "2026-12-10T06:35:31+00:00",
 "from_article": true,
@@ -1449,7 +1443,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9084,7 +9078,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-15T14:40:32+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15563,7 +15557,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21512,7 +21506,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26553,7 +26547,7 @@
 "people": [
 "Kelsey Grammer"
 ],
-"published": "2026-12-14T15:42:00+00:00",
+"published": "2026-12-14T23:42:00+00:00",
 "query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
@@ -30095,6 +30089,28 @@
 "summary": "",
 "tags": [],
 "title": "Elaine Hendrix and Lisa Ann Walter Returned to ‘The Parent Trap’ Set in Polished Pants That Are Easy to Copy"
+},
+"5642a5e6aa5e": {
+"first_seen": "2026-12-15T22:35:21+00:00",
+"id": "5642a5e6aa5e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BUmctb1F1TGJ6dmo3T2hZdktZRWlTS3psS041M2JUUnhWNDFMb2VNSFhUb1FJRVJaRE5TOHl0a1UzNUl5YkowcUltbTFKZ2tGOERXRzk0OWtpckk2QTVSelJ1U3BUNHlxZUhldGtfbmt6My1NNE1aQmR2VVE?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-15T21:49:08+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kelsey Grammer, 71, Makes Rare Red Carpet Appearance With Nearly All 8 of His Children"
 },
 "565785abfbda": {
 "first_seen": "2026-12-10T02:00:18+00:00",
@@ -34736,8 +34752,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -48400,7 +48416,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53782,8 +53798,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53826,7 +53842,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53995,6 +54011,30 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy to receive 2027 Carol Burnett Award during ‘Golden Eve’ special"
+},
+"a173d624d256": {
+"first_seen": "2026-12-15T22:35:21+00:00",
+"id": "a173d624d256",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnR5N2lfVTVBRHh4blc3enNJY08zM0x0eXR6bHF0VW5GdkJ0bTc1dzFNY0tZM3ZJTTctc3VTNUVwWUFFbkxSY1ZRSmEwUk5KQTV3R0EtWW1IRXpMZ2kxeGtQbk84bGNQSWhoME5kbGFsTEZDTl9jVkM1bmZ0Q0VremRDczk5U3VFVUNnQl82VVFYOWY3c2ZseDQzb2RVY092dkpMT0lUVVlpdkRRS25KMnN2UdIBuAFBVV95cUxQVGNjYmFuT01lMnM1RkdUcXNxZmx6Q3JUT3N6NExvRHZHX2dNcmtyQUNSU2t2WkFyc213U2dfTEZPWnNUVlY5LXlycE1BYkVlblpPOWdaSDFQNWpFR013NFpfWXQ3bTdPVTAtaGJuTktkZEpGemdWdjkzYnZtakJKb2tVb3p5dnhHMkJEQU5FS0VPMTFKakxQVlA5cmFTU1JYVnRMa0Z3M1NscVNOMDBLWjA5Y1JfYi1h?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Charlie Day",
+"Jason Sudeikis",
+"Alison Brie"
+],
+"published": "2026-12-15T21:13:47+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jason Sudeikis, Alison Brie, & More A-Listers Lead Charlie Day’s New Comedy Movie"
 },
 "a19ea6da96bc": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -61081,7 +61121,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-15T19:00:12+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62687,6 +62727,30 @@
 "summary": "",
 "tags": [],
 "title": "The Simpsons: Hit and Run Remaster Release Window Revealed"
+},
+"bd6f8ed1ef6b": {
+"first_seen": "2026-12-15T22:35:21+00:00",
+"id": "bd6f8ed1ef6b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXl1YWJjVWhiQ1RyTWVIcDF0VTJSeXNSOURrQlg0c0M5Q2FsODZSODJDelJ0cFVVWElRUGNhbXFobHRMa3E0ODQ5c2NkNUgycGdUZFF6T043aGl4a0tMd1RRLUZJdzE3SWF1NzhGQmh6Q3B6S0ZHVHZPVWZudHJtUnFjTnBxTHBtVDQ5ZHBSRFJQS1RDVlFucWJ4YXlVX0FmS2J4TW1ESkxwNGU2cjhVczljbFM3d9IBuwFBVV95cUxPSE5hLUx2eWVzMUNZRk90NUdkREV1S2YwTGZ5bG5tcmRXN3Q1TWNkeFU2SGtJNVhXMWJzY0M2SldfRHJhWDZ3aXdWMEE3Qm5zby1jZkRpbTdIMTYtT1FZLXZjWW9GSEtvbzVSbXJXZ2QxTTJSNFVwczlyenpadTdacjdYdEhpV1lQQ1pxcDd0LTdJYjU5SjdtQ0tzcHYtdG1BeHVOa0tlMjVpSkhyalhHYkVwZEFPLTdvYTJn?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Kaitlin Olson"
+],
+"published": "2026-12-15T21:43:34+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer"
+],
+"title": "Kaitlin Olson’s ABC Show Finally Returns in High Potential Season 3 Trailer Following Delay"
 },
 "bd90b2055afc": {
 "first_seen": "2026-12-15T19:20:49+00:00",
@@ -67067,7 +67131,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:30+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78872,7 +78936,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81177,7 +81241,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T19:41:13+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
