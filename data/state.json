@@ -1420,7 +1420,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -18024,8 +18024,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-14T15:55:33+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -26473,7 +26473,7 @@
 "Greg Daniels"
 ],
 "published": "2026-12-14T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33671,6 +33671,28 @@
 ],
 "title": "Dwayne Johnson's Acting Debut Was In An Episode Of This Beloved '90s Sitcom"
 },
+"60ef7dba2b40": {
+"first_seen": "2026-12-15T01:05:29+00:00",
+"id": "60ef7dba2b40",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWDdPVlJIb2VaWlJuVWJRcWdBZnBzNzNMNzJ4R2xsY2s3Rm5FQ1RhcHpiN2NBYWM0TWJ6eDdYWDB6d0V5b0JkRDhzWUs1TTZCRXFTZlJ5SmNJSlUwT1VmdmVoTnQxUEpVRWZSeE1iQ1BtU1p3NVlIT1RBNHdUczljZGVycEtja1k?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-15T01:00:21+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert De Niro / Slayyyter SNL Roundtable – S52 E8"
+},
 "60f6b59877b6": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "60f6b59877b6",
@@ -38993,6 +39015,28 @@
 "summary": "",
 "tags": [],
 "title": "Margaret Qualley Beats Zendaya and Florence Pugh in Bond Girl Race"
+},
+"717746bd3f7f": {
+"first_seen": "2026-12-15T01:05:29+00:00",
+"id": "717746bd3f7f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvLU5CZDhWS01RTU8yREtzOEZOM3AwVHZoaWM4QU1mV3c3T05mR29pdGJCUkRQQmd2dlk1WWtKMVhxZDdBaUd1ZUpkWjVzaXVLaWl6YUt4azZ0RDBGU0F2Q0lqc0xQTDA?oc=5",
+"outlet": "IMDb",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-15T00:18:19+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane’s The Orville Season 4 Gets Encouraging New Status Update"
 },
 "7189166f9d72": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -56550,6 +56594,30 @@
 "Interview"
 ],
 "title": "On Fox News, Kelsey Grammer Says Young Americans Priced Out of Housing Should Move and Get a Second Job. Is He Right?"
+},
+"a931ab75bd65": {
+"first_seen": "2026-12-15T01:05:29+00:00",
+"id": "a931ab75bd65",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQXpCYkZRYlVSRFJRb04tRDg3RVc0VWlMcU9tbV91YmI4QnBZUXJ4RzFXdklTemZkVldSUEY1aktZcDNNTlNVZ3pEeU5Xd0wwWDR3S25jd1c3X29YTlBqQWhkSjJMbFhwWmlzMmR3UFV3X09iVHNjUU9VbGpWYmxRU3ktLWdGZw?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-15T00:15:00+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Insecure"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Original Ted Star Was \"Insecure\" Returning For Seth MacFarlane's New Series After 11-Year Gap"
 },
 "a932c7fb1082": {
 "channel_kind": "streamer",
@@ -75701,7 +75769,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79497,8 +79565,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:48:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
