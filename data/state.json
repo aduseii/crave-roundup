@@ -1425,7 +1425,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12058,8 +12058,8 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:00:55+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29111,6 +29111,29 @@
 "summary": "",
 "tags": [],
 "title": "“You Are Joy Incarnate”,  John Krasinski Honors Emily Blunt With a Moving Declaration of Love"
+},
+"54d01faa88af": {
+"first_seen": "2026-12-15T15:54:57+00:00",
+"id": "54d01faa88af",
+"image": "https://ew.com/thmb/Uu-_0xGtYYZXJSmWavLRE85tCa0=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Avengers-Doomsday-World-Premiere-Kelsey-Grammer-family-121526-5b6f80f7bb9142308c00ca83a5fc96d4.jpg",
+"kind": "article",
+"link": "https://ew.com/kelsey-grammer-kids-doomsday-premiere-12381882",
+"outlet": "Entertainment Weekly",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-15T15:53:35+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Channing Tatum, Viola Davis, Rebecca Romijn, and more brought their kids to the ‘Avengers: Doomsday’ premiere in Los Angeles.",
+"tags": [
+"Upcoming"
+],
+"title": "Kelsey Grammer and 8 other stars who brought their kids to the “Doomsday” premiere for rare red carpet outings"
 },
 "54d12b4af86b": {
 "first_seen": "2026-12-11T04:00:13+00:00",
@@ -75163,7 +75186,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
