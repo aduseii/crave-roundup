@@ -1425,7 +1425,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1802,6 +1802,10 @@
 "tmdbperson:emily head": {
 "at": "2026-12-15T06:36:30+00:00",
 "u": "https://image.tmdb.org/t/p/w300/1phLJxbgCg7rd8fZc1A3ZX6vBAZ.jpg"
+},
+"tmdbperson:eric mccormack": {
+"at": "2026-12-15T08:09:57+00:00",
+"u": "https://image.tmdb.org/t/p/w300/nAVgJZeptg0ay0adsYhnrGf9Jsc.jpg"
 },
 "tmdbperson:eric stonestreet": {
 "at": "2026-12-13T06:37:43+00:00",
@@ -2254,6 +2258,10 @@
 "tmdbperson:wanda sykes": {
 "at": "2026-12-15T07:26:20+00:00",
 "u": "https://image.tmdb.org/t/p/w300/toPTeiRGN1Ha0DaXl8587i9aHUi.jpg"
+},
+"tmdbperson:will smith": {
+"at": "2026-12-15T08:09:57+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8TlKqbXYgHmmaEoPBJ7djJ8Rxxa.jpg"
 },
 "tmdbperson:zach braff": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9879,8 +9887,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -26825,6 +26833,28 @@
 "tags": [],
 "title": "Ike Barinholtz is excited for fans to see footage shot in Italy, in next season of 'The Studio'"
 },
+"50633d9d6fa2": {
+"first_seen": "2026-12-15T08:09:28+00:00",
+"id": "50633d9d6fa2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHhrUFFXVmQ5cHlqS3V5M3d3cHBDczRhNm1LRVB3ekQwRlItUjdNdWZZLURGbllJODcxSVlUSEZESUEyVVFoOUZXZkNveTF6azRPTnluRXhXV0NacW5sbk02MGZlV3BZak5Vc0N1UTZfMEJMOGZ4N2RxRnFSOTFhNzdUMUI2blpsNUHSAY8BQVVfeXFMTW5vNkNqM0pxcndEYWhBQnR2WHRLRTFJSDJ2QXZ6U25ObGdmaGl1TUJnWFRIamw2SnpicjRuMXh5TzlrZm9VZFNIMnpiS0U3UHlZTWhGdUdKSWRZQjJDWVpvOElURjBFdXViTXVnRUVydno4M2pvcHFFd0FfQ0pYbmpDNXZSY1JabU5vQUJjRmc?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-15T07:49:19+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Will Smith scores twice for Sharks in 5-2 win over Canucks"
+},
 "50797a3de1e5": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "50797a3de1e5",
@@ -31535,6 +31565,28 @@
 "summary": "",
 "tags": [],
 "title": "How I Met Your Mother (2005)"
+},
+"5f6d9642621b": {
+"first_seen": "2026-12-15T08:09:28+00:00",
+"id": "5f6d9642621b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrYlB5ZG96aTBlb2ZVOElKNjViNkNKQldvazgzOWFGV29vUVRiWERRaXJtUnVaZlQxZTJNRnctNFJOa0RKeGVZNUZZejVjV25wekhoVEY0VnltMHQzMmNfRUNB?oc=5",
+"outlet": "IMDb",
+"people": [
+"Eric McCormack"
+],
+"published": "2026-12-14T21:19:45+00:00",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Pack Rat, Starring Eric McCormack, Greenlit by Acorn TV"
 },
 "5f6f8e2f37f7": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -44575,7 +44627,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-14T21:04:14+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48478,7 +48530,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-14T23:32:32+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63396,7 +63448,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:37:12+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
