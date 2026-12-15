@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4540,8 +4540,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:24:09+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34415,8 +34415,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35779,7 +35779,7 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-15T16:08:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40184,6 +40184,27 @@
 "summary": "",
 "tags": [],
 "title": "Casting News: Eric McCormack's Acorn TV Mystery, High Potential Season 3 Guest Stars, And More"
+},
+"7683253bb203": {
+"first_seen": "2026-12-15T21:30:13+00:00",
+"id": "7683253bb203",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/katie-selena.png?w=1000&h=563&crop=1&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/shopping/news/katie-holmes-selena-gomez-banana-republic-jeans-amazon/",
+"outlet": "Us Weekly",
+"people": [
+"Selena Gomez"
+],
+"published": "2026-12-15T15:30:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "When celebrities keep reaching for the same pair of jeans, it’s usually a sign that the style is worth adding to our own wardrobes. And this particular pair checks all the boxes: They’re polished, versatile and,  best of all,  petite-friendly.",
+"tags": [],
+"title": "Katie Holmes and Selena Gomez Love These Petite-Friendly Jeans"
 },
 "7686053f7697": {
 "first_seen": "2026-12-10T18:30:15+00:00",
@@ -47947,7 +47968,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49637,27 +49658,6 @@
 "summary": "Princess Diana’s iconic revenge dress sells for a record-breaking $7.2 million at a Sotheby’s auction in New York. The dress becomes the most-expensive garment ever sold at auction, surpassing Marilyn Monroe’s ‘Happy Birthday, Mr.",
 "tags": [],
 "title": "Princess Diana’s Iconic Revenge Dress BREAKS RECORD With $7.2M Sale at Auction"
-},
-"94d2b2d9ef22": {
-"first_seen": "2026-12-08T21:30:13+00:00",
-"id": "94d2b2d9ef22",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Feva-longoria-academy-womens-luncheon-151450290.jpg?w%3D683",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/08/photos/academy-womens-luncheon-presented-by-chanel-see-looks-from-eva-longoria-tracee-ellis-ross-carrie-coon-more/",
-"outlet": "Page Six",
-"people": [
-"Tracee Ellis Ross"
-],
-"published": "2026-12-08T21:29:35+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The event celebrated recipients of the Academy Gold Fellowship for Women.",
-"tags": [],
-"title": "Academy Women’s Luncheon Presented by Chanel: See looks from Eva Longoria, Tracee Ellis Ross and more"
 },
 "94e31388e321": {
 "first_seen": "2026-12-14T11:45:39+00:00",
@@ -54062,7 +54062,7 @@
 "Eric McCormack"
 ],
 "published": "2026-12-15T13:41:59+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56104,32 +56104,6 @@
 "summary": "",
 "tags": [],
 "title": "#ADELA wanted to follow in #MileyCyrus’ footsteps and become the next #HannahMontana 🥹"
-},
-"a973f19b56fc": {
-"first_seen": "2026-12-08T21:30:13+00:00",
-"id": "a973f19b56fc",
-"image": "https://deadline.com/wp-content/uploads/2026/08/182551_0141R2.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/only-murders-in-the-building-season-6-release-schedule-1237244531/",
-"outlet": "Deadline TV",
-"people": [
-"Martin Short",
-"Steve Martin",
-"Selena Gomez",
-"Nicola Coughlan"
-],
-"published": "2026-12-08T21:09:05+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Selena Gomez, Martin Short and Steve Martin will be solving crime across the pond in London for Season 6 of Only Murders in the Building. And if viewers found the cast stacked in previous seasons, they should be prepared for many more new additions such as Bridgerton’s Nicola Coughlan, Rivals’...",
-"tags": [],
-"title": "‘Only Murders In The Building’ Season 6 Release Schedule: When Do New Episodes Arrive?"
 },
 "a97bd10ffe70": {
 "first_seen": "2026-12-12T16:00:14+00:00",
@@ -61670,30 +61644,6 @@
 "summary": "",
 "tags": [],
 "title": "Lola Blankets x Rare Beauty: Selena Gomez's Favorite Throw Meets Her Signature Blush Shades"
-},
-"bc557caa7731": {
-"first_seen": "2026-12-08T21:30:13+00:00",
-"id": "bc557caa7731",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTUVwYmpTdXE0RmJmV3cxVWRCWWpzdkxCdWs0WE9Dakx0UC1vZXdtNG8yaUhFRm1nMG1URjZWSFg0ZllhajhGUUpReVAzdnVOdUFZZW0xSXZQMVpBQ3EwOHpJRkhQd1U1Vk96ZzlES0NXZ19NNGczUml3Y0hTemtCV0dBMC1COW9hanVDMFJKRHFBLVg1T2g1NVFyMGZDLXIwblIzT2Z1QTRLTm91OVh3dWVNX3p4Nmo2WkNxTGRkVzBwNG1L?oc=5",
-"outlet": "People.com",
-"people": [
-"Bob Saget"
-],
-"published": "2026-12-08T20:57:06+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Bob Saget’s Widow Kelly Rizzo Opens Up About What Kept Her from Visiting His Grave"
 },
 "bc5e482209b9": {
 "first_seen": "2026-12-14T13:02:16+00:00",
