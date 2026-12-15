@@ -1443,7 +1443,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12344,8 +12344,8 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15184,27 +15184,6 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith caps off Sharks' comeback from down 3-1 with overtime goal vs. Kraken"
-},
-"257819fb8a45": {
-"first_seen": "2026-12-08T23:00:13+00:00",
-"id": "257819fb8a45",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/kate-oflynn-widows-bay-accent-amy-poehler-dialect-coach/",
-"outlet": "TheWrap",
-"people": [
-"Amy Poehler"
-],
-"published": "2026-12-08T22:40:31+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The Golden Globe nominee already won an Emmy for her role as Patricia on the Apple TV show",
-"tags": [],
-"title": "Kate O’Flynn Listened to Amy Poehler to Nail Her ‘Widow’s Bay’ Accent"
 },
 "257a64c22740": {
 "channel_kind": "streamer",
@@ -52249,27 +52228,6 @@
 "tags": [],
 "title": "Millennials are taking over #ACloserLook"
 },
-"9a7bc5556dbf": {
-"first_seen": "2026-12-08T23:00:13+00:00",
-"id": "9a7bc5556dbf",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/james-corden-ending-late-show-good-idea-unsure/",
-"outlet": "TheWrap",
-"people": [
-"James Corden"
-],
-"published": "2026-12-08T22:58:17+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"I can't tell you if it was a good thing or a bad thing to stop the show,\" he tells Jay Shetty three years after ending the late-night program",
-"tags": [],
-"title": "James Corden Is Unsure If Ending ‘Late Late Show’ Was a Good Idea: ‘I Don’t Know Yet’"
-},
 "9a87e9f9ec23": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -60577,6 +60535,25 @@
 ],
 "title": "Bre Tiesi Reveals the One Important Rule in Her Open Relationship That Nick Cannon Occasionally Breaks"
 },
+"b6fb43bce322": {
+"first_seen": "2026-12-15T23:00:13+00:00",
+"id": "b6fb43bce322",
+"image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-11-1.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/tim-baltz-comedy-series-layover-luke-wilson-tom-segura-1236976037/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-15T23:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Tim Baltz, Luke Wilson and Tom Segura will star in a new half-hour comedy series, “Layover,” created by Baltz and currently in production in Austin. The series, which hails from Segura’s Casa Tres Entertainment and Fox Creator Studios, is set in Cream City Tap, a bar and grill at the far end of the...",
+"tags": [],
+"title": "Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura"
+},
 "b70b46874b0b": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -61892,8 +61869,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -64895,25 +64872,6 @@
 "Interview"
 ],
 "title": "Robert Pattinson Reveals What Zendaya Really Thought About His Dune: Part Three Transformation"
-},
-"c3e0c8f8426e": {
-"first_seen": "2026-12-08T23:00:13+00:00",
-"id": "c3e0c8f8426e",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-man-with-the-bag-2.jpg",
-"kind": "article",
-"link": "https://collider.com/man-with-the-bag-review-alan-ritchson-arnold-schwarzenegger/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-08T22:33:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Action icons Alan Ritchson and Arnold Schwarzenegger teamed up for the disappointing Christmas crime caper The Man With the Bag, now on Prime Video.",
-"tags": [],
-"title": "Alan Ritchson and Arnold Schwarzenegger’s Lackluster Christmas Comedy 'The Man With the Bag' Might Turn You Into a Grinch | Review"
 },
 "c3f09ab6974e": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -70794,7 +70752,7 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUdkRVVLRlBTTEx5ZVFYUGdEQmdiU2FaWWZ2S0Q3Z0N5dFNCRFdOY2kzaVYxRlI3RGozSlp6MkVDT2lkaU5XMnBvN2tWMUdGZGxBMmd5MldKZXRnS1NxRFJuR21lZFpJZEEwdzQtWXNYSmNHOG44T0wxSmZETXIybTFoTUp4N3RVMWRGekpub24tTURYZU05SWRkMA?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-15T16:58:09+00:00",
+"published": "2026-12-15T16:58:42+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -79845,30 +79803,6 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Weekend Update Takes Rapid-Fire Shots at Donald Trump"
-},
-"f2211c93541f": {
-"first_seen": "2026-12-08T23:00:13+00:00",
-"id": "f2211c93541f",
-"image": "https://www.tvline.com/img/gallery/only-murders-selena-gomez-nicola-coughlan-and-showrunner-break-down-london-set-season-6-premiere/l-intro-1796677802.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2340288/only-murders-in-the-building-season-6-premiere-explained-selena-gomez-interview/",
-"outlet": "TVLine",
-"people": [
-"Selena Gomez",
-"Nicola Coughlan"
-],
-"published": "2026-12-08T22:35:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The cast of Only Murders in London, including Selena Gomez and Nicola Coughlan, break down the two-episode premiere in conversation with TVLine's Ryan Schwartz.",
-"tags": [
-"Upcoming"
-],
-"title": "Only Murders' Selena Gomez, Nicola Coughlan, And Showrunner Break Down London-Set Season 6 Premiere"
 },
 "f24de5a3d03e": {
 "first_seen": "2026-12-14T18:37:52+00:00",
