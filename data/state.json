@@ -1425,7 +1425,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -22819,8 +22819,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36649,7 +36649,7 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-14T18:43:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39874,6 +39874,30 @@
 "Interview"
 ],
 "title": "Denise Richards Admits Being a Drug Mule for Charlie Sheen in Plot to Help Him Quit"
+},
+"74cc3f384741": {
+"first_seen": "2026-12-15T16:37:48+00:00",
+"id": "74cc3f384741",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/only-murders-in-the-building-season-6-martin-short-steve-martin-morecambe-and-wise-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326421/only-murders-in-london-morecambe-and-wise-martin-short-steve-martin-hearing-aids/",
+"outlet": "TV Insider",
+"people": [
+"Martin Short",
+"Steve Martin"
+],
+"published": "2026-12-15T16:30:23+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Only Murders in the Building"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Plus, Steve Martin opens up about Charles's hearing aids. Only Murders in the Building is leaning into its Only Murders in London name with its latest episode as iconic comedy duo Steve Martin and Martin Short pay homage to British giants that came before them in the latest episodes.",
+"tags": [],
+"title": "‘Only Murders in London’: Steve Martin and Martin Short Break Down That Morecambe & Wise Homage"
 },
 "74da7e5cae70": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -62243,6 +62267,27 @@
 "summary": "",
 "tags": [],
 "title": "The Simpsons: Hit and Run Remaster Release Window Revealed"
+},
+"bd9e6facd788": {
+"first_seen": "2026-12-15T16:37:48+00:00",
+"id": "bd9e6facd788",
+"image": "https://ew.com/thmb/uJATCBBXvN_4iBIdRm_DkNmB7N8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/rob-lowe-1-cc70ff0fd98043b2a74622d61f7de01b.jpg",
+"kind": "article",
+"link": "https://ew.com/rob-lowe-speaks-out-niece-fiona-death-by-suicide-12382227",
+"outlet": "Entertainment Weekly",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-15T16:36:05+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Chad Lowe and Kim Painter confirmed on Sept. 29 that their daughter had died.",
+"tags": [],
+"title": "Rob Lowe makes first comment about late niece Fiona’s after the 13-year-old’s death by suicide"
 },
 "bda0fa8fce6c": {
 "first_seen": "2026-12-11T17:30:15+00:00",
