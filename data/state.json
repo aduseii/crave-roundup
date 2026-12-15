@@ -1420,7 +1420,7 @@
 "time": "2026-12-14T17:30:16+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1641,6 +1641,10 @@
 "tmdbperson:alyson hannigan": {
 "at": "2026-12-11T06:35:45+00:00",
 "u": "https://image.tmdb.org/t/p/w300/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg"
+},
+"tmdbperson:amy poehler": {
+"at": "2026-12-15T03:08:17+00:00",
+"u": "https://image.tmdb.org/t/p/w300/rwmvRonpluV6dCPiQissYrchvSD.jpg"
 },
 "tmdbperson:andy samberg": {
 "at": "2026-12-14T17:53:37+00:00",
@@ -6694,8 +6698,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -11289,7 +11293,7 @@
 "Megan Mullally"
 ],
 "published": "2026-12-14T22:07:30+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11746,7 +11750,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-14T18:47:48+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21867,7 +21871,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-14T19:16:16+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24902,7 +24906,7 @@
 "Iain Armitage"
 ],
 "published": "2026-12-14T13:00:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25887,7 +25891,7 @@
 "John Krasinski"
 ],
 "published": "2026-12-14T10:45:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28870,7 +28874,7 @@
 "Larry David"
 ],
 "published": "2026-12-14T19:48:34+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29829,7 +29833,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34331,7 +34335,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52056,7 +52060,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T09:04:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53344,7 +53348,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-14T04:31:01+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55698,7 +55702,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68885,6 +68889,28 @@
 "tags": [],
 "title": "Zendaya Stuns at Dune: Part Three Paris Screening!"
 },
+"d1052b75463b": {
+"first_seen": "2026-12-15T03:07:42+00:00",
+"id": "d1052b75463b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM0hOZ193TUIxb0tqeVpaTk1MU3hPcGM2VGo0WHJ4MERoWm84RzU4OVhiRmdaaGw0WmdjcExTQW5Kall5eEJFYm1PMlJ4QzRLRjAtLXd4RUhNUTgtMy1oN2FQZktxQlRtSHFQbTJndElHUGRCRU9MeXlmNW9XNmhiekwzUFNvczl6TFJQVERmVkNGUkNMVG1YWUFsZWs?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Amy Poehler"
+],
+"published": "2026-12-15T02:31:00+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Amy Poehler Doesn’t Want to Answer This Big Question About Lorne Michaels"
+},
 "d11127222595": {
 "first_seen": "2026-12-14T12:35:54+00:00",
 "id": "d11127222595",
@@ -72299,7 +72325,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:32:07+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73164,8 +73190,8 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-14T06:00:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75473,7 +75499,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-14T13:15:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76592,7 +76618,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-14T12:15:22+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77152,7 +77178,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-14T04:56:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
