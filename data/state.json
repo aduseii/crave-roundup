@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -15982,6 +15982,27 @@
 "tags": [],
 "title": "Robert De Niro meets his Spotify Audio Twin in 'SNL' sketch"
 },
+"27f6066df2d9": {
+"first_seen": "2026-12-15T21:37:53+00:00",
+"id": "27f6066df2d9",
+"image": "https://www.avclub.com/wp-content/uploads/2026/12/15/pratt-header.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
+"outlet": "AV Club",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-15T15:01:43+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Chris Pratt recently shared ideas of where a fourth <i>Guardians Of The Galaxy</i> movie could take his character, Star-Lord.",
+"tags": [],
+"title": "Chris Pratt has an idea for Guardians Of The Galaxy Vol. 4, in case you were wondering"
+},
 "282143b8f050": {
 "first_seen": "2026-12-09T06:30:16+00:00",
 "id": "282143b8f050",
@@ -21776,8 +21797,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:42:03+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25182,8 +25203,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T12:33:04+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41010,7 +41031,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-15T07:06:43+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47497,6 +47518,28 @@
 ],
 "title": "'70s Hitmaker Who Wrote 'The Golden Girls' Theme Earns Rare Hall of Fame Honor; Dave Grohl Reveals How His Music Changed His Life"
 },
+"8eeb4050a6c5": {
+"first_seen": "2026-12-15T21:37:53+00:00",
+"id": "8eeb4050a6c5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1N0U2eDV0WE5HaUNJTUxEenE0bmZnM2Q0QTBHV3hpNlE2MlRaLUNDZ2ZhV3RsRXJXSzQwU2M4b0ZEWFdDRE5UR0RDVldnOC1LdmhOSWxtNWE1VDN1MXpBb0VSeFVMd3kzWF9kTUdDUkZOZXRmV3hWbQ?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-15T21:34:41+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL Ratings: Robert De Niro Episode Posts Gains Across the Board"
+},
 "8eed7cd57542": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "8eed7cd57542",
@@ -49852,8 +49895,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:56:47+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69986,8 +70029,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:09+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -74738,8 +74781,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:48:55+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -75354,6 +75397,27 @@
 "summary": "",
 "tags": [],
 "title": "Robert De Niro Trashes Donald Trump During ‘SNL’ Appearance: ‘He’s Destroying This Country’"
+},
+"e74cbf84f5a0": {
+"first_seen": "2026-12-15T21:37:53+00:00",
+"id": "e74cbf84f5a0",
+"image": "https://www.avclub.com/wp-content/uploads/2026/12/15/MixCollage-15-Dec-2026-10-45-AM-7683.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/the-price-is-right-drew-carey-20th-anniversary-bob-barker",
+"outlet": "AV Club",
+"people": [
+"Drew Carey"
+],
+"published": "2026-12-15T17:05:41+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "It was never a given that Drew Carey would last 20 years as the host of The Price Is Right. But he's made the show his own, and nowhere is that clearer than in the last minute of every episode.",
+"tags": [],
+"title": "Sometimes the best part of the TV-watching day is the final minute of The Price Is Right"
 },
 "e77cb77d028f": {
 "first_seen": "2026-12-15T07:07:59+00:00",
