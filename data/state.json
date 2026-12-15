@@ -32,6 +32,7 @@
 "9b052b745077": "2026-12-09T06:33:57+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
 "9f50bd515992": "2026-12-09T11:30:39+00:00",
+"a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
 "adf6d171cd45": "2026-12-08T22:30:43+00:00",
 "b109b15d4bc8": "2026-12-10T06:33:32+00:00",
@@ -651,6 +652,12 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "\"They brought her in; they gave her a line… I said, ‘You don’t want to see her? You don’t want to read her?’ They said, ’75 million views,’\" Ed O'Neill says. The 'Modern Family' star made a rare appearance with his wife and daughters at the premiere of his new movie 'Bad Day' yesterday. (via TV"
+},
+"a3ae4230dae6": {
+"at": "2026-12-15T14:27:35+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Will & Grace' star Eric McCormack is set to star in a new mystery series for Acorn TV. (via Yahoo News Canada)"
 },
 "a41d9b86f9d5": {
 "at": "2026-12-11T06:35:13+00:00",
@@ -1418,7 +1425,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2695,6 +2702,10 @@
 "tmdbtv:who's watching the kids?": {
 "at": "2026-12-15T06:36:29+00:00",
 "u": ""
+},
+"tmdbtv:will & grace": {
+"at": "2026-12-15T14:27:40+00:00",
+"u": "https://image.tmdb.org/t/p/w780/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
 },
 "tmdbtv:wodehouse playhouse": {
 "at": "2026-12-12T06:37:22+00:00",
@@ -6608,8 +6619,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13059,6 +13070,30 @@
 "Interview"
 ],
 "title": "Nick Cannon and Mariah Carey's Twins Reveal Her Reaction to New Reality Show"
+},
+"1f46ec2591e5": {
+"first_seen": "2026-12-15T14:24:42+00:00",
+"id": "1f46ec2591e5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVBjRVJMaEpJbXlKNHRaaWpPS25zbjM3V0Y3b0pzSnRoU1RZSFZmQ0t5a3NNWkJkS3c1ZG9jY0hfbXBBdEYyTFBxWndtRmRkUEEySldoMzNwc3ZueUYwc282bzN5ZjNnY2FId3hqcXE2MmpNVUUxS0tnenEtcmRVT0pNb09xTnZ5eXdxVlQ5bmlFNVE3?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-14T18:11:02+00:00",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Robert De Niro Quit in the Middle of SNL’s Cut-for-Time “The Dopest Guys in School”"
 },
 "1f50fa30d888": {
 "first_seen": "2026-12-14T06:16:15+00:00",
@@ -39781,7 +39816,7 @@
 "Erika Alexander"
 ],
 "published": "2026-12-14T19:50:00+00:00",
-"query": "\"Brandy Norwood\" OR \"Jackée Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41534,7 +41569,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47322,7 +47357,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53169,6 +53204,32 @@
 "summary": "",
 "tags": [],
 "title": "SNL's questionable Nativity scene with Mick Jagger"
+},
+"a3ae4230dae6": {
+"first_seen": "2026-12-15T14:24:42+00:00",
+"id": "a3ae4230dae6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kcDVlTDJTWXBCUDhJa003Q0k0aGN2MW1TNUJwZkZKenVJaXliUjAzMlFNT0pIYW9wT1NheWdkWGFYWWF2akZfQTZ2MHh3QkxZMW5NN2EtNHktNHZCSlZDcnR3UE5fLWVVUk1PVjVrN2U1RlU0LV9jazNibw?oc=5",
+"outlet": "Yahoo News Canada",
+"people": [
+"Eric McCormack"
+],
+"published": "2026-12-15T13:41:59+00:00",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Will & Grace"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "'Will & Grace' alum Eric McCormack to star in new Acorn TV mystery series"
 },
 "a3b1b04c5d54": {
 "first_seen": "2026-12-09T17:30:16+00:00",
