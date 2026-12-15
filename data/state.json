@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -17400,6 +17400,27 @@
 "tags": [],
 "title": "bellisimo"
 },
+"2d76cf1a200d": {
+"first_seen": "2026-12-15T22:05:33+00:00",
+"id": "2d76cf1a200d",
+"image": "https://www.etonline.com/sites/default/files/styles/dist_rss/public/images/2026-12/d567b86c-2e79-4160-af38-f21f92cc8deb.jpg?h=57655cf2",
+"kind": "article",
+"link": "https://www.etonline.com/courteney-cox-brightens-up-her-signature-brunette-locks-with-travis-ogletrees-california-inspired",
+"outlet": "ET Online",
+"people": [
+"Courteney Cox"
+],
+"published": "2026-12-08T21:30:11+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Courteney Cox took to Instagram to share her newly brightened signature brunette locks with celebrity hairstylist Travis Ogletree.",
+"tags": [],
+"title": "Courteney Cox Brightens Up Her Signature Brunette Locks With Travis Ogletree’s California-Inspired Highlights"
+},
 "2d776b2176de": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -19327,6 +19348,28 @@
 "summary": "In this Cut for Time sketch, a couple (Andrew Dismukes, Ashley Padilla) surprise their kids (Marcello Hernández, Jane Wickline, Jeremy Culhane) with their grandpa (Robert De Niro) for Christmas. Saturday Night Live.",
 "tags": [],
 "title": "Grandpa - SNL"
+},
+"344165980146": {
+"first_seen": "2026-12-15T22:05:33+00:00",
+"id": "344165980146",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTENJTjJtTjhWOUVVMUQyblNwVTFaal83MEhJUHhfZEM4c01tOExPeVg1MWluRmdQZDZwZHBubG5EcmNoUUk4bDR6c3kxTVZqdXIxRDVQdFptandpSDRodmNPQ0tkVWYtbEFBYTQwWkdhVmp0VXdrQWtfVUlQcE50azVpZU9JNnFkQ2tHMFgtZkVkZ2pLYUF3VmlyWFloLWtrTUh4dTlhSktyQdIBrwFBVV95cUxPOElQUkJESTNTQmpxNTNINXotMDdjUE9kM0laQWlQNUJGYUdkMmRPNUN1RlNSWDFKNEVHa3dlZElFYXNpU1lBSUI0c2hrR3JJdEw0ZkVra3JuWTlSWHVvUFBZY0ZPN2FSdzBnNGllUWQyVHY0UjFDc1FWb0YyRElJcHo5WnRBM2xkbXJXYWFyckJfZFd1UEVYaDktVmVSWWJlN2tRVWltV2pGanVYTFdz?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2026-12-15T10:19:27+00:00",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sabrina Carpenter gets 5-year restraining order against alleged stalker"
 },
 "345e01d08301": {
 "first_seen": "2026-12-10T20:00:13+00:00",
@@ -21423,7 +21466,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22752,8 +22795,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -81305,7 +81348,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
