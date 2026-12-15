@@ -1450,7 +1450,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1803,6 +1803,10 @@
 "tmdbperson:david anthony higgins": {
 "at": "2026-12-09T06:37:13+00:00",
 "u": "https://image.tmdb.org/t/p/w300/8reuW2YS3Zd1EGKeyTV6xPmpBtK.jpg"
+},
+"tmdbperson:david schwimmer": {
+"at": "2026-12-15T21:43:27+00:00",
+"u": "https://image.tmdb.org/t/p/w300/XtKzJ9lM5Xwa7vCmE4xNHy6Owf.jpg"
 },
 "tmdbperson:david spade": {
 "at": "2026-12-12T06:37:16+00:00",
@@ -4544,8 +4548,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:24:09+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9634,7 +9638,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-15T16:45:20+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10750,7 +10754,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11418,7 +11422,7 @@
 "Megan Mullally"
 ],
 "published": "2026-12-14T22:15:57+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20015,6 +20019,28 @@
 "tags": [],
 "title": "Every British Guest Star Who Appears In Only Murders In The Building Season 6"
 },
+"369256e04db6": {
+"first_seen": "2026-12-15T21:42:57+00:00",
+"id": "369256e04db6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VZE5lSXVoTzl5V0hfdnRUbzllVXZOUnE2a0puVElXVi1XclJrcTJRaHRkNWlFYUs4anltdGNQS0wwZm1xWjROZHNEeWthVzctMHBJS21DYmFRMy1UY3dobHZ2Ql9MSk1pd1RFa0dFb2p1Zw?oc=5",
+"outlet": "IMDb",
+"people": [
+"David Schwimmer"
+],
+"published": "2026-12-15T01:35:31+00:00",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "David Schwimmer"
+},
 "36a4a931633b": {
 "first_seen": "2026-12-09T14:30:16+00:00",
 "id": "36a4a931633b",
@@ -24731,6 +24757,30 @@
 "summary": "Jim Davis' beloved orange cat gets his first 2D animated offering since 'Garfield and Friends' in a series that takes the titular feline to The City.",
 "tags": [],
 "title": "‘Garfield’ Review: Paramount+’s Lamorne Morris-Voiced Kitty Is Better Than Mondays, Worse Than Lasagna"
+},
+"48444c700967": {
+"first_seen": "2026-12-15T21:42:57+00:00",
+"id": "48444c700967",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BRVQ5eUY2eGYwbVB5a2FnTkVrbld0TGhIaE1PMnJxWldwVGJQM2xoLW84MkdYckl3ejhVclpkLTR4WThyYXAzaDBEYzhUNHhlbl9KeEI3ZkFVc1FmRGpGUngwQUg4RmxXRnFTeTVXVDZyUk1lSDdEbEkxY1g?oc=5",
+"outlet": "Yahoo News Canada",
+"people": [
+"John Krasinski"
+],
+"published": "2026-12-15T21:15:42+00:00",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Emily Blunt Tearfully Recalls 4 Years of ‘Really Bad’ Panic Attacks, Says John Krasinski Made Her Feel ‘Not Crazy’"
 },
 "486f3c439089": {
 "first_seen": "2026-12-15T00:00:23+00:00",
@@ -33163,8 +33213,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -33660,7 +33710,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35603,7 +35653,7 @@
 "Johnny Galecki"
 ],
 "published": "2026-12-15T09:45:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36996,7 +37046,7 @@
 "outlet": "Cinemablend",
 "people": [],
 "published": "2026-12-15T13:03:39+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48545,7 +48595,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T17:13:19+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53397,8 +53447,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53801,7 +53851,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-15T02:18:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
