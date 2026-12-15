@@ -1436,7 +1436,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10199,7 +10199,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T14:11:26+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10381,7 +10381,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T15:52:54+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12293,6 +12293,28 @@
 ],
 "title": "Dick Van Dyke's Classic '60s Sitcom Got An Animated Spin-Off Nearly 40 Years Later"
 },
+"1d54ab3ad53f": {
+"first_seen": "2026-12-15T18:03:02+00:00",
+"id": "1d54ab3ad53f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wMnhrN2x2TXNRYmctdVpvS19EYUJ0VHFwa3RCaXd0bGxXMVU1TXpQNmFwWXd0VllXOTZ5eERySVRsMFRMdVlCYTFwSm0zZEIwY3gxS0p3UXNlN0dOYXY3TXhCdW1NRVhHdTV0aW05OWxjbWpidU51ZWJXQkxYNTA?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-15T00:36:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Dario Amodei Weighs In On THAT Brutal 'SNL' Impression"
+},
 "1d55c75e8563": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "1d55c75e8563",
@@ -12858,7 +12880,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-14T18:11:02+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16464,7 +16486,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-15T05:45:44+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21024,8 +21046,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:42:03+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -21864,8 +21886,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24432,8 +24454,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T12:53:57+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40035,8 +40057,8 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUjRFLWZGQWw0ZllnRUxueWhzSDNqUlZSaldpUUxZTVkzckxVc05ZWHd5ZndEZG44eExJV0FuVW5fUzQ1dHRRdl9EZl9hWXZLZGU0SWc2TGZFYm15TmFLQmRkUC0welJXQWV2WnpPY0pEd1VFb2d2T2QzVHpOcHcxZ3hFWXVLMnBzamdHZU9DalU4R29Hbmc?oc=5",
 "outlet": "Cartoon Brew",
 "people": [],
-"published": "2026-12-15T01:06:43+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"published": "2026-12-15T07:06:43+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48601,8 +48623,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:56:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48914,7 +48936,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T08:48:23+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48924,7 +48946,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’"
+"title": "Jimmy Kimmel Highlights Trump’s Marital Tensions: ‘That Woman Has Had Enough’"
 },
 "96d141960cbd": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -50508,8 +50530,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-14T21:21:53+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52002,6 +52024,28 @@
 "tags": [],
 "title": "How to have the best Sunday in L.A., according to Erika Alexander"
 },
+"a0921f8fd6b2": {
+"first_seen": "2026-12-15T18:03:02+00:00",
+"id": "a0921f8fd6b2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1dEX29BYy1UbnJJc2ZkMzByNmVfNVoyZEd4U0NHQUxaVFlON3lNeEJBSnhVUWJjQ09McjdZNE11WVFTYmlMSUhvcEI2MDNwWUdWTWhENnFuMjd6OWFWUHFUeW5YWVdTZVNPbWxLc1kwRGZqQ2tnbmlsMG5qMWU1eWttMTlzVjdEVTAyNjN2RUU1bDBrWFZmYTRUVnBVZVV6M2c?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Lisa Kudrow"
+],
+"published": "2026-12-15T18:00:00+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Romy and Michele’ stars Lisa Kudrow and Mira Sorvino share their most unhinged fan encounters"
+},
 "a0b50fcdb734": {
 "first_seen": "2026-12-14T14:48:56+00:00",
 "id": "a0b50fcdb734",
@@ -52369,7 +52413,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-15T02:18:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56362,7 +56406,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T10:20:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57338,7 +57382,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-14T20:14:31+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65875,7 +65919,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T09:34:04+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68172,8 +68216,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:09+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -73538,6 +73582,30 @@
 "Interview"
 ],
 "title": "Jimmy Kimmel Admits Even He Was Stunned by What Trump Just Did"
+},
+"e7a0714861fa": {
+"first_seen": "2026-12-15T18:03:02+00:00",
+"id": "e7a0714861fa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDVPZEhWOVJEdHd2azAyeXRBcG9iWTh1WUp1dlFudWdvd2lHVTA3cWhaek1ZazA2LXRvV1JrZWVSTVZVR2s2YzhsMXBuMk1pdlFWX3F4UVM2RGl2aWRXWUVMNzZMVnFvR0s1UTVLMGlabUt4azhqZE9RNktILWJUbEJaTEJ1RE1QWTd3ZG4wcEU2bGVEYUdJ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-15T12:39:07+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Fallon Faces MrBeast's $5 Million Challenge on The Tonight Show"
 },
 "e7a36fc379b5": {
 "first_seen": "2026-12-10T17:30:14+00:00",
