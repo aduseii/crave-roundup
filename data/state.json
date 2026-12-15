@@ -1418,7 +1418,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6208,7 +6208,7 @@
 "Aziz Ansari"
 ],
 "published": "2026-12-14T14:50:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10077,8 +10077,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -12031,8 +12031,8 @@
 "Rashida Jones",
 "Chris Rock"
 ],
-"published": "2026-12-15T05:02:25+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"published": "2026-12-15T06:32:25+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36240,7 +36240,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:18:22+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41514,7 +41514,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50145,6 +50145,28 @@
 "Interview"
 ],
 "title": "Miley Cyrus’ Sister Reveals If There Was Family Drama at Wedding, More About the Woman in Yellow & the 1 ‘Bummer’ of the Night"
+},
+"98c17e2289aa": {
+"first_seen": "2026-12-15T14:03:58+00:00",
+"id": "98c17e2289aa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWVWdVhPLUhfU0hYWkloTTh2eUQzSUdfTm96R1dlS1pvTFd6UkdMSktRa1F1Z3gwTzFFc1RxTlNqU2w4eEhyZWl2eVg0OUNyWUp4OXFEcmc2LXdWWUVfUWxKbVR1RkxWNWZicmlVVlpyYnJ4ZW5RcWNncWV6a05mYTBWTkpweEJFblBxalNGaXgxdnpSYkxNeFpjanhHNFNzaXRJSXJR?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-15T13:13:46+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rob Lowe Breaks Silence After Niece Fiona’s Death at 13: ‘We Face That Tragedy as a Family’"
 },
 "98cd42e1dce2": {
 "first_seen": "2026-12-08T18:00:16+00:00",
@@ -67962,6 +67984,28 @@
 "summary": "Winter might just be the hardest season to dress for. The cold stretch of time makes practical dressing a necessity, meaning ultra-cozy sweaters and fuzzy footwear are non-negotiables. The other seasonal must-have?",
 "tags": [],
 "title": "Jennifer Aniston and Nicole Kidman Agree: The Puffer Coat Is a Winter Must"
+},
+"d434a9642206": {
+"first_seen": "2026-12-15T14:03:58+00:00",
+"id": "d434a9642206",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWWZMWkM4bm84WFdoeFpNQjIyX2ZhYnEtbE1xcVk2WVQ5SVZjU2IwbFZtaHNVdm42Q2lCUVlEVW9GQ3hFX1hoRkpSTE9zcC04a01YSHhNY0U1alhDQUt2QWZBbzFuMjNYMi1vUnYwUHlQUElLMnJEZzkydURlMldYTS1LSjc?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-15T13:47:05+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rob Lowe speaks out after 'unimaginable' death of niece Fiona at 13"
 },
 "d4477883f32f": {
 "channel_kind": "streamer",
