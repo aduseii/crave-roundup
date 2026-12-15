@@ -1443,7 +1443,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12160,8 +12160,8 @@
 "Rashida Jones",
 "Chris Rock"
 ],
-"published": "2026-12-15T13:02:25+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"published": "2026-12-15T09:32:25+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23451,8 +23451,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34025,8 +34025,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36295,7 +36295,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:18:22+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61261,6 +61261,27 @@
 "tags": [],
 "title": "The Simpsons: Hit and Run Remaster Release Window Revealed"
 },
+"bd90b2055afc": {
+"first_seen": "2026-12-15T19:20:49+00:00",
+"id": "bd90b2055afc",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/10/julie-andrews-and-anne-hathaway-in-the-princess-diaries.jpg",
+"kind": "article",
+"link": "https://collider.com/kissing-cowboys-series-greenlight-hulu-meg-cabot-the-princess-diaries/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-15T19:20:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Nobody Wants This"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Hulu is developing The Princess Diaries author Meg Cabot’s teen Western romance as a TV series with Nobody Wants This execs Erin and Sara Foster.",
+"tags": [],
+"title": "'The Princess Diaries' Author's YA Western Rom-Com Is Officially in Development for TV"
+},
 "bd9e6facd788": {
 "first_seen": "2026-12-15T16:37:48+00:00",
 "id": "bd9e6facd788",
@@ -77626,6 +77647,28 @@
 ],
 "title": "Seth Meyers’ son says he needs to win another Emmy so that all of his kids have their own when he dies"
 },
+"f1e18e46f593": {
+"first_seen": "2026-12-15T19:20:49+00:00",
+"id": "f1e18e46f593",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUHlzaGVST09CRmtWVFZUc0U5ZlV3TGVrLUdBLTFyczllZ2ptRU5WOUVWNXhXUzhsc0QzcnpXMW5LV3VfVzZIVk5KVFVvWHhyWllnT3NqWGYteFpRZ2VWMWtTcVRTajJrbnYtTVdvUkZ3cy1DQm1OczdSaXpIbFVsMjJxTDI?oc=5",
+"outlet": "Extra",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-15T18:13:04+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rob Lowe Breaks Silence on Niece Fiona’s Death: 'Where's the Way Forward?'"
+},
 "f1e3aa86bd19": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "f1e3aa86bd19",
@@ -78490,6 +78533,28 @@
 "tags": [],
 "title": "Camille Grammer Weighs in on Rumors Her Ex-Husband Kelsey Grammer Caused Tension on ‘Avengers: Doomsday’ Set"
 },
+"f4844a19a17a": {
+"first_seen": "2026-12-15T19:20:49+00:00",
+"id": "f4844a19a17a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5senFzV1dnTE1BaXpMNmtoUWJvemxONlJJcktDQ04wYndqUW1Icy1uQkFWbGRqWmRpUHBQQ04wQmd2TFNheEJOWVN4RldZWUpxZGNISllEaG5HNjZ3bzNIeg?oc=5",
+"outlet": "IMDb",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-15T18:00:00+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rob Lowe Breaks Silence on Niece Fiona’s Tragic Passing at 13"
+},
 "f4a8cbf26079": {
 "first_seen": "2026-12-13T05:00:13+00:00",
 "id": "f4a8cbf26079",
@@ -78641,6 +78706,28 @@
 "summary": "",
 "tags": [],
 "title": "NBC100: The Live Celebration Brought Cheers, Frasier, and The Good Place Stars Together for a Special Reunion"
+},
+"f52400747bfd": {
+"first_seen": "2026-12-15T19:20:49+00:00",
+"id": "f52400747bfd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUd0MXY1VW40bldBRjVCdjV0MmxzSHd0Vi1HU3lCY3htV0JObUQwNFJKb3JiRnE4YXJXamQyMVlickVhQmd6YW9OVDVESjIzNEpDaUhkRzV6dGF3NzBfTHVtVjd1LU81RTBpWjFKNnE1ZmR2Q3RvN1gySkktNlhjVVhFbzZFN1RWX2ZqMjlZVkRPRnA4VkN5aWNWMTQzOTNta0gxV1BaclFLbXNlc1IwbWdhWG4?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-15T18:02:00+00:00",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Alec Baldwin Calls Solo Parenting Seven Kids for Three Weeks ‘One of the Most Demoralizing Periods of My Entire Life’"
 },
 "f52514d37197": {
 "first_seen": "2026-12-15T12:32:52+00:00",
