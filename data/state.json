@@ -1425,7 +1425,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6694,8 +6694,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9777,29 +9777,6 @@
 "summary": "Shane Gillis has a new girlfriend. On Saturday (December 12), the 39-year-old comedian revealed during his Holiday Extravaganza show in...",
 "tags": [],
 "title": "Shane Gillis Has New Girlfriend, Mocks Ex Grace Brassel’s Relationship Claims"
-},
-"151b9c7419e1": {
-"first_seen": "2026-12-08T16:00:16+00:00",
-"id": "151b9c7419e1",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/nicola-coughlan-only-murders-in-the-building-season-6-gemma-joyce-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307695/bridgerton-nicola-coughlan-redhead-wig-only-murders-in-london-look-gemma-joyce/",
-"outlet": "TV Insider",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-08T15:40:31+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The star talks donning a red wig (again) for her role as Gemma Joyce. Only Murders in the Building may be going by a new name, but one of its guest stars is far from getting a makeover as Nicola Coughlan steps into the role of Gemma Joyce, a.k.a.",
-"tags": [],
-"title": "‘Bridgerton’ Star Nicola Coughlan on Going Redhead Again for ‘Only Murders in the Building’ Role"
 },
 "153245fab928": {
 "channel_kind": "streamer",
@@ -21160,6 +21137,29 @@
 "summary": "",
 "tags": [],
 "title": "Kelsey Grammer Took Daughter Mason to Lunch After Birthday Snub"
+},
+"3a4a44e71cd7": {
+"first_seen": "2026-12-15T16:02:36+00:00",
+"id": "3a4a44e71cd7",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/stick-1.jpg",
+"kind": "article",
+"link": "https://collider.com/stick-season-2-episode-8-owen-wilson-warren-kole/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-15T16:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ted Lasso"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "An exclusive sneak peek at Stick Season 2, Episode 8, sees Warren Kole teaching a young Pryce how to swing a club as Owen Wilson reflects on his past.",
+"tags": [
+"Upcoming"
+],
+"title": "Owen Wilson's Near-Perfect 'Ted Lasso' Replacement Series Debuts New Look at This Week's Episode"
 },
 "3a4b3e3c55c2": {
 "first_seen": "2026-12-08T17:30:12+00:00",
@@ -40328,7 +40328,7 @@
 "Erika Alexander"
 ],
 "published": "2026-12-14T19:50:00+00:00",
-"query": "\"Brandy Norwood\" OR \"Jackée Harry\" OR \"Kim Fields\" OR \"Erika Alexander\" OR \"Kim Coles\" OR \"TC Carson\"",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42102,7 +42102,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-14T17:00:00+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47984,7 +47984,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53999,7 +53999,7 @@
 "Eric McCormack"
 ],
 "published": "2026-12-15T13:41:59+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
