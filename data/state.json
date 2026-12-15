@@ -35,6 +35,7 @@
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
 "adf6d171cd45": "2026-12-08T22:30:43+00:00",
 "b109b15d4bc8": "2026-12-10T06:33:32+00:00",
+"b842d9959a10": "2026-12-15T13:33:07+00:00",
 "ba094c5b76a2": "2026-12-09T17:33:28+00:00",
 "bf30fda159d3": "2026-12-11T02:00:36+00:00",
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
@@ -729,6 +730,12 @@
 "model": "gemini-3.8-flash",
 "text": "“I have a rib popping out of my chest; my legs can’t f, ing move,” Ariana Grande says in her new Peacock documentary, detailing the brutal physical toll of preparing for her ‘Eternal Sunshine’ tour. (via Page Six)"
 },
+"b842d9959a10": {
+"at": "2026-12-15T13:35:47+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Seinfeld' was reportedly saved from cancellation before the series even aired. (via Yahoo)"
+},
 "b942f18a360c": {
 "at": "2026-12-14T17:40:19+00:00",
 "from_article": true,
@@ -1411,7 +1418,7 @@
 "time": "2026-12-15T06:30:25+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2488,6 +2495,10 @@
 "tmdbtv:madigan men": {
 "at": "2026-12-15T06:36:29+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qyvEa7k5xk0ICUsqbrmdGmxa6eM.jpg"
+},
+"tmdbtv:malcolm in the middle": {
+"at": "2026-12-15T13:35:53+00:00",
+"u": "https://image.tmdb.org/t/p/w780/si3OheCrSpEyK2JUtZOThsZPUR4.jpg"
 },
 "tmdbtv:married... with children": {
 "at": "2026-12-08T17:38:29+00:00",
@@ -4488,7 +4499,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:28:56+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6589,8 +6600,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T16:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10058,7 +10069,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T15:47:58+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11448,7 +11459,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-14T18:47:48+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11868,7 +11879,7 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:00:55+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -18806,7 +18817,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T22:03:00+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25909,7 +25920,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T15:42:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26794,8 +26805,8 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-14T21:57:19+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -27775,7 +27786,7 @@
 "Larry David"
 ],
 "published": "2026-12-14T19:48:34+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28672,8 +28683,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-14T17:13:41+00:00",
-"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29360,8 +29371,8 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-14T22:17:48+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33079,8 +33090,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T21:46:21+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36196,8 +36207,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-14T22:18:22+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -37522,7 +37533,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-15T11:16:58+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39735,7 +39746,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -43824,7 +43835,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T13:34:50+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45484,7 +45495,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-14T15:33:25+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47201,6 +47212,30 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya makes striking red carpet appearance in Schiaparelli gown and lip piercing"
+},
+"901e98af87a3": {
+"first_seen": "2026-12-15T13:32:37+00:00",
+"id": "901e98af87a3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWJ3NThhdF84cVdjQ3REdXZQUWE2OFZyUTFFOW1rLTdVMXpDMjNlemJ0YkM2US1OOHloOEpBN21oMmoxZl9IT1FBNHM1R0o0OG5adGlvWnVtazlRdmNFMWJKSlNUQ19nc2Zadk5ZV1l6MXdOTnJKcUp3SF9CNnVwTmJleXZCdUFmQjhfSkZkR1hIMGp3MW5Geg?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Bryan Cranston"
+],
+"published": "2026-12-15T11:45:00+00:00",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Malcolm in the Middle"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Breaking Bad Almost Lost Bryan Cranston To Malcolm In The Middle"
 },
 "90225b009f3a": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -50742,27 +50777,6 @@
 "tags": [],
 "title": "Andrew Garfield & Jesse Eisenberg reunite 16 years after 'The Social Network'"
 },
-"9ab1eaaebec4": {
-"first_seen": "2026-12-08T13:30:13+00:00",
-"id": "9ab1eaaebec4",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/jimmy-kimmel-2-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307740/jimmy-kimmel-calls-out-trump-over-bizarre-speech-his-brains-turning-to-mush/",
-"outlet": "TV Insider",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-08T12:49:55+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Late-night host has questions about the president's memory. Jimmy Kimmel highlighted an awkward moment during a recent Donald Trump speech, calling it another sign of the president’s apparent mental decline.",
-"tags": [],
-"title": "Jimmy Kimmel Calls Out Trump Over Bizarre Speech: ‘His Brain’s Turning to Mush’"
-},
 "9abe11a7dcc7": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "9abe11a7dcc7",
@@ -53664,8 +53678,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-14T18:32:14+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -59269,6 +59283,30 @@
 "tags": [],
 "title": "‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles"
 },
+"b842d9959a10": {
+"first_seen": "2026-12-15T13:32:37+00:00",
+"id": "b842d9959a10",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWZOYWg5TGxLSEc2dkg1Z3JGTXN6aktVLWhLZEUyRHdlUTBJVmp6VXZsTE9SekdPamJDNHdqNURUZTdBQ01yYzhQLVpYQVFNWWs4cEJHaWw4U0Q3TW5jLTM2dEMtbmdOUEN6LVpjRHVRVmlsd2tZbWxTNy1BM2VCRUNSSFNXRmdYM0ZKNFNMTWItaFVEeWhEUGhwZ3A4cE52dTBtWUpn?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-15T13:03:39+00:00",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "I Just Learned How Seinfeld Was Saved From Cancellation (Before It Even Aired)"
+},
 "b84519af1df3": {
 "first_seen": "2026-12-12T17:30:19+00:00",
 "id": "b84519af1df3",
@@ -61129,7 +61167,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-14T17:14:41+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65137,7 +65175,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:30+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67290,27 +67328,6 @@
 "summary": "",
 "tags": [],
 "title": "'Cover': Kristen Wiig to Headline A24 Comedy at Netflix"
-},
-"d26529a14767": {
-"first_seen": "2026-12-08T13:30:13+00:00",
-"id": "d26529a14767",
-"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2Fguest-stars.png",
-"kind": "article",
-"link": "https://decider.com/2026/12/08/only-murders-in-the-building-season-6-character-guide/",
-"outlet": "Decider",
-"people": [],
-"published": "2026-12-08T13:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Only Murders in the Building Season 6 has a lot of new faces!",
-"tags": [],
-"title": "‘Only Murders in the Building’ Season 6 character guide: Meet the new cast"
 },
 "d27d8c6b443c": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -72610,7 +72627,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-14T20:48:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -77662,7 +77679,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-14T15:54:28+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
