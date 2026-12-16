@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -11399,6 +11399,29 @@
 ],
 "title": "Sabrina Carpenter Goes Full ‘Sex And The City’ For A New ‘SNL’ Teaser"
 },
+"1a27a8fa1efe": {
+"first_seen": "2026-12-16T09:05:55+00:00",
+"id": "1a27a8fa1efe",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlNPeEN4YXcyMXBjOWhtREM5QWxZUTBaN1l5Sm9tX2xDR3NwV0xKNnBiTzFiVEpidkN3dHlIcGFyUmRaeTNBS3VuNHMtOWY1eEVkdThvUFkwTUpvNkxmdWRjVDdxdEl0Qk9CSUFOOU1oSGdNZ2Q2RUhNT0JiTk9DTDZWT1hKcmJDWGFzcUdhX1BvYVhWV2Nsb1g4VWFQekNC?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Seth Meyers",
+"John Oliver"
+],
+"published": "2026-04-27T16:31:17+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Oliver, Seth Meyers Extend Beacon Theatre Residency with September-December Dates"
+},
 "1a4b51e26fb0": {
 "first_seen": "2026-12-11T04:00:13+00:00",
 "id": "1a4b51e26fb0",
@@ -21112,7 +21135,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22437,8 +22460,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -79355,7 +79378,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
