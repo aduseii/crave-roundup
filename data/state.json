@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -17290,7 +17290,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-16T00:48:34+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37255,6 +37255,30 @@
 "summary": "",
 "tags": [],
 "title": "Catherine O’Hara fans have the chance to buy some of her iconic costumes"
+},
+"694f99378c93": {
+"first_seen": "2026-12-16T23:41:35+00:00",
+"id": "694f99378c93",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzhFWWp1M0lVamQ4R1FPWmUyUDE5UFRSN3A1bzg2dnhnQ0VJb1A2WWtrbjVpeDlZSTlpTUxyaFBfUk53NWIyZEliQ3ZBZkhlZDFCSU43M2huUnFJVURpYmVZYmJLYmxJN3JUUHM1N1IxOUxZNHZoSjZYQ1p3SGxkS05pRmtMaXNsQVpZNXpUMENod2JTRUJmNHp3?oc=5",
+"outlet": "Rolling Stone Australia",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T22:26:42+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Jimmy Kimmel Live’ Locks in Another Year at ABC"
 },
 "695c9680ec6d": {
 "first_seen": "2026-12-15T01:40:25+00:00",
@@ -65856,7 +65880,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70797,8 +70821,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
