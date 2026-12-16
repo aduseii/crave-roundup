@@ -31,6 +31,7 @@
 "8f34849ac082": "2026-12-12T17:33:32+00:00",
 "92564c097eff": "2026-12-12T17:33:32+00:00",
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
+"9c90893acec9": "2026-12-16T11:12:55+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
 "9f50bd515992": "2026-12-09T11:30:39+00:00",
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
@@ -647,6 +648,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "Emily Blunt opened up about her struggles with severe panic attacks and anxiety in a recent interview. She says 'The Office' star John Krasinski helped her through the episodes and made her feel \"not crazy.\" (via ComingSoon)"
+},
+"9c90893acec9": {
+"at": "2026-12-16T11:16:00+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Frasier' star Kelsey Grammer, 71, joined his wife and children for a rare outing. The appearance comes amid controversy. (via HELLO!)"
 },
 "9f50bd515992": {
 "at": "2026-12-09T11:31:16+00:00",
@@ -1442,7 +1449,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -8938,7 +8945,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-15T14:40:32+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -32537,7 +32544,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T22:16:19+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33038,8 +33045,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34227,8 +34234,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47376,7 +47383,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49101,7 +49108,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51551,6 +51558,30 @@
 "tags": [],
 "title": "Swift and Kelce, Zendaya and Holland tie the knot in 2026"
 },
+"9c90893acec9": {
+"first_seen": "2026-12-16T11:12:26+00:00",
+"id": "9c90893acec9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ0NtTm16WE9PQzB6UkxzSXoxRTB5dnhRVkJBX1c2REdILXpjWHphVXNIeXAwaDJDMkhmTFptbkdOY19TS0FrTkMxMTVGbzFTVFJQVTJJN201QkxNTkgyUXNhdmp0am1sY1ZFZDV5QzNKUktFSXZxVExnMEl6MFY3YUVscUJPUUZJY0phTjg3QWxZUVRaNUN5eXlTTk9TeU5nSXd6TDFnV3d6YjlLR0JVZmNKVVpJZw?oc=5",
+"outlet": "HELLO!",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-16T11:00:17+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Kelsey Grammer, 71, joins wife and children for rare outing amid controversy"
+},
 "9cc9bc0377b6": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "9cc9bc0377b6",
@@ -52459,8 +52490,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52707,7 +52738,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59550,7 +59581,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-15T19:00:12+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77236,7 +77267,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79501,7 +79532,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T19:41:13+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79786,7 +79817,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T23:26:03+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
