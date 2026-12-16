@@ -1441,7 +1441,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 36,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1846,6 +1846,10 @@
 "tmdbperson:gerald sim": {
 "at": "2026-12-11T06:35:57+00:00",
 "u": "https://image.tmdb.org/t/p/w300/2OMGg61nszlGw3ZCNJAQnTcWlSW.jpg"
+},
+"tmdbperson:gillian jacobs": {
+"at": "2026-12-16T19:05:15+00:00",
+"u": "https://image.tmdb.org/t/p/w300/tKpXn260glPElCKlFekKAACNWYn.jpg"
 },
 "tmdbperson:greg davies": {
 "at": "2026-12-10T06:35:44+00:00",
@@ -28268,8 +28272,8 @@
 "outlet": "Yahoo News New Zealand",
 "people": [],
 "published": "2026-12-16T12:39:20+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35041,7 +35045,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49175,8 +49179,8 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T17:37:00+00:00",
-"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52692,7 +52696,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55564,8 +55568,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "\"A.P. Bio\" OR \"Party Down\" OR \"The Other Two\" OR \"Broad City\" OR \"Pen15\" OR \"Somebody Somewhere\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67202,6 +67206,28 @@
 "summary": "",
 "tags": [],
 "title": "‘South Park’ Returns to Its Old Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
+},
+"cee8296a2bd1": {
+"first_seen": "2026-12-16T19:04:42+00:00",
+"id": "cee8296a2bd1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWDJkVjJXZ0FGdHlhaU5LRHhvOElfWkFtWnNzNjBCNDBtYzh1SEw5WVFveVFZYVphVzIzRUkxdmQ4aExRX2VONUhqeklYUV8xNVJmcDIxNW9wd2Z1NjJjX3ZYMjlqVzNmUldiU1VsN1pQampRYXpXeFhDYmhRTHZrbWVWc2dKbUJKVHBvVHpIUFV2cXVORV9VZXIwckIwLUk?oc=5",
+"outlet": "TheWrap",
+"people": [
+"Gillian Jacobs"
+],
+"published": "2026-12-16T19:00:00+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sunset P.I. Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson"
 },
 "cf041f6098cc": {
 "first_seen": "2026-12-15T11:35:22+00:00",
@@ -79189,7 +79215,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
