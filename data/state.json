@@ -1444,7 +1444,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1469,6 +1469,10 @@
 "og:https://www.cbsnews.com/video/regina-king-on-starring-in-children-of-blood-and-bone/": {
 "at": "2026-12-15T15:34:18+00:00",
 "u": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/15/5cfc4231-b191-4930-bf54-376ca9d88740/thumbnail/1200x630/497f521e388efb01f8d8fa51996cf507/cbsn-fusion-regina-king-on-starring-in-children-of-blood-and-bone-thumbnail.jpg"
+},
+"og:https://www.comingsoon.net/movies/news/2246428-netflix-bad-day-no-1-action-comedy-streaming-beating-christmas-movies": {
+"at": "2026-12-16T05:23:44+00:00",
+"u": ""
 },
 "og:https://www.hollywoodreporter.com/lists/best-tv-performances-2026/": {
 "at": "2026-12-11T17:39:34+00:00",
@@ -15858,7 +15862,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:00+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16058,8 +16062,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22485,8 +22489,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:32:24+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24574,8 +24578,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -64042,6 +64046,25 @@
 "tags": [],
 "title": "#shaymitchell on Bringing Representation to #baywatch"
 },
+"bd2985b29fc1": {
+"first_seen": "2026-12-16T05:23:14+00:00",
+"id": "bd2985b29fc1",
+"image": "",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2246428-netflix-bad-day-no-1-action-comedy-streaming-beating-christmas-movies",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-12-16T05:22:24+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Netflix’s latest release, Bad Day, is already making headlines. The action-comedy starring Cameron Diaz has grabbed the number one spot on the streaming giant, beating several popular Christmas movies.",
+"tags": [],
+"title": "Netflix’s No. 1 Action Comedy Is Beating All Christmas Movies on Streaming"
+},
 "bd2d3ca1b707": {
 "first_seen": "2026-12-12T12:30:11+00:00",
 "id": "bd2d3ca1b707",
@@ -68671,7 +68694,7 @@
 "Aubrey Anderson-Emmons"
 ],
 "published": "2026-12-15T07:09:30+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
