@@ -1492,7 +1492,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -11760,7 +11760,7 @@
 "outlet": "Yahoo News UK",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29682,29 +29682,6 @@
 "tags": [],
 "title": "JD Vance’s ‘Emily in Paris’ obsession, Lucas Bravo’s new girlfriend, Hilary Duff crashes drag brunch, and more"
 },
-"54dfdcd1b0e8": {
-"first_seen": "2026-12-09T20:30:13+00:00",
-"id": "54dfdcd1b0e8",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/8_d1618f.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/news/2241764-jimmy-kimmel-donald-trump-changed-retirement-plans",
-"outlet": "ComingSoon",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-09T20:00:56+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jimmy Kimmel has no idea how long he’ll host his late-night talk show. However, Kimmel revealed that, among other things, an unlikely reason has kept the show on the air.",
-"tags": [
-"Interview"
-],
-"title": "Jimmy Kimmel Addresses How Donald Trump Has Completely Changed His Retirement Plans"
-},
 "54e3b791bc71": {
 "first_seen": "2026-12-16T02:54:08+00:00",
 "id": "54e3b791bc71",
@@ -30636,7 +30613,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-16T18:38:26+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35962,7 +35939,7 @@
 "outlet": "Yahoo News UK",
 "people": [],
 "published": "2026-12-16T16:34:56+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38476,8 +38453,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -41598,8 +41575,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-16T16:34:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -42171,6 +42148,29 @@
 "summary": "",
 "tags": [],
 "title": "‘Parks and Recreation’s’ Jim O’Heir, David Dastmalchian, Jonathan Silverman Back Holocaust Survivor Short ‘Watching Walter’ (Exclusive)"
+},
+"7b59d46c1558": {
+"first_seen": "2026-12-16T20:34:14+00:00",
+"id": "7b59d46c1558",
+"image": "https://deadline.com/wp-content/uploads/2026/05/jimmy-kimmel-disney-upfront.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/jimmy-kimmel-new-deal-disney-abc-1237252563/",
+"outlet": "Deadline TV",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:30:09+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "After a drawn-out process, Jimmy Kimmel has struck a new deal with Disney-owned ABC that will keep his eponymous late-night show on the air for another year. Deadline has confirmed that Kimmel has struck a one-year deal that keeps Jimmy Kimmel Live! on air through May 2028, at least.",
+"tags": [],
+"title": "Jimmy Kimmel Finally Strikes New Deal With Disney"
 },
 "7b6fe26b54db": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -68214,7 +68214,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-16T17:30:58+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68531,7 +68531,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68543,7 +68543,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "‘South Park’ Returns to Its Old Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
+"title": "‘South Park’ Returns to Its Original Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
 },
 "cee8296a2bd1": {
 "first_seen": "2026-12-16T19:04:42+00:00",
@@ -80286,27 +80286,6 @@
 ],
 "title": "Denise Richards told Charlie Sheen she needs a ‘friend with benefits.’ The twice-married actress says she’s never had a one-night stand"
 },
-"f3cbb6dcb958": {
-"first_seen": "2026-12-09T20:30:13+00:00",
-"id": "f3cbb6dcb958",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/netflix-orders-kristen-wiig-comedy-cover/",
-"outlet": "TheWrap",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-09T20:27:25+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"We can’t wait for this powerhouse creative team to bring this world to life,\" says Tracey Pakosta, the streamer's VP of U.S. comedy series",
-"tags": [],
-"title": "Netflix Gives Straight-to-Series Order to Kristen Wiig Comedy ‘Cover’"
-},
 "f3d4bab6b492": {
 "first_seen": "2026-12-15T08:28:05+00:00",
 "id": "f3d4bab6b492",
@@ -80720,7 +80699,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-16T16:50:25+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
