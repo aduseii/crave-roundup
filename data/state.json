@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -8033,7 +8033,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12273,8 +12273,8 @@
 "Rashida Jones",
 "Chris Rock"
 ],
-"published": "2026-12-16T09:02:27+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"published": "2026-12-16T09:55:27+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15681,8 +15681,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23881,8 +23881,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -28641,6 +28641,30 @@
 "summary": "The Los Angeles City Attorney told Page Six its office received a referral from the Los Angeles Police Department and filed three misdemeanor charges against the actress.",
 "tags": [],
 "title": "Jaime Pressly officially hit with DUI charges after arrest for crashing into parked car"
+},
+"537325b83c6c": {
+"first_seen": "2026-12-16T13:10:42+00:00",
+"id": "537325b83c6c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeVlJLWZLUWZRSWRmeF9jMEcwWVpWOWN1YzhfMmZzQ25wY3Y3eW4xNTItT0tjbFJIM3NTZTZTWEVtVDgzSWs2MlRlSGRpUl81NnFWX2Z4Smt3b0F5bGtqTlZqY3BGSzVsaXQ3c1c2QmZZSFV6SDJvU0FHeWM2Zmc4WjFnZlZiLU1WNngxT0c2OHN3UQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T10:33:38+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "WATCH: Zendaya at the London premiere of Dune: Part Three"
 },
 "537b46b5beae": {
 "first_seen": "2026-12-15T18:32:54+00:00",
@@ -42126,6 +42150,28 @@
 "tags": [],
 "title": "Seth MacFarlane's New Ted Series Maintains 1 Major Rule From The $773M Franchise"
 },
+"7e36a96eec94": {
+"first_seen": "2026-12-16T13:10:42+00:00",
+"id": "7e36a96eec94",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaWZxb050TlAya3ZUeTFzQ19UTkRHSUVFY29uRU1IeWZUQTRYOV9SVVJXOXI1VWY2QnROWXVyaGktb2ZJWnRVdXhxTnZHek04TnNWSHRpSWRiUGVTaVZ4YVRZMFpmUjdtQWI2Ry05VE9fUzFXRUdaM2YxUGQwT1BjYmktSEhNdi1tTzhrSzZYa3k4cnhkTEZrODd3SzVLYVU2UHh2dVR1cDZMekE?oc=5",
+"outlet": "InStyle",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T20:17:29+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya Pairs Nipple-Baring, Naked-Illusion Corset Molded to Her Body With Undone Pants"
+},
 "7e48ab6ccbed": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -45465,7 +45511,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T00:00:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49922,6 +49968,28 @@
 ],
 "title": "Kelsey Grammer & His Family Make Rare Public Appearance at ‘Avengers: Doomsday’ Premiere"
 },
+"9725040d5560": {
+"first_seen": "2026-12-16T13:10:42+00:00",
+"id": "9725040d5560",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzVGMFlPbVVsd3dIMlRKMXgwa2hWdFF2RTZ5SGJ5YXBxNExyY2YxcnlqdTNTTnoyVGxwX3pyNUlkWmhRRXZqYnRzblJDRTBpVWc1bFotNmVXQjhnNDhXWW9lS3QzaHVUY1QydjNGZzhrTzFTdFRnRnF3X0JFUEkwZ1NQYzFDR1BXdGt2VWI2cWFIOVl0bGVwVWV2R3hyc1AwMk1udVRodmxuUmRWZ19v?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T11:12:54+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya turns heads in bold optical illusion corset for surprise NYC appearance"
+},
 "97304bc8232b": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "97304bc8232b",
@@ -52939,7 +53007,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54299,7 +54367,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77713,7 +77781,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79025,7 +79093,7 @@
 "people": [
 "Rob Lowe"
 ],
-"published": "2026-12-15T18:03:16+00:00",
+"published": "2026-12-15T18:00:00+00:00",
 "query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
