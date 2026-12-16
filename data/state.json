@@ -1444,7 +1444,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -9809,7 +9809,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-15T16:45:20+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10718,7 +10718,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T14:11:26+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10925,7 +10925,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18584,7 +18584,7 @@
 "people": [
 "Melissa McCarthy"
 ],
-"published": "2026-12-15T23:20:40+00:00",
+"published": "2026-12-16T00:50:40+00:00",
 "query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
@@ -22284,8 +22284,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:44:53+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25738,8 +25738,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T12:33:04+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33776,7 +33776,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:01:38+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33882,8 +33882,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36344,7 +36344,7 @@
 "Johnny Galecki"
 ],
 "published": "2026-12-15T09:45:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37758,7 +37758,7 @@
 "outlet": "Cinemablend",
 "people": [],
 "published": "2026-12-15T13:03:39+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41929,7 +41929,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-15T13:06:43+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48448,8 +48448,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:34:41+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50885,8 +50885,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:58:23+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54367,8 +54367,8 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -54841,7 +54841,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-15T02:18:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62391,8 +62391,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -71322,8 +71322,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:42+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -76141,8 +76141,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:48:55+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -82130,6 +82130,28 @@
 "summary": "Seth Meyers‘ kids have a major demand: Get their dad another Emmy Award. They’re making the demand after the talk-show host just won his second Emmy Award. But the reason behind their insistence is enough to baffle fans.",
 "tags": [],
 "title": "Seth Meyers’ Kids Demand Another Emmy After His Second Win, But the Reason Will Baffle Fans"
+},
+"f7f45ddfb60a": {
+"first_seen": "2026-12-16T01:08:06+00:00",
+"id": "f7f45ddfb60a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbkxxdjR5MkQ3ODBSYVdERy00YnkwbkZ4NjlfSzR6dkRQdFZIQy1QeEIyczJ3VDNITnQ0dHR0LXc2dDJ3eXdpTlN2SGQtbURpZVhiNUdRaHRhTE9VYUR6XzBKanFBc2hheEdISkxKSC1saDRvSU5zdGlIRUE0bnpCMUpnTEN5dlN0RnhSYzdoNHY?oc=5",
+"outlet": "People.com",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-16T00:30:00+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Your Winter Wardrobe Is Missing This Bag Color,  Mindy Kaling, Katie Holmes, and Hailey Bieber Styled It Well"
 },
 "f802e81ae799": {
 "first_seen": "2026-12-09T06:30:16+00:00",
