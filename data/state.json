@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3602,7 +3602,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10754,7 +10754,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T15:52:54+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12591,8 +12591,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13412,8 +13412,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -20210,25 +20210,6 @@
 "tags": [],
 "title": "David Schwimmer"
 },
-"36a4a931633b": {
-"first_seen": "2026-12-09T14:30:16+00:00",
-"id": "36a4a931633b",
-"image": "https://deadline.com/wp-content/uploads/2026/12/Colin-From-Accounts-and-The-Fox.png",
-"kind": "article",
-"link": "https://deadline.com/2026/12/aacta-awards-2027-nominees-announced-1237245337/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-09T14:01:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The likes of Colin From Accounts, The Artful Dodger and The Fox have been nominated in multiple categories at the Australian Academy of Cinema and Television Arts (AACTA) Awards. In the film categories sees Dario Russo’s black comedy The Fox up for eight gongs.",
-"tags": [],
-"title": "‘Colin From Accounts’ & ‘The Fox’ Among TV & Film Nominees For 2027 AACTA Awards"
-},
 "36c2a3d4caa5": {
 "first_seen": "2026-12-16T01:18:37+00:00",
 "id": "36c2a3d4caa5",
@@ -21968,8 +21949,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:34:59+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22312,29 +22293,6 @@
 "summary": "More than 20 years later, the cast of The Family Stone has welcomed a new member into their onscreen brood. Discussing her role in the upcoming sequel The Families Stone, Jean Smart praised her co-stars as “all exceptional performers and people,” noting the experience has been “really fun” joining...",
 "tags": [],
 "title": "Jean Smart On Being “The Outsider” On ‘The Family Stone’ Sequel Set: “A Big Fat Love Fest”"
-},
-"3ebe267b33af": {
-"first_seen": "2026-12-09T14:30:16+00:00",
-"id": "3ebe267b33af",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/roseanne-barr-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307985/roseanne-barr-tells-tomi-lahren-how-shes-lost-friends-over-trump/",
-"outlet": "TV Insider",
-"people": [],
-"published": "2026-12-09T13:46:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Roseanne"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Plus, star reveals where she stands with her kids. Roseanne Barr has revealed that her outspoken political views have cost her her friendships, leaving her to turn to social media to argue with people \"until she gets banned.\" The sitcom star opened up about her social life, or lack thereof, during...",
-"tags": [
-"Interview"
-],
-"title": "Roseanne Barr Tells Tomi Lahren How She’s Lost Friends Over Trump"
 },
 "3ec9362290f5": {
 "first_seen": "2026-12-11T22:00:14+00:00",
@@ -22827,8 +22785,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25648,6 +25606,27 @@
 "Interview"
 ],
 "title": "Hilaria Baldwin Explains How Her 26-Year Age Gap With Husband Alec Baldwin Affects Their Marriage & Parenting"
+},
+"4ab5e009be48": {
+"first_seen": "2026-12-16T14:30:21+00:00",
+"id": "4ab5e009be48",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-97.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2246708-robert-downey-jr-doctor-doom-accent-inspiration-revealed",
+"outlet": "ComingSoon",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T14:25:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Robert Downey Jr. recently revealed the inspiration behind his surprising Doctor Doom accent in Avengers: Doomsday, and it stunned Jimmy Kimmel. Downey Jr. appeared on Kimmel’s show to promote Doomsday. It marks the actor’s return to the MCU, but in a different role. Robert Downey Jr.",
+"tags": [],
+"title": "Robert Downey Jr.’s Exact Inspiration for Doctor Doom Accent Is a Shocker"
 },
 "4ab89746e450": {
 "first_seen": "2026-12-15T04:10:24+00:00",
@@ -34937,29 +34916,6 @@
 "tags": [],
 "title": "Jennifer Lopez, Selena Gomez and I love these ‘supremely soft’ pajamas"
 },
-"663f2b0db04b": {
-"first_seen": "2026-12-09T14:30:16+00:00",
-"id": "663f2b0db04b",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260326/7bb3c451-8252-4f13-ac02-1592dae6583b_1774569602.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438714/miley-cyrus-reacts-to-first-ever-emmy-nomination-for-hannah-montana-special?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Miley Cyrus"
-],
-"published": "2026-12-09T14:14:09+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Hannah Montana"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Miley Cyrus is ready to have her limo out front. The Hannah Montana alum earned a Children’s & Family Emmy Award nomination in the Outstanding Original Song for a Children’s or Young Teen Program...",
-"tags": [],
-"title": "Miley Cyrus Reacts to First-Ever Emmy Nod for Hannah Montana Special"
-},
 "664fbde59f5e": {
 "first_seen": "2026-12-15T21:10:35+00:00",
 "id": "664fbde59f5e",
@@ -38032,8 +37988,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -41022,7 +40978,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-16T11:06:43+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42213,7 +42169,7 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-16T01:20:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42349,7 +42305,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-16T02:30:39+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44960,8 +44916,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T19:42:31+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47261,8 +47217,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49744,8 +49700,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:58:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -56005,7 +55961,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-15T18:50:44+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60056,7 +60012,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:48:29+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60936,8 +60892,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65971,27 +65927,6 @@
 "tags": [],
 "title": "Beloved James Bond Star Cast in Zendaya & A24’s Sci-Fi Movie From Civil War’s Alex Garland"
 },
-"c92160ea7b95": {
-"first_seen": "2026-12-09T14:30:16+00:00",
-"id": "c92160ea7b95",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2247276762.jpg?crop=149px%2C85px%2C2851px%2C1611px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/jennifer-aniston-puffer-jacket-look-for-less/",
-"outlet": "Us Weekly",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-09T08:15:08+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "It’s hard to know what coat to wear at this time of year, but Jennifer Aniston proves it’s as easy (and timeless!) as the right puffer jacket. But we’re not talking about a basic version. Aniston’s black puffer is incredibly sleek and stylish, and we found a luxe-looking twin on sale for only $42!",
-"tags": [],
-"title": "Jennifer Aniston Wore the Rich-Girl Version of a Puffer Coat,  Copy for $42"
-},
 "c921a7d8691a": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "c921a7d8691a",
@@ -70150,8 +70085,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72659,8 +72594,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T17:00:20+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -74634,8 +74569,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:50:19+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -79537,27 +79472,6 @@
 "tags": [],
 "title": "‘SNL’ Host Robert De Niro Channels ‘Taxi Driver’ in Gonzo Opening Monologue"
 },
-"f4ce3f3d30e8": {
-"first_seen": "2026-12-09T14:30:16+00:00",
-"id": "f4ce3f3d30e8",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/charles-barkley-whoopi-goldberg-joy-behar-1014x570.png",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307984/charles-barkley-explains-why-he-wont-ever-appear-on-the-view/",
-"outlet": "TV Insider",
-"people": [],
-"published": "2026-12-09T14:07:09+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Outspoken NBA legend shares his reasoning. Charles Barkley isn't planning a trip to The View anytime soon, and he didn't hold back about why. During a recent appearance on comedian Eliot Glazer's podcast and YouTube series, So U Think U Can Sports?",
-"tags": [
-"Interview"
-],
-"title": "Charles Barkley Explains Why He Won’t Ever Appear on ‘The View’"
-},
 "f4ed4de31561": {
 "first_seen": "2026-12-12T17:30:19+00:00",
 "id": "f4ed4de31561",
@@ -82568,30 +82482,6 @@
 "summary": "",
 "tags": [],
 "title": "Hannah Waddingham Proves “Sugar Plum Eyeliner” Is the Party Look of the Season"
-},
-"febfa59b5d6c": {
-"first_seen": "2026-12-09T14:30:16+00:00",
-"id": "febfa59b5d6c",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sonic-the-hedgehog-4-1.jpg",
-"kind": "article",
-"link": "https://collider.com/sonic-the-hedgehog-4-first-trailer/",
-"outlet": "Collider",
-"people": [
-"Kristen Bell"
-],
-"published": "2026-12-09T14:00:43+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The first trailer for Sonic the Hedgehog 4 sees a new mechanical threat haunting Sonic and friends as Kristen Bell joins the fight as Amy Rose.",
-"tags": [
-"Trailer",
-"Interview"
-],
-"title": "First 'Sonic the Hedgehog 4' Trailer Officially Reveals a Terrifying New Threat"
 },
 "fee738d63571": {
 "first_seen": "2026-12-15T14:44:54+00:00",
