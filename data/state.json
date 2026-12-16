@@ -22,6 +22,7 @@
 "7ad676b15510": "2026-12-10T18:30:37+00:00",
 "7c203110d234": "2026-12-15T20:03:41+00:00",
 "7f3138843553": "2026-12-12T06:33:44+00:00",
+"80c21ab11f1d": "2026-12-16T20:07:20+00:00",
 "865d92fe292d": "2026-12-14T17:52:10+00:00",
 "8d751982f67c": "2026-12-16T17:33:44+00:00",
 "8f34849ac082": "2026-12-12T17:33:32+00:00",
@@ -547,6 +548,12 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "The multi-cam comedy 'Good Neighbor Club' will feature Roz as a series regular. (via IMDb)"
+},
+"80c21ab11f1d": {
+"at": "2026-12-16T20:08:54+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'The Pitt' star Shawn Hatosy has joined an Elisabeth Moss series. 'iCarly' star Miranda Cosgrove is also set to play Charlie Sheen’s daughter. (via TVLine)"
 },
 "829af0d545f1": {
 "at": "2026-12-12T06:35:55+00:00",
@@ -1455,7 +1462,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -15960,6 +15967,28 @@
 "tags": [],
 "title": "Colin Jost's Pete Hegseth Goes Full Party Animal on SNL"
 },
+"27502436775a": {
+"first_seen": "2026-12-16T20:06:43+00:00",
+"id": "27502436775a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Vay1feGZQSk1ibGdkcEx2ZGw4Z1ZvUUVtMUhCZEo5MHd1NmRINnhtbEdrS3hqOERpYTVISVlMU1Q5Vi1jX1dpTkoxdDlsMFhUejNqSEJlOGQ3UUZ2YVZmekR1enZIVm1NMi1lcHhVSXJkTV9FZGk1aWxvLUE?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-16T19:01:09+00:00",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Queen Latifah To Host 2027 AMAs"
+},
 "27634bafca1f": {
 "first_seen": "2026-12-14T02:10:38+00:00",
 "id": "27634bafca1f",
@@ -21516,7 +21545,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43398,6 +43427,31 @@
 "tags": [],
 "title": "Zendaya, Timothee Chalamet & Anya Taylor-Joy Bring Futuristic Fashion to ‘Dune: Part Three’ London Photocall"
 },
+"80c21ab11f1d": {
+"first_seen": "2026-12-16T20:06:43+00:00",
+"id": "80c21ab11f1d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWRDamVub3pvQUVaczFxRW5WcTZfV3FycFhvQlI1bVJhbG4ybF90NGhhTjN5TUUydzFranRrcUxXbjhJVF92Ml9LcFdtNXFwNDJTVlN3Q0FyR0F2WnN2QXBLWDJPSUNKRVlTd3prQURDWUNRVldwQmxobHZuZ0dKdmp4Z0QzYlBqT3UtM0EzQ1hjUnNXM3IzRFJsWE1nNXk1Ykh5WXMzd1gyNTJFYmxLS3E0anVoNGk2?oc=5",
+"outlet": "TVLine",
+"people": [
+"Charlie Sheen",
+"Miranda Cosgrove"
+],
+"published": "2026-12-16T20:00:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "The Pitt's Shawn Hatosy Joins Elisabeth Moss Series, Miranda Cosgrove To Play Charlie Sheen's Daughter"
+},
 "80d7b8e89fbb": {
 "first_seen": "2026-12-14T20:40:25+00:00",
 "id": "80d7b8e89fbb",
@@ -53177,7 +53231,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56041,6 +56095,28 @@
 "summary": "",
 "tags": [],
 "title": "'SNL' cold open roasts Pete Hegseth, Kash Patel at White House party"
+},
+"aac32133af40": {
+"first_seen": "2026-12-16T20:06:43+00:00",
+"id": "aac32133af40",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05ejBoY1ZfMW5VcnVxNTdodFAyazdKNldoS2hKU2lKa0c3ei1fY0VnVTl4LUJYeEhSZGdiRFdTVTJxcTNKeGtKbTdZdW01TFFPMWtKZUNhQWt2Z0pHVlBKSG1qbloyenM?oc=5",
+"outlet": "IMDb",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-15T20:23:27+00:00",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Queen Latifah Returns To Host 2027 American Music Awards"
 },
 "aacb8d0d74e2": {
 "first_seen": "2026-12-16T11:35:27+00:00",
@@ -61342,6 +61418,28 @@
 "tags": [],
 "title": "‘SNL’ Star Savages Tech Billionaire Who Slammed Impression"
 },
+"bc600fced205": {
+"first_seen": "2026-12-16T20:06:43+00:00",
+"id": "bc600fced205",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYjFlU0JrQWwwc2Vic3YySURYSzdZTThERFBNSEgzRi1SbmZ1OGZoaVNOQ2ZxbFEzUXVtbmY3Q2hhQjZtZFB3Q2haMGRMTm8zbm9FR3IzbjFzTThUZVQwc2FJcW4yR3hpQXJUUzg0bWdMZEpxRUg3TXBzRGFqYjVjVUVCRzlsQnB3NUJKWTBMdTRObm1yMDExbDRvbFkxaG1mQXdlX241ZTlOOHpV?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-16T19:58:38+00:00",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Queen Latifah Returns as American Music Awards Host in 2027"
+},
 "bc67dc3df3b0": {
 "first_seen": "2026-12-14T13:32:07+00:00",
 "id": "bc67dc3df3b0",
@@ -63149,7 +63247,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68038,8 +68136,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
