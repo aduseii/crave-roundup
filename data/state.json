@@ -1506,7 +1506,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2319,6 +2319,10 @@
 "tmdbperson:soleil moon frye": {
 "at": "2026-12-11T06:35:44+00:00",
 "u": "https://image.tmdb.org/t/p/w300/j3PW3GlJYyPj77mK9VAXZXlFCVv.jpg"
+},
+"tmdbperson:stephen colbert": {
+"at": "2026-12-16T21:24:20+00:00",
+"u": "https://image.tmdb.org/t/p/w300/zQ6pvfqIqYiV4TB7lDoaJL52H93.jpg"
 },
 "tmdbperson:t.e. russell": {
 "at": "2026-12-10T06:35:54+00:00",
@@ -4864,6 +4868,28 @@
 "summary": "",
 "tags": [],
 "title": "What To Watch Saturday: Robert De Niro Hosts SNL, New Hallmark Movie, And More"
+},
+"06815c333efa": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "06815c333efa",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTdKendxVXY3akV1YVJiRlpsNUoyNDB3Ym5xeDFoVHhHckpvbGdNY2NvX0VvcDh5a1Q5cmFDVXpQS2RuUnNJSEszd0NBRnl5c1Qxazhzd1YxeGdCZk15b21abmRWYTFiYmlKb3BYMkgxMFBhcmVlUGVvNHFkQm1oVXFjem9CSW45T1ZLZU11bGhqZHpVTXZQZWhxaWQxeTU4R09Hbzg2ZjJ5SlhWTTllVVpBVVd6S3cxN1AzVmxYb0hQUnZsN0hZ?oc=5",
+"outlet": "Los Angeles Times",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:47:25+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel signs on for another year of late night on ABC"
 },
 "06b9b4fb73d7": {
 "first_seen": "2026-12-15T02:18:05+00:00",
@@ -8026,7 +8052,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10451,6 +10477,30 @@
 "tags": [],
 "title": "Oobah Butler breaks down how he investigated scams in his new series, \"Scams For A Better Tomorrow”"
 },
+"15c893fbe01b": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "15c893fbe01b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vQjZmaFkxM1FyLXQ0VjJ1MndCYUIwdVJfUGMycVBmVXRKUGpKTzVwb2VuTFFqa2RzVVg2ZTZucUsydWd3ZVpJaFBKa1FHdTZveXVsaG5rNkN0V0R0ZE9NX2JhSFM5dw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:06:41+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Extends Disney Deal, Will Host ‘Jimmy Kimmel Live’ Through 2028 With 1 Big Change"
+},
 "15de02fb8ba0": {
 "first_seen": "2026-12-14T21:02:55+00:00",
 "id": "15de02fb8ba0",
@@ -12179,7 +12229,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T16:28:44+00:00",
+"published": "2026-12-16T18:05:34+00:00",
 "query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
@@ -12974,7 +13024,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13747,7 +13797,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13986,6 +14036,30 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Dons an Octopus Dress for Her Latest 'Dune' Appearance"
+},
+"202589d3c687": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "202589d3c687",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5",
+"outlet": "Page Six",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:38:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Jimmy Kimmel makes rare red carpet appearance with his sons at ‘Avengers: Doomsday’ premiere"
 },
 "2030184b178b": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -14917,8 +14991,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:30:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16533,7 +16607,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17419,7 +17493,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17998,7 +18072,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T15:09:55+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18547,6 +18621,28 @@
 "summary": "",
 "tags": [],
 "title": "NBC’s Best Comedy Of 2026 Reinvents The Office’s Winning Format"
+},
+"3029452a57b9": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "3029452a57b9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSnlZcXRMSS1xTDVCV3BtdkRsVWVkbmE3akxOU0ZSTDNnaUdZV1J1ckI5R2hXYW5LTlZ3T05Zd1ZpTmJXWDlfUTZlSFZRQ3UwQzhGNHRvTjBaSnM4RUoyRWlRX0lUMzZ5T2p5SVk1b1FuTEppbkUyeTI4RzA2LUIwaTR3aw?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:07:59+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s late-night contract extended by ABC for another year, to May 2028"
 },
 "3032b67347e2": {
 "first_seen": "2026-12-15T22:10:41+00:00",
@@ -20219,6 +20315,30 @@
 "Interview"
 ],
 "title": "Annie Potts Explains Her Criticism of 'Young Sheldon' Finale and Media Misrepresentation"
+},
+"356fd2d28df9": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "356fd2d28df9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HZzR4ajJrM1g2aHZOMjJibWVlVGR4YmNHMmpwOFl0MjdnbHN5ZDZUcm5WY0toaG1vaHJIOGpCdVI4Y3l6YUQyNEdjMTJ3V2p6S2NxSDJlYy1UaXMwWFRhM3NCdkZsUEVWRWhIY3d1eUEtdUlDOHNHQ2Rn?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:28:29+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Renewed on ABC Through 2028, But Summer Hosts Cut"
 },
 "357fdf362c9e": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -22404,7 +22524,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-16T19:09:58+00:00",
-"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
+"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27322,7 +27442,7 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T18:45:58+00:00",
-"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28256,8 +28376,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T11:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32112,6 +32232,28 @@
 ],
 "title": "‘X-Men’ Star Kelsey Grammer Tells Struggling Americans To ‘Get a Second Job’"
 },
+"5b1301720918": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "5b1301720918",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYzFLS1VoZXFzXzNxWXJ5Tk9IbzJBeTFjOXQ2U1hiaUZjUjhTUVZoQzdpVmRLRXZJQS1fQkZPM19yc2QyTE9qbEl0ZVpnRkt6OEtBSnJmVTJrbnF1WkRJcXZhRy03Qi0xLWViempMQzhHOGxYMXJER0N6M3lzeGZFSXh2Wlh2NnhxYktkcHJ2eGhiWDdZRXBxc1dYQmhMUThOc2Zndm81b3RpWUpaamNIOXN1c1otV0pvc1cySW5ZTU5pcmM?oc=5",
+"outlet": "Forbes",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:46:54+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s Contract Reportedly Extended For Another Year"
+},
 "5b16e19d53a3": {
 "first_seen": "2026-12-13T07:05:56+00:00",
 "id": "5b16e19d53a3",
@@ -33976,6 +34118,28 @@
 "tags": [],
 "title": "Robert De Niro / Slayyyter SNL Roundtable – S52 E8"
 },
+"61064d87fabf": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "61064d87fabf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ydWhOWXBldDlWVVdBZ0pRRWJsODRtR2U1ZDIxbXg1VDZWUXhYR3BFblJzWUFLTXNDY3loUWI2eFZZSlMxdXlsM3JQTHYzWEhHRWdvUnJSbzhQM0lYbXljUENUSjdzT0tXc1ZUWEZBTDFiVnRDbk1VZTRJblE?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T15:09:55+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel trolls Trump with a recap of all of his ‘prestigious, made-up awards’"
+},
 "6117e4ab9278": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "6117e4ab9278",
@@ -35797,6 +35961,30 @@
 "tags": [],
 "title": "Inde Navarrette & Jessica Lange | Actors on Actors"
 },
+"673486118845": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "673486118845",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnpCd0ZoSEUwVXo4UG5oV0V3YjlkQzdCN1g4WDAtUHhqZFBtVFFZdGVROGxrOGxJdWZKSkZMQXhIMDdCTkg4cjZIdXFLcTlHZGpoQVVzaHdfSmtIbHQtNUl4RE5YU09VNExuWXFOM183enl2NmthNFZ1WWcwQXU5V0dVUGh2a185Qm1pdWZvRjYzWFZTYk52M0hB?oc=5",
+"outlet": "Variety",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:28:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut"
+},
 "67359faa64ba": {
 "channel_kind": "talk",
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -35954,7 +36142,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36553,7 +36741,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:50:38+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36853,6 +37041,28 @@
 "summary": "",
 "tags": [],
 "title": "Kelsey Grammer Reacts to Backlash After Telling Struggling Americans to Get a Second Job"
+},
+"6b207bdaa796": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "6b207bdaa796",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMU1ULUdjVmY4aDNoYngyTEQyVWJCVFJKRlgxbF9EaEZCSDhacFBDX2NZQThkZF9tOFVrcDRxWFhmdjZjaF9XN1hzemIxa1NQekttSlJSZzZ6aWpRcUMyUm9hb3hWZng2QWNZQUlvYzFoUmhSb2RSZ2xPTTBZZEpyR1FLU2VFTVdwZWlKMlR6TzNMVWhlSEIyVXlhM0lYdnNNMUY1elotYkpYR1ZQVFE?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T08:12:05+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Recounts All of Trump’s ‘Prestigious, Made-Up Awards’"
 },
 "6b2091a0b7bd": {
 "first_seen": "2026-12-13T21:30:40+00:00",
@@ -38647,8 +38857,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38702,6 +38912,28 @@
 "summary": "",
 "tags": [],
 "title": "WATCH: Mick Jagger's appearance on SNL with Robert De Niro"
+},
+"704851445ac3": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "704851445ac3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEJvdTYzNzZSWlY0QVpIbHg1S3lVcFhudUlhT0ZMX2tpeGRHRVJxT3Vlb1RBUEVkV0hOZllycHZGaUxGOUo0aGdWVU12ZEJLSFZ1QTZNNDh3My15ckZYZG5FNVNCWlRMOEg1eThrZ1pvS3NKRTZWTC1EOXJwb3BMRHFkNmFUanZXUm5jN3JtQ3p2WEJFVnd5NlFYZ1hIREdQa0xiZnVTdUt1aXlZU0VyWnh1VkU?oc=5",
+"outlet": "New York Post",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:43:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Disney makes Jimmy Kimmel decision with months left on his deal"
 },
 "705200bc68a3": {
 "first_seen": "2026-12-15T00:47:56+00:00",
@@ -39553,8 +39785,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40165,6 +40397,28 @@
 "summary": "Florence Pugh reacts to fans renaming 'Dunesday' to 'Pughsday' while chatting with ET's Nischelle Turner at the premiere of 'Avengers: Doomsday,' out on Dec. 18, the same day as the actress' other film, 'Dune 3,' hits theaters.",
 "tags": [],
 "title": "Avengers: Doomsday | Florence Pugh Reacts to Fans Renaming 'Dunesday' to 'Pughsday' (Exclusive)"
+},
+"74a9c6a624c4": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "74a9c6a624c4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWJmNGdXNkhZWmZOamR6QjFZb2l6U2FxNWt2dTduZjZUbnp1YW1aRWJrTEN4T1RiaS1DUXgtb0lhQVBUMl9ZdnZQeTZLU0EwTUMyOUljMXQ3bEowZldGdFc2QzM4ZDRPY01zZEwtVlVtM1hmY29NdHB0OFoySnpoMm5zbVlQc3I0MkF2Vk1aUElMYXJ6SzFGdjlhblVDell2OXhPNTk3UlhaNHJw?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:49:43+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Extends ABC Deal for One Year,  With Budget Cuts"
 },
 "74aa35a9ccc6": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -41019,6 +41273,28 @@
 "summary": "",
 "tags": [],
 "title": "Darlington's South Park gains five inclusive play features and communication board"
+},
+"7701d92f3fb0": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "7701d92f3fb0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHpHVjUwQzhpc284UDNNcS03ajRLbmozR0xULUJNaDdBLVhFcUpLYURtQXlMYVpFZlNaRkpISTl1WnoxMHhGdTlhSkZOaUxTSGxGU213Rm5FcEJoUlBpSlhkZDVnNm94WlVvSk5TN0dyS0tKQU9aMkNLWmFuMzJfenNBYzRsS25VVmh1b05ObU1Mc3BVMGpwNlhzTQ?oc=5",
+"outlet": "The Independent",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:13:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s future at ABC decided months after Trump-linked suspension put show in doubt"
 },
 "7705b7faebc0": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -41881,8 +42157,8 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T20:48:23+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"published": "2026-12-16T20:48:58+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42922,7 +43198,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:38:12+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43332,8 +43608,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T18:05:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44064,8 +44340,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47128,7 +47404,7 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXRyZHZGZURhS2hNTTJFenlIbFlnQUItRGxJY052NGFudXQwY04wQnoyQzF0eUNBUTVqQlJncHdHcE1oWU9ER0ZxdXJscGdYZVY3T3FSVWs4NVR6cy1ZcEdiVkN0MGJFZHNTSWYxeDJIQ2xwM2txYjk1ZndNNDBmVFpKaWEwMWRNbEMzT1Y0TzZKSlpoNkR1T1dQNy12LWhjWFFPNQ?oc=5",
 "outlet": "Rolling Stone",
 "people": [],
-"published": "2026-12-16T16:17:59+00:00",
+"published": "2026-12-16T15:47:59+00:00",
 "query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
@@ -48580,8 +48856,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -53747,8 +54023,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T17:41:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53936,6 +54212,28 @@
 "summary": "",
 "tags": [],
 "title": "Jennifer Aniston’s ’90s Airport Sweater Is Just as Chic Today,  Copy the Look for $30"
+},
+"a11d19c5ba1d": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "a11d19c5ba1d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxWUNtcnVGM2xpZW0td3BQamFmS0xWRHFxOE9oOFpxN1NJdjlPQ085UXJaYUw3azdDV2VlOTBXZnQxcE1mRFpxOWd4OEVkTU9jR3JSUGhQaHhQUmo0dUZYLWRGOWVWMEE2Qy1SLTNZc2dKSWJkd1FRbndn?oc=5",
+"outlet": "Forbes",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-16T07:06:29+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "- 2014-06-25 - Jimmy Fallon"
 },
 "a11e04cf03a0": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -55357,7 +55655,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57429,6 +57727,28 @@
 "summary": "Hailey Bieber, Gwyneth Paltrow, Mindy Kaling and Kendall Jenner are just a few of the brand's many famous fans.",
 "tags": [],
 "title": "Stars can’t get enough of this ‘miracle’ sunscreen, and these giftable duos are the perfect way to try it"
+},
+"aca6e345a052": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "aca6e345a052",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1R4OXBrdjN1RHVNUExSa1VOYWQzUkJFek9qTTdNRFljaURuUEdZYmt3bVNXX3RTVmFFVTdmM3hnY3ZiX2VOVVhGdS1vWVhQVmx4SktsSmVMMVV5azdUd1BVVERCckJYeWtCSjVPZk45d0EzZU5SWjRUUDBpRnVQNl8wVWZtaGJhM2JhRzVUZWNJNEhrM0w3eFZCaGdrWnd4S3dGdFpPc2c0NXN5eVFWOVBn?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:46:54+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s Late-Night Show Extended Through May 2028"
 },
 "acceb76b1fe1": {
 "channel_kind": "talk",
@@ -61856,6 +62176,28 @@
 "tags": [],
 "title": "‘The Murder of JonBenét Ramsey’ Netflix Cast: Who Plays Ramsey & Others?"
 },
+"bb719116abaf": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "bb719116abaf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeGFUckpfS25KMHJ6cXlFTnVjeTVYM3R2QnhIeGpCQ21kNVNNSmRlc0YtRC1ROUZxT2ZsQ1hJdlNLUGZ5U1pqUHZIMnRxNG9iWnJsdE5LY1ZYd21tb204d1BucnJxdkxQNkhqYV92ajZ4dUt1bFNkNnNfRm5FRWZFb2stRWVPQQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Stephen Colbert"
+],
+"published": "2026-12-16T20:11:51+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Stephen Colbert describes Elon Musk as someone who ‘swallowed a bird cage’ in jab at physique"
+},
 "bb769874a786": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "bb769874a786",
@@ -62150,7 +62492,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:38:12+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62295,6 +62637,28 @@
 "summary": "Kelsey Grammer’s ex-wife, Camille Meyer, has come to his defense amid rumors of a feud on the set of Avengers: Doomsday. Her comments come after reports of tension between Grammer and several cast members during production.",
 "tags": [],
 "title": "Kelsey Grammer’s Ex Breaks Silence on Rumored Avengers: Doomsday Feud: ‘Is He Tone-Deaf?’"
+},
+"bc67ff2792d2": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "bc67ff2792d2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9QSmlUTG96dElsZnRkbWZ2Z3d6dEw1RFlXcWtvLTJYdXpmbG1FSEo1OTItVWlJbVEtaFhJYktsU0VoQ005YTAyQ0FFNzdtUFVMRlJBY0loUlVUaXNhTWE5ZlZjVkFRcTM5dGtVLS1OMmVQZlp4WWpsZHhaNFU?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:11:49+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s future at ABC decided months after Trump-linked suspension put show in doubt"
 },
 "bc6f556b0ce8": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -62744,6 +63108,32 @@
 "summary": "",
 "tags": [],
 "title": "The Simpsons: Hit and Run Remaster Release Window Revealed"
+},
+"bd6e49d23ce5": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "bd6e49d23ce5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDVLQjdLU0ZEbk8yc0EyeUJ4aUJOVUh6Sm1XT3QwaExmSEdWNkpJWjhOaGNpZmk0ekRTSlI5Tk1jU3hvOUg0N2VhSmVNa2pXX01wV1NsYTBRNGZkOUM4WmJ2QXBITHplTGxYd1AzWnE0MTJZZTlQN0RiYUoxLTIyVGk4cFlwZGN5UVBPVW9TUQ?oc=5",
+"outlet": "IndieWire",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:01:34+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC"
 },
 "bd6f8ed1ef6b": {
 "first_seen": "2026-12-15T22:35:21+00:00",
@@ -63328,6 +63718,28 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy Gives Coordinated Dressing a Maximalist Twist With Leopard-Print Pumps and Tonal Boots"
+},
+"bf4ea5642333": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "bf4ea5642333",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9teGg1Y0hEQ1lTcE5SVGRxcmVPOFlfVmNLRmJCdVZOWEJpeUpzY0dPLV9lbGFQOGFPRmUtR0U5aVlyd3ZMdnhOb0xsWE5qTDVCcmN0bEZXM2lwc2c4QnVFUkUzV3NtZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:56:30+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Extends ABC Deal for One Year,  With Budget Cuts"
 },
 "bf652207d297": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -65329,8 +65741,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:43:15+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -66792,8 +67204,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:59:14+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -66982,6 +67394,32 @@
 "summary": "",
 "tags": [],
 "title": "Anthropic CEO Dario Amodei Criticizes ‘SNL’ Impression, but Understands Tech Billionaires Are 'Fair Game'"
+},
+"c8c207ee663e": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "c8c207ee663e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfX3JIOTBKRFZsQ19Vck9aZTVLVnVZV1otWDdjZjBzd2RONXptbEMzS2YtLUVEVjVCYVV2TmQ0SXNvM2loaWJjdTB0YTMyOGZJMi1YdV9NclI4ZTRpRFZtZWFJLTNzZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:06:35+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC"
 },
 "c8e8a71e3f0b": {
 "first_seen": "2026-12-15T14:56:10+00:00",
@@ -67452,17 +67890,19 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:13:49+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
-"shows": [],
+"shows": [
+"Jimmy Kimmel Live"
+],
 "sitcom": false,
 "source_type": "gnews",
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Jimmy Kimmel Extends Late-Night Run by a Year"
+"title": "ABC Extends ‘Jimmy Kimmel Live!’ for Another Year"
 },
 "ca1ae993d611": {
 "first_seen": "2026-12-15T20:35:34+00:00",
@@ -68027,8 +68467,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -74980,6 +75420,28 @@
 "tags": [],
 "title": "Spotify Audio Twin - SNL"
 },
+"e086cb6a221a": {
+"first_seen": "2026-12-16T21:23:46+00:00",
+"id": "e086cb6a221a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEJjWDB0Rm0xNGsxelJXdEJWeGI3b09TYTdURHZ2VFJ0ZGRIOV9kZXdEOWdhVVVzYjFyYlphWWNDYVhuc2tPRzRubmJzSjdWQnJjS2xGeDZNaWdNYzcxMEFvNHk4cDB5QmwxRGZLNVJmZVQ5eWRjSi12UWppaTdwTXJR?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:47:25+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel signs on for another year of late night on ABC"
+},
 "e09971652e93": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "e09971652e93",
@@ -76147,8 +76609,8 @@
 "Zendaya"
 ],
 "published": "2026-12-16T05:01:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81291,7 +81753,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
