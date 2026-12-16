@@ -10,6 +10,7 @@
 "35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "405bb6139049": "2026-12-11T17:33:26+00:00",
 "4a638856c243": "2026-12-11T23:57:30+00:00",
+"50f4805a3e2f": "2026-12-16T20:21:07+00:00",
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
 "6b846b000672": "2026-12-15T23:03:23+00:00",
@@ -23,6 +24,7 @@
 "7c203110d234": "2026-12-15T20:03:41+00:00",
 "7f3138843553": "2026-12-12T06:33:44+00:00",
 "80c21ab11f1d": "2026-12-16T20:07:20+00:00",
+"84dc0598769d": "2026-12-16T20:21:07+00:00",
 "865d92fe292d": "2026-12-14T17:52:10+00:00",
 "8d751982f67c": "2026-12-16T17:33:44+00:00",
 "8f34849ac082": "2026-12-12T17:33:32+00:00",
@@ -46,6 +48,7 @@
 "e334438bf463": "2026-12-16T20:17:38+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
 "ebee92cd3741": "2026-12-13T20:23:54+00:00",
+"ee206fd11dc6": "2026-12-16T20:21:07+00:00",
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
 "f257ebd28eec": "2026-12-10T19:00:45+00:00",
 "f2f37e3dfe9e": "2026-12-11T20:30:44+00:00",
@@ -562,6 +565,12 @@
 "from_article": true,
 "model": "gemini-3.7-flash",
 "text": "Anthropic CEO Dario Amodei says public figures are “fair game” for satire following his 'Saturday Night Live' impersonation, calling out tech figures for having \"thin skin\" when offended by media portrayals. (via Deadline)"
+},
+"84dc0598769d": {
+"at": "2026-12-16T20:21:41+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Severance' star Adam Scott has been cast in 'Star Wars: Starfighter' as the voice of a droid named Ratchet. The character is the longtime companion of Ryan Gosling’s character, Kade Auberon. \"Ratchet and Kade are partners in crime,\" Adam Scott says. (via Just Jared)"
 },
 "865d92fe292d": {
 "at": "2026-12-14T17:53:32+00:00",
@@ -1476,7 +1485,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1649,6 +1658,10 @@
 "tmdbperson:adam riches": {
 "at": "2026-12-10T06:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/fZUshWZ068W8LEheedqRNF14E6m.jpg"
+},
+"tmdbperson:adam scott": {
+"at": "2026-12-16T20:21:46+00:00",
+"u": "https://image.tmdb.org/t/p/w300/6FAkJAUfGSXoUFTkhZNItvQgrmj.jpg"
 },
 "tmdbperson:aisha tyler": {
 "at": "2026-12-13T17:38:33+00:00",
@@ -8025,7 +8038,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8857,6 +8870,28 @@
 "summary": "",
 "tags": [],
 "title": "Percy Jackson and the Olympians Lost No. 1 to a 6-Season ABC Sitcom"
+},
+"121291fc8baf": {
+"first_seen": "2026-12-16T20:20:29+00:00",
+"id": "121291fc8baf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXVtWnZVRUo5dW0ySlJtY25kM2IzYi16cEJZQmY1OUtvVWF0TUQ3bU1vR1lTbG5rM3FIUDkySTVueWFMcEdEb2Z1eVdjXzBob0JaQzV2b1p2dEY0N3Rqckp6NTY1TngzbXNOSUFfMWF6bzQ4YTBuc0dsb2p0d2w0QmxNRHc1X2Z6MDctT3FJRXZFR3I4NzZLcUF1aGNxejJwaENFeUhBVXV5Mi1qN0E?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T19:03:28+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Did Zendaya’s Issey Miyake Spring 2027 Breastplate Runway Look Deserve a Bolder Shoe?"
 },
 "121a231abbc5": {
 "first_seen": "2026-12-12T22:45:08+00:00",
@@ -9692,6 +9727,30 @@
 "summary": "",
 "tags": [],
 "title": "Le Drew Carey Show (1995)"
+},
+"13fec3e746c1": {
+"first_seen": "2026-12-16T20:20:29+00:00",
+"id": "13fec3e746c1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUjg0ZDd2TUwzeVZ1UWxaZ2kxcWNzM0RMbnFfa3FvRGNsY0I5ekNxYnRFZkVNTE53blZjSkVOTFYxSTB4QmtLZi1iMkZjSkUtR2JyQngxYWJHOTk1dUdkU0pfVTZJUm9NYTVhQnFRb2FzUG82a2ZRd0tMZXQ4Sld3SmViTi1kMEJHbTRqTXB4MEJUWkNKYlYyTVYtcXM1Tms4ZGpTTkNTMU1mMWVwNEZndVdQOA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T19:24:22+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Zendaya Wears Archival McQueen at 'Dune' Premiere, Spurring Chalamet Edit"
 },
 "144cd5c81dcd": {
 "first_seen": "2026-12-15T20:19:02+00:00",
@@ -11779,6 +11838,28 @@
 "summary": "Tina Fey and Amy Poehler reunited at NBC’s 100th anniversary celebration! The former Saturday Night Live co-stars were among the...",
 "tags": [],
 "title": "Tina Fey, Amy Poehler & More NBC Stars Reunite for 100th Anniversary Celebration, See the Photos!"
+},
+"1a583b939d86": {
+"first_seen": "2026-12-16T20:20:29+00:00",
+"id": "1a583b939d86",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oejh3TmlfX1BQZlB1dXlTR0pEUVphYnlYQWhSczNLdUVkRHVsamtGb1RxV1ZwV3NHRlZIbXdJWkZBbnVtME1Sc3JwTFVBVTdkc1F6Z0hIem1xMERtNm1aREU2dzVxM2s?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T06:09:16+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’"
 },
 "1a5e6866366d": {
 "first_seen": "2026-12-14T03:47:53+00:00",
@@ -39158,8 +39239,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40066,6 +40147,28 @@
 "Interview"
 ],
 "title": "Seth MacFarlane Explains Why Ted Is Going Animated: ‘That Bear Is Very Expensive in CGI’ (Exclusive)"
+},
+"75b9cb70d45f": {
+"first_seen": "2026-12-16T20:20:29+00:00",
+"id": "75b9cb70d45f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NVXFqcHFwc3JjdWk2enlkTnBxeTdzd1kyZzN1M0s5TTBSdFFtV3ZmUGsxcjhqUDd5cTlaaTN4d1pITFFfT2lIcjk0QS1UQnpXU1lENzgwdkRoYVQxUXBqNzFWZmZJLWs?oc=5",
+"outlet": "IMDb",
+"people": [
+"Miranda Cosgrove"
+],
+"published": "2026-12-16T18:31:50+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC"
 },
 "75cdf97ccd0c": {
 "channel_kind": "streamer",
@@ -43572,8 +43675,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44725,6 +44828,29 @@
 "tags": [],
 "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men"
 },
+"84dc0598769d": {
+"first_seen": "2026-12-16T20:20:29+00:00",
+"id": "84dc0598769d",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/adam-scott-starfighter.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/16/adam-scott-star-wars-starfighter-cast-ratchet-droid/",
+"outlet": "Just Jared",
+"people": [
+"Adam Scott"
+],
+"published": "2026-12-16T20:17:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Adam Scott is joining the Star Wars universe on the big screen! The 53-year-old Severance actor has been cast in...",
+"tags": [
+"Casting"
+],
+"title": "Adam Scott Joins ‘Star Wars: Starfighter’ Cast as Ryan Gosling’s Droid Companion, First Photos Revealed"
+},
 "84e73ac430d1": {
 "first_seen": "2026-12-15T12:32:52+00:00",
 "id": "84e73ac430d1",
@@ -45850,7 +45976,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T00:00:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51447,7 +51573,7 @@
 "people": [
 "Zendaya"
 ],
-"published": "2026-12-14T14:07:31+00:00",
+"published": "2026-12-16T13:17:40+00:00",
 "query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
@@ -52551,6 +52677,28 @@
 "summary": "Special thanks to Seth Meyers, Jimmy Kimmel, Jon Stewart, John Oliver, Jimmy Fallon, Samantha Bee, Arsenio Hall, Johnny Carson, Chelsea Handler, Andy Cohen, David Letterman, Craig Ferguson, Dick Cavett, Trevor Noah, Jay Leno, Joan Rivers,...",
 "tags": [],
 "title": "Legends Of Late Night Introduce The Series Finale of \"The Late Show\""
+},
+"9dcbc55a79e9": {
+"first_seen": "2026-12-16T20:20:29+00:00",
+"id": "9dcbc55a79e9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPU0RvTUNZajVOOUl0aE9ac0VsNUxuOHM2OGdTX2lvTXJWdWtTc0JTcEp3YTFMeUhxM2ZsVFZ6WUYxQXl4aEpUWUcxMWc3ZHZZZXRIVmtLOENJa3c2X2FyaU1XRlhTUXdSdEhvV09ZRnJ0S3hyeWpkZTBqQ3ZoVkNtMXRxSTlLNkItMmRJZGFkQldISXVOWUpDbnpDdFA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T19:00:08+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Shares Rare Video of His First ‘Dune’ Reading With Zendaya Seven Years Ago"
 },
 "9de24def6728": {
 "first_seen": "2026-12-13T22:30:53+00:00",
@@ -54726,7 +54874,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63420,7 +63568,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67276,8 +67424,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -68309,8 +68457,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75304,8 +75452,8 @@
 "Zendaya"
 ],
 "published": "2026-12-16T05:01:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
