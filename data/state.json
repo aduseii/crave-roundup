@@ -221,12 +221,6 @@
 "model": "gemini-flash-latest",
 "text": "The Hulu comedy pilot inspired by ‘The Cable Guy’ starring Jake Johnson and Damon Wayans Jr. will not be moving forward to series. (via Variety)"
 },
-"25f3413a70ba": {
-"at": "2026-12-09T15:04:02+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Gilmore Girls' star Melissa McCarthy will receive the Carol Burnett Award at the 2027 Golden Globes. She joins Sylvester Stallone as an honoree for the 'Golden Eve' special airing Tuesday, January 5, 2027, at 8:00 p.m. ET/PT on CBS. (via IndieWire)"
-},
 "27e2cc6a359e": {
 "at": "2026-12-13T06:34:28+00:00",
 "from_article": true,
@@ -1441,7 +1435,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1526,10 +1520,6 @@
 "og:https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/": {
 "at": "2026-12-11T06:35:44+00:00",
 "u": "https://www.indiewire.com/wp-content/uploads/2026/07/Screen-Shot-2026-07-08-at-11.02.46-AM.png?w=650"
-},
-"og:https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/": {
-"at": "2026-12-09T15:04:07+00:00",
-"u": "https://www.indiewire.com/wp-content/uploads/2026/12/MixCollage-08-Dec-2026-05-53-PM-503.jpg?w=650"
 },
 "og:https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/": {
 "at": "2026-12-12T06:37:15+00:00",
@@ -37998,8 +37988,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42359,7 +42349,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-16T02:30:39+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56109,7 +56099,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-15T18:50:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61060,8 +61050,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62226,6 +62216,27 @@
 "summary": "Lucien Laviscount may not have gotten the lead girl, but he found something even better on ‘Emily in Paris’: a bromance for the ages with Lucas Bravo. 😂",
 "tags": [],
 "title": "Lucien Laviscount Gushes About Lucas Bravo Bromance"
+},
+"bdfc87af2051": {
+"first_seen": "2026-12-16T15:05:36+00:00",
+"id": "bdfc87af2051",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/image-4841866-1014x570.jpeg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326673/bewitched-erin-murphy-reunites-60s-70s-child-stars-johnny-whitaker-darby-hinton-radames-pera-photo-now/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-16T15:02:19+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Bewitched"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "See what she and her 'famous friends',  Johnny Whitaker, Darby Hinton, and Radames Pera,  look like now. Bewitched star Erin Murphy shared a photo with fellow '60s and '70s child stars, giving fans a serious dose of nostalgia.",
+"tags": [],
+"title": "‘Bewitched’ Star Erin Murphy Reunites With Fellow ’60s & ’70s Child Actors"
 },
 "be11aa7e83a5": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -65826,6 +65837,29 @@
 "Interview"
 ],
 "title": "Robert De Niro says Trump is 'destroying this country' in 'SNL' sketch"
+},
+"c81d3e1bb54e": {
+"first_seen": "2026-12-16T15:05:36+00:00",
+"id": "c81d3e1bb54e",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/quitters-Craig-Ferguson--1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326346/quitters-trailer-premiere-date-plot-episode-details-more/",
+"outlet": "TV Insider",
+"people": [
+"Megyn Price"
+],
+"published": "2026-12-16T15:00:58+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Plus, everything we know about the series. Craig Ferguson is trading late-night television for a rather unconventional rehabilitation center in Angel Studios' new half-hour dramedy Quitters.",
+"tags": [
+"Trailer"
+],
+"title": "‘Quitters’ Trailer: Craig Ferguson & Megyn Price Find Humor and Heart in Addiction Recovery"
 },
 "c83f2c781a5c": {
 "first_seen": "2026-12-11T16:00:19+00:00",
