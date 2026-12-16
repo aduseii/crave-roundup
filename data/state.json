@@ -35,6 +35,7 @@
 "9c90893acec9": "2026-12-16T11:12:55+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
+"a34479bc7ecc": "2026-12-16T22:44:57+00:00",
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
 "b109b15d4bc8": "2026-12-10T06:33:32+00:00",
@@ -690,6 +691,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'It's Always Sunny in Philadelphia' star Kaitlin Olson gets fired in the trailer for 'High Potential' Season 3. (via People)"
+},
+"a34479bc7ecc": {
+"at": "2026-12-16T22:45:26+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Curb Your Enthusiasm' star Larry David reveals he considered leaving before the Knicks’ 29-point NBA Finals Game 4 comeback. (via Yahoo Sports)"
 },
 "a3ae4230dae6": {
 "at": "2026-12-15T14:27:35+00:00",
@@ -1520,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 36,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5167,7 +5174,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-16T05:22:34+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13464,7 +13471,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T21:56:59+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19153,6 +19160,30 @@
 "tags": [],
 "title": "Bill Burr Sets Two Nights at New York’s Beacon Theatre (EXCLUSIVE)"
 },
+"31751115a220": {
+"first_seen": "2026-12-16T22:44:22+00:00",
+"id": "31751115a220",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81dnNCMXlRVmNOWGh1d2hocGhHZ2pmb1p6dl9WRWI4di1KNWs1dkRoSTloSmdKTmUtMFJiMVBWZXI2RzBWc3NtallJX2pXR04wTHV6MnZ3MGlfMEdXTFowNHVTTjd5S3FuYk0xUzhNN0pOOWRqVmtsTWdBem1QRGs?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-16T21:23:47+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Mindy Kaling Says Decision to Use GLP-1 Wasn’t Inspired by Wanting to ‘Look Hot and Wear Cute Clothes’"
+},
 "31773aa62614": {
 "first_seen": "2026-12-15T21:15:42+00:00",
 "id": "31773aa62614",
@@ -22813,7 +22844,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-16T19:09:58+00:00",
-"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22881,7 +22912,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29558,8 +29589,8 @@
 "outlet": "Yahoo News New Zealand",
 "people": [],
 "published": "2026-12-16T12:39:20+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30781,8 +30812,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31073,8 +31104,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T22:13:59+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34375,7 +34406,7 @@
 "people": [
 "Ed Helms"
 ],
-"published": "2026-12-16T16:09:41+00:00",
+"published": "2026-12-16T19:44:12+00:00",
 "query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
@@ -36631,7 +36662,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37145,7 +37176,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40253,8 +40284,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44856,8 +44887,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -51450,8 +51481,8 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T17:37:00+00:00",
-"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55165,7 +55196,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55448,6 +55479,30 @@
 "summary": "",
 "tags": [],
 "title": "Family Guy’s Christmas special The Peter Clause hits Hulu Nov. 30"
+},
+"a34479bc7ecc": {
+"first_seen": "2026-12-16T22:44:22+00:00",
+"id": "a34479bc7ecc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3FGSjA0c2c0MDVvdFcwOEtSNVBqcDY0Wl9OVUtVWHNRNUs2dnNMU1lxLWhfTEZnQUw4TWZhY0l2ajk3QnhURVdFX0tEQXJhMUdGbThGZ0RPWXVYNGZtaXRuQl8tV2F0eTc5U21meVdwWmZCVENFQWFUSTBWaFQ5bWo3Wm96RGlLUGpfSXYtM0lGVzgwQW4zTQ?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Larry David"
+],
+"published": "2026-12-16T21:48:42+00:00",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Larry David confesses he considered leaving before Knicks’ iconic 29-point NBA Finals Game 4 comeback"
 },
 "a350a04c5b83": {
 "first_seen": "2026-12-16T22:10:25+00:00",
@@ -68240,7 +68295,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69140,8 +69195,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -70152,8 +70207,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -82520,7 +82575,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -84109,7 +84164,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:22:37+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
