@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -15676,8 +15676,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -21838,8 +21838,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:34:59+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23875,8 +23875,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -27245,6 +27245,30 @@
 "summary": "Timothee Chalamet just shared a sweet video of him and Zendaya from 2019! The video is from their first read...",
 "tags": [],
 "title": "Timothée Chalamet Shares Never-Before-Seen Video From First ‘Dune’ Read-Through With Zendaya in 2019"
+},
+"4eff0a79f5bf": {
+"first_seen": "2026-12-16T12:11:10+00:00",
+"id": "4eff0a79f5bf",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW9lZEcyODJ2N0NXUmFxQkIzZi1lS0dMVFNKcTYtRjJCMXNqNTE4ek5WVXJoU3hnZ3dOTk5qSFcwWm1JVWhkS2E4cWlaSExkUDVCZWV3cVhraVN2THN6c25DQzNuYUhjR1ZacVBXUE5DYmVWS1Z2YVFxYUlsTVRwSjZwQWM?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T11:45:25+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate says she wakes up ‘screaming’ in pain months after revealing her MS was a misdiagnosis, and is delaying a nerve test because she knows how painful it will be"
 },
 "4f1fec47cec5": {
 "first_seen": "2026-12-11T06:30:13+00:00",
