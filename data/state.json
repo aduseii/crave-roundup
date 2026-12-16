@@ -1441,7 +1441,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2695,6 +2695,10 @@
 "at": "2026-12-11T06:35:57+00:00",
 "u": ""
 },
+"tmdbtv:the simpsons": {
+"at": "2026-12-16T18:11:03+00:00",
+"u": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
+},
 "tmdbtv:the studio": {
 "at": "2026-12-11T17:39:34+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg"
@@ -3578,7 +3582,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8322,7 +8326,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "'South Park' Season 30 Set for 2027, Creators Drop 'South America'"
+"title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’"
 },
 "10db614bbfa3": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -11440,7 +11444,7 @@
 "outlet": "Yahoo News UK",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12557,8 +12561,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13330,8 +13334,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13436,6 +13440,28 @@
 "summary": "",
 "tags": [],
 "title": "Why Woody Harrelson Missed the ‘Cheers’ Reunion at the ‘NBC100’ Live Celebration"
+},
+"1f98bf337f3a": {
+"first_seen": "2026-12-16T18:10:33+00:00",
+"id": "1f98bf337f3a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS2lWZGZraUNrV3FHOHBWUVhNUHdtZTUtVzRnbmdGRXAzOGhwcm1WZGdOZm9tUkRzMjhFVnRObGVGNGRfZU9pc2w5U2hNWXQwYWFDWVpUMTU4OTc1TnNRZ1BmbjdwSnpnWDVteHIwNmlyVEZoclhOUVZ1WXJMbDlSSGFCUDlYcUVZ?oc=5",
+"outlet": "NBC News",
+"people": [],
+"published": "2026-12-16T17:53:53+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Edible CEO reacts to SNL sketch"
 },
 "1fa63ffcc517": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -16088,7 +16114,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17505,7 +17531,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T15:09:55+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18474,6 +18500,28 @@
 "summary": "Grande is giving fans a backstage pass.",
 "tags": [],
 "title": "Here’s where to stream Ariana Grande’s concert tour documentary for free"
+},
+"31cb084e4bd1": {
+"first_seen": "2026-12-16T18:10:33+00:00",
+"id": "31cb084e4bd1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXVJZXFpRjRuSy12Q1N3eWp5SDlkWjVXcW45bnV3T2NSZ1dkTERKZVd2VmN2SlVKLWN0STc3cjd0VDhFWE52MTdMR3B2eVR5U3BSQURNdTA3VTlEamdrblowcFgtNHRCRno1VUJhZFJVRHZhQUw1aGJ1VnBtOFk5SDFCYXpJMW5Xdmp1NEtuVnM2SDhaMXc?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-16T17:30:00+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Simpsons Hit & Run Remake Announced at The Game Awards!"
 },
 "31d966e222db": {
 "channel_kind": "talk",
@@ -20492,8 +20540,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:20:45+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34936,7 +34984,7 @@
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04bExfcllLZnhBd01odlFDV3ZpTG9rckp3V2VrblBRMzhMQVdxTEVVWU5MWkpYbDNqMFFTUWFrYkVrXzROQ1p3VlFncHhtVXhVY1BDUG1wQzQ1eF9CTFVtUW1jOGpHLWJXTDhQX01QNmx3SDJrTVdCZA?oc=5",
 "outlet": "AOL.com",
 "people": [],
-"published": "2026-12-15T20:45:39+00:00",
+"published": "2026-12-16T17:06:33+00:00",
 "query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
@@ -35266,7 +35314,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:50:38+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37314,8 +37362,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40303,8 +40351,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-16T16:34:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41294,7 +41342,7 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-16T01:20:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45408,8 +45456,8 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXRyZHZGZURhS2hNTTJFenlIbFlnQUItRGxJY052NGFudXQwY04wQnoyQzF0eUNBUTVqQlJncHdHcE1oWU9ER0ZxdXJscGdYZVY3T3FSVWs4NVR6cy1ZcEdiVkN0MGJFZHNTSWYxeDJIQ2xwM2txYjk1ZndNNDBmVFpKaWEwMWRNbEMzT1Y0TzZKSlpoNkR1T1dQNy12LWhjWFFPNQ?oc=5",
 "outlet": "Rolling Stone",
 "people": [],
-"published": "2026-12-16T11:25:38+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"published": "2026-12-16T16:17:21+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46210,8 +46258,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47838,7 +47886,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52230,7 +52278,7 @@
 "outlet": "Showbiz411",
 "people": [],
 "published": "2026-12-16T16:52:54+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57794,6 +57842,30 @@
 "tags": [],
 "title": "Acclaimed documentary filmmaker Bao Nguyen on being a fly on the wall while making “BTS: The Return”"
 },
+"b4f9d516d57a": {
+"first_seen": "2026-12-16T18:10:33+00:00",
+"id": "b4f9d516d57a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa0EwcTNBTnc0aEl4Y0pRTzFlVzhyMDFxRlo3RWhWbjNIYkVFM29lSW4wODM4bWh1eU9zSjdjQVVfYlJlRkdaLXdwa25UdVB5U2RnMVFPMHc1WDlPbkZ0Q21nZEYxV2VSeHJwTGdWeENxeU9tN0pFUjN6UkVUWDQ0MGRaYw?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-16T16:16:01+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Dwayne Johnson Crashes Kevin Hart’s “Tonight Show” Interview with Freaky Wax Figure: ‘It’s Like I’m Seeing Double’"
+},
 "b522809b8351": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "b522809b8351",
@@ -58881,7 +58953,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:48:29+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59673,8 +59745,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65742,8 +65814,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -66432,7 +66504,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-16T17:30:58+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66749,7 +66821,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73625,8 +73697,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:08:32+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77848,6 +77920,30 @@
 "tags": [],
 "title": "‘Love Island USA’ Stars Kayda Bosse and Zach Georgiou Break Up"
 },
+"f27e6fd3667a": {
+"first_seen": "2026-12-16T18:10:33+00:00",
+"id": "f27e6fd3667a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zbjNsd21heG1ZakhQMTFyeTlRdmdtc3pQQ1lHUzlrQ2RkNllnOEFjT3dJcF93ZWpDOTBRWEdYWUtzQ2EwZm9KWTFqOG1YY01nQVhNcF95eEN2ZWlYcjE2cDR0YWpzQQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-16T17:05:44+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "South Park Officially Changes Its Title Again Ahead Of Season 30, Premiering In 2027"
+},
 "f2850eaa842f": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "f2850eaa842f",
@@ -78637,7 +78733,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-16T16:50:25+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80525,7 +80621,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T18:11:15+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
