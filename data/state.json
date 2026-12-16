@@ -1506,7 +1506,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3719,7 +3719,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8565,8 +8565,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-16T16:30:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10533,8 +10533,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:06:41+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -13070,8 +13070,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13843,8 +13843,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -14060,6 +14060,28 @@
 "summary": "",
 "tags": [],
 "title": "▶️ Why Zendaya's Dance in 'Dune: Part Three' was Timothée Chalamet's Favorite Scene"
+},
+"20169b6140c6": {
+"first_seen": "2026-12-16T21:43:44+00:00",
+"id": "20169b6140c6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmotV1YxSHhfWjE1bXBDOXFpby1KTHJCSTdvMldwazlhTEN3MzlxS1BuU1FzdlEzWWpBdlZhdjhVbUNOLTlOUlROb1ZCejZITkM3UG05VW5paFduMUIwNThtNWJqeDFWUkNNT204NjdBR2hjT3FlN3hRaVFfekhnSmUtSzBGOHY0N1BiR2FpZHhjVjQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-16T17:23:00+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'South Park' Will Switch Back to Ten-Episode Seasons in Order to Save Skydance"
 },
 "201f92114c94": {
 "first_seen": "2026-12-15T22:47:56+00:00",
@@ -14742,7 +14764,7 @@
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOa3RxWkJ4Mk9tR1Z6UFVnMnFjUG9fZlhZR0dqMUpxRzZscDEyXzBjMHFDelh6NlJTcEFIMlFRY3hiX2ZLbkljLS16cmY3LS1hUVJuZzhZaklybUFONkxtZk41bGdkSFJTcVZPRVI3a1V5OFRXQ1VBQnA5cV9IYnBheVNHMS1ZanJpMWtjaHdtZVZmUTBxekFQMmxDQzRWLTdUTW93?oc=5",
 "outlet": "The Independent",
 "people": [],
-"published": "2026-12-16T18:42:00+00:00",
+"published": "2026-12-16T19:19:00+00:00",
 "query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
@@ -15037,8 +15059,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:30:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -18678,8 +18700,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:07:59+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19162,7 +19184,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T17:30:00+00:00",
-"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19752,6 +19774,28 @@
 "Interview"
 ],
 "title": "Zendaya admits she and Tom Holland are locked in ‘ongoing battle’ over on-set nightmare"
+},
+"33eaccabed7f": {
+"first_seen": "2026-12-16T21:43:44+00:00",
+"id": "33eaccabed7f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qSWNpaFhmZWlBU05IUGZ0SnVEdHFMaWY0bV9xdDVtSjRxZkZaODJTU3M0dTRsZ1lGYldtbXVvY3JSZHJJRGVFUWp3RFlBekRYZS1ZUXFBZkJqNnA1Z29PS3UyS0VzbldCZmI1S2h6RVpfS3Blc0E?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-16T05:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Dan Crenshaw brought a message of unity to 'Saturday Night Live'"
 },
 "33fcbb7461db": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -31016,7 +31060,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-16T18:38:26+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34754,6 +34798,32 @@
 "tags": [],
 "title": "SNL Has Been Giving Us Cameos From Former Cast Members, But I Need To See One Of My Favorites Host"
 },
+"62923e0436e7": {
+"first_seen": "2026-12-16T21:43:44+00:00",
+"id": "62923e0436e7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RYXA1MDZzSkZNS3NUaDRSeC02SFBDVklXNXNRZHlrWVpGeGxNeW41YlpEYW45aENiVzIwSmN5MzdjYmxZdkRFN095Q0E2MlRoclBKSXIwRzJUbWpiQjNpZG1odW84WGRBcGl5bFI4SQ?oc=5",
+"outlet": "Comic Book Resources",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:35:52+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Live Renewed at ABC, But There's a Catch"
+},
 "629a283b4043": {
 "first_seen": "2026-12-11T12:30:15+00:00",
 "id": "629a283b4043",
@@ -36852,7 +36922,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:50:38+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38968,8 +39038,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39034,7 +39104,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:43:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40519,8 +40589,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:49:43+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42223,8 +42293,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-16T16:34:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -42269,7 +42339,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:48:58+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43260,7 +43330,7 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-16T01:20:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43309,7 +43379,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:38:12+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49012,8 +49082,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -53386,6 +53456,28 @@
 "summary": "",
 "tags": [],
 "title": "‘The Families Stone’ Wraps Filming, Dermot Mulroney Shares Photos with Cast & Jean Smart Calls Co-Stars ‘Extraordinary’"
+},
+"9ced7db09570": {
+"first_seen": "2026-12-16T21:43:44+00:00",
+"id": "9ced7db09570",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oYl80TlVMZEdfUEwwcm92cl9KUnNidlRfSk5aVVhJNk5tUFhIOGMzLUR3S0NxWk9KZWc1QTNIOFFEckE4SkttVHVqbmY5Qm9IeHhFSHlZSHVkQVRGTktFM2F3dDRCQWc?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-16T18:47:25+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”"
 },
 "9cf0bf3dc289": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -60160,14 +60252,14 @@
 "rehash": false,
 "relevant": true,
 "shows": [
-"SNL"
+"Saturday Night Live"
 ],
 "sitcom": false,
 "source_type": "gnews",
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "‘SNL’ Star Veronika Slowikowska on Cast’s Christmas Party (Exclusive)"
+"title": "Saturday Night Live Star Veronika Slowikowska Teases What Goes Down at Cast’s ‘Festive’ Christmas Party (Exclusive)"
 },
 "b48305e7b95d": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -62649,8 +62741,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:38:12+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -62784,8 +62876,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63298,7 +63390,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:01:34+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68069,8 +68161,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:13:49+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69317,7 +69409,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-16T17:30:58+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69634,7 +69726,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72829,7 +72921,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T22:01:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81933,7 +82025,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-16T16:50:25+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83303,6 +83395,32 @@
 "Interview"
 ],
 "title": "‘Georgie & Mandy’s First Marriage’: Montana Jordan Breaks Down Jana’s Return & Reveals Deleted Scene"
+},
+"f8f70971a086": {
+"first_seen": "2026-12-16T21:43:44+00:00",
+"id": "f8f70971a086",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94a0FHYkFlVWZrVk9Cdng3YWRXZDVlRU5qbHRtaHl2R1RIc011a3hNUEVKel8tVXZuMnUtQmlkRjdITHc0RTV3dy1UWl9QRDEzZGdjMDdYRVJtT0thMWJKaEc2UW9fZFRFRnc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:28:36+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "‘Jimmy Kimmel Live!’ Renewed Through May 2028 After ABC Wins Legal Victory Against Trump’s FCC"
 },
 "f904c395cf96": {
 "first_seen": "2026-12-16T00:18:36+00:00",
@@ -84732,6 +84850,30 @@
 "summary": "20-time GRAMMY winner Bruce Springsteen returns to The Late Show to perform \"Streets of Minneapolis,\" a song he wrote in the midst of terrifying government-led violence against the people of Minnesota.",
 "tags": [],
 "title": "\"Streets of Minneapolis\" - Bruce Springsteen (LIVE on The Late Show)"
+},
+"fe02dc8412e9": {
+"first_seen": "2026-12-16T21:43:44+00:00",
+"id": "fe02dc8412e9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSmR1dkRFMnZGSFBFTnFSZGtyNkJITGFvQm9fZVIwUEVhRmlLVzVuMXJZLTA5UzBYU0NzYVp6R3ZvblVKOTlvSHdsVTJ2TnF1akVOYThKRGRWVmc3Y09QcWJlX25HMV8tZ2NBdFdsWUNFczMwMFctQjdkZGdtMklZYlppdWhBM2NVY1c5X0syTGRPSlJaQ29QeG5md0vSAaIBQVVfeXFMT3J5U3FpNmRnWTg3VjduNnJmN04zS2NRdWxqS3QxX2VfT0JIeGE2cERsbjhSM3JrNDJ3RnhqRWpicnJsNGRMV3RiTGdpaVFnYThLc1RNZktDaDRSdzFZV0kweEd2STVUa2UxR19vWEstem1RcGhyaW93Wm9xTXFPVVdVNFhCM0VhTUNwM3dQMGJ6cHdnWHhZZjVWTHMtRlBkWU9B?oc=5",
+"outlet": "ComingSoon.net",
+"people": [],
+"published": "2026-12-16T20:02:27+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "South Park Gets Another Title Change Fans Will Like, Season 30 Release Date Window Set"
 },
 "fe10862191fd": {
 "first_seen": "2026-12-11T17:30:15+00:00",
