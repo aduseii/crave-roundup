@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1571,6 +1571,10 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/rupauls-drag-race-season-19-trailer-guest-judges-hilary-duff-mtv/": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/drag-race-19.jpg"
+},
+"og:https://www.thewrap.com/creative-content/tv-shows/seth-meyers-melania-trump-work-ethic-opposites-attract/": {
+"at": "2026-12-16T14:49:38+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/12/seth-meyers-trump-couple.jpg"
 },
 "og:https://www.thewrap.com/creative-content/tv-shows/seth-meyers-monologue-refuses-trump-jokes/": {
 "at": "2026-12-11T17:39:34+00:00",
@@ -15765,8 +15769,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -21977,8 +21981,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:34:59+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23517,6 +23521,27 @@
 "tags": [],
 "title": "‘Plastic Looking Graphics’: The Simpsons Hit & Run Remaster Isn’t Winning Over Fans"
 },
+"43e42f805d71": {
+"first_seen": "2026-12-16T14:49:02+00:00",
+"id": "43e42f805d71",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/seth-meyers-melania-trump-work-ethic-opposites-attract/",
+"outlet": "TheWrap",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-16T14:48:54+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The NBC host immediately doubted it though",
+"tags": [],
+"title": "Seth Meyers Marvels at Melania Trump’s Purported Work Ethic: ‘Guess Opposites Do Attract!’"
+},
 "43ff47acbe74": {
 "first_seen": "2026-12-10T22:00:16+00:00",
 "id": "43ff47acbe74",
@@ -23991,8 +24016,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -50456,6 +50481,29 @@
 "tags": [],
 "title": "How Lee Mack Reset His Health and Fitness at 58: Yoga, Core Work and Trying to 'Feel Better'"
 },
+"977c0ee18014": {
+"first_seen": "2026-12-16T14:49:02+00:00",
+"id": "977c0ee18014",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/the-voice-kyle-davis-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326683/the-voice-kyle-davis-future-plans-music-real-estate-kelly-clarkson-interview/",
+"outlet": "TV Insider",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-16T14:44:41+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The third place finalist dishes on his future plans, performing with Kelly Clarkson, and more. Kyle Davis was working in real estate in Virginia when he auditioned for The Voice and received a four-chair turn from Kelly Clarkson, Riley Green, Queen Latifah, and Adam Levine.",
+"tags": [
+"Interview"
+],
+"title": "‘The Voice’: Kyle Davis Reveals Music Plans & If He’ll Return to Real Estate Career"
+},
 "979c1ae1af99": {
 "first_seen": "2026-12-14T19:00:17+00:00",
 "id": "979c1ae1af99",
@@ -55243,6 +55291,30 @@
 "summary": "",
 "tags": [],
 "title": "Orlando Brown Jr. Has Unique Perspective On Chiefs Vs. Bengals"
+},
+"a782921a067b": {
+"first_seen": "2026-12-16T14:49:02+00:00",
+"id": "a782921a067b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbjR1SU9oMGNkT3ZhU292MW05UUhDSGhSUVc1emJ3QW9zNmZSQVRyelo3Wl9mSDZyUnpUckd4bk8weVFjazZURTE3ZFlTNFplM0JzeXVuQ1lTcjBiWElkTkUzd1h3cjlpaVlvaUd1QUpQT2NFZEpvM1hDSGNrSzl4RWF3bVJfakxXaDU3TjR3c2M5Nk15cXpCMC02LU1HSXQ2WE5jWFBXcV9TX3hIaTdRNWt2WjJxMEVOMUxfdDJCRGdNcEN0OWNpRnUzZDhyWHNOaEoza2hDZG1zcWh1?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T14:43:23+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate Reveals She Is ‘Screaming in Pain Every Single Day’ After MS Misdiagnosis, and Wishes Doctors Would Stop Dismissing Her"
 },
 "a7979fa219a0": {
 "first_seen": "2026-12-10T17:30:14+00:00",
