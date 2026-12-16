@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2651,6 +2651,10 @@
 "tmdbtv:the army show": {
 "at": "2026-12-13T06:37:58+00:00",
 "u": "https://image.tmdb.org/t/p/w500/mgx80XyRJS5IRdDgOVmgPCBUXk9.jpg"
+},
+"tmdbtv:the bear": {
+"at": "2026-12-16T08:34:39+00:00",
+"u": "https://image.tmdb.org/t/p/w780/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg"
 },
 "tmdbtv:the chicago teddy bears": {
 "at": "2026-12-10T06:35:54+00:00",
@@ -10588,7 +10592,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15897,7 +15901,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16504,6 +16508,28 @@
 "summary": "",
 "tags": [],
 "title": "‘The Voice’ Finale, The Magi’s Journey, a ’30 Rock’ Reunion, a Perilous ‘CIA’ Mission"
+},
+"2aa57bdd617e": {
+"first_seen": "2026-12-16T08:34:06+00:00",
+"id": "2aa57bdd617e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51UlRWRWRUa0lnejh4VzljNUg2M2R0bnJ2d3JnVDBreTU3Qy1QVHJrdVZHQzB2NVVCeTctQ3hod2N6dGR1cmw1aktYdjVTMXNHY1l5QVJQUW5IekZfbUNobk5YS2ptaS1p?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-16T05:00:00+00:00",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Bear"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'The Bear' Season 4 fails Tina"
 },
 "2ae71bfa074b": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -22389,8 +22415,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32190,7 +32216,7 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T10:03:32+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33924,8 +33950,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35148,7 +35174,7 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-15T16:08:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37299,7 +37325,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-15T11:16:58+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44096,8 +44122,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T19:42:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -44657,7 +44683,7 @@
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aSGJvZVVoMGJzb3pEQWJVeUxKV3VCTjdUWWgzUU96UFFJOFpTSEJmdXExUzM4dG5mc0VIZURRd2lCTjM5bGo0X2g1UG1ycllRWW0wR3RkS252aVZWZEpxVUxRXzA5eThoWUpzakNzb2hEWURUWGhNQU45NWp0QQ?oc=5",
 "outlet": "Mashable",
 "people": [],
-"published": "2026-12-14T03:04:39+00:00",
+"published": "2026-12-16T05:00:00+00:00",
 "query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
@@ -46935,7 +46961,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48684,7 +48710,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49872,27 +49898,6 @@
 "summary": "",
 "tags": [],
 "title": "Rob Lowe Breaks Silence After Niece Fiona’s Death at 13: ‘We Face That Tragedy as a Family’"
-},
-"98e0570fe54c": {
-"first_seen": "2026-12-09T08:30:16+00:00",
-"id": "98e0570fe54c",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/bad-monkey-john-malkovich-season-2-episode-2-1014x570.png",
-"kind": "article",
-"link": "https://www.tvinsider.com/1307920/bad-monkey-episode-2-season-2-andrew-yancy-animal-vigilante-bill-lawrence/",
-"outlet": "TV Insider",
-"people": [
-"Bill Lawrence"
-],
-"published": "2026-12-09T08:00:51+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Bill Lawrence explains why Yancy has more to lose in Season 2. When we last left Andrew Yancy (Vince Vaughn), the former detective was still relegated to the glamorous world of restaurant health inspections when he witnessed the murder of mob fixer Ronnie (Josh Hopkins).",
-"tags": [],
-"title": "‘Bad Monkey’ Episode 2: Yancy Lands in John Malkovich’s Crosshairs as Caitlin Courts Chaos"
 },
 "98f0dde2ebb9": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -52826,7 +52831,7 @@
 "Eric McCormack"
 ],
 "published": "2026-12-15T13:41:59+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62108,7 +62113,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71135,8 +71140,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T17:00:20+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
