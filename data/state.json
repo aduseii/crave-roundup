@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -21677,29 +21677,6 @@
 "tags": [],
 "title": "Neil Patrick Harris Through the Years"
 },
-"3c60d607a574": {
-"first_seen": "2026-12-09T12:30:14+00:00",
-"id": "3c60d607a574",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/edited-image-25.webp?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2241396-jesse-eisenberg-cheeky-response-taylor-swift-golden-globe-race",
-"outlet": "ComingSoon",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-09T12:14:11+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Jimmy Kimmel Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Jesse Eisenberg recently spoke about being nominated alongside Taylor Swift at the Golden Globes. The director recently discussed their respective nominations during an appearance on Jimmy Kimmel Live, joking that the singer might be “worried” about competing against him.",
-"tags": [],
-"title": "Jesse Eisenberg Thinks Taylor Swift Is ‘Worried’ About Being Nominated Against Him at Golden Globes"
-},
 "3c76bfc4f1a5": {
 "first_seen": "2026-12-09T17:30:16+00:00",
 "id": "3c76bfc4f1a5",
@@ -37790,9 +37767,9 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHQ1c3p1VkhPT2VFakd1ckJIcWpsSWlkWjQ1MVB3NEl3TDM5TzV6anhPQ1BORUpWTTM4NWdDOUliUnF1cDFRUEtUTUdIRFlLVHI1aVRqV2MteExUbnVOMEJMOU5lbjV2OXdiTExzWFdRYUFTWmlRZXBNa3FjZ3VncXZ6eDNYZGhRNmtpYWQ3QVRLdTM2cmc?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-16T12:14:28+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"published": "2026-12-16T12:13:39+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42129,7 +42106,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-16T02:30:39+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55609,7 +55586,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-15T18:50:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60518,8 +60495,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
