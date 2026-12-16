@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2495,6 +2495,10 @@
 "tmdbtv:i dream": {
 "at": "2026-12-15T06:36:29+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sZneIENENpsUa1oFulwhl44fTa4.jpg"
+},
+"tmdbtv:i love lucy": {
+"at": "2026-12-16T13:35:53+00:00",
+"u": "https://image.tmdb.org/t/p/w780/5tGYbT3irV4ZuO7M65HewlVT6fx.jpg"
 },
 "tmdbtv:i'm alan partridge": {
 "at": "2026-12-16T06:40:13+00:00",
@@ -10699,7 +10703,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16053,7 +16057,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22682,8 +22686,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35624,7 +35628,7 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-15T16:08:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44750,8 +44754,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T19:42:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45501,6 +45505,28 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Refuses to Joke About Trump in Monologue: ‘Don’t Want to Bum Everybody Out’ Today"
+},
+"88dd61f1617f": {
+"first_seen": "2026-12-16T13:35:22+00:00",
+"id": "88dd61f1617f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JTl9HZG9Da0RrbHhLa3lpS3hjeG9iSzV0blBEVkRYUVYtc05LcmpwWXlpeldKdENJTmFfQU1OaGpMMmozOHJ4S1NLTmxjV2ZLcm5Ha1pYQWRQcGY5RU1oRHYxQnZiYk1lVFl5TVhyYUtKcXZf?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [],
+"published": "2026-12-16T12:16:00+00:00",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘I Love Lucy’ Fans, CBS Is Airing a 75th Anniversary Special This Week, What to Expect"
 },
 "88e73e395789": {
 "first_seen": "2026-12-16T07:18:34+00:00",
@@ -48641,7 +48667,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49336,7 +49362,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53547,7 +53573,7 @@
 "Eric McCormack"
 ],
 "published": "2026-12-15T13:41:59+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72338,8 +72364,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T17:00:20+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
