@@ -1435,7 +1435,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3640,7 +3640,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15848,8 +15848,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24143,8 +24143,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34878,8 +34878,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53710,7 +53710,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62168,6 +62168,28 @@
 "tags": [],
 "title": "‘Bridgerton’ Star Nicola Coughlan Makes Rare Confession About Her Age-Gap Romance"
 },
+"bca7e3f62771": {
+"first_seen": "2026-12-16T16:28:50+00:00",
+"id": "bca7e3f62771",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOazdzTUZXc3dLTHJZOGRUQjJyc0g3VktKYlludGpJRUtQWjFDZTRtYUIxTEM4eXVfYmZDXzBrSnB6eTFtdVJOVWR5XzFtYnc0WTVIam5WcmNyWUFsaWd3UHRKWkJLNlp3TThPeWxYcWNhNXRncDdiZ3dxYnZFdWVzTlpLWTdJVGpTYk5YZU80VnktZVlPUVdneWdZYWswcmY4RkRJ?oc=5",
+"outlet": "TV Insider",
+"people": [
+"Melissa Fumero"
+],
+"published": "2026-12-16T15:38:13+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Einstein’: Matthew Gray Gubler & Melissa Fumero Team up for Their First Case in New Photos"
+},
 "bccda27e13d3": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -66914,7 +66936,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Rob Lowe Spoke Out For The First Time About His 13-Year-Old Niece Fiona Lowe's \"Unimaginable\" Death"
+"title": "Rob Lowe Spoke Out For The First Time About His 13-Year-Old Niece’s “Unimaginable” And “Incomprehensible” Death"
 },
 "c9fb6463d1a5": {
 "first_seen": "2026-12-14T08:47:17+00:00",
@@ -76055,6 +76077,28 @@
 "tags": [],
 "title": "Taylor Sheridan Veterans’ New True Crime Thriller Is Officially a No. 1 Netflix Hit"
 },
+"e7152c5ae676": {
+"first_seen": "2026-12-16T16:28:50+00:00",
+"id": "e7152c5ae676",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaks5YXdJZ3hQckhLbi1PQ1E4OTd6dVdLaXRjT2NJQ1ZCQTl4ck5iSk9CQXlVQm5IRXQxTmQ2MjVHMWt2M1BKSkktVUdicnpxVE1vM3VKOWJkOE9HcXlWSGtPdE1qaTMyUHM1REE4eGFSNUx6SkQ1YzlRREg4S0xUYU5SZmNNYVZiZUE?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T15:58:55+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Chris Pratt’s The Terminal List Officially Sets First-Ever Physical Release"
+},
 "e72852ad5b79": {
 "first_seen": "2026-12-14T12:38:27+00:00",
 "id": "e72852ad5b79",
@@ -79086,7 +79130,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
