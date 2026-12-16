@@ -8,7 +8,6 @@
 "1c2530b7e739": "2026-12-11T17:33:27+00:00",
 "35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "405bb6139049": "2026-12-11T17:33:26+00:00",
-"46c7303450cb": "2026-12-09T18:00:40+00:00",
 "4a638856c243": "2026-12-11T23:57:30+00:00",
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
@@ -21,8 +20,6 @@
 "7ad676b15510": "2026-12-10T18:30:37+00:00",
 "7c203110d234": "2026-12-15T20:03:41+00:00",
 "7f3138843553": "2026-12-12T06:33:44+00:00",
-"8201e084cb41": "2026-12-09T18:00:40+00:00",
-"832ed38d980f": "2026-12-09T18:00:40+00:00",
 "865d92fe292d": "2026-12-14T17:52:10+00:00",
 "8d751982f67c": "2026-12-16T17:33:44+00:00",
 "8f34849ac082": "2026-12-12T17:33:32+00:00",
@@ -48,8 +45,7 @@
 "f257ebd28eec": "2026-12-10T19:00:45+00:00",
 "f2f37e3dfe9e": "2026-12-11T20:30:44+00:00",
 "f3d60c1aeb2f": "2026-12-16T17:33:44+00:00",
-"f8a274e74b26": "2026-12-16T16:57:30+00:00",
-"fc44bc4348c6": "2026-12-09T18:00:40+00:00"
+"f8a274e74b26": "2026-12-16T16:57:30+00:00"
 },
 "drafts": {
 "009bc9995924": {
@@ -316,12 +312,6 @@
 "model": "gemini-flash-latest",
 "text": "'Late Night' host Seth Meyers reacted to Melania Trump’s senior advisor claiming she is the hardest working person he knows and works seven days a week.\n\n“So I guess opposites do attract!” Meyers joked, before adding, “I don’t think either of them work that hard.” (via TheWrap)"
 },
-"46c7303450cb": {
-"at": "2026-12-09T18:05:14+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Saturday Night Live' star Kristen Wiig is set to star in the upcoming Netflix comedy series 'Cover'. The series follows a CIA desk clerk suffering from amnesia and has received a straight-to-series order. (via Variety)"
-},
 "472274c6cad3": {
 "at": "2026-12-14T17:40:52+00:00",
 "from_article": true,
@@ -549,12 +539,6 @@
 "from_article": true,
 "model": "gemini-3.7-flash",
 "text": "Anthropic CEO Dario Amodei says public figures are “fair game” for satire following his 'Saturday Night Live' impersonation, calling out tech figures for having \"thin skin\" when offended by media portrayals. (via Deadline)"
-},
-"832ed38d980f": {
-"at": "2026-12-09T18:03:28+00:00",
-"from_article": true,
-"model": "gemini-3.7-flash",
-"text": "Chris Kleckner has been cast in the title role of the upcoming Fox comedy series 'Mammoth'. The series hails from 'Modern Family' duo Chris Lloyd and Danny Zuker. (via Variety)"
 },
 "865d92fe292d": {
 "at": "2026-12-14T17:53:32+00:00",
@@ -1457,7 +1441,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10231,6 +10215,27 @@
 "tags": [],
 "title": "‘What a Downgrade’: Kristen Bell’s Amy Rose Gets Roasted Over Her Sonic 4 Makeover"
 },
+"1631c9393691": {
+"first_seen": "2026-12-16T18:05:18+00:00",
+"id": "1631c9393691",
+"image": "https://ew.com/thmb/BqwiOGHGzMc0GzWsYH05AFn0Hoo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/erin-murphy-bewitched-121626-cffa45afea44448399e5317cae8da33e.jpg",
+"kind": "article",
+"link": "https://ew.com/bewitched-star-erin-murphy-shares-pic-with-fellow-60s-70s-child-actors-12386019",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-16T17:56:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Bewitched"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nostalgic TV lovers in the comments knew exactly who Murphy’s pals were.",
+"tags": [],
+"title": "“Bewitched” star Erin Murphy challenges fans to name her fellow ’60s and ’70s child stars: ‘Did you grow up watching us?’"
+},
 "163fb1f36eec": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "163fb1f36eec",
@@ -10486,7 +10491,7 @@
 "Phylicia Rashad"
 ],
 "published": "2026-12-16T16:50:34+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15457,29 +15462,6 @@
 "summary": "Plus, what could be next if the comedy returns. The Scrubs revival rang in its second season finale with a very special holiday episode, “My Wonderful Life,” which saw J.D. (Zach Braff) stretch his skills with a little help from mentor Doctor Cox (John C. McGinley).",
 "tags": [],
 "title": "‘Scrubs’ Star Zach Braff Breaks Down J.D. & Elliot’s Finale Twist Ending,  What’s Next?"
-},
-"2660d2afa6fc": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "2660d2afa6fc",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/06/Timothee-Chalamet-in-Dune.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/trailers/2241603-timothee-chalamet-selena-gomez-not-alone-trailer",
-"outlet": "ComingSoon",
-"people": [
-"Selena Gomez"
-],
-"published": "2026-12-09T17:54:03+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Timothée Chalamet and Selena Gomez are witnessing extraterrestrial visitors in the Not Alone trailer.",
-"tags": [
-"Trailer"
-],
-"title": "Not Alone Trailer: Timothée Chalamet & Selena Gomez Meet Aliens in New Sci-Fi Blockbuster Movie"
 },
 "2668034166e8": {
 "channel_kind": "talk",
@@ -23858,29 +23840,6 @@
 "tags": [],
 "title": "Zendaya, Anya Taylor-Joy, Timothée Chalamet's Dune 3 Press Tour Looks"
 },
-"46c7303450cb": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "46c7303450cb",
-"image": "https://variety.com/wp-content/uploads/2026/12/Kristen-Wiig-Karrie-Crouse-Cover.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/kristen-wiig-netflix-comedy-series-cover-a24-1236969978/",
-"outlet": "Variety",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-09T17:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kristen Wiig is set to lead the comedy series “Cover,” which has received a straight-to-series order at Netflix, Variety has learned exclusively. The official logline for the show states, “Bleeding from the head and suffering from amnesia, a seemingly unremarkable wife, mother and CIA desk clerk...",
-"tags": [
-"Casting"
-],
-"title": "Kristen Wiig to Star in Netflix Comedy Series ‘Cover’ From A24, Karrie Crouse (EXCLUSIVE)"
-},
 "46c8a41ef894": {
 "first_seen": "2026-12-16T12:08:31+00:00",
 "id": "46c8a41ef894",
@@ -24089,7 +24048,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T15:44:07+00:00",
-"query": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33892,8 +33851,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38005,27 +37964,6 @@
 "summary": "",
 "tags": [],
 "title": "What Sabrina Carpenter's Exes Really Think About Her"
-},
-"723fe11b5caf": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "723fe11b5caf",
-"image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2300229298.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/kristen-wiig-cia-comedy-series-cover-netflix-1237245757/",
-"outlet": "Deadline TV",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-09T17:57:08+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Netflix has handed a straight-to-series order for a new comedy starring Kristen Wiig. The streamer has greenlit Cover, which comes from Westworld writer Karrie Crouse, who recently joined the second season of Widow’s Bay, and I, Tonya director Craig Gillespie.",
-"tags": [],
-"title": "Kristen Wiig To Lead CIA Comedy ‘Cover’ For Netflix"
 },
 "72446658c928": {
 "first_seen": "2026-12-14T16:15:48+00:00",
@@ -42846,30 +42784,6 @@
 "tags": [],
 "title": "M*A*S*H (1972)"
 },
-"8201e084cb41": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "8201e084cb41",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY1gtR2JXblJadUh2U2lDY1BBRERSZ084MEtYa1BmN1ExRm52RThXNTV2czBPcjZRSnBIWV9GTmxacl9GYnhUOUxHdkluWjcyTkhtTEl4QWI1aGlrek5zMmxsZkx5eVJVRFRES3hLNnJmNkJVLTlOYVBPcndLQ2xkZEp4dXo2aWdRRW80b0txQUJSYXM?oc=5",
-"outlet": "Variety",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-09T17:30:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
-],
-"title": "Kristen Wiig to Star in Netflix Comedy Series ‘Cover’ From A24, Karrie Crouse (EXCLUSIVE)"
-},
 "820886b08ebe": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -43137,29 +43051,6 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet Shares Never-Before-Seen Video From First ‘Dune’ Read-Through With Zendaya in 2019"
-},
-"832ed38d980f": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "832ed38d980f",
-"image": "https://variety.com/wp-content/uploads/2026/12/Chris-Kleckner-e1796837918410.png",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/fox-comedy-series-mammoth-cast-tony-kleckner-1236970162/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-09T17:46:47+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Modern Family"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Chris Kleckner is set to play the title role in the upcoming Fox comedy series “Mammoth,” Variety has confirmed. The series was greenlit at the broadcaster back in September. It hails from the “Modern Family” duo Chris Lloyd and Danny Zuker. The show, which is based on the original BBC Studios U.K.",
-"tags": [
-"Casting"
-],
-"title": "Fox Comedy Series ‘Mammoth’ Casts Tony Kleckner in Lead Role"
 },
 "833f2ff0e9c6": {
 "first_seen": "2026-12-15T11:43:05+00:00",
@@ -48644,7 +48535,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55279,8 +55170,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65851,8 +65742,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -77232,27 +77123,6 @@
 "tags": [],
 "title": "Late Night with Conan O'Brien (1993)"
 },
-"f017601c4f20": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "f017601c4f20",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Russell-Crowe.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2241654-russell-crowe-comedy-the-nice-guys-new-movie-jason-segel",
-"outlet": "ComingSoon",
-"people": [
-"Jason Segel"
-],
-"published": "2026-12-09T17:42:23+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Russell Crowe is making a comedy comeback with Jason Segel after The Nice Guys. According to an exclusive Deadline report, Crowe and Segel are teaming up for Salty Dogs. The movie, which is yet to enter production, will be directed by Derrick Borte.",
-"tags": [],
-"title": "Russell Crowe Ventures Back Into Comedy After The Nice Guys for New Movie With Jason Segel"
-},
 "f024e6b15ed1": {
 "first_seen": "2026-12-16T17:30:15+00:00",
 "id": "f024e6b15ed1",
@@ -79163,6 +79033,27 @@
 "tags": [],
 "title": "Bengals Week 14 Stock Report: Bryan Cook, Dexter Lawrence II Rise; Orlando Brown Jr. Falls"
 },
+"f5aa587f1775": {
+"first_seen": "2026-12-16T18:05:18+00:00",
+"id": "f5aa587f1775",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/untitled-design-12.jpg",
+"kind": "article",
+"link": "https://screenrant.com/every-k-drama-series-netflix-2027/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-16T18:00:19+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Netflix K-drama fans are going to have an excellent 2027 with a range of series, from dark sci-fi thrillers to romantic comedies, releasing next year.",
+"tags": [
+"Streaming"
+],
+"title": "Every K-Drama Coming To Netflix In 2027"
+},
 "f5ae9300ddd5": {
 "first_seen": "2026-12-15T06:30:25+00:00",
 "id": "f5ae9300ddd5",
@@ -80845,28 +80736,6 @@
 "summary": "",
 "tags": [],
 "title": "Mark-Paul Gosselaar And Amy Smart Starred In A Groundhog Day-Style TV Christmas Movie"
-},
-"fc44bc4348c6": {
-"first_seen": "2026-12-09T18:00:14+00:00",
-"id": "fc44bc4348c6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbk5RUUlCeGZtcTBGSWJFdjBnazFtTDVvYU1VaTZsZkJqX2RzOU55QkdyVC1acVBFMy0xM1hUSmtfUDdpSklyVWQxRjhQbW9DeFVESUhHd3FXemc5N3p5OHJtUkZDWWhDNXdSbFI3N3RFOVZtMVN4T0hXSE5vNVNGeUZkWk5GYUZubEZfdm4zM3FsZFE?oc=5",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-09T17:46:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
-],
-"title": "Fox Comedy Series ‘Mammoth’ Casts Tony Kleckner in Lead Role"
 },
 "fc56595f0b81": {
 "first_seen": "2026-12-10T06:30:13+00:00",
