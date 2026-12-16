@@ -7,6 +7,7 @@
 "0fd9261ec362": "2026-12-11T23:00:43+00:00",
 "1b39dac32503": "2026-12-10T18:30:37+00:00",
 "1c2530b7e739": "2026-12-11T17:33:27+00:00",
+"2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
 "35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "405bb6139049": "2026-12-11T17:33:26+00:00",
 "4a638856c243": "2026-12-11T23:57:30+00:00",
@@ -267,6 +268,12 @@
 "from_article": false,
 "model": "gemini-3.7-flash",
 "text": "The cast of 'The Office' reunited at NBC100. (via Yahoo)"
+},
+"2b92aa74e1c4": {
+"at": "2026-12-16T20:46:45+00:00",
+"from_article": false,
+"model": "gemini-flash-latest",
+"text": "Disney+’s dark ‘Riverdale’ reboot has confirmed more ‘Sabrina the Teenage Witch’ characters. (via ScreenRant)"
 },
 "2d80efe414f1": {
 "at": "2026-12-11T17:38:26+00:00",
@@ -1499,7 +1506,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2680,6 +2687,10 @@
 "tmdbtv:running point": {
 "at": "2026-12-14T02:56:36+00:00",
 "u": "https://image.tmdb.org/t/p/w780/xY3RLTXgV0IHmyPAE97p3ePWY1R.jpg"
+},
+"tmdbtv:sabrina the teenage witch": {
+"at": "2026-12-16T20:46:51+00:00",
+"u": "https://image.tmdb.org/t/p/w780/4PhaaA593zHfAyYUIXVWTih3qcD.jpg"
 },
 "tmdbtv:saturday night live": {
 "at": "2026-12-16T03:30:15+00:00",
@@ -9770,6 +9781,30 @@
 ],
 "title": "Zendaya Wears Archival McQueen at 'Dune' Premiere, Spurring Chalamet Edit"
 },
+"14199dcf56ba": {
+"first_seen": "2026-12-16T20:45:29+00:00",
+"id": "14199dcf56ba",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWQnh2T3pSVFRaNU42U180M2xidVQ4T3J0OXVWQUFUSUx2dVVRVUtzcFBHWFJuYlQ1ajB5SmJFVDVNVkxXYXZsOVlmamZhQQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-16T17:51:59+00:00",
+"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Studio"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer"
+],
+"title": "‘The Studio’ season 2 teaser trailer sees Seth Rogen return to the chaos of Hollywood"
+},
 "144cd5c81dcd": {
 "first_seen": "2026-12-15T20:19:02+00:00",
 "id": "144cd5c81dcd",
@@ -10801,7 +10836,7 @@
 "Phylicia Rashad"
 ],
 "published": "2026-12-16T16:50:34+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16514,7 +16549,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17412,6 +17447,30 @@
 "Interview"
 ],
 "title": "Seth Rogen Says 'The Studio' Season 2 Will Acknowledge Late Catherine O'Hara's Death: 'We Are a Little Anchorless'"
+},
+"2b92aa74e1c4": {
+"first_seen": "2026-12-16T20:45:29+00:00",
+"id": "2b92aa74e1c4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0tfRFltMmtfaWUwYktGZEg0clpYQXlJMi00dkVuTjdLWEtodWhrS2dDUWxNSklFZHEtVEMySm5vaGo1NmVVNHljMWo0U3l0a0pxZDlfLWp1YTZVRlU4UklrMG11b1VNLUdrcE5Rb3pkYldBT0cxMFVMSnpHcjFUNXRkU05aQWJDM2djbW8yX1hkZkczSTNXOEplbTYxR0YtLUpJ?oc=5",
+"outlet": "ScreenRant",
+"people": [],
+"published": "2026-12-16T20:43:43+00:00",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Sabrina the Teenage Witch"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Disney+’s Dark Riverdale Reboot Confirms More Sabrina The Teenage Witch Characters"
 },
 "2ba1124ecbca": {
 "first_seen": "2026-12-15T22:45:24+00:00",
@@ -24810,7 +24869,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T15:44:07+00:00",
-"query": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30441,8 +30500,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T18:39:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48532,6 +48591,28 @@
 "tags": [],
 "title": "‘SNL’ Host Robert De Niro Channels ‘Taxi Driver’ in Gonzo Opening Monologue"
 },
+"90e7de6f7a37": {
+"first_seen": "2026-12-16T20:45:29+00:00",
+"id": "90e7de6f7a37",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRk95elo0Sm9BdXlYUFV0U0NVUmtfZnlxX3U1RDJxY3lWNXFCWDFVQnZrelFUX2xpRDMyeWd5b2pYQ2k1N1ctd0VDc0xkSU9vQVNBcmk4VVdkc1hBZFpDNk1jVmI4Umk0OWJYX1ozaVdnT2g2R3BLZ1oxYjJCMW82N2ZMaWpjVUZtWmlZZ1lSMzVPUjh0TEhIZEFSUDU5NVZZV01RWHhXQUJMY3p4QWVoQThZMjQ4U1JQN1Z1OW5aMkozaVdJN2pTRjM0OUxPQXVPTXdhYUw0NndBWDExY19BOGZXZ3JzNU9DZS1vOGhPdHd6MUtmQ2xaVzVYMUZMOHRNNGxJWQ?oc=5",
+"outlet": "Page Six",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-16T18:53:00+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mindy Kaling shares rare pic of her 3 kids as she celebrates daughter Katherine's 9th birthday"
+},
 "91278210d50b": {
 "first_seen": "2026-12-15T17:30:16+00:00",
 "id": "91278210d50b",
@@ -49326,7 +49407,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50044,7 +50125,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64023,6 +64104,28 @@
 "tags": [],
 "title": "Richard Ayoade to host new panel show where comedians battle ridiculous true stories"
 },
+"c249aa591e7a": {
+"first_seen": "2026-12-16T20:45:29+00:00",
+"id": "c249aa591e7a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVpRRjJyUlR1OWdUUThyWUJwTDgxbHBORjhPOWREc2t5bGh0SWFjcU8ya1dlYklpSVJyM1o5T1lobGV3UVVhQWlpYzJKeUFTejNYQXVFZmlIWDBYclRRdFZrNFA0a3kyTHBjSV9lT3p1RmVBTWJEeHRLZV9qRVRBTzZwMTJ0bGVsLUhuTGM2di1RSkxZTkVHWGo1WEJJc2RWVnNKM9IBqgFBVV95cUxPR1hObVZ6V2x3aDBjeUFHNjQzV2VZcWtLNmtkTldFcWhVSXVhYzBRZXg5aUQ5bHRsb3h6dGc0WThPMEltMm9nTUZaaVB3RzVPUFFYWFBieWo5S2s0d0h6OUhFdm1HOXdoaGUycEVYMVVicGxrM2toR3M3cFhUSk9QaFJzNUdrdDdiYXQ2UmtTMGhRdmgzeTFma1hJZ0FPVnFWVWFMa3pUa0tlQQ?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [],
+"published": "2026-12-16T19:18:55+00:00",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'I Love Lucy' celebrates its 75th birthday with a CBS special, 2 episodes and, of course, chocolate"
+},
 "c251e500e189": {
 "first_seen": "2026-12-16T12:48:42+00:00",
 "id": "c251e500e189",
@@ -64896,6 +64999,28 @@
 "Interview"
 ],
 "title": "Nick Cannon Says He and Mariah Carey Are 'Closer' Than Ever: '1 of a Kind Love'"
+},
+"c4a89495cf5f": {
+"first_seen": "2026-12-16T20:45:29+00:00",
+"id": "c4a89495cf5f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaUxnQnIxNzZmeGRrZ09pNVNFWHRlN0IzQXhwa0txYUJrRXNlS1hraDRUTHJQcm5ZYzdzdkZBZzZlU1poVEdra2lKVHVOZmNSY013S1Y2U1BCaUlpZUFZeHVsTkFYbVd2MGctRGN0Z2dINUdPR1lhWms0clh5T1J2cUp6SVZmSFlMRGxmMTZjNTd1RWZBWEllUkJ3?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:43:59+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Staying at ABC Through 2028, With Budget Cuts"
 },
 "c4becc6aab63": {
 "first_seen": "2026-12-16T16:36:57+00:00",
@@ -75478,11 +75603,11 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "Jimmy Kimmel will stay at ABC for at least another season, The Disney-owned network will keep “Jimmy Kimmel Live” on the air through at least the end of the 2027-2028 season, according to a person familiar with the matter, extending the comic’s one-year deal. Still, there will be some cost cuts.",
+"summary": "Jimmy Kimmel will stay at ABC for at least another season. The Disney-owned network will keep “Jimmy Kimmel Live” on the air through at least the end of the 2027-2028 season, according to a person familiar with the matter, extending the comic’s one-year deal. Still, there will be some cost cuts.",
 "tags": [
 "Renewal"
 ],
-"title": "Jimmy Kimmel Renewed on ABC Through 2028, But Summer Hosts Cut"
+"title": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut"
 },
 "e47d6f94f4ce": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -77400,8 +77525,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
