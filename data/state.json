@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1835,6 +1835,10 @@
 "tmdbperson:fran drescher": {
 "at": "2026-12-13T06:37:43+00:00",
 "u": "https://image.tmdb.org/t/p/w300/6IQlygYDyxuIRD5j9lPluknYoJp.jpg"
+},
+"tmdbperson:garret dillahunt": {
+"at": "2026-12-16T14:08:57+00:00",
+"u": "https://image.tmdb.org/t/p/w300/7wHWTkIhre0j9L9CY2t5VVwg630.jpg"
 },
 "tmdbperson:george o. gore ii": {
 "at": "2026-12-15T06:36:30+00:00",
@@ -22779,8 +22783,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -29406,6 +29410,27 @@
 "summary": "",
 "tags": [],
 "title": "‘The Voice’ Co-Stars Keke Palmer & Queen Latifah Both Set to Host Awards Shows in 2027"
+},
+"550c9f8d935e": {
+"first_seen": "2026-12-16T14:08:22+00:00",
+"id": "550c9f8d935e",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/brittany-bell-nick-cannon-kids-1014x570.jpeg",
+"kind": "article",
+"link": "https://www.tvinsider.com/swooon/1326462/nick-cannon-brittany-bell-together-kids-relationship-history/",
+"outlet": "TV Insider",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-16T14:00:53+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Brittany Bell will not be appearing in 'Raising the Cannons.'. While it's not a surprise that Mariah Carey isn't involved with Nick Cannon's baby mama drama reality TV series, fans were surprised to hear that Brittany Bell wouldn't be joining the cast either.",
+"tags": [],
+"title": "Are Nick Cannon & Brittany Bell Together? Their Relationship Status, Kids & More"
 },
 "5523b55bc26b": {
 "channel_kind": "outlet",
@@ -80718,7 +80743,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82772,6 +82797,28 @@
 "summary": "",
 "tags": [],
 "title": "The ladies of 'The Office' reunite onstage at the NBC 100 celebration"
+},
+"ffe33b0fd754": {
+"first_seen": "2026-12-16T14:08:22+00:00",
+"id": "ffe33b0fd754",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HNEpmQVJOdWhycmluWkVDVlQ2aHEwNmtaa043ZTA2UjNobjdtaDNmTTJ1TkxGQnIxZHdrY3BzdmlQenhaSE54X1NJZnlqaG1ZX3FwYVo2NjF2UVJmNXVWbEowU2ZuRi1lZmQ5WEpkWlRCQQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Garret Dillahunt"
+],
+"published": "2026-12-16T02:30:44+00:00",
+"query": "\"Ethan Suplee\" OR \"Jason Lee\" OR \"Jaime Pressly\" OR \"Martha Plimpton\" OR \"Garret Dillahunt\" OR \"Lucas Neff\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Garret Dillahunt"
 },
 "ffe8b0100948": {
 "first_seen": "2026-12-15T17:30:16+00:00",
