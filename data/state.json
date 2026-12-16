@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -15386,29 +15386,6 @@
 "tags": [],
 "title": "Don Toliver - E85 | Behind the Song"
 },
-"25f3413a70ba": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "25f3413a70ba",
-"image": "",
-"kind": "article",
-"link": "https://www.indiewire.com/awards/results/melissa-mccarthy-carol-burnett-award-2027-golden-eve-1235234637/",
-"outlet": "IndieWire",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-09T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "McCarthy and Stallone are the 2027 recipients of the Golden Globes' Carol Burnett Award and DeMille Award, respectively. Their “Golden Eve” ceremony will air on CBS on Tuesday, January 5, 2027.",
-"tags": [
-"Casting"
-],
-"title": "Melissa McCarthy to Receive Carol Burnett Award, Joins Sylvester Stallone as 2027 ‘Golden Eve’ Honoree"
-},
 "25f9fd1edab9": {
 "first_seen": "2026-12-15T03:57:42+00:00",
 "id": "25f9fd1edab9",
@@ -17517,27 +17494,6 @@
 "tags": [],
 "title": "#Trump gave golf clubs to all the world leaders at the G20 Summit. #FallonTonight"
 },
-"2d7ec6c271f0": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "2d7ec6c271f0",
-"image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-5-1.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/melissa-mccarthy-golden-globes-carol-burnett-award-1236969648/",
-"outlet": "Variety",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-09T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Melissa McCarthy will be honored with the Golden Globes’ 2027 Carol Burnett Award. McCarthy will receive the award during the Globes-themed “Golden Eve” special, set to air Jan. 5, 2027, at 8 p.m. ET on CBS and Paramount+.",
-"tags": [],
-"title": "Melissa McCarthy to Receive the Golden Globes’ 2027 Carol Burnett Award"
-},
 "2d80efe414f1": {
 "first_seen": "2026-12-11T15:30:17+00:00",
 "id": "2d80efe414f1",
@@ -18087,27 +18043,6 @@
 "Interview"
 ],
 "title": "Zendaya Reveals the Secret Behind Her Show-Stopping Red Carpet Poses"
-},
-"2fa6540c3b68": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "2fa6540c3b68",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/golden-globes-2027-melissa-mccarthy-carol-burnett-award-1236772399/",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-09T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The award will be presented during the 'Golden Eve' special on Jan. 5, 2027.",
-"tags": [],
-"title": "Golden Globes: Melissa McCarthy to Receive Carol Burnett Award"
 },
 "2fb53f1d6daf": {
 "first_seen": "2026-12-16T04:56:30+00:00",
@@ -22817,8 +22752,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30252,29 +30187,6 @@
 "Interview"
 ],
 "title": "Drew Carey Reveals How He Handled a Big Wheel Malfunction During the First Live Broadcast of ‘The Price Is Right’"
-},
-"572d6e66b791": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "572d6e66b791",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/movies/sonic-the-hedgehog-4-trailer/",
-"outlet": "TheWrap",
-"people": [
-"Kristen Bell"
-],
-"published": "2026-12-09T14:43:58+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Kristen Bell joins as Amy for the live-action animation franchise’s Imax debut in March 2027",
-"tags": [
-"Trailer"
-],
-"title": "‘Sonic the Hedgehog 4’ Rewrites History in Time-Bending New Trailer"
 },
 "5755bd099380": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -40678,6 +40590,29 @@
 ],
 "title": "Billy Ray Cyrus’ Girlfriend Elizabeth Hurley and Ex-Wife Tish First Met at Miley’s Wedding, Daughter Brandi Says: ‘Seating Arrangement Was Planned Strategically’"
 },
+"77f32fc19a8b": {
+"first_seen": "2026-12-16T15:00:28+00:00",
+"id": "77f32fc19a8b",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/2_52270f.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/trailers/2245577-tj-miller-bo-burnham-funny-the-documentary-trailer-release-date",
+"outlet": "ComingSoon",
+"people": [
+"Kumail Nanjiani"
+],
+"published": "2026-12-16T15:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "ComingSoon is excited to debut the trailer for Funny: The Documentary, which features T.J. Miller, Bo Burnham, and other top comedians. Freestyle Digital Media has also revealed the comedy documentary will debut on VOD, digital HD internet, DVD, cable, and satellite platforms starting January 15,...",
+"tags": [
+"Trailer"
+],
+"title": "T.J. Miller, Bo Burnham, & Kumail Nanjiani Feature in Funny: The Documentary Trailer | Exclusive"
+},
 "78148a96e183": {
 "first_seen": "2026-12-14T22:18:14+00:00",
 "id": "78148a96e183",
@@ -44269,27 +44204,6 @@
 "Awards"
 ],
 "title": "Miley Cyrus Has the Best Reaction to First-Ever Emmy Nomination for Hannah Montana Special"
-},
-"83ad1f1c0934": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "83ad1f1c0934",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-942066832-Kelly-Rizzo-Brought-Boyfriend-Breckin-Meyer-to-Husband-Bob-Saget-Grave.jpg",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-news/news/kelly-rizzo-brought-breckin-meyer-to-bob-sagets-grave/",
-"outlet": "Us Weekly",
-"people": [
-"Bob Saget"
-],
-"published": "2026-12-09T08:18:51+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kelly Rizzo reached an emotional milestone in her three-year relationship with Breckin Meyer. Bob Saget’s widow, 47, revealed on the Monday, December 7, episode of the late night talk show Good Night With Ben Gleib, that Meyer, 52, recently accompanied her to visit her late husband’s grave.",
-"tags": [],
-"title": "Kelly Rizzo Brought Boyfriend Breckin Meyer to Husband Bob Saget's Grave"
 },
 "83bdc05dfea6": {
 "first_seen": "2026-12-14T15:05:31+00:00",
@@ -48875,6 +48789,26 @@
 "Interview"
 ],
 "title": "Larry David Reveals How His 'Curb Your Enthusiasm' Character Mirrors Real-Life Thoughts"
+},
+"92d5f1f9982e": {
+"first_seen": "2026-12-16T15:00:28+00:00",
+"id": "92d5f1f9982e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUVhDN2ZZaU5RemRsSXNiRk1zLWUtbVYtaERTTC1xdGM4V3lPVERfUUFZS3dVNzRjVGpzQVk2QzBCTXk4SF91emdKelFCUXZXNXF6dXY2eDE2YWR0Y2Y3UVBzaGZpWU1leVVSWC02ZHZqdmNJTy1aeXcxVUJZcmxhTnBBNWxmZnlFdEpuZkt3Vi1EMkQtU005TUQ5TGFpaFh0OEVUTXVn?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-15T18:00:00+00:00",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "2026's Best Comedy Series Finally Gets The Mockumentary Format Right"
 },
 "92dbd71d9fed": {
 "first_seen": "2026-12-10T01:30:14+00:00",
@@ -57364,29 +57298,6 @@
 "summary": "",
 "tags": [],
 "title": "Meet Melissa McCarthy’s Husband: Comedian, Director and Dad of Two, Ben Falcone"
-},
-"aed7c2a84901": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "aed7c2a84901",
-"image": "https://deadline.com/wp-content/uploads/2026/12/nick-frost_0-e1796809002987.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/nick-frost-harry-potter-hbo-dominic-mclaughlin-1237226588/",
-"outlet": "Deadline TV",
-"people": [
-"Nick Frost"
-],
-"published": "2026-12-09T15:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Nick Frost can remember the exact moment when he felt that Dominic McLaughlin had embodied Harry Potter in HBO’s adaptation of J.K. Rowling’s books. The Shaun of the Dead actor, who stars as Rubeus Hagrid in the television series, said he was watching McLaughlin’s performance on a screen when the...",
-"tags": [
-"Interview"
-],
-"title": "Nick Frost Reveals Moment He First Thought “That’s Harry Potter” When Watching Dominic McLaughlin"
 },
 "aedda959465e": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -74236,6 +74147,27 @@
 "tags": [],
 "title": "Why Mandy From Young Sheldon Looks So Familiar"
 },
+"e30cbfa3ad0c": {
+"first_seen": "2026-12-16T15:00:28+00:00",
+"id": "e30cbfa3ad0c",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/stick-season-2-owen-wilson-02.jpg",
+"kind": "article",
+"link": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-16T15:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ted Lasso"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "With only a few episodes remaining in Season 2, Apple TV has decided to renew Owen Wilson's golf comedy Stick for a third season. Here's what we know.",
+"tags": [],
+"title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale"
+},
 "e33cef30226d": {
 "channel_kind": "talk",
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -79248,27 +79180,6 @@
 "tags": [],
 "title": "Original Ted Star Was \"Insecure\" Returning For Seth MacFarlane's New Series After 11-Year Gap"
 },
-"f307e6ef685d": {
-"first_seen": "2026-12-09T15:00:13+00:00",
-"id": "f307e6ef685d",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/seth-meyers-predicts-trump-2028-presidential-debates/",
-"outlet": "TheWrap",
-"people": [
-"Seth Meyers"
-],
-"published": "2026-12-09T14:49:15+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"You know Trump won't be able to resist inserting himself,\" the NBC host says",
-"tags": [],
-"title": "Seth Meyers Predicts Trump Shows Up to 2028 Republican Presidential Debates ‘Just to F–k With Their Heads’"
-},
 "f31cce7b78c0": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -81092,7 +81003,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
