@@ -39,6 +39,7 @@
 "b842d9959a10": "2026-12-15T13:33:07+00:00",
 "ba094c5b76a2": "2026-12-09T17:33:28+00:00",
 "bf30fda159d3": "2026-12-11T02:00:36+00:00",
+"c2d69980e78b": "2026-12-16T16:46:27+00:00",
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
 "c9741282e107": "2026-12-16T10:09:59+00:00",
 "caf5fe6ca977": "2026-12-14T00:01:56+00:00",
@@ -779,6 +780,12 @@
 "model": "gemini-flash-latest",
 "text": "The cast of 'Parks and Recreation' reunited with Li’l Sebastian during NBC’s live 100th anniversary special, NBC100. (via Variety)"
 },
+"c2d69980e78b": {
+"at": "2026-12-16T16:49:41+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'iCarly' star Miranda Cosgrove has joined the cast of the upcoming AMC multi-cam sitcom 'Happy Jack'. She will star alongside Charlie and Martin Sheen as Kate Chambers, the Ivy League-educated daughter of Charlie Sheen’s character who runs his hard seltzer company. (via Deadline)"
+},
 "c43fe1050de2": {
 "at": "2026-12-11T17:38:40+00:00",
 "from_article": true,
@@ -1435,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4418,8 +4425,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:20:55+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12724,8 +12731,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13545,8 +13552,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15892,7 +15899,7 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -21021,8 +21028,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:20:45+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24072,8 +24079,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T19:35:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24228,7 +24235,7 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -32234,7 +32241,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-15T22:13:34+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -33795,7 +33802,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -38516,7 +38523,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -41483,8 +41490,8 @@
 "Reba McEntire"
 ],
 "published": "2026-12-15T17:38:07+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43193,8 +43200,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T16:28:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47858,7 +47865,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -53679,7 +53686,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-15T18:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -57070,7 +57077,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "\"comedy series\"",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -58936,8 +58943,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T11:01:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61714,7 +61721,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -64076,6 +64083,30 @@
 ],
 "title": "Goldie Hawn Says She'd Join Kate Hudson on 'Running Point' for a Great Script"
 },
+"c12d61ad90c9": {
+"first_seen": "2026-12-16T16:45:45+00:00",
+"id": "c12d61ad90c9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1idG9icWpVdVJwMmpmZXZ0WXNBWllLSUoxaDJORzdvTHlVc3NRN2x1SWVTanN4dVA3dTllX19raW5vT1NoazRMeHFOLTVaRFpnakVGaHA4Sm9GcGJ4V2tOclZRR29OS3dYUXU3ajFYRHR4cWxYSkFLUGlBSWZzVlk?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-16T16:16:01+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Dwayne Johnson Crashes Kevin Hart’s “Tonight Show” Interview with Freaky Wax Figure: ‘It’s Like I’m Seeing Double’"
+},
 "c147b0d36ca5": {
 "first_seen": "2026-12-14T21:45:22+00:00",
 "id": "c147b0d36ca5",
@@ -64393,8 +64424,8 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-16T12:39:00+00:00",
-"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64472,6 +64503,31 @@
 "summary": "",
 "tags": [],
 "title": "Taskmaster star Richard Ayoade piloting new history themed panel show"
+},
+"c2d69980e78b": {
+"first_seen": "2026-12-16T16:45:45+00:00",
+"id": "c2d69980e78b",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Miranda-Cosgrove-Headshot_PC-Claire-Leahy.jpeg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/miranda-cosgrove-joins-happy-jack-amc-1237251385/",
+"outlet": "Deadline TV",
+"people": [
+"Miranda Cosgrove"
+],
+"published": "2026-12-16T16:45:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"iCarly"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Miranda Cosgrove, star of iCarly and The Wrong Paris, is set for a role alongside Charlie and Martin Sheen in Happy Jack, the new multi-cam sitcom for AMC/AMC+.",
+"tags": [
+"Casting"
+],
+"title": "Miranda Cosgrove Joins Charlie & Martin Sheen In AMC Sitcom ‘Happy Jack’"
 },
 "c2ee8e7c7219": {
 "first_seen": "2026-12-15T13:55:33+00:00",
@@ -66666,8 +66722,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:59:14+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75744,7 +75800,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:08:32+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -77489,8 +77545,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
