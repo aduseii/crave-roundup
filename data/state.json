@@ -33,7 +33,6 @@
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
 "9c90893acec9": "2026-12-16T11:12:55+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
-"9f50bd515992": "2026-12-09T11:30:39+00:00",
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "a7f7cc4ed4c3": "2026-12-10T17:33:30+00:00",
@@ -654,12 +653,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Frasier' star Kelsey Grammer, 71, joined his wife and children for a rare outing. The appearance comes amid controversy. (via HELLO!)"
-},
-"9f50bd515992": {
-"at": "2026-12-09T11:31:16+00:00",
-"from_article": false,
-"model": "gemini-3.7-flash",
-"text": "Jimmy Kimmel and ABC remain in contract limbo a year after his last renewal. (via LateNighter)"
 },
 "a25ee87c5cf7": {
 "at": "2026-12-15T18:16:53+00:00",
@@ -1449,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5571,7 +5564,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T12:39:07+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -5820,8 +5813,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T15:31:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8011,7 +8004,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T14:22:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10721,7 +10714,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T15:52:54+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12176,8 +12169,8 @@
 "Trevor Noah"
 ],
 "published": "2026-12-15T12:02:50+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12536,7 +12529,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13357,7 +13350,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22679,8 +22672,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23701,8 +23694,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T19:35:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24754,7 +24747,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53066,6 +53059,30 @@
 "tags": [],
 "title": "Is ‘SNL’ New Tonight (Dec. 12, 2026)? Host, Musical Guest Details"
 },
+"a30de8f5dde9": {
+"first_seen": "2026-12-16T11:35:27+00:00",
+"id": "a30de8f5dde9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BdmlQUEROS1FyX3ljamNyVWVUb0hOanFYd2dfZ3FhMVRyYmdERmlValRtdnFJTDd6dGJBN0RKTnM4Z3E3MmdxX1dscmhNTHpJZG1wMWZxWERacXZoazEzcHR4YWZJRTltRnBxMlhzLWhWZ21X?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Daisy May Cooper"
+],
+"published": "2026-12-16T11:02:43+00:00",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Daisy May Cooper says she ended up in hospital after trying popular diet"
+},
 "a30f57e51141": {
 "first_seen": "2026-12-15T16:32:00+00:00",
 "id": "a30f57e51141",
@@ -54074,7 +54091,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55467,6 +55484,28 @@
 "summary": "",
 "tags": [],
 "title": "'SNL' cold open roasts Pete Hegseth, Kash Patel at White House party"
+},
+"aacb8d0d74e2": {
+"first_seen": "2026-12-16T11:35:27+00:00",
+"id": "aacb8d0d74e2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45bmtReXhmT3poZ0dKcnNSRVNQd1Fnb0hIbHBGRnEtWXBMOGRudkRzN0VmdTdRdEFhRExaY1hsQzJXeF9UQ2pSdTAwRGowelFrUmxEZ1p1Q2ZISjc0R3JuNmNKdTZjaFh1NWxZNEw2b1kyYVdvalZfdXJKdw?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T11:22:56+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Hits Trump With A Brutal Montage Of All The 'Made Up' Awards He's Received"
 },
 "aad3696e197b": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -57532,6 +57571,30 @@
 "summary": "This weekend, the Saturday Night Live family is mourning the death of a day-one member of the NBC sketch comedy show’s crew. Saturday’s episode featured a title card in tribute to Stephen “Demo” DeMaria, the show’s carpenter and foreman since it premiered in 1975.",
 "tags": [],
 "title": "‘SNL’ Pays Tribute To Stephen DeMaria, Show’s 50-Year Carpenter & Foreman"
+},
+"b22858c769ca": {
+"first_seen": "2026-12-16T11:35:27+00:00",
+"id": "b22858c769ca",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYmEyY3RqNjVLUkU0a2ZBYlJhaTVhdG9yUDRtT05jUnFxZ05SS3BycHZxN0JMRTFCekMwWEx6ZG9Fb0swRTNkT1pqb1RUd2V3NHd3TlNCQkpGd0VrN3F6NmdqSUEwR3JGX1pBYm04TE5neU5YNFB3UkJzSHZxTHhVd25wUVRIUVlDaU9zU3hRSnNBY252alZMQmlWTnNCMHpGRVc4OFYzX3N6TFVBdDRJemJhTzZjRkJVU2c?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T11:01:59+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Jimmy Kimmel Steps Out with His Sons, 33 and 9, for Rare Family Outing at Marvel Premiere"
 },
 "b235cd5d382e": {
 "first_seen": "2026-12-14T16:48:02+00:00",
@@ -60232,8 +60295,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -79885,7 +79948,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T23:26:03+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79931,7 +79994,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
