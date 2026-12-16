@@ -1441,7 +1441,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4450,8 +4450,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:20:55+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16011,8 +16011,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22311,8 +22311,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:51:51+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -31874,7 +31874,7 @@
 "people": [
 "Christina Applegate"
 ],
-"published": "2026-12-16T11:13:00+00:00",
+"published": "2026-12-16T03:13:00+00:00",
 "query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
 "query_relevant": false,
 "rehash": false,
@@ -47866,6 +47866,28 @@
 "summary": "",
 "tags": [],
 "title": "Saturday Night Live (1975)"
+},
+"8e355cc9584d": {
+"first_seen": "2026-12-16T17:21:10+00:00",
+"id": "8e355cc9584d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWEVLaXo2bkVfMG5tTzM1WTk1dWVHampKd1JtdlBlTFhWNmJvN2QzMnlvSVdHSDl4WTI5QkhDSUFLNTZTM054MVFTYVdRdUtmY29Pek5QdmxndWFWY0lfZ0VLTU1HczBMQ1JwMkp6T0VESWFWSG9VSlAzUDQ1U2h4SmpxYlllTXpadmpmNERHYU9pSmxpNGJwNFhjUVRYYk84ay1zTNIBqgFBVV95cUxQaGVkTlRoWE85S3NTUHBCNkwySW1PdWJ2ZVVwT3lDSjNBek1kTnNWck1wYnlwUXcxVTg5SmxJbjNNcUFPY2lLMUJwUGZacUdaYnU1UjBaS3dmTWltdHoyX3Jkem9KWFRWU3N2YnpVMVFQRTh1bEFMRXRzX3A2RGxhMTJPUzFUTm92Y1gwWUJaZjZGWFAzUnczMWx5TVl1MVJOM004Y2FzbDRMQQ?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Oliver Hudson"
+],
+"published": "2026-12-16T15:46:29+00:00",
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘F,  It’: Jamie Lee Curtis’ Bold Advice During Her Sex Scene With Oliver Hudson Revealed"
 },
 "8e68a1b3bbe3": {
 "first_seen": "2026-12-14T13:50:32+00:00",
@@ -77996,8 +78018,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
