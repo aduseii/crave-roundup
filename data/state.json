@@ -1444,7 +1444,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2305,6 +2305,10 @@
 "tmdbperson:ted danson": {
 "at": "2026-12-12T06:37:16+00:00",
 "u": "https://image.tmdb.org/t/p/w300/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
+},
+"tmdbperson:tia mowry": {
+"at": "2026-12-16T02:08:21+00:00",
+"u": "https://image.tmdb.org/t/p/w300/2p0l5uyURd1D4Iy3k8A81yc8lXJ.jpg"
 },
 "tmdbperson:tiffani thiessen": {
 "at": "2026-12-13T06:37:43+00:00",
@@ -10925,7 +10929,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12249,7 +12253,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-15T08:04:47+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13287,6 +13291,27 @@
 "summary": "",
 "tags": [],
 "title": "Zach Braff Breaks Down ‘Scrubs’ Season 2 Ending, Teases Future of the Show"
+},
+"1ee36bb16b77": {
+"first_seen": "2026-12-16T02:07:49+00:00",
+"id": "1ee36bb16b77",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/keke-queen-hosting.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/15/the-voice-co-stars-keke-palmer-queen-latifah-both-set-to-host-awards-shows-in-2027/",
+"outlet": "Just Jared",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-16T02:03:39+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Keke Palmer and Queen Latifah were both just announced as awards show hosts! The two stars, who have worked together...",
+"tags": [],
+"title": "‘The Voice’ Co-Stars Keke Palmer & Queen Latifah Both Set to Host Awards Shows in 2027"
 },
 "1ee4bfe4322b": {
 "first_seen": "2026-12-09T17:30:16+00:00",
@@ -21772,7 +21797,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:30:53+00:00",
-"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22286,8 +22311,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:31:56+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35227,8 +35252,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36613,7 +36638,7 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-15T16:08:00+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43257,7 +43282,7 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-16T01:20:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48772,6 +48797,28 @@
 "summary": "",
 "tags": [],
 "title": "00017066-Social - Kathryn Newton Accidentally Started A Chris Pratt Doomsday Rumor While Talking About Golf MASTER"
+},
+"8f75c096ee8b": {
+"first_seen": "2026-12-16T02:07:49+00:00",
+"id": "8f75c096ee8b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZS1wclIxck9NSHVpa0RqdEpvSTV3U2p6ZlhXQTFuYWt6RGJoZ3VMclFzUXRaeGtkN0RBVkJ1NEpOaUFJb2NfcDhjaXpZV0dPQ0tXV0FwZ3dsSWgzYmJMRGwzbG9ydERfdVhIMWJoZXR0WjBtVi1RajZVYmN0cG9GaXlQdTVqbnJfWHIyRjVWVVdfVnN1b2NTRlc3OHZVd0pnQWMzRQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Tia Mowry"
+],
+"published": "2026-12-15T23:26:24+00:00",
+"query": "\"Tia Mowry\" OR \"Tamera Mowry\" OR \"Tahj Mowry\" OR \"Marques Houston\" OR \"Kyla Pratt\" OR \"Countess Vaughn\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Cory Hardrict Gets Candid About Dating Struggles After Tia Mowry Divorce"
 },
 "8f78ce04a890": {
 "first_seen": "2026-12-14T22:18:14+00:00",
@@ -58405,8 +58452,8 @@
 "Kevin Hart"
 ],
 "published": "2026-12-15T02:34:39+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -71340,6 +71387,30 @@
 ],
 "title": "‘Bridgerton’ Star Nicola Coughlan Addresses 13-Year Age Gap With Boyfriend Jake Dunn"
 },
+"d55fd5729529": {
+"first_seen": "2026-12-16T02:07:49+00:00",
+"id": "d55fd5729529",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTUpZTGRwTlAyZHQ0bW5JTGtkeFEwUEhfcWQ0dDBMaEFQUU1keXdQUnlEREdndFJtSV9OX056MDBuLXEzOGF5dkVZRmo2c0JDSnF6QnNhWXlaRlVkNjNfbFR3cUFGbTRZNkUxaDZfbzRKYnBZR184cy1NUzVRaldCLVotOWE5d3otLWRWQ2ZSU3M1bWVZN2JWaTBGQWFvNHdoYWhOSWJMM3JMXzd1VFE?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-16T01:15:00+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Kevin Hart Defends Druski’s Controversial Netflix Megachurch Comedy and Says It’s ‘All in Fun’"
+},
 "d56de4e184bf": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "d56de4e184bf",
@@ -75310,7 +75381,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-15T13:11:19+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79957,7 +80028,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82591,7 +82662,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
