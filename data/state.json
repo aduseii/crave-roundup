@@ -1444,7 +1444,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6983,7 +6983,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:44:31+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8245,7 +8245,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T14:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12249,7 +12249,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-15T08:04:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12546,7 +12546,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-15T15:32:25+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15311,6 +15311,28 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith caps off Sharks' comeback from down 3-1 with overtime goal vs. Kraken"
+},
+"25760a6cd733": {
+"first_seen": "2026-12-16T00:35:19+00:00",
+"id": "25760a6cd733",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa2lmaXpRTmNOVlNsN3ZYb20xY0J2amNDd2pVWWFFdnZNcTZkbERHd0xpSWNXZWVkTnFEQjF3RDl0dGk3VEVHektjbkxZekc3S0dHa0lvUGhMX1ZDam1temI0ZVZHb21UM3pnMEctRDJKUFNibl92VjlxSjNwU3NYUDJ3?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T22:10:47+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Shares His & Zendaya’s First Dune Line Reading Together, Watch Video"
 },
 "257a64c22740": {
 "channel_kind": "streamer",
@@ -20699,6 +20721,28 @@
 ],
 "title": "Danny Boyle reveals how his parents reacted when he decided to pursue a career in film 🎬"
 },
+"37ab465d9808": {
+"first_seen": "2026-12-16T00:35:19+00:00",
+"id": "37ab465d9808",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQd2dxNFN3Mng4ajNCTTA3MFpFbVpFcGhSS1A3TF92aDNFZzlrbEFlQnZFS3k4a0Y1bVFiT1RTZmN4MG9zSlFCWldkOUtzb2VWRkJiMk1FdnE5N1AzamE3NVhmbHVsUlEzTzJkZ2k3cHlNeGV2OHJRWWptT0EwYTlJNGI0OVFWN1p5dWk4Yk9kMA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T22:55:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why Zendaya's Dance in 'Dune: Part Three' was Timothée Chalamet's Favorite Scene"
+},
 "37bdf0271508": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "37bdf0271508",
@@ -24238,8 +24282,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29198,7 +29242,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 8 Years Later: ‘Time Flies’"
+"title": "Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 7 Years Later: ‘Time Flies’"
 },
 "537f0e8a7db1": {
 "first_seen": "2026-12-15T15:04:18+00:00",
@@ -45569,27 +45613,6 @@
 "tags": [],
 "title": "The Simpsons: Hit & Run remaster is coming in summer 2027"
 },
-"850291467426": {
-"first_seen": "2026-12-09T00:30:28+00:00",
-"id": "850291467426",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/music/how-to-watch-rock-and-roll-hall-of-fame-ceremony-2026/",
-"outlet": "TheWrap",
-"people": [
-"Queen Latifah"
-],
-"published": "2026-12-09T00:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "This year's class includes Phil Collins, Queen Latifah and more",
-"tags": [],
-"title": "How to Watch the 2026 Rock & Roll Hall of Fame Induction Ceremony"
-},
 "850d90ec8615": {
 "first_seen": "2026-12-14T14:46:17+00:00",
 "id": "850d90ec8615",
@@ -45851,7 +45874,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T05:37:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50935,7 +50958,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Rob Lowe makes first comment about late niece Fiona after the 13-year-old’s death by suicide"
+"title": "Rob Lowe speaks out after 13-year-old niece Fiona’s death by suicide"
 },
 "9645114ac637": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -54519,7 +54542,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55374,7 +55397,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T05:04:01+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55921,7 +55944,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56190,7 +56213,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T10:15:38+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57478,6 +57501,28 @@
 ],
 "title": "BET to Premiere Micro-Budget Holiday Comedy ‘Naughty or Nice’ Starring 11-Year-Old King Moore"
 },
+"ab48c38a4e17": {
+"first_seen": "2026-12-16T00:35:19+00:00",
+"id": "ab48c38a4e17",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdTlMTGZsdXhvM003aExJRzJRbkRzSjdFU0JJWm5ZSWVkNWxrYkNsQVRaVTQ3QnJUcFVnSk14S1FmZGdIVlRmRERWUkxxemotNHd4WUh0Tk5OVlcyX1dPVWpzOENsNEFsbDl2V3psUTJwbGRnNklmSmNzN19UYk9FaGFyLUw5MmdQZ3RuUnFUSHdhWi1nZnUzY04wR21XQm5Kd3d6eWV1VTBZcXctdEhvd1dB?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T15:41:12+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya Is All Wrapped Up in Brown Leather for a “Dune” Appearance"
+},
 "ab589fd1c016": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "ab589fd1c016",
@@ -58274,28 +58319,6 @@
 "summary": "",
 "tags": [],
 "title": "Forgotten superheroes and sharp knives near children’s hands? RFK Jr.’s cooking show has everything!"
-},
-"ae30a092b083": {
-"first_seen": "2026-12-09T00:30:28+00:00",
-"id": "ae30a092b083",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaWJJNVlDWEtWbzNtbXFhc2xSdHM1NWtWcFlqd185Wm1hVGF3Z1NfU2FldXVuN2NEcmhna21zNFg2UUUwT3p0OUptdEpoMjlpNF9vWHdGVEhDc252andmbzMyVnl5NS1KajVCUHRuQ0pSeGotSlpJYnFuVmFnXzBoZ2Q2YloxSW5fZnUtT21aT1ZxVzJPb1FhRXRNb2Q5aUJwWUNyVTd3?oc=5",
-"outlet": "TVLine",
-"people": [
-"Charlie Sheen"
-],
-"published": "2026-12-09T00:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Charlie Sheen And Selma Blair's Record-Breaking Sitcom Is Streaming For Free"
 },
 "ae30ecf29634": {
 "first_seen": "2026-12-09T06:30:16+00:00",
@@ -63223,27 +63246,6 @@
 "summary": "",
 "tags": [],
 "title": "Natalie Portman Is Rattled By Jenna Ortega's Taste In Movies, And She's Not The Only One"
-},
-"bd4479603dd8": {
-"first_seen": "2026-12-09T00:30:28+00:00",
-"id": "bd4479603dd8",
-"image": "https://www.tvline.com/img/gallery/charlie-sheen-and-selma-blairs-record-breaking-sitcom-is-streaming-for-free/l-intro-1796245590.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2334224/charlie-sheen-sitcom-adam-sandler-movie-streaming-free-anger-management/",
-"outlet": "TVLine",
-"people": [
-"Charlie Sheen"
-],
-"published": "2026-12-09T00:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Charlie Sheen and Selma Blair's FX sitcom got off to a record-setting start in 2012, and an unusual renewal agreement helped it reach 100 episodes.",
-"tags": [],
-"title": "Charlie Sheen And Selma Blair's Record-Breaking Sitcom Is Streaming For Free"
 },
 "bd56d5e5498d": {
 "first_seen": "2026-12-09T17:00:24+00:00",
@@ -69342,6 +69344,28 @@
 "summary": "The season finale of Beavis and Butt-Head premieres this Wednesday night at 10:30/9:30c.",
 "tags": [],
 "title": "Time to get back to the meeting. #BeavisandButtHead"
+},
+"d0589dd7398d": {
+"first_seen": "2026-12-16T00:35:19+00:00",
+"id": "d0589dd7398d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNenZSZDNxOHV2S2J6ZHlSTWFuampzNU9INThmWFowRjQ1MHE4NHJnc3NSRncxcnNuNXIyblY0alFBRTlaSFRXX0szSDhORGNES2J1cGZzTkNfZG45Y0xpNC1LbUxrVW9VUTI1VmhhRk84NlpPN0lUZTBFVnlSSkZrMkdyRENwWXJ6bEhiOXY3cDZFd0xBMEZ4cjhVc00?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Selena Gomez"
+],
+"published": "2026-12-15T20:00:00+00:00",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Selena Gomez Co-Signs The Unexpected Winter Shade That's Dominating Nail Trends"
 },
 "d08053bf9979": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -79644,6 +79668,28 @@
 ],
 "title": "Martin Short Reveals His Favorite Memory of Working with Meryl Streep on “Only Murders in the Building” Season 6 (Exclusive)"
 },
+"f06f07ea2349": {
+"first_seen": "2026-12-16T00:35:19+00:00",
+"id": "f06f07ea2349",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IVEU1VWxxN0dlNWk4aVV6WjEtY0VwV2NBMWVlcnl2VURSYjVDZHBuZVFVdXJYYjdDYk5pZUZNN1NfODZBVDdQR0lOTjBfME0wb0daQXVQSVZwZjFjVWlpS3R2UXdDQ0pkcmRGdFo1OVhkM0k4MGNBRWtOb09xWjA?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T20:17:29+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya Pairs Nipple-Baring, Naked-Illusion Corset Molded to Her Body With Undone Pants"
+},
 "f0721bde8d2e": {
 "first_seen": "2026-12-15T20:08:09+00:00",
 "id": "f0721bde8d2e",
@@ -79656,7 +79702,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
