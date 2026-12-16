@@ -1444,7 +1444,7 @@
 "time": "2026-12-15T17:30:16+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -13335,27 +13335,6 @@
 "tags": [],
 "title": "Kate O’Flynn Listened to Amy Poehler to Nail Her ‘Widow’s Bay’ Accent"
 },
-"1eed75526d5e": {
-"first_seen": "2026-12-09T02:55:17+00:00",
-"id": "1eed75526d5e",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/paramount.jpg",
-"kind": "article",
-"link": "https://collider.com/south-park-streaming-milestone-500-days-paramount-plus-december-2026/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-09T02:45:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"South Park"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "South Park hits 500 days in Paramount+'s U.S. Top 10 as the hit animated comedy returns to HBO Max with all 29 seasons.",
-"tags": [],
-"title": "TV’s Most Offensive Sitcom Is Officially a 500-Day Streaming Juggernaut"
-},
 "1ef556d38f92": {
 "first_seen": "2026-12-15T04:10:24+00:00",
 "id": "1ef556d38f92",
@@ -22355,8 +22334,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:13:11+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35340,8 +35319,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36726,7 +36705,7 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-15T16:08:00+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37222,32 +37201,6 @@
 "summary": "Rob Lowe is reacting to the passing of his niece Fiona, 13. Actor Chad Lowe, who is Rob‘s brother, and...",
 "tags": [],
 "title": "Rob Lowe Breaks Silence on Niece Fiona’s Tragic Passing at 13"
-},
-"6af2c92b36e8": {
-"first_seen": "2026-12-09T02:55:17+00:00",
-"id": "6af2c92b36e8",
-"image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2276633226.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/raven-symone-gay-representation-irritating-stereotypical-1236969661/",
-"outlet": "Variety",
-"people": [
-"Raven-Symoné"
-],
-"published": "2026-12-09T02:45:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Cosby Show",
-"That's So Raven"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Raven-Symoné, who broke out as a child star on “The Cosby Show” before starring in the hit Disney sitcom “That’s So Raven,” recently discussed representation in media and how she feels some LGBTQ+ characters have become too “overtly gay.” Symoné appeared on the “We Need to Talk” podcast on Tuesday...",
-"tags": [
-"Interview"
-],
-"title": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’"
 },
 "6af92d3ff6a3": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -43370,7 +43323,7 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-16T01:20:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78851,30 +78804,6 @@
 "Interview"
 ],
 "title": "Roseanne Barr Reveals What Donald Trump Owes Her"
-},
-"ec5483b408a6": {
-"first_seen": "2026-12-09T02:55:17+00:00",
-"id": "ec5483b408a6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbF9iVFJlSDZHc3RFMFU4QXVlcGFHQmlRbW1IQkZOeFVlVjNqN0M5SXVtbmdzSjBHVXpsSS14cFI2V1VubzQ2RldIWWJqQmVrUjVoUUlhU1hEdlQ2LVE0cTk4emJiU3A0R2dOUHlUNGh2YlBBdThVblJfUXd1aF80Q0VTTVZlVEtTRmJIX29DeEp2LWwtZ05Yb19RSDNydFRYelc0?oc=5",
-"outlet": "Variety",
-"people": [
-"Raven-Symoné"
-],
-"published": "2026-12-09T02:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Raven-Symoné Says She Finds ‘Overtly Gay’ Representation on TV ‘Irritating’: ‘I Can’t Even Watch Some Content’"
 },
 "ec730cb413d8": {
 "first_seen": "2026-12-11T17:30:15+00:00",
