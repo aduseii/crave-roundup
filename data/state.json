@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5564,8 +5564,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T12:39:07+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10479,7 +10479,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T14:11:26+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10690,7 +10690,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T15:52:54+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12505,8 +12505,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12734,6 +12734,28 @@
 "summary": "",
 "tags": [],
 "title": "Sundance Sets Short Program With Projects Starring Olivia Colman, Elizabeth Olsen and Charles Melton"
+},
+"1d5eb06ed108": {
+"first_seen": "2026-12-16T10:13:50+00:00",
+"id": "1d5eb06ed108",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3oxUjJFZldYZkZ1TENFZU10NHppdEo2N0VFd2ExamhqRlFTWkxGcUdQa2xBcXduX0xvMjRMWnplT2I4aUtDWkNUODFud2xHUHpYMGx5ZmItMXR6eUtjcXFaUmJvaUhyUkN5T3FpU2otNFp6WG02LTFXYWFLNERCaC11Z3V4OEtkdjNrM3RuVQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-15T15:11:49+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL 40th Anniversary Celebration - Red Carpet"
 },
 "1d6485bf4a77": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -13304,8 +13326,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -21677,8 +21699,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:34:59+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22536,8 +22558,8 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-15T16:14:23+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24611,8 +24633,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25099,8 +25121,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T12:33:04+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41694,7 +41716,7 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-16T01:20:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41830,7 +41852,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-16T02:30:39+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44399,8 +44421,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T19:42:31+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46656,8 +46678,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49117,8 +49139,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:58:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55178,7 +55200,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-15T18:50:44+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56647,7 +56669,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T10:20:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59161,7 +59183,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:48:29+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60019,8 +60041,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -68185,6 +68207,28 @@
 "tags": [],
 "title": "Trump's Ballroom Comments, NVIDIA CEO Grilled by Congress: Late Night's News of the Week"
 },
+"d30f5d5c6135": {
+"first_seen": "2026-12-16T10:13:50+00:00",
+"id": "d30f5d5c6135",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNl8yYXdfdHIxYXRkWGNDTlJITjZqN01zbXhsTmZyeW4xMW1SdE9QSllVVVk3Y1U2alRKajlyZ1NaLUdPNXQ5VlV0T2RNdjQ3dVN4cjNEYTBfQjhTOUdDZVBvUmN3LUU4ZmNRTWdzVTMtSmFUSzRxMGk4VkQwMG80dkxfN0tSN0ZtQ1RYSENRcUhkOWRFV0FHbjVZUXVRQ2I3b2xxRDFnX3V3NVl1azl2YWJPWkNudTREbExEUlpLRnRmUXQ0OUtFX2VtUVJ0dnlvT0plaUozSnJRdzQ?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-16T10:06:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Will Ferrell Doesn't Hold Back Naming the Worst Host He Ever Worked With in 7 Years on 'SNL': 'It Was Just Bad News'"
+},
 "d31327404233": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "d31327404233",
@@ -69080,8 +69124,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:42+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -71502,8 +71546,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T17:00:20+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -73477,8 +73521,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:50:19+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
