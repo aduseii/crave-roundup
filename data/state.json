@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3610,7 +3610,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12313,8 +12313,8 @@
 "Rashida Jones",
 "Chris Rock"
 ],
-"published": "2026-12-16T09:02:27+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"published": "2026-12-16T10:02:27+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15769,8 +15769,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24016,8 +24016,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34597,8 +34597,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53363,7 +53363,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64516,6 +64516,28 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Refuses to Joke About Trump in Monologue: ‘Don’t Want to Bum Everybody Out’ Today"
+},
+"c4c20e0e0142": {
+"first_seen": "2026-12-16T14:51:41+00:00",
+"id": "c4c20e0e0142",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemZGUGJFTkJwQ1JkZU5veHlpLXNFdlBfanJWdXU1Z21yaXFfT3pyTFV4dGZwd0p3RERkT3N6ZGRwTWZRMm1xTlN6QjM2dm02ZEdTS2lUMlM0N2duYzl5UEsyTlo5eDEyUVVpczQ0a0h4bmtqQUlEMFNjYVZmRkM1N3FldkJ6SzhnSTU5UkxrUW1YY0Y4VXplaG5wXzFkSTh6VEM4OUpR?oc=5",
+"outlet": "People.com",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-16T14:11:46+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rob Lowe and Son John Owen Share Why Being Sober Together Is an ‘Unbelievable Gift’ (Exclusive)"
 },
 "c4d1e5d365f8": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -78150,6 +78172,28 @@
 "tags": [],
 "title": "Zendaya’s Rare McQueen Minidress and Armadillo Boots Are A Fashion History Lesson"
 },
+"efec179321dd": {
+"first_seen": "2026-12-16T14:51:41+00:00",
+"id": "efec179321dd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeVhIdlZtdlNvU0MwQ3lXaTh3dXA5eW1IamQtLXhfeVhaM05aX1d5UjkyeEFyT29yOWJzdGtOejdNa3pzb2xmdDA5UVFZRWJ5NE82bTA3WmNxaVA1UzAyeW5zYXQ4a3NmQnBwY1ZQMmhBRUtQVUNoZzBtUVhvdUhXTHY1NWdtbnNWQW9WcGdZUk5LNFh3TXhTa2x5bE85bWlkXzRWclZ4VjduVnpRV2F1azhvTGp4WnVpZXRrcVlQS2FZaGE5?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-16T14:07:02+00:00",
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Alec Baldwin Went by a Surprising Name Before a Hollywood Agent Changed It, and No, It Wasn't Alex"
+},
 "eff5e3f997ec": {
 "first_seen": "2026-12-12T17:30:19+00:00",
 "id": "eff5e3f997ec",
@@ -78338,7 +78382,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
