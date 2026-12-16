@@ -1506,7 +1506,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5149,7 +5149,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-16T05:22:34+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8565,8 +8565,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-16T16:30:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -9673,27 +9673,6 @@
 "Interview"
 ],
 "title": "Jimmy Kimmel Says He Loves 'Sticking It Up' Trump's Ass Too Much to Retire"
-},
-"13bc74458059": {
-"first_seen": "2026-12-09T21:45:26+00:00",
-"id": "13bc74458059",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-in-only-murders-in-the-building.jpg",
-"kind": "article",
-"link": "https://screenrant.com/paul-rudds-only-murders-in-london-cameo-officially-clarified-by-ep/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-09T21:34:52+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": false,
-"summary": "Following the hit sitcom's return, Paul Rudd's latest cameo in Only Murders in the Building season 6 gets an explanation from the series creator.",
-"tags": [],
-"title": "Paul Rudd's Only Murders In London Cameo Officially Clarified By EP"
 },
 "13c99d056bd9": {
 "first_seen": "2026-12-16T18:35:11+00:00",
@@ -18603,27 +18582,6 @@
 "tags": [],
 "title": "The Gilded Age Season 4 | Episode 8 Preview | HBO Max"
 },
-"2ffdafe18aa8": {
-"first_seen": "2026-12-09T21:45:26+00:00",
-"id": "2ffdafe18aa8",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/08/MixCollage-08-Dec-2026-04-26-PM-2384.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/only-murders-in-the-building-season-6-guest-star-power-rankings",
-"outlet": "AV Club",
-"people": [],
-"published": "2026-12-09T11:00:31+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Only Murders In The Building's London-set sixth season boasts numerous celebrity cameos. But how many of them are actually effective?",
-"tags": [],
-"title": "Minor royals: Only Murders In The Building guest-star power rankings, week 1"
-},
 "301b584ec4e1": {
 "first_seen": "2026-12-14T16:23:41+00:00",
 "id": "301b584ec4e1",
@@ -19184,7 +19142,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T17:30:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20608,29 +20566,6 @@
 "summary": "The stars of Avengers: Doomsday are taking over Jimmy Kimmel Live! this week! Ahead of the release of the highly...",
 "tags": [],
 "title": "‘Avengers: Doomsday’ Cast Takes Over ‘Jimmy Kimmel Live’ This Week: Full Celebrity Guest Schedule Revealed"
-},
-"35ff8854aa5a": {
-"first_seen": "2026-12-09T21:45:26+00:00",
-"id": "35ff8854aa5a",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/09/sonic-4-header.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/sonic-the-hedgehog-4-trailer-jim-carrey-kristen-bell-keanu-reeves-paramount",
-"outlet": "AV Club",
-"people": [
-"Kristen Bell"
-],
-"published": "2026-12-09T15:35:15+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Paramount Pictures hit the ground running on Wednesday morning with a new trailer for the fourth film in its <i>Sonic</i> series, the aptly titled <i>Sonic The Hedgehog 4</i>.",
-"tags": [
-"Trailer"
-],
-"title": "Keanu Reeves' Shadow shows off for Kristen Bell in new Sonic The Hedgehog 4 trailer"
 },
 "36085241e299": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -22637,7 +22572,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-16T19:09:58+00:00",
-"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22649,7 +22584,7 @@
 "tags": [
 "Interview"
 ],
-"title": "Bill Hader’s $90M Warner Bros. Movie Reveals Digital & Blu-ray Release Dates"
+"title": "Bill Hader’s $90M Warner Bros. Movie Reveals Digital, 4K & Blu-ray Release Dates"
 },
 "3d1148180328": {
 "first_seen": "2026-12-15T17:47:14+00:00",
@@ -22705,7 +22640,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27597,7 +27532,7 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T18:45:58+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29339,8 +29274,8 @@
 "outlet": "Yahoo News New Zealand",
 "people": [],
 "published": "2026-12-16T12:39:20+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30538,8 +30473,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30651,7 +30586,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:36:17+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30830,8 +30765,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T18:39:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36323,7 +36258,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36827,27 +36762,6 @@
 ],
 "title": "The BBC’s New ‘Shrinking’ Replacement Officially Sets 2027 Release Date"
 },
-"69986b45be81": {
-"first_seen": "2026-12-09T21:45:26+00:00",
-"id": "69986b45be81",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/09/MixCollage-09-Dec-2026-04-02-PM-830.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/cover-kristen-wiig-netflix-series",
-"outlet": "AV Club",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-09T21:04:20+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kristen Wiig, <I>Widow's Bay</i> writer team for new comedy of delusion",
-"tags": [],
-"title": "Kristen Wiig, Widow's Bay writer team for new comedy of delusion"
-},
 "69b93b6553ef": {
 "first_seen": "2026-12-16T20:39:37+00:00",
 "id": "69b93b6553ef",
@@ -36858,7 +36772,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39038,8 +38952,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39966,8 +39880,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42293,8 +42207,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-16T16:34:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43669,6 +43583,30 @@
 ],
 "title": "Zendaya Says She and Tom Holland Argue Over Who Had the More Difficult On-Screen Suit: ‘I Win’"
 },
+"7eb30b2aba67": {
+"first_seen": "2026-12-16T21:51:38+00:00",
+"id": "7eb30b2aba67",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHEydGt1WTZ4b0tpU2w5bVhhMUZwTXpFTVVORVhYdjdrX21RYnlSR1JWOWk2WTdIYmZmWXBJTW16ak5nbXdmRUdxQnpsWWRac0JNUE42ZDlYZ3lNMjVpUWRqcnlhZFlKdGpFMlo3UE1yYnJ0bFJZVzBDN3g4SC1XWQ?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-16T05:00:00+00:00",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "'The Office' stars reveal how they filmed Jim's red wire prank on Dwight"
+},
 "7ec6de1b421a": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "7ec6de1b421a",
@@ -44545,8 +44483,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44580,6 +44518,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya’s ‘Dune: Part Three’ Press Tour Boots Defy Gravity Again"
+},
+"80ed9909af99": {
+"first_seen": "2026-12-16T21:51:38+00:00",
+"id": "80ed9909af99",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTllnOEVHU29hcDlmWWxYZUZydGtGUmlHVzEtYmNibTZkS09zR05ja2Ryb1AxY0JFcUE0RkF1OHI1eldKY3l4bENZVFpoTGZxazBlNGdVTXcwQ2lLTV9PWHBBVjQxOVlJSkFwdi1DX21TODc2TUIzdkxaa0dWV0luMmRTcGxzcnp4S1lIbE1yLTUwVW51TTN1VVU3eXIyRHBIODIwSg?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-16T11:15:51+00:00",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennifer Aniston’s ’90s Airport Sweater Is Just as Chic Today,  Copy the Look for $30"
 },
 "810143c6281b": {
 "first_seen": "2026-12-16T08:20:28+00:00",
@@ -49082,8 +49042,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54785,7 +54745,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62876,8 +62836,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65730,30 +65690,6 @@
 "tags": [],
 "title": "Conan O’Brien and David Letterman return to NBC for 100th anniversary: ‘You’re all going to die’"
 },
-"c4038b34c984": {
-"first_seen": "2026-12-09T21:45:26+00:00",
-"id": "c4038b34c984",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE56d2REdjNUaGFlNkU5dW51Q1ZDaTFUOUowbzBZTHdheGh2VDVqdXZxOUQ0bEU0XzlLVl85Q0E3a2VoZUxTdG5IdjZ3UmhpVkxmY09zdWxvYy1BZEVsRHlCNmhuRjl5V3dIUGJ5aGdHUV9iT2Jm?oc=5",
-"outlet": "Yahoo News New Zealand",
-"people": [],
-"published": "2026-12-09T19:45:51+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Roseanne"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Roseanne Barr says she has 'no friends' because she never stops talking politics"
-},
 "c43a187fcb46": {
 "first_seen": "2026-12-10T16:30:14+00:00",
 "id": "c43a187fcb46",
@@ -67836,7 +67772,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68738,8 +68674,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -82003,7 +81939,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83592,7 +83528,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:22:37+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
