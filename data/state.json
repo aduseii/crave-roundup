@@ -38,6 +38,7 @@
 "caf5fe6ca977": "2026-12-14T00:01:56+00:00",
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
+"d925e335d346": "2026-12-16T18:18:40+00:00",
 "e6f34f0aad97": "2026-12-09T19:00:34+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
 "ebee92cd3741": "2026-12-13T20:23:54+00:00",
@@ -864,6 +865,12 @@
 "model": "gemini-flash-latest",
 "text": "Jack Black, Dwayne Johnson, Karen Gillan, and Kevin Hart reunited at the 'Jumanji: Open World' gala screening in London.\n\nThe film hits theaters on December 25. (via Just Jared)"
 },
+"d925e335d346": {
+"at": "2026-12-16T18:19:15+00:00",
+"from_article": false,
+"model": "gemini-3.8-flash",
+"text": "'Stick' has been renewed for Season 3 at Apple TV. (via Apple)"
+},
 "da0f4dcca1a1": {
 "at": "2026-12-15T17:44:14+00:00",
 "from_article": false,
@@ -1441,7 +1448,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -21754,7 +21761,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29329,6 +29336,28 @@
 "summary": "",
 "tags": [],
 "title": "I Asked Zendaya’s Hairstylist How He Preps Her Hair for Red Carpets, the Secret Is This Shine-Boosting Leave-In"
+},
+"560964babef9": {
+"first_seen": "2026-12-16T18:18:09+00:00",
+"id": "560964babef9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12dEF5bFlpZ3VlZERsR1BzQ3F2OWkwanA0N3hkZmh0VkJlV1RkRnZaczM3TklCQkhTMU94S0QwVm1YMm1aU1dpYUZvZVVuZFdYRmlBV3JMaDJKV1VNcHlEX0xsMFVfZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Miranda Cosgrove"
+],
+"published": "2026-12-16T17:36:17+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Miranda Cosgrove to Star Opposite Charlie and Martin Sheen in ‘Happy Jack’ at AMC"
 },
 "561f91e3837d": {
 "first_seen": "2026-12-15T18:10:36+00:00",
@@ -38156,8 +38185,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52391,7 +52420,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54466,7 +54495,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65004,7 +65033,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65858,8 +65887,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -70377,6 +70406,28 @@
 "summary": "",
 "tags": [],
 "title": "'70s Sitcom Tropes That Would Never Work Today"
+},
+"d925e335d346": {
+"first_seen": "2026-12-16T18:18:09+00:00",
+"id": "d925e335d346",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSGdoR1RaZVJPTjVVUTVjRU9NdXdZeDhoZFJmeEZHdnFoRi15enF2SXJqb08xWWdXUnktUWowdXE4N2FsMW9mS3FacXFMeG93azVEOTY4VXFQSUt1bk92cjFjZk95ZzE2bnVtT2FKY3RSSmxEUzdDT0lZcUNfQ1ItZVJlMC1EWVQtYmYybUJucWRXM0pTNngwdkRxcVBJc2xMdGVDTlktZFo2bUtGUmJhOGxkMDhjTHJGYmlxUGRaTmlBTXdEVU55MFI1YmFmdHNNc3NDdHFZbG8?oc=5",
+"outlet": "Apple",
+"people": [],
+"published": "2026-12-16T17:02:35+00:00",
+"query": "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Apple TV’s beloved sports comedy “Stick” scores another round on the green with a season three renewal"
 },
 "d92a04c6d222": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -80763,6 +80814,28 @@
 "summary": "Tom Hiddleston promises 'Avengers: Doomsday' will answer the question: Who is holding the multiverse together when Loki leaves the big chair at the end of time? 👀",
 "tags": [],
 "title": "Tom Hiddleston on Who Will Hold the MCU Multiverse Together After Loki"
+},
+"fb8e0c1ff717": {
+"first_seen": "2026-12-16T18:18:09+00:00",
+"id": "fb8e0c1ff717",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92SlREdkxkNzFQY3BiNjhreHJSbTNyRnRHVzBIUmE0M3dERmFXa21XZjhXXzhPeUdGZjNOYTd3dDBUTWpsbkhUNTk3eS1WNnUyb24xUlpTcnVhUWhuQnE2ekNXX0tnNkgxOFZaZGxaelRNWkIx?oc=5",
+"outlet": "Forbes",
+"people": [
+"Jennifer Aniston"
+],
+"published": "2026-12-16T00:47:22+00:00",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "No. 77: Jennifer Aniston - 2015-06-24 - The 2014 Celebrity 100"
 },
 "fb99c7f53ce7": {
 "channel_kind": "talk",
