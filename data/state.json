@@ -13,6 +13,7 @@
 "50f4805a3e2f": "2026-12-16T20:21:07+00:00",
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
+"69b93b6553ef": "2026-12-16T20:40:14+00:00",
 "6b846b000672": "2026-12-15T23:03:23+00:00",
 "7288a019f954": "2026-12-16T19:32:07+00:00",
 "742a656d6a36": "2026-12-12T19:00:39+00:00",
@@ -434,6 +435,12 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "'Saturday Night Live' star Colin Jost drew groans from the Studio 8H audience during 'Weekend Update' after making a joke about AI chatbot-enabled toys having sexually explicit conversations with children. (via Deadline)"
+},
+"69b93b6553ef": {
+"at": "2026-12-16T20:40:44+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Abbott Elementary' star Chris Perfetti, Isa Briones, Susannah Flood, and Tré Scott have been cast in the Broadway production of 'Gloria'. (via Deadline)"
 },
 "6b2091a0b7bd": {
 "at": "2026-12-14T06:36:14+00:00",
@@ -1492,7 +1499,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1797,6 +1804,10 @@
 "tmdbperson:chevy chase": {
 "at": "2026-12-12T17:42:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg"
+},
+"tmdbperson:chris perfetti": {
+"at": "2026-12-16T20:40:49+00:00",
+"u": "https://image.tmdb.org/t/p/w300/qBTVPc07f3lxqCnM9ou4SOHt9js.jpg"
 },
 "tmdbperson:chris pratt": {
 "at": "2026-12-10T08:00:45+00:00",
@@ -16044,7 +16055,7 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -16942,7 +16953,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-16T00:48:34+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19487,6 +19498,31 @@
 "tags": [],
 "title": "this guy accidentally saw the odyssey in 4D"
 },
+"33c6bcbe9acb": {
+"first_seen": "2026-12-16T20:39:37+00:00",
+"id": "33c6bcbe9acb",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/jimmy-kimmel-live-renewed-summer-hosts-cut-abc/",
+"outlet": "TheWrap",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:38:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The renewal through May 2028 follows the same pattern as last year",
+"tags": [
+"Renewal"
+],
+"title": "‘Jimmy Kimmel Live!’ Renewed for One More Season at ABC, Summer Hosts Cut"
+},
 "33ca8835421e": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "33ca8835421e",
@@ -20215,7 +20251,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22322,7 +22358,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30405,8 +30441,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T18:39:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32303,7 +32339,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-15T22:13:34+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -36329,6 +36365,30 @@
 "tags": [],
 "title": "Kristen Wiig, Widow's Bay writer team for new comedy of delusion"
 },
+"69b93b6553ef": {
+"first_seen": "2026-12-16T20:39:37+00:00",
+"id": "69b93b6553ef",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk?oc=5",
+"outlet": "Deadline",
+"people": [
+"Chris Perfetti"
+],
+"published": "2026-12-16T20:25:00+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Broadway's 'Gloria' Casts Isa Briones, Susannah Flood, Chris Perfetti & Tré Scott"
+},
 "69badb322601": {
 "channel_kind": "talk",
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -38475,7 +38535,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -39314,7 +39374,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -43773,7 +43833,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -47639,7 +47699,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -49984,7 +50044,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53832,7 +53892,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56750,7 +56810,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -66644,7 +66704,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67544,7 +67604,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -74590,6 +74650,29 @@
 "tags": [],
 "title": "Robert Carlock on Writing SNL, Friends & Reggie Dinkins, and His Fave 30 Rock Cutaway"
 },
+"e0f8b449e0a9": {
+"first_seen": "2026-12-16T20:39:37+00:00",
+"id": "e0f8b449e0a9",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjimmy-kimmel-kevin-kimmel-billy-152238809.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/16/parents/jimmy-kimmel-attends-avengers-doomsday-premiere-with-his-sons/",
+"outlet": "Page Six",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T20:38:38+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Kimmel is proud father of two sons and two daughters.",
+"tags": [
+"Upcoming"
+],
+"title": "Jimmy Kimmel makes rare red carpet appearance with his sons at ‘Avengers: Doomsday’ premiere"
+},
 "e1007cbab2c5": {
 "first_seen": "2026-12-14T22:46:15+00:00",
 "id": "e1007cbab2c5",
@@ -75683,7 +75766,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:08:32+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -83834,6 +83917,28 @@
 "summary": "Fourth-time host Robert De Niro talks about bringing his method acting techniques to Saturday Night Live. Saturday Night Live.",
 "tags": [],
 "title": "Robert De Niro Monologue - SNL"
+},
+"ff1d9f77e189": {
+"first_seen": "2026-12-16T20:39:37+00:00",
+"id": "ff1d9f77e189",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yUVNFYk1OU3pmOGwyYWNDZ1M4UXpsT2Z6SmxrYzIwSHdSZXJRdmhfT0FyY3QxM2Z2aUs0a0dyMFMyZ3NmTEc2LVI0LUlzMThCSFliOGlvaTVNa3QyMjRQNE9hX3BmcVhkTFBLX193VWRrMnJC?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-16T14:39:00+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Who Stole the Show in \"Young Sheldon\"?"
 },
 "ff286ff3ca70": {
 "channel_kind": "talk",
