@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2675,6 +2675,10 @@
 "tmdbtv:the daily show": {
 "at": "2026-12-15T13:43:24+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg"
+},
+"tmdbtv:the inbetweeners": {
+"at": "2026-12-16T12:49:22+00:00",
+"u": "https://image.tmdb.org/t/p/w780/4NIZwLomPqU01RR24T0fWp3Rr6n.jpg"
 },
 "tmdbtv:the king of queens": {
 "at": "2026-12-15T23:04:03+00:00",
@@ -4453,8 +4457,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:24:09+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -7397,6 +7401,28 @@
 "summary": "",
 "tags": [],
 "title": "Taylor Swift and Selena Gomez Both Wore Darling Dresses with This Ultra-Sleek Neckline,  Try It for Winter Weddings"
+},
+"0e40f1cd7c27": {
+"first_seen": "2026-12-16T12:48:42+00:00",
+"id": "0e40f1cd7c27",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ3NFaGVJbzM0eVRJZDlpSUlxLTJabEV0ZkhJMEd0NGZTcHdma2NXWkpjTkE5SDV0Z0hrZ3M5dDNzdHRIdHk3UHR1bTJJV0NpcWFZcktIYXdsS2psNjdKZTlzZGlZbkV3WTNHZTJ3MUxpYzFFOXlzTW5BUlowV1NxVQ?oc=5",
+"outlet": "Yahoo Lifestyle Singapore",
+"people": [
+"Leanne Morgan"
+],
+"published": "2026-12-16T12:26:29+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "How Comedian Leanne Morgan Makes Time for Her Health While ‘Touring Like Elvis’"
 },
 "0e49d2726845": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -10528,7 +10554,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-15T14:11:26+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21839,8 +21865,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T18:34:59+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33072,7 +33098,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:01:38+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37768,8 +37794,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40758,7 +40784,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-16T11:06:43+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46974,8 +47000,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49435,8 +49461,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T15:58:23+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -60517,8 +60543,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63122,6 +63148,28 @@
 "summary": "",
 "tags": [],
 "title": "Richard Ayoade to host new panel show where comedians battle ridiculous true stories"
+},
+"c251e500e189": {
+"first_seen": "2026-12-16T12:48:42+00:00",
+"id": "c251e500e189",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYzgwbWtvQm9iSGJqWEN2Z1ZfRHZUdzdKd2R0bUZELTNUSzhRb3pxUTJHZEJfb1VvRE1USjNYX3RHVlZ3ZUs1ZEhLMy1rUjJVR1QtRWVudkRqSk5DbHdyeEZ3Q0V4eGZCTmpWc0JDNjRCNlJfYVJ5R0FMQjRSMG9xcXFpc0NQOG5kTVd0TVJXSWpBc2did3FRWE0xcG04OWNyeHp5NVgwa0hvcTFGV214RWE4dzI?oc=5",
+"outlet": "The Independent",
+"people": [],
+"published": "2026-12-16T12:39:00+00:00",
+"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Inbetweeners"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Inbetweeners star shares ‘negatives’ of sitcom’s success"
 },
 "c276de07c182": {
 "first_seen": "2026-12-09T22:30:15+00:00",
@@ -69665,8 +69713,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T16:58:42+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -74149,8 +74197,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T20:50:19+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
