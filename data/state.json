@@ -1435,7 +1435,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1584,6 +1584,10 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/snl-cold-open-colin-jost-pete-hegseth-aziz-ansari-kash-patel-video/": {
 "at": "2026-12-13T06:37:43+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/SNL-Cold-Open-12-12-26.jpg"
+},
+"og:https://www.thewrap.com/creative-content/tv-shows/south-park-season-30-name-change-reversed/": {
+"at": "2026-12-16T16:26:47+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/12/south-park-30.jpg"
 },
 "og:https://www.thewrap.com/creative-content/tv-shows/the-daily-show-desi-lydic-aoc-senate-run-reaction/": {
 "at": "2026-12-09T17:36:46+00:00",
@@ -4414,8 +4418,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:20:55+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15844,8 +15848,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22104,8 +22108,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:51:51+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24139,8 +24143,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25161,6 +25165,28 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Critiques Trump's G20 Summit at His Florida Resort as Corruption"
+},
+"48c8156c4c5c": {
+"first_seen": "2026-12-16T16:26:10+00:00",
+"id": "48c8156c4c5c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPamtTVWhoWTduOWFtUzVneUhuVTRMSGxxQnNvcWt3N2t4YkVkMkdyUEhQTFdWQjFnSTUtWFdLOHRpOE5fbTVLeWstNUpjZUowZVZReHJXOVc2RmEwVU1mZ2JMMElmNGFER2Z5a1Z6MzNBTG14blhNcjA4YzBIN0twVGRQMC1oUDdCdENNTGZqejBqUTktaE9GbjBfcG9kLTdJUm9OSWRlY09nckFm?oc=5",
+"outlet": "Extra",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T15:02:00+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Christina Applegate Is ‘Screaming in Pain’ Every Day Following MS Misdiagnosis"
 },
 "48d0153a19c8": {
 "channel_kind": "talk",
@@ -31578,7 +31604,7 @@
 "people": [
 "Christina Applegate"
 ],
-"published": "2026-12-16T03:13:00+00:00",
+"published": "2026-12-16T11:13:00+00:00",
 "query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
 "query_relevant": false,
 "rehash": false,
@@ -73433,6 +73459,27 @@
 "tags": [],
 "title": "Miley Cyrus's 16th Birthday Party - Photo Gallery"
 },
+"ddaa20c8c453": {
+"first_seen": "2026-12-16T16:26:10+00:00",
+"id": "ddaa20c8c453",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/south-park-season-30-name-change-reversed/",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-16T16:24:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The Comedy Central series returns with 10 episodes split across spring and fall 2027",
+"tags": [],
+"title": "‘South Park’ Returns to Its Old Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
+},
 "ddf0c53b5b25": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "ddf0c53b5b25",
@@ -77073,8 +77120,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
