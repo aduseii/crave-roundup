@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -16914,7 +16914,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17800,7 +17800,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20790,7 +20790,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25491,7 +25491,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T15:44:07+00:00",
-"query": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31256,8 +31256,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T22:13:59+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55372,7 +55372,7 @@
 "Phylicia Rashad"
 ],
 "published": "2026-12-16T16:50:34+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65787,7 +65787,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68792,7 +68792,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83204,6 +83204,28 @@
 "Upcoming"
 ],
 "title": "South Park Officially Changes Its Title Again Ahead Of Season 30, Premiering In 2027"
+},
+"f4f8f6f2f03b": {
+"first_seen": "2026-12-16T23:26:01+00:00",
+"id": "f4f8f6f2f03b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVcGl6ZWdHbmJIaHVpTGYySlBBRkJtWmd2RDJLX0pSRERYb0xZNnQzd1hDZUtfc083aWhtN1IyQ3lheTJWZjFzQ01FVnQ2Sl8ySVNKU2dEYm5GUmdTa1RGYzZ3?oc=5",
+"outlet": "Comic Book Resources",
+"people": [],
+"published": "2026-12-16T22:51:48+00:00",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ted Lasso"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Apple TV Seals Fate of Owen Wilson's Near-Perfect Ted Lasso Replacement 2 Weeks Before Finale"
 },
 "f513f77f0582": {
 "first_seen": "2026-12-10T16:00:15+00:00",
