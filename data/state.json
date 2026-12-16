@@ -1455,7 +1455,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2525,6 +2525,10 @@
 "at": "2026-12-15T14:32:45+00:00",
 "u": "https://image.tmdb.org/t/p/w780/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg"
 },
+"tmdbtv:letterkenny": {
+"at": "2026-12-16T19:50:32+00:00",
+"u": "https://image.tmdb.org/t/p/w780/wdHK7RZNIGfskbGCIusSKN3vto6.jpg"
+},
 "tmdbtv:lost & found music studios": {
 "at": "2026-12-11T06:35:57+00:00",
 "u": "https://image.tmdb.org/t/p/w780/wjJJefpfOGw6vZ3bpsJN0tVR97x.jpg"
@@ -2664,6 +2668,10 @@
 "tmdbtv:starhyke": {
 "at": "2026-12-16T06:40:12+00:00",
 "u": "https://image.tmdb.org/t/p/w780/p49VVrfhpN0GyGvdQhrVGj0oDIP.jpg"
+},
+"tmdbtv:ted lasso": {
+"at": "2026-12-16T19:50:32+00:00",
+"u": "https://image.tmdb.org/t/p/w780/nE94ejEbzNCU48bW1oju0dqBONz.jpg"
 },
 "tmdbtv:that '90s show": {
 "at": "2026-12-14T09:43:02+00:00",
@@ -16245,7 +16253,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19902,6 +19910,29 @@
 "summary": "",
 "tags": [],
 "title": "The Federal Reserve is making sure the only house you’ll ever own is in “Animal Crossing” #dailyshow"
+},
+"35b678172992": {
+"first_seen": "2026-12-16T19:49:55+00:00",
+"id": "35b678172992",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsdTNQa3BYcU9NQno5d2Y0NzhoUzNncW1jVURzd2xDbW1NdVdabXpKc01VNS12NHZiRnBQRTFyVk5ZcENHRnBibUZkSnhrZU4yVE8xMUVCQnZlUW8wcldwYmtFTDlEdHBjQ0J0MGpTazFvMlFMQ2xQT3ZSd2hJTGc?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-16T05:00:00+00:00",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office",
+"Ted Lasso"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'The Office' stars compare Michael Scott to Ted Lasso"
 },
 "35cba1699f17": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -28509,6 +28540,28 @@
 "tags": [],
 "title": "The Inbetweeners star shares ‘negatives’ of sitcom’s success"
 },
+"5318091b2208": {
+"first_seen": "2026-12-16T19:49:55+00:00",
+"id": "5318091b2208",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa24xMHpicDVhSTlQbC11bXEyOUJoQ3BudndsZXpvbzlCUi12aFVURGNmOWFQV19vWDhvYU83X0lFY1l5RG9qSlFFLXYxUlNESVlKVmctbDFucG1XUWF2eHozbV9qaG41S1Zhd1g1bFQ1dEdKcWJnUGxrZDEtQi1rT1ZLbUF3dDRmSjI3R1UwR2I?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-16T00:30:00+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Letterkenny"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Franklin County coroner cites 'systemic failure' in Letterkenny Army Depot training death of 18-year-old soldier"
+},
 "531a7c5264a2": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -29939,8 +29992,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T18:39:00+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48618,7 +48671,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66725,8 +66778,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -76420,8 +76473,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -80600,7 +80653,7 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-16T18:53:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
