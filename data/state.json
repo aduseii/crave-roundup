@@ -51,6 +51,7 @@
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
 "f257ebd28eec": "2026-12-10T19:00:45+00:00",
 "f2f37e3dfe9e": "2026-12-11T20:30:44+00:00",
+"f8a274e74b26": "2026-12-16T16:57:30+00:00",
 "fc44bc4348c6": "2026-12-09T18:00:40+00:00"
 },
 "drafts": {
@@ -1026,6 +1027,12 @@
 "model": "gemini-3-flash-preview",
 "text": "'Saved by the Bell' star Tiffani Thiessen is going viral for a video of her licking a blood orange martini off a counter. Fans are reacting to the clip, with some saying it was too much for them. (via Entertainment Weekly)"
 },
+"f8a274e74b26": {
+"at": "2026-12-16T16:59:21+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'iCarly' star Miranda Cosgrove has joined Charlie Sheen and Martin Sheen in the upcoming AMC sitcom 'Happy Jack'. The series marks Charlie Sheen’s return to television. (via Deadline)"
+},
 "fce182881c21": {
 "at": "2026-12-15T06:36:06+00:00",
 "from_article": true,
@@ -1442,7 +1449,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10848,7 +10855,7 @@
 "Steve Martin"
 ],
 "published": "2026-12-15T17:00:00+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16338,7 +16345,7 @@
 "Mario Lopez"
 ],
 "published": "2026-12-16T00:15:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23070,6 +23077,32 @@
 "tags": [],
 "title": "‘Saved by the Bell’ Fans Are ‘Obsessed’ with Tiffani Thiessen’s Cheeky Holiday Cocktail Video"
 },
+"40d9b776f4ea": {
+"first_seen": "2026-12-16T16:56:56+00:00",
+"id": "40d9b776f4ea",
+"image": "https://www.tvline.com/img/gallery/south-park-officially-changes-its-title-again-ahead-of-season-30-premiering-in-2027/l-intro-1797440005.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2348100/south-park-season-30-title-change-explained-south-america/",
+"outlet": "TVLine",
+"people": [
+"Trey Parker",
+"Matt Stone"
+],
+"published": "2026-12-16T16:50:25+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "South America will once again be known as South Park when the show returns to Comedy Central in 2027 - creators Trey Parker and Matt Stone explain why.",
+"tags": [
+"Upcoming"
+],
+"title": "South Park Officially Changes Its Title Again Ahead Of Season 30, Premiering In 2027"
+},
 "40e177766130": {
 "first_seen": "2026-12-10T18:30:15+00:00",
 "id": "40e177766130",
@@ -24792,7 +24825,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T15:44:07+00:00",
-"query": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35033,8 +35066,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45537,8 +45570,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T19:42:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49561,7 +49594,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50302,7 +50335,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73827,8 +73860,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-15T17:00:20+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -82158,6 +82191,31 @@
 "summary": "Robert Pattinson responds to the internet's claim he takes every role in Hollywood. Robert, who was just cast as the new James Bond, laughs off the jokes at the 'Dune: Part Three' London premiere, exclaiming, 'What am I supposed to say,...",
 "tags": [],
 "title": "Robert Pattinson LAUGHS OFF People Saying He's Taking EVERY Role in Hollywood After Bond Casting"
+},
+"f8a274e74b26": {
+"first_seen": "2026-12-16T16:56:56+00:00",
+"id": "f8a274e74b26",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/two-and-a-half-men_b6e501.jpg",
+"kind": "article",
+"link": "https://screenrant.com/charlie-sheen-happy-jack-show-miranda-cosgrove-cast/",
+"outlet": "Screen Rant",
+"people": [
+"Charlie Sheen"
+],
+"published": "2026-12-16T16:53:30+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Two and a Half Men"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Charlie Sheen's new sitcom has cast a TV comedy icon, adding a very familiar face to the actor's long-awaited return to the small screen.",
+"tags": [
+"Casting"
+],
+"title": "Charlie Sheen’s New Two And A Half Men Replacement Series Casts Iconic Comedy Star"
 },
 "f8aed00668b3": {
 "first_seen": "2026-12-09T17:30:16+00:00",
