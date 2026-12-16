@@ -29,7 +29,6 @@
 "832ed38d980f": "2026-12-09T18:00:40+00:00",
 "865d92fe292d": "2026-12-14T17:52:10+00:00",
 "8f34849ac082": "2026-12-12T17:33:32+00:00",
-"90aa33673e12": "2026-12-09T10:00:49+00:00",
 "92564c097eff": "2026-12-12T17:33:32+00:00",
 "95da6ab7501d": "2026-12-09T17:33:27+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
@@ -599,12 +598,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Frasier' star Kelsey Grammer has responded to the backlash over his viral comments regarding the cost of living in the United States. Grammer previously faced criticism on social media after telling Americans to “get a second job.” (via ComingSoon)"
-},
-"90aa33673e12": {
-"at": "2026-12-09T10:01:21+00:00",
-"from_article": true,
-"model": "gemini-flash-latest",
-"text": "'Georgie & Mandy's First Marriage' will return with two back-to-back new episodes on January 14, 2027, starting at 8 PM ET on CBS. (via Collider)"
 },
 "915d51ac2ca6": {
 "at": "2026-12-14T06:37:37+00:00",
@@ -1442,7 +1435,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5564,8 +5557,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T12:39:07+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -5813,8 +5806,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T15:31:35+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -7461,6 +7454,28 @@
 "tags": [],
 "title": "Jordan Firstman & Guitarricadelafuente do their best Glenn Close impressions saying \"La Bola Negra\""
 },
+"0e5dde60ff2c": {
+"first_seen": "2026-12-16T10:04:20+00:00",
+"id": "0e5dde60ff2c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55WHVicGZUMlVXbWpxUTBMSnJDVWNsMEdCSnhibkhyN05yS1Vta2ludVNOazJzM3J6UjZHc0RzTTJ0RXRwN3Y0STZWUlE5eFN3NTVkZk45WUFYTkFrSnNua2JHZGFkVkVMYi01Y1B5X1NhM1Ns?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-16T01:42:43+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Who Stole the Show in \"Young Sheldon\"?"
+},
 "0e6cbc166bcf": {
 "first_seen": "2026-12-15T07:15:37+00:00",
 "id": "0e6cbc166bcf",
@@ -8916,7 +8931,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-15T14:40:32+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -9568,7 +9583,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-15T16:45:20+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12483,8 +12498,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13282,8 +13297,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16371,7 +16386,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-16T00:48:34+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21699,7 +21714,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23536,8 +23551,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T19:35:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24589,8 +24604,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32842,7 +32857,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-15T15:01:38+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34115,8 +34130,8 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T18:15:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36435,7 +36450,7 @@
 "outlet": "Cinemablend",
 "people": [],
 "published": "2026-12-15T13:03:39+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37490,7 +37505,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-15T11:16:58+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42101,7 +42116,7 @@
 "outlet": "ABC News - Breaking News, Latest News and Videos",
 "people": [],
 "published": "2026-12-15T10:20:25+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43732,7 +43747,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-16T05:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47216,7 +47231,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-15T11:45:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47404,30 +47419,6 @@
 "summary": "",
 "tags": [],
 "title": "Auburn tight end Jake Johnson accepts Hula Bowl invite"
-},
-"90aa33673e12": {
-"first_seen": "2026-12-09T10:00:25+00:00",
-"id": "90aa33673e12",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/the-big-bang-theory-cast-cbs-1.jpeg",
-"kind": "article",
-"link": "https://collider.com/georgie-and-mandy-first-marriage-cbs-double-episode-return-2027/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-09T10:00:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Georgie & Mandy's First Marriage",
-"Big Bang Theory"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "CBS is bringing back Georgie & Mandy's First Marriage with two consecutive new episodes on January 14.",
-"tags": [
-"Revival"
-],
-"title": "CBS Officially Doubles Up on a ‘Big Bang Theory’ Spin-Off For 2027"
 },
 "90adfe477d71": {
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -48965,7 +48956,7 @@
 "Frankie Muniz"
 ],
 "published": "2026-12-15T21:43:15+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59414,7 +59405,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-15T19:00:12+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79252,7 +79243,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-15T19:41:13+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
