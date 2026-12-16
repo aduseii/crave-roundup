@@ -1506,7 +1506,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5149,7 +5149,7 @@
 "Lisa Kudrow"
 ],
 "published": "2026-12-16T05:22:34+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17072,7 +17072,7 @@
 "Charlie Day"
 ],
 "published": "2026-12-16T00:48:34+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20857,6 +20857,28 @@
 "Interview"
 ],
 "title": "Rainn Wilson says ‘The Office’ helped get him out of $17,000 debt"
+},
+"3724f18e580b": {
+"first_seen": "2026-12-16T21:54:17+00:00",
+"id": "3724f18e580b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOci1HaXZRSzhTWXpSeDJiMjVQZEt1X2xvTXM1RXRCcnVVdWNwclJOaExxb3RicVk1WC12a3JkTjBHSkk5NUJzdTQwdGFBQlJBUlhVWDdTWFZsc2lUb0RxamZpYVkxV1NhWXZfUHNpd1FCNXh5VEhMbTgwa0h5NDVYWVN6dE1ULVZiY0lpdkh2STQ4NC1ZSVQ4MTNpNndBalBGMGh2a2ZjTmJpUm8?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Ted Danson"
+],
+"published": "2026-12-16T17:30:47+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mary Steenburgen and Ted Danson Celebrate 25 Years of Ocean Conservation in Stunning Beach Photos"
 },
 "37264755bede": {
 "first_seen": "2026-12-14T04:37:43+00:00",
@@ -30151,6 +30173,30 @@
 "tags": [],
 "title": "Rob Lowe breaks silence on niece Fiona Lowe's death at 13"
 },
+"55333c921c43": {
+"first_seen": "2026-12-16T21:54:17+00:00",
+"id": "55333c921c43",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zWUstbDZxOERpWk44YmFnVk9qbHAyT3hRNGplckFJcnFoMzgxY0ZkLVJVOUJHeDUzTWFseWo0MFVWXzJ3anlHeHZITXpMUklPQmxJcjJOVF90U0o2X25qM2I5TC1KZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Adam Scott"
+],
+"published": "2026-12-16T21:06:50+00:00",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Adam Scott Joins ‘Star Wars: Starfighter’ Cast as Ryan Gosling’s Droid Companion, First Photos Revealed"
+},
 "553e0a0cbd9c": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "553e0a0cbd9c",
@@ -30765,8 +30811,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T18:39:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39880,8 +39926,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44483,8 +44529,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -59274,6 +59320,27 @@
 "tags": [],
 "title": "SNL’s Marcello Hernández & Ana Amelia Batlle Cabral Split After 2 Years of Dating"
 },
+"b152d7dcddbd": {
+"first_seen": "2026-12-16T21:54:17+00:00",
+"id": "b152d7dcddbd",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/8_06767f.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2246851-jimmy-kimmel-donald-trump-made-up-award-collection",
+"outlet": "ComingSoon",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:53:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jimmy Kimmel is trolling President Donald Trump over his “made-up” award collection that seems to keep on growing. The two have traded blows over multiple issues, and this time, the late-night host is targeting the “prestigious” accolades Trump has received throughout his presidency.",
+"tags": [],
+"title": "Jimmy Kimmel Takes a Jab at Donald Trump Over His Growing ‘Made-Up’ Award Collection"
+},
 "b17feb14588e": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "b17feb14588e",
@@ -68674,8 +68741,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69686,8 +69753,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
