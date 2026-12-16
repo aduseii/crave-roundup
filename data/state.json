@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -8006,8 +8006,8 @@
 "people": [
 "Zendaya"
 ],
-"published": "2026-12-15T14:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"published": "2026-12-16T11:32:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12268,8 +12268,8 @@
 "Rashida Jones",
 "Chris Rock"
 ],
-"published": "2026-12-16T09:02:27+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"published": "2026-12-16T09:55:27+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15676,8 +15676,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17166,6 +17166,30 @@
 "summary": "Exclusive: The showrunners behind Seth MacFarlane's new Ted series confirm that it will maintain the franchise's main rule even while changing format.",
 "tags": [],
 "title": "Seth MacFarlane's New Ted Series Maintains 1 Major Rule From The $773M Franchise"
+},
+"2ce1cfde6586": {
+"first_seen": "2026-12-16T12:16:30+00:00",
+"id": "2ce1cfde6586",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUdlQmI4RVl4Q1JtbE1IdzVxSTVMbTFUV1pkTnpuS0hPZU5uMFluTmNNOGdSUTg1bW5FdXhXNTBZU3FYa2NERVgtT0s3TEpIQTVOUUN0aS1WSlJ4WDJKZmZKZF9sbWpEUFdLYUJTbnluZ1FLZXRxR2Vhd0JVTlltVnNXajFlb0NWVmJkdVdpb0RHZWttd0dQQXBwNFlkVjFwOXUxMzJNMUF0TjA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-15T15:30:04+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Ariana Grande Fans Are 'So Concerned' About Her Health After She Reveals Her Rib Was 'Popping Out' During 'Eternal Sunshine' Tour Rehearsals: 'She Needs A Break'"
 },
 "2cf274d66fc8": {
 "first_seen": "2026-12-11T18:00:17+00:00",
@@ -23875,8 +23899,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37759,6 +37783,26 @@
 "tags": [],
 "title": "Jake Reiner corrects reports surrounding Rob and Michele Reiner's final hours"
 },
+"7004fefccbdd": {
+"first_seen": "2026-12-16T12:16:30+00:00",
+"id": "7004fefccbdd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHQ1c3p1VkhPT2VFakd1ckJIcWpsSWlkWjQ1MVB3NEl3TDM5TzV6anhPQ1BORUpWTTM4NWdDOUliUnF1cDFRUEtUTUdIRFlLVHI1aVRqV2MteExUbnVOMEJMOU5lbjV2OXdiTExzWFdRYUFTWmlRZXBNa3FjZ3VncXZ6eDNYZGhRNmtpYWQ3QVRLdTM2cmc?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-16T12:14:28+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Byron Allen’s CBS Late-Night Block Posts Its Most-Watched Week"
+},
 "701e9d50a4ed": {
 "first_seen": "2026-12-15T11:21:29+00:00",
 "id": "701e9d50a4ed",
@@ -45414,7 +45458,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T00:00:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52888,7 +52932,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54248,7 +54292,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71694,6 +71738,28 @@
 "tags": [],
 "title": "Kelsey Grammer Took Daughter Mason to Lunch After Birthday Snub"
 },
+"dc1907614d1c": {
+"first_seen": "2026-12-16T12:16:30+00:00",
+"id": "dc1907614d1c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VdFJBaTVEWDRJYkowcUVJdVJsdWMydlk2Z1Y0VlhPYjhiUTNKR0RRM3RYdFV6VUhyYkJqanpZZHpQV0k2b3VCdUZ5ZXYwUQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T22:05:20+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tom Burke And Jefferson Hall Join Zendaya In Alex Garland’s Next Film At A24"
+},
 "dc5229c4a434": {
 "first_seen": "2026-12-14T20:40:25+00:00",
 "id": "dc5229c4a434",
@@ -76861,7 +76927,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T22:52:48+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77596,7 +77662,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78908,7 +78974,7 @@
 "people": [
 "Rob Lowe"
 ],
-"published": "2026-12-15T18:00:00+00:00",
+"published": "2026-12-15T18:03:16+00:00",
 "query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
@@ -79649,6 +79715,29 @@
 "tags": [],
 "title": "From Debra Messing’s absence to That ‘Office’ Reunion, the ‘NBC100’ Special Got a Little Awkward"
 },
+"f6ea9e753f41": {
+"first_seen": "2026-12-16T12:16:30+00:00",
+"id": "f6ea9e753f41",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1456672075-Why-Christina-Applegate-Screams-in-Pain-Amid-MS-Misdiagnosis.jpg?crop=205px%2C102px%2C981px%2C555px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-news/news/why-christina-applegate-screams-in-pain-amid-ms-misdiagnosis/",
+"outlet": "Us Weekly",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T05:50:51+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Christina Applegate has spoken candidly about her ongoing health battle, revealing the pain she continues to experience after her multiple sclerosis (MS) misdiagnosis.",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate Says She's 'Screaming in Pain' After MS Misdiagnosis"
+},
 "f6fe769e2a51": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "f6fe769e2a51",
@@ -79892,6 +79981,28 @@
 "summary": "Discover the Netflix Holiday Catalog, with festive favorites like Narcos and Baby Reindeer! You’ve done your usual yuletide binge. Now break all the rules and pick something unhinged.",
 "tags": [],
 "title": "Find The Holiday Thing You Didn’t Know Was a Holiday Thing | What Next? | Netflix"
+},
+"f7d38d473b77": {
+"first_seen": "2026-12-16T12:16:30+00:00",
+"id": "f7d38d473b77",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhXMkVWVE44VWJNUXJnOWhtc1Yxc3JyRUZMN3ZGT21jUjRUcnAzb3RGazVsSnFsUHhsX3ZieFFhdDM1UFNmTUctQnRJUFRHZmp2Vm14akpXT0c2dTF4TjlLZ3hVa3JJc1h1ZjJ1MEtfdzhGaDhGcWU4V3E4dThJazB4R19adFUz?oc=5",
+"outlet": "People.com",
+"people": [
+"Olivia Colman"
+],
+"published": "2026-12-16T11:30:00+00:00",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Nail Appointment Coming Up? Try a Manicure Trend That We’ve Seen on Taylor Swift, Olivia Colman, and More Celebs"
 },
 "f7d888e1f79d": {
 "first_seen": "2026-12-10T20:30:17+00:00",
