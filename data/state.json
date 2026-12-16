@@ -377,12 +377,6 @@
 "model": "gemini-3-flash-preview",
 "text": "\"You need to be a grown-up about it,\" Anthropic CEO Dario Amodei says regarding media portrayals of tech billionaires. Amodei says he does not enjoy Jane Wickline’s impression of him on 'Saturday Night Live' but believes people in his position have thin skin. (via Variety)"
 },
-"5f79d7200f2e": {
-"at": "2026-12-09T17:03:39+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "Oscar winner Russell Crowe and 'Shrinking' star Jason Segel are set to star in the adventure comedy 'Salty Dogs'. The film follows a man who leaves his life in Alaska to join a deranged captain on a sailing voyage from Australia to Bali. (via Deadline)"
-},
 "624d77603b56": {
 "at": "2026-12-12T17:41:59+00:00",
 "from_article": true,
@@ -1447,7 +1441,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -14446,6 +14440,25 @@
 "tags": [],
 "title": "A storm’s a brewin’. A brand-new episode come out tonight at 10:30/9:30c. #BeavisandButtHead"
 },
+"2227f7519340": {
+"first_seen": "2026-12-16T17:05:06+00:00",
+"id": "2227f7519340",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fshane-gillis-taylor-searels-june-152345613.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/16/celebrity-news/shane-gillis-new-girlfriend-revealed-as-relationship-timeline-raises-eyebrows/",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-16T17:04:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Page Six has exclusively identified the \"sweet, Southern Christian girl\" Gillis referenced during a recent comedy show.",
+"tags": [],
+"title": "Shane Gillis’ new girlfriend revealed as relationship timeline raises eyebrows"
+},
 "222c2492632f": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "222c2492632f",
@@ -22226,8 +22239,8 @@
 "Sebastian Maniscalco"
 ],
 "published": "2026-12-15T17:51:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38550,8 +38563,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -41539,7 +41552,7 @@
 "outlet": "Cartoon Brew",
 "people": [],
 "published": "2026-12-16T11:06:43+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47852,8 +47865,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57132,8 +57145,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"A.P. Bio\" OR \"Party Down\" OR \"The Other Two\" OR \"Broad City\" OR \"Pen15\" OR \"Somebody Somewhere\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61776,8 +61789,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67945,14 +67958,14 @@
 "rehash": false,
 "relevant": true,
 "shows": [],
-"sitcom": false,
+"sitcom": true,
 "source_type": "gnews",
 "strong": true,
 "summary": "",
 "tags": [
 "Casting"
 ],
-"title": "Miranda Cosgrove Joins 'Happy Jack' At AMC (EXCLUSIVE)"
+"title": "Miranda Cosgrove Joins Charlie & Martin Sheen In AMC Sitcom ‘Happy Jack’"
 },
 "cc507355bea9": {
 "first_seen": "2026-12-13T07:00:14+00:00",
@@ -72159,6 +72172,29 @@
 "tags": [],
 "title": "Trove of Catherine O’Hara memorabilia up for auction including Beetlejuice and Schitt’s Creek outfits"
 },
+"d8133f755273": {
+"first_seen": "2026-12-16T17:05:06+00:00",
+"id": "d8133f755273",
+"image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2309518554.jpg",
+"kind": "article",
+"link": "https://deadline.com/gallery/harry-potter-and-the-philosophers-stone-red-carpet-premiere-photos-hbo/",
+"outlet": "Deadline TV",
+"people": [
+"Nick Frost"
+],
+"published": "2026-12-16T17:04:32+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The cast of Harry Potter and the Philosopher’s Stone reunited in London’s Leicester Square to celebrate the world premiere of the HBO series. Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow, Nick Frost and Paapa Essiedu star in the series adaptation of the J.K.",
+"tags": [
+"Upcoming"
+],
+"title": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos"
+},
 "d819be693055": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "d819be693055",
@@ -75938,8 +75974,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:08:32+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
