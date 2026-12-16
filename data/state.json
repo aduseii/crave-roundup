@@ -1449,7 +1449,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -6793,7 +6793,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:44:31+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8011,7 +8011,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T14:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12251,7 +12251,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-16T09:02:27+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15658,8 +15658,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23857,8 +23857,8 @@
 "Drew Carey"
 ],
 "published": "2026-12-15T17:17:43+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52784,7 +52784,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54098,7 +54098,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59707,6 +59707,28 @@
 "tags": [],
 "title": "Robert De Niro, 83, Boosts \"Saturday Night Live \" Ratings, Makes History as 2nd Oldest Host (After Betty White), Mick Jagger, 81, Guest Starred"
 },
+"b8fba93860d6": {
+"first_seen": "2026-12-16T11:28:13+00:00",
+"id": "b8fba93860d6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQczF3eGV5MGR3aGxvRFNMckJzRHVPVEZnS09wMFNBQ2l6SmNXall2cktnSzJWem5aWHlJdXpiRFItNTJNdjlvb1daUlY0S1oxZVlQN0RrV3RvQTFZNUhMeV9Sb2RhME5pSXBXZHN2T2thcUxJZEhGZGRFOVo5Z0NRTnR5SGUtR2xxNklwQmxucUw2UGx3VndncHhISmZiWE1oVml4VW95UTJQWmM1eEp6WUxjUXduVFBoS0xENkdB?oc=5",
+"outlet": "HELLO!",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-16T11:12:54+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya turns heads in bold optical illusion corset for surprise NYC appearance"
+},
 "b921892f78c3": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "b921892f78c3",
@@ -61878,6 +61900,30 @@
 "tags": [],
 "title": "Favorite Creed Bratton Quote from \"The Office\""
 },
+"bf6704ecb826": {
+"first_seen": "2026-12-16T11:28:13+00:00",
+"id": "bf6704ecb826",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREpkVVpheGZIZThWaFVPY0lCcWFNN0JIQWl5SXl5ZlJUYW0tTGdrTi1oQmRhLWNSeVEyTHZuUDVMSVN5NnY2bEFlN083NnZfYWlnZ2FDQ1VnQUJnNEVSbTJlLXZROXB2NUpCa1J1eS1PYUM3QTQ0eFpJRFdJMXJ3MVRB?oc=5",
+"outlet": "Yahoo Lifestyle Canada",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-15T17:00:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Zendaya reveals 'ongoing battle' with Tom Holland: 'I win'"
+},
 "bf7264ef3861": {
 "first_seen": "2026-12-14T19:47:56+00:00",
 "id": "bf7264ef3861",
@@ -62581,7 +62627,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77313,7 +77359,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T18:29:45+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
