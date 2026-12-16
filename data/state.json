@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -5851,8 +5851,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T15:31:35+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8043,7 +8043,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10754,7 +10754,7 @@
 "Nicola Coughlan"
 ],
 "published": "2026-12-15T15:52:54+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11167,6 +11167,28 @@
 "summary": "",
 "tags": [],
 "title": "Megyn Kelly Calls Amy Poehler a 'Woke Idiot' for Praising De Niro's Anti-Trump Stance"
+},
+"18e510322cec": {
+"first_seen": "2026-12-16T14:11:00+00:00",
+"id": "18e510322cec",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wYlJBZTkxZW9FVVBYVDkwNjM1bFVtZnplaG14U09RUkU5WGVSWGJUNXF1bkVxVHlBbXF5anpNNFFTd2xRbXlfMUpMWVg3RUR2U29SZ0ttS0VmWE9ZZEdrcnRMV0pQaUtIR1pELWtUdGhlM3ZudnFZd3NybVNIUQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T11:23:28+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s Donald Trump G20 Sleep Joke Has One Memorable Punchline"
 },
 "18f4db050d00": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -12569,7 +12591,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13390,7 +13412,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21826,6 +21848,28 @@
 "tags": [],
 "title": "Ben Stiller’s ‘Focker In-Law’ Officially Removed From More Than 100 Theaters"
 },
+"3c8d1fc9f000": {
+"first_seen": "2026-12-16T14:11:00+00:00",
+"id": "3c8d1fc9f000",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WSm43QUlWLUpPQjNJc2NLVFl6dnZlZ2ZXd3lPaWxpeVdyTXRUd3RVdkFWbV8zN2NyeXprU0duVVJUZmNWNWwyTldnMk1XQXM2TDlkSDl6Q3k3d3ZxeGNZQXZ0S0VZdw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T13:20:26+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Is Stunned Trump Hired ‘Strip Club’ Announcer for G20 Summit"
+},
 "3c911b154787": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "3c911b154787",
@@ -23805,8 +23849,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T19:35:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35362,7 +35406,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:09:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36609,6 +36653,28 @@
 "summary": "Brooks Nader is still recovering from filming on the beach for ‘Baywatch.’",
 "tags": [],
 "title": "#brooksnader Didn’t Party While Filming #baywatch"
+},
+"6bcbc49b283c": {
+"first_seen": "2026-12-16T14:11:00+00:00",
+"id": "6bcbc49b283c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamdnU3lHaHpXcXMxT3E1bk1LX1o5Rmpna3pUUUU4QjlKM193bW94S2Vwb3ZrbHViaXhqTFplRHNDVXd6MjhsTEJxaklzUGdqQURVcUFKOFRKekRsaXlCTTZBbE0tUzJ6Xy1SYTdDcXV6TTJTdnBqcW5abWFLUi1yajItdFdQQzRCcmNHRDlfN2EyRTFoUkVSOVVpN3BjQ2d1SEE?oc=5",
+"outlet": "Cinemablend",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-16T13:57:57+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "After Months Of Losing To Kimmel, Jimmy Fallon Is Making A Ratings Comeback"
 },
 "6be54e01de31": {
 "first_seen": "2026-12-15T13:42:54+00:00",
@@ -37966,8 +38032,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45678,7 +45744,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T00:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52659,8 +52725,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T14:51:37+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -54556,7 +54622,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55884,6 +55950,28 @@
 "summary": "",
 "tags": [],
 "title": "‘30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show"
+},
+"aa126595ab6b": {
+"first_seen": "2026-12-16T14:11:00+00:00",
+"id": "aa126595ab6b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDNPd05IOWRSMmY2dVJLR0hONjZSR25pa3FRQUhjTGt0Z1BSZE94M1NQblZTTkxjMG5TbmJ0LVJWMUE2NFNfMEdFTWxfOHhTQndJU2VlckxjaHNONFVoQnRxT09QN01KT1F4LXcwNHZBNTdBeEx0ektmUVQtSXlyV3BFUUFmVGtK?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T13:13:53+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Ridicules Trump With Showcase of His ‘Prestigious, Made-up Awards’"
 },
 "aa6784c510d5": {
 "first_seen": "2026-12-15T17:18:17+00:00",
@@ -58135,8 +58223,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T11:01:59+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -59968,7 +60056,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:48:29+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60848,8 +60936,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65648,8 +65736,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:59:14+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -79501,8 +79589,8 @@
 "people": [
 "Daisy May Cooper"
 ],
-"published": "2026-12-16T11:02:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"published": "2026-12-16T13:16:00+00:00",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80697,7 +80785,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T23:26:03+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
