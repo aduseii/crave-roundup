@@ -1435,7 +1435,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -11598,6 +11598,28 @@
 "Interview"
 ],
 "title": "Rainn Wilson Says ‘The Office’ Got Him Out of $17,000 Debt"
+},
+"1a174c00fd8b": {
+"first_seen": "2026-12-16T16:43:10+00:00",
+"id": "1a174c00fd8b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1acGRBRV9qY2VJRWtmbmkyVlVyMkJ4bExkUm5ESzZRR3ZTcl9rZHpzR2w3M0xBR19VOEY0OVFCdzNMYTZnR05MMzU3Z2FKQ1lMVXpjMEZYTWtlQ2FFYzJtZE5ZdzYtNEhGS1QwbWEwSHBZNk1HeEtJOF9xMzNIUQ?oc=5",
+"outlet": "Yahoo News UK",
+"people": [],
+"published": "2026-12-16T16:24:44+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘South Park’ Returns to Its Original Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
 },
 "1a19b87ba2b5": {
 "first_seen": "2026-12-13T07:05:56+00:00",
@@ -29316,7 +29338,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "After rebranding itself to South America this year in response to the Trump administration’s spree of renamings, Comedy Central’s South Park is going back to its original moniker for 10 new episodes in 2017, split between spring and fall.",
+"summary": "After rebranding itself to South America this year in response to the Trump administration’s spree of renamings, Comedy Central’s South Park is going back to its original moniker for 10 new episodes in 2027, split between spring and fall.",
 "tags": [],
 "title": "‘South Park’ Reverts To Original Name, Sets 2027 Return With Split 10-Episode Run"
 },
@@ -38494,8 +38516,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -41675,6 +41697,28 @@
 "tags": [],
 "title": "Denise Richards Makes Bold Sex Confession to Ex Charlie Sheen: ‘Friends With Benefits’"
 },
+"7a106bf594fc": {
+"first_seen": "2026-12-16T16:43:10+00:00",
+"id": "7a106bf594fc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObzJnMUxGZmQ2Y2FDQXVaaHB0WVI2dFhDZWpRcFNFaURNVWZmUzZ1N1hDV0pCVjkxNVlhWWNjVXRBV1RUSVlZSkZBVFZIUnhvb0tLUkdEajRVY19qa3c4a1MyZy1LUS1kNGdwUkFPSnNmOHc2VjhyRVFoX1pSc2Vhenp6UVFqNnlDbFl4bEFVQkhlajRpbDF2eFVTTnhpdTg?oc=5",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-16T16:34:00+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘South Park’ Reverts To Original Name, Sets 2027 Return With Split 10-Episode Run"
+},
 "7a2476ff4b07": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "7a2476ff4b07",
@@ -42830,7 +42874,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-16T02:30:39+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56694,7 +56738,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-15T18:50:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61670,8 +61714,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
