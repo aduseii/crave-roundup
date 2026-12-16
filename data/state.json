@@ -43,6 +43,7 @@
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
+"e334438bf463": "2026-12-16T20:17:38+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
 "ebee92cd3741": "2026-12-13T20:23:54+00:00",
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
@@ -934,6 +935,12 @@
 "model": "gemini-3.7-flash",
 "text": "Bill Burr has announced two shows at New York’s Beacon Theatre on February 25 and February 26, presented by the New York Comedy Festival. (via Variety)"
 },
+"e334438bf463": {
+"at": "2026-12-16T20:18:21+00:00",
+"from_article": false,
+"model": "gemini-flash-lite-latest",
+"text": "'Star Wars' actor cast in key role for Chris Pratt's upcoming sci-fi movie (via ScreenRant)"
+},
 "e7910b2a1a43": {
 "at": "2026-12-12T06:34:40+00:00",
 "from_article": false,
@@ -1469,7 +1476,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1477,6 +1484,10 @@
 },
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
+"u": ""
+},
+"og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
+"at": "2026-12-16T20:18:26+00:00",
 "u": ""
 },
 "og:https://www.cbsnews.com/video/behind-the-scenes-of-the-first-live-broadcast-of-the-price-is-right/": {
@@ -3658,7 +3669,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15923,8 +15934,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -18328,6 +18339,28 @@
 "Interview"
 ],
 "title": "‘Happy Days’ Star Recalls ‘Dying’ in Lee Majors’ Arms in First-Ever TV Role 55 Years Ago"
+},
+"301caed9281b": {
+"first_seen": "2026-12-16T20:17:04+00:00",
+"id": "301caed9281b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oY2lSQzJzZUJFWDlJekhrWnJMWGl2dXdGSDM4VUR6RFE2ajdKSExlajBrOVcyRmk3UVBBbGt0VWdocVZ5dnNJcURJSDVKbXRsUHdBb1lyWmJSWVdnOE0yaU9sdHFOZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Gillian Jacobs"
+],
+"published": "2026-12-16T19:26:45+00:00",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Sunset P.I.’ Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson | Exclusive"
 },
 "301fcc882dac": {
 "first_seen": "2026-12-16T16:51:49+00:00",
@@ -40966,6 +40999,28 @@
 "tags": [],
 "title": "Have a little Rocky faith. #IPlayRocky #AnthonyIppolito #PrimeVideo"
 },
+"78e10dcd9559": {
+"first_seen": "2026-12-16T20:17:04+00:00",
+"id": "78e10dcd9559",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DWUctZE5xcmdJVThMYmdoamtTMS1uZWg4bnVueWZGOFhRN1k1VXBLcjJtU1lHU0E5amhIY0o1TkptN20tb2VIcHhyaC1zcHpvZ0txSmhFbXRhYjQtYjZvOEhSWEltYWc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T18:03:32+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Chris Pratt’s The Terminal List Officially Sets First-Ever Physical Release"
+},
 "78e54e0ca392": {
 "channel_kind": "talk",
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -51938,6 +51993,25 @@
 ],
 "title": "Robert De Niro Takes a Dig at Trump in ‘SNL’ Sketch, Says He’s ‘Destroying This Country’"
 },
+"9be15d1f8491": {
+"first_seen": "2026-12-16T20:17:04+00:00",
+"id": "9be15d1f8491",
+"image": "",
+"kind": "article",
+"link": "https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-16T20:15:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "CAA on Wednesday said that hit has promoted a total of 29 staffers to agent or executive status, moves that cross the divisions of Property Sales, Music, Production, Comedy Touring, CAA Brand Consulting, Motion Picture Marketing, Television Scripted, Books, Motion Pictures, CAA Community & Impact,...",
+"tags": [],
+"title": "CAA Promotes 29 To Agents Or Executives"
+},
 "9bed6287c57f": {
 "first_seen": "2026-12-16T17:10:11+00:00",
 "id": "9bed6287c57f",
@@ -53310,7 +53384,7 @@
 "Alison Brie"
 ],
 "published": "2026-12-15T21:13:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62121,6 +62195,26 @@
 "tags": [],
 "title": "The Simpsons: Hit & Run Remaster Officially Releasing Spring 2027"
 },
+"bdce05330c82": {
+"first_seen": "2026-12-16T20:17:04+00:00",
+"id": "bdce05330c82",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BTTV3WS03dG44UFFybkxYdFluT2h3cXZod1o4WFU5bHAtU2hQLS1zYmlTZUVjQnBnTlFNTU5STWhrTE05aXd1aF9TQXgzVi1SOXp1RU1vRWFlQ2dHRlVvSzBVVkxtZzQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-16T18:14:45+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Bad Day’ Writer Laura Solon on Taking Her Cameron Diaz Comedy From Spec Script to Netflix"
+},
 "bdfc87af2051": {
 "first_seen": "2026-12-16T15:05:36+00:00",
 "id": "bdfc87af2051",
@@ -68215,8 +68309,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73530,6 +73624,30 @@
 "tags": [],
 "title": "Are Nick Cannon & Bre Tiesi Still Together?"
 },
+"de7a728a2858": {
+"first_seen": "2026-12-16T20:17:04+00:00",
+"id": "de7a728a2858",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUdSN29TMEx6STEzdmYxOGZiajZRTzl3aUwyb1lvT1V2aDMwNWwwTGo1ZVdrMWtTUnB6YW5pOWNXU1lHQkpVb2s0UHdkWTVOVjI5UmpaaXBLSnBfa1ZuZll3SjcxR25tSnNGWlMtZHp5Y2l2a3hJVi1UWWJfSkRSS1ZsSmlRdFU?oc=5",
+"outlet": "Deadline",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T19:30:00+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount"
+},
 "de80f24fa6d3": {
 "first_seen": "2026-12-16T19:12:25+00:00",
 "id": "de80f24fa6d3",
@@ -74696,6 +74814,30 @@
 "summary": "With only a few episodes remaining in Season 2, Apple TV has decided to renew Owen Wilson's golf comedy Stick for a third season. Here's what we know.",
 "tags": [],
 "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale"
+},
+"e334438bf463": {
+"first_seen": "2026-12-16T20:17:04+00:00",
+"id": "e334438bf463",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSWdULWVnc01JQmxFVXVxcVNremp5MkxXbGUxaDg1ZXNjM09saDVxMmljNjhrOUMtbTJMbHpnUzlWV0dhOTJONGdWQ0ZtQS1xVkwxWGhPZUl4eGNiejh0THVlVTZSNUdnQXl5SFB4V2ZHcWlzV0VQeDNPR0ZWcHozRFVvZU92Y1Ni?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T19:57:29+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Chris Pratt’s New Sci-Fi Movie Casts Fan-Favorite Star Wars Actor In Key Role"
 },
 "e33cef30226d": {
 "channel_kind": "talk",
