@@ -12,6 +12,7 @@
 "565785abfbda": "2026-12-10T02:00:42+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
 "6b846b000672": "2026-12-15T23:03:23+00:00",
+"7288a019f954": "2026-12-16T19:32:07+00:00",
 "742a656d6a36": "2026-12-12T19:00:39+00:00",
 "75ec1a6d4094": "2026-12-14T23:30:52+00:00",
 "7686053f7697": "2026-12-10T19:00:45+00:00",
@@ -449,6 +450,12 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Scrubs' star Zach Braff addresses the open ending for J.D. and Elliot in the series finale. (via TV Insider)"
+},
+"7288a019f954": {
+"at": "2026-12-16T19:32:41+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'The Theory of Everything' star Felicity Jones is in final negotiations to join 'Parks and Recreation' star Chris Pratt in the sci-fi adventure 'The Traveler' at Paramount. The film is based on Joseph Eckert’s novel about a reluctant time traveler and his son. (via Deadline)"
 },
 "7315ae583638": {
 "at": "2026-12-15T17:37:46+00:00",
@@ -1441,7 +1448,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7908,7 +7915,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12715,7 +12722,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13488,7 +13495,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13640,29 +13647,6 @@
 "summary": "",
 "tags": [],
 "title": "Bill Hader on the SNL Impressions He’s Still Asked to Do 20 Years Later | Cat in the Hat"
-},
-"1fbb9a90d486": {
-"first_seen": "2026-12-09T19:30:22+00:00",
-"id": "1fbb9a90d486",
-"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2Fpaulrudd_johnhoffman_omitb.jpg?quality%3D90%26strip%3Dall",
-"kind": "article",
-"link": "https://decider.com/2026/12/09/only-murders-season-6-paul-rudd-cameo-was-a-happy-accident-says-ep/",
-"outlet": "Decider",
-"people": [],
-"published": "2026-12-09T19:25:06+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "We're finding Only Murders in the Building Easter eggs that even the cast and crew don't know about!",
-"tags": [
-"Interview"
-],
-"title": "‘Only Murders’ Season 6 Paul Rudd cameo was a ‘happy accident’, says EP"
 },
 "1ff51409bf3f": {
 "first_seen": "2026-12-14T22:25:47+00:00",
@@ -15170,25 +15154,6 @@
 "Upcoming"
 ],
 "title": "Zendaya Channels Lady Gaga in Towering Boots at 'Dune: Part Three' Premiere"
-},
-"250b9947c25f": {
-"first_seen": "2026-12-09T19:30:22+00:00",
-"id": "250b9947c25f",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/7_a1ac61.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2241783-channing-tatum-jonah-hill-movies-leaving-netflix",
-"outlet": "ComingSoon",
-"people": [],
-"published": "2026-12-09T19:19:25+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "A couple of Channing Tatum‘s hit action-comedy movies are leaving Netflix this holiday season. Together, the titles grossed $532 million worldwide. They also featured Jonah Hill. According to Netflix, 21 Jump Street and 22 Jump Street will leave the streaming platform on January 1, 2027.",
-"tags": [],
-"title": "Channing Tatum’s $532 Million Hit Comedy Movies Leave Netflix Soon"
 },
 "251af0446d96": {
 "first_seen": "2026-12-14T19:21:33+00:00",
@@ -17667,7 +17632,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T15:09:55+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20741,7 +20706,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:20:45+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23228,6 +23193,28 @@
 "tags": [],
 "title": "Who’s the Most Iconic Debby Ryan Look?"
 },
+"434c7fe722b8": {
+"first_seen": "2026-12-16T19:31:30+00:00",
+"id": "434c7fe722b8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rVEM1cGt4X2dMcGxybXgxZDhfTk5adTV4NGk1R01VOGhBUXdrcldfNnBKeWt2SU9SVktMWEJyVDBlM0F1M2pFMEhRRHgzcjRsYWVLMjlFamFtUWQ5Ul82Yg?oc=5",
+"outlet": "IMDb",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-16T18:13:14+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Meyers Marvels at Melania Trump’s Purported Work Ethic: ‘Guess Opposites Do Attract!’"
+},
 "438e5fbdcdf4": {
 "first_seen": "2026-12-11T17:00:16+00:00",
 "id": "438e5fbdcdf4",
@@ -23695,8 +23682,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-15T19:35:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -27648,8 +27635,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T11:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30319,29 +30306,6 @@
 "summary": "",
 "tags": [],
 "title": "Marcello Hernández and Ana Amelia Batlle Cabral’s Full Relationship Timeline, From SNL Crush to Split"
-},
-"57e6b84324da": {
-"first_seen": "2026-12-09T19:30:22+00:00",
-"id": "57e6b84324da",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fanya-taylor-joy-left-nakoa-151557479.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/09/photos/dune-part-3-london-premiere-red-carpet-zendaya-anya-taylor-joy-florence-pugh/",
-"outlet": "Page Six",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-09T19:23:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "From Zendaya to Florence Pugh, scroll through to see all the best moments from the star-studded premiere event.",
-"tags": [
-"Upcoming"
-],
-"title": "‘Dune: Part 3’ London premiere red carpet: Zendaya, Anya Taylor-Joy, Florence Pugh and more"
 },
 "57f3433c92d1": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -35272,7 +35236,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35804,7 +35768,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:50:38+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37898,8 +37862,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38637,6 +38601,29 @@
 "summary": "Nick Cannon is the father of 12 children. The All That alum became a dad in April 2011 when he and his then-wife, Mariah Carey, welcomed twins Morocco and Monroe. Three years later, Cannon and the Grammy winner called it quits.",
 "tags": [],
 "title": "See Nick Cannon's Family Photo Album With His 12 Children and Their Moms"
+},
+"7288a019f954": {
+"first_seen": "2026-12-16T19:31:30+00:00",
+"id": "7288a019f954",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Felicity-Jones-and-Chris-Pratt.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279/",
+"outlet": "Deadline",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T19:30:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Felicity Jones is in final negotiations to join Paramount Pictures’ sci-fi adventure The Traveler, starring Chris Pratt. Zach Lipovsky and Adam Stein will direct from a screenplay by Justin Rhodes. Adam Rosenberg, Jules Daly and Gregory Goodman will produce.",
+"tags": [
+"Casting"
+],
+"title": "Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount"
 },
 "72ba846866c2": {
 "first_seen": "2026-12-13T20:34:07+00:00",
@@ -42353,9 +42340,9 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T16:28:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"published": "2026-12-16T18:05:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45315,7 +45302,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T00:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46078,8 +46065,8 @@
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXRyZHZGZURhS2hNTTJFenlIbFlnQUItRGxJY052NGFudXQwY04wQnoyQzF0eUNBUTVqQlJncHdHcE1oWU9ER0ZxdXJscGdYZVY3T3FSVWs4NVR6cy1ZcEdiVkN0MGJFZHNTSWYxeDJIQ2xwM2txYjk1ZndNNDBmVFpKaWEwMWRNbEMzT1Y0TzZKSlpoNkR1T1dQNy12LWhjWFFPNQ?oc=5",
 "outlet": "Rolling Stone",
 "people": [],
-"published": "2026-12-16T16:17:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"published": "2026-12-16T16:17:59+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47757,27 +47744,26 @@
 "tags": [],
 "title": "Kenan Thompson"
 },
-"9140c039e92c": {
-"first_seen": "2026-12-09T19:30:22+00:00",
-"id": "9140c039e92c",
+"913e01c4d5c7": {
+"first_seen": "2026-12-16T19:31:30+00:00",
+"id": "913e01c4d5c7",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/ted-lasso-abbie-hern-1.jpeg",
 "kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3M3U21LVFptUnRHTGo4a1ZjUkxiSjdwYmhGZmctOEVyekk3S2FIVGpYZVVvTjBjLWNxdnBCT0U1WW1KT3hrck5JLVBfWUM1NWZwQnBVX19vb1JKaFJjRFJCaXo0c1UxZWVFb1k0Q3JVcjJ5TXg1QnJ2aGNqNXVfUmRTNGVlc1ltc3Y5OUVVUFRnbmJ2?oc=5",
-"outlet": "Variety",
+"link": "https://collider.com/apple-tv-ted-lasso-outscored-series-2026/",
+"outlet": "Collider",
 "people": [],
-"published": "2026-12-09T17:46:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"published": "2026-12-16T19:29:12+00:00",
 "rehash": false,
 "relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
+"shows": [
+"Ted Lasso"
 ],
-"title": "Fox Comedy Series ‘Mammoth’ Casts Chris Kleckner in Lead Role"
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Three years after Season 3, Ted Lasso's return certainly paid off as it becomes the most streamed Apple TV show of 2026.",
+"tags": [],
+"title": "Apple TV’s 4-Season Series Officially Outscored Every Other Series in 2026"
 },
 "915d51ac2ca6": {
 "first_seen": "2026-12-13T22:25:43+00:00",
@@ -49496,8 +49482,8 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T17:37:00+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52576,6 +52562,28 @@
 "tags": [],
 "title": "How to have the best Sunday in L.A., according to Erika Alexander"
 },
+"a05a9438ec96": {
+"first_seen": "2026-12-16T19:31:30+00:00",
+"id": "a05a9438ec96",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNd1dLWk1lOUJhMWlzbko2TDNiRjdSUUROVUw3NjdiQnZQbm52MFpCZXZZei15OTVURHBMWUIyNXlOOWhSZlV3dVk4TlBQWWcycXB1dHpMaDBxOGk1NGtxcVF2bWVPVy1KZ1RHbk95dEd1SVNVQldXd1hHWHFHOXhYbTJLU1VVTDloQklQeWxlZVFSQU5MdVpNQW54SHJlWXFpZUtZdk9hSkdSZVozTUV4RTIzRVZQMXhETnExVWFLa1EwdjQwRndDSzFYSkxxemp6eW5qSFBJenFJNVJkWFZjWnFFYWN4Vk5NeXZuWkdiV3NObC1DMVBkY052R0xwOUtZTTEzcGRFVzVsb1l3dExOVnQyX1FMQQ?oc=5",
+"outlet": "primetimer.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T17:41:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "\"They know how to flatter a dictator\": Jimmy Kimmel mocks Trump after president receives state honors from Armenia, Azerbaijan, Kazakhstan and Uzbekistan at G20"
+},
 "a0921f8fd6b2": {
 "first_seen": "2026-12-15T18:03:02+00:00",
 "id": "a0921f8fd6b2",
@@ -54174,7 +54182,7 @@
 "Zendaya"
 ],
 "published": "2026-12-15T23:22:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55147,6 +55155,30 @@
 "Upcoming"
 ],
 "title": "Zendaya made sure to give Robert Pattinson his flowers 💐 👏 Zendaya at premiere of 'Dune: Part Three'"
+},
+"a8efb9574e41": {
+"first_seen": "2026-12-16T19:31:30+00:00",
+"id": "a8efb9574e41",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/04/181093_0863.jpg",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/high-potential-season-3-promo-shows-death-after-steve-howey-exit/",
+"outlet": "Us Weekly",
+"people": [
+"Kaitlin Olson"
+],
+"published": "2026-12-16T13:27:25+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The first look at season 3 of High Potential officially confirmed a main character’s death following an offscreen cast exit. During the sneak peek, which was released by ABC on Tuesday, December 15, a montage showed Wagner’s (Steve Howey) biggest moments with Morgan (Kaitlin Olson) before he was...",
+"tags": [
+"Exit",
+"Trailer"
+],
+"title": "'High Potential' Season 3 Trailer Confirms [Spoiler]'s Death After Cast Exit"
 },
 "a8f0565defbf": {
 "first_seen": "2026-12-10T18:00:15+00:00",
@@ -59663,7 +59695,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T20:48:29+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62510,7 +62542,7 @@
 "Regina King"
 ],
 "published": "2026-12-16T17:36:01+00:00",
-"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65379,8 +65411,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T12:59:14+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -79642,7 +79674,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80883,7 +80915,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-15T23:26:03+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
