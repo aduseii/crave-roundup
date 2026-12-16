@@ -1441,7 +1441,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2618,6 +2618,10 @@
 "tmdbtv:schitt's creek": {
 "at": "2026-12-15T17:44:54+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ftNmVV8LuNVmtB8mzoUTucozVKE.jpg"
+},
+"tmdbtv:scrubs": {
+"at": "2026-12-16T19:29:27+00:00",
+"u": "https://image.tmdb.org/t/p/w780/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
 },
 "tmdbtv:seinfeld": {
 "at": "2026-12-14T20:56:11+00:00",
@@ -48135,6 +48139,28 @@
 "tags": [],
 "title": "Santa has many names. #TheManWithTheBag #ArnoldSchwarzenegger #PrimeVideo"
 },
+"920b527f7d28": {
+"first_seen": "2026-12-16T19:28:54+00:00",
+"id": "920b527f7d28",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qRk9DbTc1Y1ZJU0tWald4U0djTlBjVndNWDhmYzNMR18xM1FVZm9JZUhfNmJCaVktbnlndm42bjFFMTA3bU4tVkZfT1ZtajVvSFJIbmFmbXVwZVlETlFGTWI0M1draUx5M1RBOXpxSE9UdXcyV2stWGFyYmJHelk?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-16T19:04:56+00:00",
+"query": "\"Maggie Lawson\" OR \"James Roday Rodriguez\" OR \"Dulé Hill\" OR \"Zach Braff\" OR \"Donald Faison\" OR \"Sarah Chalke\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why ‘Scrubs’ Isn’t on Tonight,  And If It’s Returning for Season 3"
+},
 "921e26337910": {
 "first_seen": "2026-12-09T20:00:17+00:00",
 "id": "921e26337910",
@@ -49470,8 +49496,8 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T17:37:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -67583,7 +67609,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Sunset P.I. Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson"
+"title": "'Sunset P.I.' Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson | Exclusive"
 },
 "cf041f6098cc": {
 "first_seen": "2026-12-15T11:35:22+00:00",
@@ -80903,7 +80929,7 @@
 "Queen Latifah"
 ],
 "published": "2026-12-15T20:07:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Will Friedle\" OR \"William Daniels\" OR \"Rowan Blanchard\" OR \"Sabrina Carpenter\" OR \"Peyton Meyer\" OR \"Corey Fogelmanis\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
