@@ -1442,7 +1442,7 @@
 "time": "2026-12-16T06:30:25+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7577,27 +7577,6 @@
 "summary": "",
 "tags": [],
 "title": "'SNL': Pete Hegseth Bursts Into Tears Over Impeachment Fears in Cold Open: 'I’m Freaking Cooked!'"
-},
-"0e9749aaf4f2": {
-"first_seen": "2026-12-09T13:20:54+00:00",
-"id": "0e9749aaf4f2",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-62.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2241308-matt-damon-rejected-ted-mark-wahlberg-jimmy-kimmel-reaction",
-"outlet": "ComingSoon",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-09T13:20:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Mark Wahlberg says Matt Damon made the right call by passing on a comedy role. Jimmy Kimmel joined him in thanking Damon for turning it down. The exchange came during Wahlberg’s appearance on Kimmel’s show, where the two joked about the casting decision and how the film was first pitched.",
-"tags": [],
-"title": "Matt Damon Rejecting Ted Has Mark Wahlberg & Jimmy Kimmel Saying the Same Thing"
 },
 "0ec1494dc0df": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -37822,8 +37801,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42160,7 +42139,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-16T02:30:39+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54517,6 +54496,27 @@
 ],
 "title": "Zendaya Pays Homage to Lady Gaga’s ‘Bad Romance’ Look on ‘Dune: Part Three’ Premiere Red Carpet"
 },
+"a61450e76e63": {
+"first_seen": "2026-12-16T13:21:06+00:00",
+"id": "a61450e76e63",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/jimmy-kimmel-7-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326665/jimmy-kimmel-trump-g20-summit-sleeping-monologue/",
+"outlet": "TV Insider",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T12:59:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Plus, why he thinks Trump looks like a 'little angel.'. The G20 summit provided Jimmy Kimmel plenty of material for his Tuesday night show (December 15), including footage that appeared to show President Donald Trump dozing off during several meetings.",
+"tags": [],
+"title": "Jimmy Kimmel Is Stunned Trump Hired ‘Strip Club’ Announcer for G20 Summit"
+},
 "a62bac33dcb0": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -55706,7 +55706,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-15T18:50:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60637,8 +60637,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-15T18:27:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
