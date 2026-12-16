@@ -39,7 +39,6 @@
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
-"e6f34f0aad97": "2026-12-09T19:00:34+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
 "ebee92cd3741": "2026-12-13T20:23:54+00:00",
 "f1d829fbc64a": "2026-12-10T17:33:29+00:00",
@@ -907,12 +906,6 @@
 "model": "gemini-3.7-flash",
 "text": "Bill Burr has announced two shows at New York’s Beacon Theatre on February 25 and February 26, presented by the New York Comedy Festival. (via Variety)"
 },
-"e6f34f0aad97": {
-"at": "2026-12-09T19:02:00+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Saturday Night Live' star Kristen Wiig will lead 'Cover', a new CIA comedy series at Netflix. The series comes from 'Westworld' writer Karrie Crouse and A24. (via Screen Rant)"
-},
 "e7910b2a1a43": {
 "at": "2026-12-12T06:34:40+00:00",
 "from_article": false,
@@ -1448,7 +1441,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1456,10 +1449,6 @@
 },
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
-"u": ""
-},
-"og:https://screenrant.com/netflix-cover-series-kristen-wiig-casting/": {
-"at": "2026-12-09T19:02:05+00:00",
 "u": ""
 },
 "og:https://www.cbsnews.com/video/behind-the-scenes-of-the-first-live-broadcast-of-the-price-is-right/": {
@@ -18600,7 +18589,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T17:30:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query": "\"The Wayans Bros.\" OR \"Smart Guy\" OR \"Hangin' with Mr. Cooper\" OR \"Half & Half\" OR \"One on One\" OR \"The Game\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -20265,6 +20254,27 @@
 "summary": "Six years after the series finale, one beloved CBS sitcom has racked up 878 million minutes watched on its HBO Max streaming home.",
 "tags": [],
 "title": "A Very Beloved CBS Sitcom Series Just Scored Over 870M Minutes Watched on Streaming 6 Years After Ending"
+},
+"377ec120f65d": {
+"first_seen": "2026-12-16T19:02:08+00:00",
+"id": "377ec120f65d",
+"image": "https://ew.com/thmb/mGhxSTCTcu0Wx7O7T1SmQRZFzd0=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/starfighter-1-72ac328eb46c4341bab74b65fdf5155d.jpg",
+"kind": "article",
+"link": "https://ew.com/star-wars-starfighter-casting-exclusive-adam-scott-voicing-droid-ratchet-12352593",
+"outlet": "Entertainment Weekly",
+"people": [
+"Adam Scott"
+],
+"published": "2026-12-16T19:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Director Shawn Levy and “Star Wars” superfan Scott reveal details on Ryan Gosling’s right-hand droid.",
+"tags": [],
+"title": "“Star Wars: Starfighter” casting exclusive: Adam Scott voicing droid Ratchet (RT-CH8)"
 },
 "37a7053c685b": {
 "channel_kind": "talk",
@@ -37633,8 +37643,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:13:39+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40644,8 +40654,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-16T16:34:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41038,6 +41048,27 @@
 "summary": "",
 "tags": [],
 "title": "Simon Pegg"
+},
+"7af718afa960": {
+"first_seen": "2026-12-16T19:02:08+00:00",
+"id": "7af718afa960",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261216/523ac704-4ea2-4501-b5a3-d25877704e3d_1797445179.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438881/mindy-kaling-shares-rare-photos-of-3-kids-for-daughter-kits-9th-birthday?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-16T18:58:54+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Mindy Kaling is running point on celebrating every special milestone with her team. The Office alum, mom to Katherine “Kit” Swati Kaling, 9, Spencer Tracy Kaling, 6, and Anne Kaling, 2, marked her...",
+"tags": [],
+"title": "Mindy Kaling Shares Rare Photos of All 3 Kids on Daughter Kit's B-Day"
 },
 "7af878cf9835": {
 "first_seen": "2026-12-10T06:30:13+00:00",
@@ -46550,8 +46581,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:36:01+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46991,27 +47022,6 @@
 "Upcoming"
 ],
 "title": "Kelsey Grammer Supported by Family Members in Rare Public Outing at Los Angeles Premiere of Avengers: Doomsday"
-},
-"8fb7e2d96408": {
-"first_seen": "2026-12-09T19:00:13+00:00",
-"id": "8fb7e2d96408",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/the-simpsons_wnbygm-1.jpg",
-"kind": "article",
-"link": "https://screenrant.com/the-simpsons-best-christmas-episodes/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-09T18:30:22+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Simpsons"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "No Christmas is complete without some classic Simpsons Christmas episodes. Here are all the show's holiday specials, in chronological order.",
-"tags": [],
-"title": "The Simpsons: Every Christmas Episode (In Chronological Order)"
 },
 "8fc2888189d4": {
 "first_seen": "2026-12-13T20:23:23+00:00",
@@ -49165,8 +49175,8 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T17:37:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54685,29 +54695,6 @@
 ],
 "title": "Mindy Kaling Admits She’s Been Using Weight Loss Medication Since 2022"
 },
-"a8a987ecbc26": {
-"first_seen": "2026-12-09T19:00:13+00:00",
-"id": "a8a987ecbc26",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/kristen-wiig-netflix-cia-comedy-cover-1236773005/",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-09T18:38:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The A24 project from writer Karrie Crouse received a straight-to-series order.",
-"tags": [
-"Casting"
-],
-"title": "Kristen Wiig to Star in Netflix CIA Comedy ‘Cover’ Comedy"
-},
 "a8acbc8ab37f": {
 "first_seen": "2026-12-10T06:30:13+00:00",
 "id": "a8acbc8ab37f",
@@ -55577,8 +55564,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-15T23:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"A.P. Bio\" OR \"Party Down\" OR \"The Other Two\" OR \"Broad City\" OR \"Pen15\" OR \"Somebody Somewhere\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -74189,8 +74176,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-15T21:08:32+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -74542,27 +74529,6 @@
 "tags": [],
 "title": "Will Smith Stick Toss Caps Electric Sharks Comeback"
 },
-"e681bdf5ad09": {
-"first_seen": "2026-12-09T19:00:13+00:00",
-"id": "e681bdf5ad09",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/11/Only-murders.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/features/2241508-only-murders-in-the-building-season-6-fixes-streaming-yearly-releases",
-"outlet": "ComingSoon",
-"people": [],
-"published": "2026-12-09T18:36:57+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Only Murders in the Building's newest season proves the durability of yearly television releases, upending streaming-era conventions.",
-"tags": [],
-"title": "Only Murders Season 6 Fixes Streaming’s Biggest Problem"
-},
 "e69acde2a6ff": {
 "first_seen": "2026-12-15T21:05:29+00:00",
 "id": "e69acde2a6ff",
@@ -74718,30 +74684,6 @@
 "summary": "Tatyana Ali’s body has cha-cha-changed. Since competing on season 35 of Dancing With the Stars, the Fresh Prince of Bel-Air alum has noticed the impact the ballroom had on her physique. “My body...",
 "tags": [],
 "title": "Tatyana Ali Shares How DWTS Changed Her Body Amid Weight Loss"
-},
-"e6f34f0aad97": {
-"first_seen": "2026-12-09T19:00:13+00:00",
-"id": "e6f34f0aad97",
-"image": "",
-"kind": "article",
-"link": "https://screenrant.com/netflix-cover-series-kristen-wiig-casting/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-09T18:49:34+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live",
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Netflix has a new comedy series in the works about the CIA, and a Saturday Night Live veteran has been cast to play the lead character.",
-"tags": [
-"Casting"
-],
-"title": "Netflix's New CIA Series From Westworld Alum Casts SNL Star"
 },
 "e6fc28b9a3df": {
 "channel_kind": "talk",
