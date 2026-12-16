@@ -39,6 +39,7 @@
 "c95c69470a8f": "2026-12-10T17:33:30+00:00",
 "c9741282e107": "2026-12-16T10:09:59+00:00",
 "caf5fe6ca977": "2026-12-14T00:01:56+00:00",
+"d19ddab17711": "2026-12-16T20:14:22+00:00",
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
@@ -861,6 +862,12 @@
 "model": "gemini-3-flash-preview",
 "text": "'Dead to Me' star Christina Applegate reveals she is \"screaming in pain\" daily following a misdiagnosis. The actress is still seeking answers about the underlying cause of her symptoms despite years of experiencing multiple sclerosis symptoms. (via ComingSoon)"
 },
+"d19ddab17711": {
+"at": "2026-12-16T20:14:56+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'227' star Regina King says she is still trying to understand \"the why\" five years after her son passed away by suicide. King shares that she considers work \"a gift\" that helps her get through her grief. (via Entertainment Weekly) 🕊️"
+},
 "d2917c81caaf": {
 "at": "2026-12-13T06:35:04+00:00",
 "from_article": true,
@@ -1462,7 +1469,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3211,6 +3218,30 @@
 "summary": "Long before she was an Oscar-winning star in Hollywood, one of Jodie Foster's earliest acting roles came on this little-known sitcom.",
 "tags": [],
 "title": "Jodie Foster's Short-Lived '70s Sitcom Was Based On An Oscar-Winning Movie"
+},
+"00f20e444456": {
+"first_seen": "2026-12-16T20:13:44+00:00",
+"id": "00f20e444456",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlFVX1JrNzhtRV85RmpRZkc4LWZwd05YSXU0bDlKNXZEZGZWeTBGTHJ2V295bTVtZ1o4ZTFhMkV4bVlpc1BFcXhDUW5HWEoxSE8xNW9jS0QwWXhkREszNzFOVFBuQWk5WTVnQjFURFA3aEgtR2NzVUJKYkZoWEEyMkwwalU?oc=5",
+"outlet": "People.com",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T20:06:01+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate Says Her Pain Gets Dismissed Post-MS Misdiagnosis But She’s ‘Screaming Every Day’"
 },
 "0101deeb074e": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -15892,8 +15923,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29795,6 +29826,30 @@
 "Interview"
 ],
 "title": "Nick Cannon Opens Up About Co-Parenting His 12 Children"
+},
+"559ab1b212c9": {
+"first_seen": "2026-12-16T20:13:44+00:00",
+"id": "559ab1b212c9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVBGZmJsVDNVdW9CS3NtcVhGelNYVDI0NWotZDVDcTUxcDFDUHJyMEl5REp1eGNVTXRZYXRxR0pHRWFoTkVFRWdsUHRuNThzVXdzbWlnSlBaOEhHRVl5LVE4RnZaSlRhanFhbk5OeE5JaXZNcC1KMFZlU01lZmJsd0RieVpUNHB6TXA0M1RTdG4xU3J1MVHSAZsBQVVfeXFMTTJzUFI1amRlTmZwRElkM21lVTJBejRsa3JUTXp6d3gwcnlKcWNrTFVJSXRsQlgyR2xWaUZLdzNudUdINWEzTWd1dkNoQkJwOUFUbHlOcVpXZ1ZrRElUcDEtRDE4UV9ZbEFzNXNINE56ZlVhMkU2WmNvd3cxcHNGZnJFaVhmZm9yWXN1emJJNUI4bGFBVzNZZmlCb2c?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T17:24:49+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Christina Applegate Health Update Reveals She’s ‘Screaming in Pain’ Daily After Misdiagnosis"
 },
 "559b7c34e803": {
 "first_seen": "2026-12-15T17:10:39+00:00",
@@ -69050,6 +69105,29 @@
 "tags": [],
 "title": "Jim O'Heir"
 },
+"d19ddab17711": {
+"first_seen": "2026-12-16T20:13:44+00:00",
+"id": "d19ddab17711",
+"image": "https://ew.com/thmb/FWltURPehYl3C2wj2G8bc6S9nWM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Regina-King-Aspire-with-Emma-Grede-121626-19c8bae214534ae19d4bbd06f070c356.jpg",
+"kind": "article",
+"link": "https://ew.com/regina-king-still-trying-to-understand-the-why-after-son-died-by-suicide-12386410",
+"outlet": "Entertainment Weekly",
+"people": [
+"Regina King"
+],
+"published": "2026-12-16T20:12:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "King says she considers work “a gift” that helps her get through grief.",
+"tags": [
+"Death"
+],
+"title": "Regina King is still trying to understand ‘the why’ after son died by suicide 5 years ago"
+},
 "d1d299a427d0": {
 "first_seen": "2026-12-15T21:02:55+00:00",
 "id": "d1d299a427d0",
@@ -73309,8 +73387,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:19:53+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73473,7 +73551,7 @@
 "tags": [
 "Interview"
 ],
-"title": "Bill Hader’s $90M Warner Bros. Movie Reveals Digital & Blu-ray Release Dates"
+"title": "Bill Hader’s $90M Warner Bros. Movie Reveals Digital, 4K & Blu-ray Release Dates"
 },
 "de86f8f2703a": {
 "channel_kind": "talk",
@@ -76804,7 +76882,7 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80667,6 +80745,28 @@
 "summary": "",
 "tags": [],
 "title": "Nicola Coughlan Defends Her 13-Year Age Gap Relationship with Boyfriend Jake Dunn: ‘I Wouldn’t Change Anything’"
+},
+"f5b2594b4c41": {
+"first_seen": "2026-12-16T20:13:44+00:00",
+"id": "f5b2594b4c41",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaThjU3FDcElReV9sVGt6OUxEQk82czh2SXFaakdfYmxsYThyc1NJaG81UDBIcElCWDZQb0xaLTN1ZnVVX2hOM2FGbU5lRHFyUlJVSDdZV2QxVTJJZHFzWEI2dW5Fd1BlVHhkcUxrZExIVXl4aGtQc3QyamNjandNbklzR2VuUFQzNmwzM3huektNMm5JV2t1ZXEtM2puV2NBSjJ5bEpNdWkxOTcyVVlOanc2U3BVYmdwZVY3Nw?oc=5",
+"outlet": "Good Morning America",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T19:14:52+00:00",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Christina Applegate shares painful health update amid ongoing search for diagnosis"
 },
 "f5e542d06fbd": {
 "first_seen": "2026-12-15T17:47:14+00:00",
