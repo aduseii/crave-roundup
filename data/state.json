@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12348,7 +12348,7 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22148,6 +22148,30 @@
 "tags": [],
 "title": "‘Ghosts’: Will Alberta & Pete Rekindle Their Romance? Stars Tease What’s Next for the Duo"
 },
+"3a01987dbce5": {
+"first_seen": "2026-12-17T01:15:22+00:00",
+"id": "3a01987dbce5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOXdJR3ltc0pIUC10YVVzSUxaRlZBWHlSRmN0RWJfNmpBSS1zUmNzazlOVWhMbS04dTRDcHJuU0YxcVd1aGY2dm1pQU9IQ2RyRVM5Ujh0NTJEZEVib0Q2Q3daRXRQdVZwbC1OOVpOeXlqUHNiR09EZkRCdXFEUER3QzE4TW1ydy1EZ2VHdXJIQkp3ckNkUzc0eg?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Adam Scott"
+],
+"published": "2026-12-16T20:17:44+00:00",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Adam Scott Joins ‘Star Wars: Starfighter’ Cast as Ryan Gosling’s Droid Companion, First Photos Revealed"
+},
 "3a089384aa47": {
 "first_seen": "2026-12-13T20:55:14+00:00",
 "id": "3a089384aa47",
@@ -31476,8 +31500,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40796,8 +40820,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45443,8 +45467,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -71204,8 +71228,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
