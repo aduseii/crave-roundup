@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3277,7 +3277,7 @@
 "people": [
 "Jimmy Fallon"
 ],
-"published": "2026-12-17T05:09:17+00:00",
+"published": "2026-12-17T05:30:39+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -11741,8 +11741,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T12:23:46+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19334,7 +19334,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T18:23:53+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30429,8 +30429,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -33380,28 +33380,6 @@
 "tags": [],
 "title": "NBC100: The Live Celebration Brought Cheers, Frasier, and The Good Place Stars Together for a Special Reunion"
 },
-"5f0b08d825dd": {
-"first_seen": "2026-12-10T13:30:29+00:00",
-"id": "5f0b08d825dd",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmN5bm1JdnZCLU80UzZkUzN3dVcxS21NdkhfakhwVV90RFZ2QktESHFqTHI0OW9jREs2Q2xtMkJzZnhHRE5Cak5CN2pCUy1IS2YtMGhSSHBVZ3RpUlAyVjV1aTU2alpmZU02Q282VDVYMWUyY3ByT2RFY2tpLWRIdGhDQzJaSk0?oc=5",
-"outlet": "What's on Netflix",
-"people": [
-"Kristen Wiig"
-],
-"published": "2026-12-10T13:00:16+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Netflix Orders ‘Cover’: A New A24 Comedy Series Starring Kristen Wiig"
-},
 "5f1486b1b464": {
 "first_seen": "2026-12-15T12:25:43+00:00",
 "id": "5f1486b1b464",
@@ -35104,7 +35082,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T18:31:49+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40059,8 +40037,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:49:16+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -50327,8 +50305,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T06:34:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -50722,29 +50700,6 @@
 "Death"
 ],
 "title": "Alec Baldwin Takes Brutal Shot at Oscar-Winner Who Just Died"
-},
-"96199be18129": {
-"first_seen": "2026-12-10T13:30:29+00:00",
-"id": "96199be18129",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/kelsey-grammer-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1325348/fox-news-kelsey-grammer-jesse-watters-mamdani-aoc/",
-"outlet": "TV Insider",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-10T13:02:05+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Frasier"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "See what 'Frasier' star told Jesse Watters. Multi-millionaire Kelsey Grammer offered blunt advice to Americans struggling financially, suggesting they should “move” or “get a second job” if they’re having trouble making ends meet.",
-"tags": [],
-"title": "Fox News: Kelsey Grammer Has Blunt Advice for Struggling Americans"
 },
 "9624712051bd": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -54544,7 +54499,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67810,9 +67765,9 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T20:13:50+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"published": "2026-12-16T22:42:16+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -68065,6 +68020,27 @@
 "summary": "Timothée Chalamet and Zendaya’s chemistry in the Dune trilogy is electric,  but what was their first interaction like as costars? “Me and Z’s first read together,” Chalamet, 30, captioned an Instagram video on Tuesday, December 15, sharing a rare glimpse at their initial 2019 meeting.",
 "tags": [],
 "title": "Timothee Chalamet Shares Sweet Video of 1st 'Dune' Read with Costar Zendaya"
+},
+"caf0f170baee": {
+"first_seen": "2026-12-17T13:35:22+00:00",
+"id": "caf0f170baee",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/way-of-the-warrior-kid-chris-pratt.jpg",
+"kind": "article",
+"link": "https://collider.com/chris-pratt-way-of-the-warrior-kid-global-streaming-success/",
+"outlet": "Collider",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-17T13:31:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Chris Pratt’s very fun book-to-screen action adaptation, Way of the Warrior Kid, is winning over a global audience.",
+"tags": [],
+"title": "Chris Pratt’s Very Fun New Action Movie Is Officially Global Streaming Hit"
 },
 "caf5fe6ca977": {
 "first_seen": "2026-12-14T00:00:19+00:00",
@@ -72097,29 +72073,6 @@
 "summary": "Mick Jagger made a special appearance (in drag) on this week’s “Saturday Night Live,” playing none other than the mother of the Virgin Mary. Jagger and this week’s host, Robert De Niro, played Mary’s parents, who come to visit Mary (Ashley Padilla) and Joseph (Mikey Day) in the manger after the...",
 "tags": [],
 "title": "Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother"
-},
-"d621c725a72e": {
-"first_seen": "2026-12-10T13:30:29+00:00",
-"id": "d621c725a72e",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/jimmy-kimmel-4-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1325345/jimmy-kimmel-addresses-strange-thing-trump-natalie-harp-did/",
-"outlet": "TV Insider",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-10T12:46:09+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Plus, check out Kimmel's 'job title' for Natalie! Jimmy Kimmel took aim at President Donald Trump and his executive assistant Natalie Harp on Wednesday night (December 9) after their failed attempts to strong-arm the Federal Reserve Board.",
-"tags": [
-"Interview"
-],
-"title": "Jimmy Kimmel Addresses ‘Strange Thing’ Trump & Natalie Harp Did"
 },
 "d62b4b084f62": {
 "first_seen": "2026-12-11T02:00:15+00:00",
@@ -78310,8 +78263,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -83943,8 +83896,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84408,28 +84361,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Seinfeld’ Reunion Reimagines Show’s Original Pitch Meeting – NBC 100th Anniversary Special"
-},
-"fe1b499fdac6": {
-"first_seen": "2026-12-10T13:30:29+00:00",
-"id": "fe1b499fdac6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOejJLUTMxVk9NWlJNdlhNSjA0dXdiOXZpdmFtRTBxSjRXR2p5MXlxanB4Ql9lYkdvV3FRMHFwS0NTNnR2TVVmM0RpaF9ZLWpUQThtbDNjek5jWEk5TFhHbG5YNk42QkpqMU1uUEdRc21CNG5KejIyaUVfRHlFQWpZNENHcHZOdmtMWEhScEZ6dDFJRk5UZDVHZGtMRlluVUNIaW9ZYmtRVzg2Ukk?oc=5",
-"outlet": "Us Weekly",
-"people": [
-"Zach Braff"
-],
-"published": "2026-12-10T13:16:25+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Scrubs’ Zach Braff Suggested Rachel Bilson’s Charlie Hook Up With Scott Foley’s Sean in Surprise Twist"
 },
 "fe63db908b0d": {
 "first_seen": "2026-12-16T16:31:30+00:00",
