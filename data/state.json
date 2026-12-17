@@ -1542,7 +1542,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -1655,6 +1655,10 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/harry-potter-cast-hbo-dominic-mclaughlin-arabella-stanton-alastair-stout-tonight-show/": {
 "at": "2026-12-15T15:02:15+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/fallon-harry-potter.jpg"
+},
+"og:https://www.thewrap.com/creative-content/tv-shows/kimmel-gets-standing-ovation-thanks-trump-after-show-gets-renewed/": {
+"at": "2026-12-17T05:09:00+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/12/jimmy-kimmel-monologue-dec-16-2026.jpg"
 },
 "og:https://www.thewrap.com/creative-content/tv-shows/larry-david-jerry-seinfeld-pitch-nbc-100-sketch/": {
 "at": "2026-12-11T06:35:44+00:00",
@@ -17992,7 +17996,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31667,8 +31671,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -42136,6 +42140,27 @@
 "tags": [],
 "title": "Dune 3 Movie Review Quicker: Zendaya, Timothee Chalamet Are Older But Wiser – Are They? First Impression After 60 Minutes"
 },
+"76261c7cb5bb": {
+"first_seen": "2026-12-17T05:08:23+00:00",
+"id": "76261c7cb5bb",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/kimmel-gets-standing-ovation-thanks-trump-after-show-gets-renewed/",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-17T05:05:53+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "\"Without you, I would be at home enjoying my life right now,\" the late night host says sarcastically",
+"tags": [
+"Renewal"
+],
+"title": "Kimmel Gets Standing Ovation, Thanks Trump After Show Gets Renewed"
+},
 "76263fa0483e": {
 "first_seen": "2026-12-14T20:40:25+00:00",
 "id": "76263fa0483e",
@@ -48618,6 +48643,31 @@
 "Casting"
 ],
 "title": "Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount"
+},
+"8adfea8dbe53": {
+"first_seen": "2026-12-17T05:08:23+00:00",
+"id": "8adfea8dbe53",
+"image": "https://deadline.com/wp-content/uploads/2026/12/L4240943-1500.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/jimmy-kimmel-thanks-president-trump-abc-renewal-1237252932/",
+"outlet": "Deadline TV",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T05:07:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jimmy Kimmel has said it out loud, he’s still doing his show thanks to President Donald Trump. Hours after it emerged that Kimmel had struck a new, one-year renewal deal for Jimmy Kimmel Live! to remain on ABC, the comedian thanked the Commander-in-Chief.",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”"
 },
 "8b1f50cef4fd": {
 "first_seen": "2026-12-15T20:53:36+00:00",
@@ -66869,7 +66919,7 @@
 "outlet": "Yahoo News Canada",
 "people": [],
 "published": "2026-12-16T05:13:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70891,8 +70941,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84654,7 +84704,7 @@
 "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVcGl6ZWdHbmJIaHVpTGYySlBBRkJtWmd2RDJLX0pSRERYb0xZNnQzd1hDZUtfc083aWhtN1IyQ3lheTJWZjFzQ01FVnQ2Sl8ySVNKU2dEYm5GUmdTa1RGYzZ3?oc=5",
 "outlet": "Comic Book Resources",
 "people": [],
-"published": "2026-12-16T22:48:12+00:00",
+"published": "2026-12-17T03:39:33+00:00",
 "query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
@@ -87192,8 +87242,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
