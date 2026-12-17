@@ -1447,7 +1447,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3157,8 +3157,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:33:52+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24873,8 +24873,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-17T20:38:06+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35516,8 +35516,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:48:26+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38640,8 +38640,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:37:38+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44389,6 +44389,28 @@
 "tags": [],
 "title": "Zendaya’s ‘Dune: Part Three’ Press Tour Boots Defy Gravity Again"
 },
+"80e54676d65e": {
+"first_seen": "2026-12-17T21:42:28+00:00",
+"id": "80e54676d65e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUkFXVU5XTEt3emVHSEdYWG1ydFFOaFZYSW1IMVV4Vjc2amdyQmdRUjNKN0djcTZYdFlzVm4wRW8tejlhQWUzeG05R3AtVmFxUkFWLUFnSFpkQjJvMWRheU8xUExVbHZNRDdha1BaTmhJRFNmMm1aempEMTVGOTIwZGZVb29fYy0tVkR3eEZqZXJvdTNwWEE?oc=5",
+"outlet": "BuzzFeed",
+"people": [],
+"published": "2026-12-17T20:32:29+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘South Park’ Creators Troll Trump With Name Change"
+},
 "80ed9909af99": {
 "first_seen": "2026-12-16T21:51:38+00:00",
 "id": "80ed9909af99",
@@ -46538,8 +46560,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:23:34+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46838,6 +46860,28 @@
 "summary": "",
 "tags": [],
 "title": "Mindy Kaling Shares Rare Photos of All 3 Kids for Daughter’s 9th Birthday"
+},
+"888bf142d8b3": {
+"first_seen": "2026-12-17T21:42:28+00:00",
+"id": "888bf142d8b3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmxlbGEyMGcxZ2NreVhTdUNDNkNPZmt6WVJudm1ONlBrbzFuRzN4cUNLS2VNMkJPU3ZISEVHR3RqNUpFdVpSNU1xLU8wZ0lDelRXR0RHb0dQbkYwTHVOeFFyWFg1WjJ4OXJFLWxBc0tabmxkMVNHQkVJX21SeHpvZg?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-17T20:32:29+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "\"South Park\" Is Trolling Trump With A Super Intelligent Name Change"
 },
 "889147e1405d": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -73170,6 +73214,28 @@
 "summary": "",
 "tags": [],
 "title": "Olivia Wilde and Jason Sudeikis’ Son Otis Shows Off Long Blonde Locks in Rare Public Appearance"
+},
+"d7b0e3073eac": {
+"first_seen": "2026-12-17T21:42:28+00:00",
+"id": "d7b0e3073eac",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3RZVlIyc0ptN3pmbUY5VlJaVlNDa284SEYxWVFmcEsyUDhUU0ZIOXFiXy1MRy1kcDJUWHZVME5uLUlZVFFGSjVyMWRZazNhX01PR2w5NGVHNFo1aW9PZk1KMWRDSllRZUx5REhmRzVOWHhfTWtCNTBwZGFqN2REVG50emdLRnZQSjg1X19XWE4tU1MwSDNRanZLeTlnOHZNN1HSAacBQVVfeXFMTlI5UnN4S1FQZWdlSlJEaWZVUVRveDQ0UVM1Q3JpeWR2ZHRTUGRZcFhqV0FEeVRoRkFVMU43eHY5UXlEWDM2SmFDWHJVSEhneEZsV0RCdWtkQVdhZTNNT3hlSEFuMHNuYU5iNzZ1Z2NadkEwTDc0d25YUm41a3BfS2hQNnVGdlpPbktfWUw1ZGd4V0hzbzJoRG5xTjNBa05RaTVWSXRkTWs?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-17T16:40:30+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane & Mark Wahlberg Reunite for New Peacock Show Streaming Today"
 },
 "d7b525296651": {
 "first_seen": "2026-12-16T11:01:00+00:00",
