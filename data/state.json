@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4070,6 +4070,28 @@
 "summary": "The Oprah Podcast, streaming now on Prime Video. About The Oprah Podcast: The Oprah Podcast is a weekly video podcast series featuring Oprah Winfrey as she hosts conversations around what matters most to people.",
 "tags": [],
 "title": "The cake that has Hollywood in a frenzy. #OprahPodcast #Oprah #TomCruise #PrimeVideo"
+},
+"0320da65564b": {
+"first_seen": "2026-12-17T15:41:34+00:00",
+"id": "0320da65564b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQdmRXeXFleEhaR0dZNWhpY0FZRmtyQ3Q5RV9uQmtwWkxEQWlKOWpnWVJMZjFJOFc4eF81Y3pkR0N4NWRCdXFOekdhdFpnVXpxSllxSEJnYw?oc=5",
+"outlet": "Netflix",
+"people": [],
+"published": "2026-12-17T12:36:08+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"30 Rock"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Watch 30 Rock"
 },
 "032b3ca6893e": {
 "first_seen": "2026-12-15T16:00:00+00:00",
@@ -7208,8 +7230,8 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-16T23:05:26+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10129,7 +10151,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11857,8 +11879,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T12:23:46+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30727,8 +30749,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30884,7 +30906,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "\"comedy series\"",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -36073,7 +36095,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:28:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -39758,7 +39780,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -49149,7 +49171,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -50733,8 +50755,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T06:34:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52858,6 +52880,28 @@
 "summary": "",
 "tags": [],
 "title": "‘The Daily Show’ Ridicules Trump’s Honorary Special FBI Agent Designation"
+},
+"9ae94f8be5a3": {
+"first_seen": "2026-12-17T15:41:34+00:00",
+"id": "9ae94f8be5a3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LVlF1ZE42ZFlSRVdZV285WFQxTDQxV0k1eTlRNVhfQnF3OXJQaURabkNTYk52cXZ2M3pnLWc5SWpSa3pQeWJqbjNFTGNVVjY1dzBYa2F1N0pQdTVMRWdLWlZDMmVZZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T14:30:10+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Thursday: Ted Animated Series, I Love Lucy Special, And More"
 },
 "9aed028197f1": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -62103,7 +62147,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -63876,8 +63920,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T13:15:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -68472,7 +68516,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:13:50+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -69160,7 +69204,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -78178,7 +78222,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-17T11:00:54+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -84804,7 +84848,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
