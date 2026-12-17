@@ -1535,7 +1535,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4999,8 +4999,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:27:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8291,7 +8291,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10797,7 +10797,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:06:41+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11917,7 +11917,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:56:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13403,7 +13403,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T08:12:05+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15416,8 +15416,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:30:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15950,29 +15950,6 @@
 "Reunion"
 ],
 "title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100"
-},
-"25096faf6152": {
-"first_seen": "2026-12-10T04:00:14+00:00",
-"id": "25096faf6152",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Zendaya-Channels-Gaga-at-Dune-Premiere-GettyImages-2308479321.jpg",
-"kind": "article",
-"link": "https://www.usmagazine.com/stylish/news/zendaya-channels-lady-gaga-in-mcqueen-at-dune-u-k-premiere/",
-"outlet": "Us Weekly",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-09T21:39:27+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Zendaya put her best foot forward at the London premiere of Dune: Part Three, as inspired by Mother Monster (a.k.a. Lady Gaga) herself. Zendaya, 30, slayed the Wednesday, December 9, red carpet premiere across the pond in a silver, turtleneck Alexander McQueen dress with three-quarter-length...",
-"tags": [
-"Upcoming"
-],
-"title": "Zendaya Channels Lady Gaga in Towering Boots at 'Dune: Part Three' Premiere"
 },
 "251af0446d96": {
 "first_seen": "2026-12-14T19:21:33+00:00",
@@ -17962,7 +17939,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19059,7 +19036,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:07:59+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23135,7 +23112,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-16T19:09:58+00:00",
-"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
+"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26467,7 +26444,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:07:59+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28282,7 +28259,7 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T18:45:58+00:00",
-"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31634,8 +31611,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35768,7 +35745,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T02:27:03+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37112,8 +37089,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:28:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37283,7 +37260,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40115,8 +40092,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:14:28+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -41019,8 +40996,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -41642,7 +41619,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:49:16+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45642,7 +45619,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47754,8 +47731,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:22:36+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47950,7 +47927,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:38:12+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50414,8 +50391,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52300,27 +52277,6 @@
 "Interview"
 ],
 "title": "Rob & Michelle Reiner’s Son Jake Talks Parents’ Deaths Ahead of 1-Year Anniversary, Clarifies Report of an Argument at Conan O’Brien’s Holiday Party"
-},
-"959a4ab9680a": {
-"first_seen": "2026-12-10T04:00:14+00:00",
-"id": "959a4ab9680a",
-"image": "https://deadline.com/wp-content/uploads/2026/12/Is-Everyone-Alright-1.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/jordan-stephens-michelle-de-swarte-is-everyone-alright-1237245948/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-10T04:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "EXCLUSIVE: We hear Jordan Stephens has an announcement coming in today’s episode of the Miss Me? podcast. The musician and presenter will launch Is Everyone Alright?, a Persephonica podcast inspired by comedian, The Duchess actress and writer Michelle de Swarte, who will co-host.",
-"tags": [
-"Interview"
-],
-"title": "Jordan Stephens To Unveil ‘Is Everyone Alright?’ Podcast With Michelle De Swarte In Latest ‘Miss Me?’ Episode"
 },
 "95b0213974ea": {
 "first_seen": "2026-12-15T16:00:00+00:00",
@@ -54727,7 +54683,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59613,8 +59569,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:46:54+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -64553,7 +64509,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:38:12+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64688,8 +64644,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65204,7 +65160,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:01:34+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67873,8 +67829,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:42:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69034,29 +68990,6 @@
 "tags": [],
 "title": "Mindy Kaling shows off toned figure transformation in waist-cinching gown"
 },
-"c78595d2f790": {
-"first_seen": "2026-12-10T04:00:14+00:00",
-"id": "c78595d2f790",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Presley-Gerber-Documentary-Reveals-He-Was-Trying-to-Get-Sober-on-Day-of-His-Death-GettyImages-2085092265.jpg",
-"kind": "article",
-"link": "https://www.usmagazine.com/entertainment/news/presley-gerber-was-trying-to-get-sober-on-day-he-died/",
-"outlet": "Us Weekly",
-"people": [],
-"published": "2026-12-09T21:34:16+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Trying"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Presley Gerber was allegedly “trying” to get clean on the day of his death, according to a new documentary exploring the final hours of his life. “The day he died we know that he was trying to get sober,” TMZ executive producer Harvey Levin claimed in the TMZ’s Presley Gerber: Final Hours, Last...",
-"tags": [
-"Interview"
-],
-"title": "Presley Gerber Doc Reveals He Was 'Trying' to Get Sober on Day of His Death"
-},
 "c7c4daba94a8": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -70022,7 +69955,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:42:16+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70553,8 +70486,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-16T21:53:27+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70669,8 +70602,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -75887,7 +75820,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:14:19+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81467,6 +81400,30 @@
 "tags": [],
 "title": "Watch Steve Carell & The Office Cast Reunite on Stage After 13 Years"
 },
+"ec4b1fc586d6": {
+"first_seen": "2026-12-17T04:06:23+00:00",
+"id": "ec4b1fc586d6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdFJDemtIdnpGSGVLV3k0WTFmUGc3RGR1RldtNlVOQnJVQ2RtRl9CbGJFb1JRcTE0RlRESThlR1FPd1IwXzV1YzJMMnUtU213c1h0dDlETUsxTDE2anZkb0hHd0ZBMWRDUGNISG00QzV6Q3NkWTJfdnBiU0p0eml3cWF0MUs3LWJkMlhpOHdlYVhpRVdQVEtwMWh5NFJ2MVQyOTVWQlZ0QmY?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T01:36:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Jimmy Kimmel Makes Rare Red Carpet Appearance with Sons Kevin, 33, & Billy, 9, at ‘Avengers: Doomsday’ Premiere"
+},
 "ec51efcd22b8": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -82012,8 +81969,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:01:50+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84276,7 +84233,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -84649,6 +84606,28 @@
 "Interview"
 ],
 "title": "Drew Carey Reveals the No. 1 Mistake He Sees ‘The Price Is Right’ Contestants Make ‘All the Time’ (Exclusive)"
+},
+"f57a6fa7fb24": {
+"first_seen": "2026-12-17T04:06:23+00:00",
+"id": "f57a6fa7fb24",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVzhGVGVGNkdTRFNFbncxc2FGNkJMRkFnTjhzWnN5YnVuajVyS1F5MUlXUWJ3dEwtSDVqS3ZmaUtDSUtDNkdoTEZBTUtPeWJxZFdSZENVNXZfN1dUb1U4Y0Q4MGtjTnFjb3pVMlFpd1pDRmdUQUZqbXp4ejQwclY0aGF5UkdFemMwWHBwaU5qR3RmdDFYZ09CdkwzNml2blNMYXBvZGNHUGlXR3JweXc?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T22:12:08+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Extends His ABC Deal,  But There’s One Caveat Fans Will Notice"
 },
 "f585b2aba768": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -85317,7 +85296,7 @@
 "Olivia Colman"
 ],
 "published": "2026-12-16T11:30:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -85701,7 +85680,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:28:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
