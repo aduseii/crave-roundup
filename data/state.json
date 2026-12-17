@@ -1452,7 +1452,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3162,8 +3162,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:33:52+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -10065,8 +10065,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17895,30 +17895,6 @@
 "tags": [],
 "title": "‘D–k in a Box’ at 20: Writer Jorma Taccone reminisces on the ‘SNL’ Christmas sensation"
 },
-"2dd8169ea650": {
-"first_seen": "2026-12-10T19:54:22+00:00",
-"id": "2dd8169ea650",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTZkSVRMakhxNHBMd1FyNHFtVE10YkxhSzBPaEhaQXJlX0k1OEQ2cVplVGREZDVWQzRsSUU4Zi14N0s3U1UxRmxQWGRjc3ZLUU0taXdkUjU5MVViMjhUSEVzX1dzNzE5dzdrUWJEb0Zod2JuOFIydUJXTWtoanAzNEVvaWp0TU44UmR3d3RzZFlnZjJsVkdWT25TOFg?oc=5",
-"outlet": "Variety",
-"people": [
-"Melissa Fumero"
-],
-"published": "2026-12-10T18:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Trailer"
-],
-"title": "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series"
-},
 "2dd9bae59d05": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "2dd9bae59d05",
@@ -18168,6 +18144,27 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel Thanks Donald Trump for His Renewal"
+},
+"2ec979035e9a": {
+"first_seen": "2026-12-17T19:57:59+00:00",
+"id": "2ec979035e9a",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/kevin-hart-wife-family-jumanji-open-world-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/swooon/1344123/kevin-hart-kids-wife-eniko-family-guide/",
+"outlet": "TV Insider",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T19:51:22+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "His wife and three of his kids were by his side at the 'Jumanji: Open World' premiere. Kevin Hart is back on the big screen making us laugh in the latest Jumanji movie, Jumanji: Open World.",
+"tags": [],
+"title": "Kevin Hart’s Family: A Guide to the ‘Jumanji’ Star’s Wife & 4 Kids"
 },
 "2f1d1c22c011": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -29184,27 +29181,6 @@
 "tags": [],
 "title": "De Niro accuses Trump of ‘destroying’ US in SNL skit"
 },
-"524f9cf213ae": {
-"first_seen": "2026-12-10T19:54:22+00:00",
-"id": "524f9cf213ae",
-"image": "https://www.thewrap.com/wp-content/uploads/2026/12/the-murder-of-jonbenet-ramsey-netflix-melissa-mccarthy-clive-owen-netflix.jpg?width=1024&height=576&fit=bounds",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/the-murder-of-jonbenet-ramsey-what-was-true/",
-"outlet": "TheWrap",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-10T19:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The Melissa McCarthy-led show sticks mostly to the facts, even for a case that takes wild twists and turns",
-"tags": [],
-"title": "‘The Murder of JonBenét Ramsey’ Fact vs. Fiction: What Does the Netflix Series Get Right and What Does It Change?"
-},
 "52539f8f1256": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -30827,8 +30803,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35097,8 +35073,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:48:26+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38201,8 +38177,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:37:38+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42582,8 +42558,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T09:16:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43848,8 +43824,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -46055,8 +46031,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:23:34+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48653,8 +48629,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -56604,26 +56580,6 @@
 "tags": [],
 "title": "Astro"
 },
-"a93ed6e8f6de": {
-"first_seen": "2026-12-10T19:54:22+00:00",
-"id": "a93ed6e8f6de",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSjl5Tl9pZURyOU5uekR3aFQ0X3dhX3lRSTFtUHpjaV9tdU9pT1ItT1EybnFySWlkZWFpamtkWjBNM2RPZm1KV2llV3FtVEpKS0I1bDhsRm1SRlBHbjR2QzRILUV3MzJyYXBRVnBjMU1CTDNDRmFuYkdEa09pakU3cUt0TGl6dw?oc=5",
-"outlet": "What's on Netflix",
-"people": [],
-"published": "2026-12-10T19:30:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "'Permafrost' Review: Netflix's Swedish Action-Comedy is the Perfect Slapstick Alternative to Christmas Movies"
-},
 "a96a6ef93f73": {
 "first_seen": "2026-12-16T17:01:29+00:00",
 "id": "a96a6ef93f73",
@@ -61202,8 +61158,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61914,27 +61870,6 @@
 ],
 "title": "Rainn Wilson Reveals Which ‘The Office’ Co-Star Could Always Make Him Break Character"
 },
-"bb23759b4d43": {
-"first_seen": "2026-12-10T19:54:22+00:00",
-"id": "bb23759b4d43",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/JBR_106_db_1212_0192r-1-e1796929823760.jpeg?fit=3498%2C1974&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/the-murder-of-jonbenet-ramsey-netflix-cast-5589702/",
-"outlet": "Hollywood Life",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-10T19:41:04+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Melissa McCarthy portrays Patsy Ramsey in Netflix's bold scripted series, 'The Murder of JonBenét Ramsey.'",
-"tags": [],
-"title": "‘The Murder of JonBenét Ramsey’ Netflix Cast: Who Plays Ramsey & Others?"
-},
 "bb4cae6d5565": {
 "first_seen": "2026-12-17T00:35:09+00:00",
 "id": "bb4cae6d5565",
@@ -62388,8 +62323,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -63864,28 +63799,6 @@
 "Upcoming"
 ],
 "title": "‘The Murder of JonBenét Ramsey’ on Netflix: Release Date, Cast, Episode Guide & More"
-},
-"bffd46d2185e": {
-"first_seen": "2026-12-10T19:54:22+00:00",
-"id": "bffd46d2185e",
-"image": "https://variety.com/wp-content/uploads/2025/09/TCDOFFI_EC059-e1757011016199.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/nbc100-live-celebration-what-expect-friends-office-reunion-1236971594/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-10T19:47:27+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Friends",
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "NBC likes a good anniversary. Last year, it celebrated the 50th year of “Saturday Night Live”; on Thursday, it has an even bigger responsibility: summing up the first century of NBC via its most memorable stars and TV shows in a three-hour special.",
-"tags": [],
-"title": "What to Expect on ‘NBC100: The Live Celebration’: A ‘Friends’ Surprise, Emotional ‘This Is Us’ Moment and the First ‘Office’ Reunion Since Its Finale"
 },
 "c0103e4f06c0": {
 "first_seen": "2026-12-15T02:35:34+00:00",
@@ -65467,8 +65380,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:56+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65565,29 +65478,6 @@
 "summary": "",
 "tags": [],
 "title": "Jaime Pressly officially hit with DUI charges after arrest for crashing into parked car"
-},
-"c4e42f8356e3": {
-"first_seen": "2026-12-10T19:54:22+00:00",
-"id": "c4e42f8356e3",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Cameron-Diaz-Ed-ONeill-Talk-Netflixs-Bad-Day-Wild-Wild-Bus-Stunt-Interview.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/features/2243116-bad-day-interview-cameron-diaz-ed-oneill",
-"outlet": "ComingSoon",
-"people": [
-"Ed O'Neill"
-],
-"published": "2026-12-10T19:52:23+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Bad Day stars Cameron Diaz and Ed O’Neill spoke with ComingSoon’s Tyler Treese about their new Netflix movie. The duo discussed the film’s wild action scenes, what attracted Diaz to the script, and more. It begins streaming on December 11, 2026.",
-"tags": [
-"Interview"
-],
-"title": "Cameron Diaz & Ed O’Neill Talk Netflix’s Bad Day, Wild Bus Stunt | Interview"
 },
 "c4f3afdb56e7": {
 "first_seen": "2026-12-16T19:21:05+00:00",
@@ -67388,8 +67278,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:13:50+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -76256,6 +76146,25 @@
 ],
 "title": "Denise Richards Reveals She Secretly Smuggled Drugs Into Charlie Sheen’s Home During His Addiction"
 },
+"e42eb1132ae7": {
+"first_seen": "2026-12-17T19:57:59+00:00",
+"id": "e42eb1132ae7",
+"image": "https://variety.com/wp-content/uploads/2026/12/P107AMJR.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/mary-steenburgen-hilda-in-lights-comedy-pilot-cbs-1236978276/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-17T19:58:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Mary Steenburgen is set to play the lead role in the CBS comedy pilot “Hilda! (In Lights!),” Variety has confirmed. The pilot was originally ordered at CBS in August.",
+"tags": [],
+"title": "Mary Steenburgen to Lead ‘Hilda! (In Lights!)’ Comedy Pilot at CBS"
+},
 "e456ec704f72": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "e456ec704f72",
@@ -76834,8 +76743,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-17T08:00:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -83852,8 +83761,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
