@@ -10,7 +10,6 @@
 "1d768255008f": "2026-12-16T22:26:07+00:00",
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
-"35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "3daa69130035": "2026-12-17T19:55:36+00:00",
 "405bb6139049": "2026-12-11T17:33:26+00:00",
 "4a638856c243": "2026-12-11T23:57:30+00:00",
@@ -39,6 +38,7 @@
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a34479bc7ecc": "2026-12-16T22:44:57+00:00",
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
+"b103f8151389": "2026-12-17T21:32:39+00:00",
 "b842d9959a10": "2026-12-15T13:33:07+00:00",
 "bf30fda159d3": "2026-12-11T02:00:36+00:00",
 "c2d69980e78b": "2026-12-16T16:46:27+00:00",
@@ -53,6 +53,7 @@
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
 "ebdb32eae046": "2026-12-17T04:45:16+00:00",
 "ebee92cd3741": "2026-12-13T20:23:54+00:00",
+"edbea07ba396": "2026-12-17T21:32:39+00:00",
 "ee206fd11dc6": "2026-12-16T20:21:07+00:00",
 "efadfd058904": "2026-12-16T22:38:02+00:00",
 "f2f37e3dfe9e": "2026-12-11T20:30:44+00:00",
@@ -300,12 +301,6 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "Zendaya says she is ‘sat’ for Robert Pattinson’s Bond. (via AP News)"
-},
-"35448bab9bcf": {
-"at": "2026-12-10T21:00:52+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "'Home Improvement' star Richard Karn was not originally planned to be a series regular on the show. (via People)"
 },
 "3ebb56dcbe3c": {
 "at": "2026-12-14T06:42:14+00:00",
@@ -1452,7 +1447,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1513,6 +1508,10 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/the-murder-of-jonbenet-ramsey-family-not-contacted-netflix-1236775981/": {
 "at": "2026-12-14T18:23:38+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/JBR_106_db_1212_0192r-e1795535445590.jpg?w=1440&h=810&crop=1"
+},
+"og:https://www.hollywoodreporter.com/tv/tv-news/watch-iheartradio-jingle-ball-2026-holiday-special-free-abc-1236779441/": {
+"at": "2026-12-17T21:32:39+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/sombr.jpg?crop=0px%2C308px%2C4995px%2C2797px&resize=1440%2C810"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/watch-nbc-100th-anniversary-special-nbc100-live-stream-free-1236774244/": {
 "at": "2026-12-11T06:35:44+00:00",
@@ -2505,10 +2504,6 @@
 "tmdbtv:holding the baby": {
 "at": "2026-12-15T06:36:30+00:00",
 "u": "https://image.tmdb.org/t/p/w500/yVO7AngZAXarbYEEi6dG19uPrES.jpg"
-},
-"tmdbtv:home improvement": {
-"at": "2026-12-10T21:00:58+00:00",
-"u": "https://image.tmdb.org/t/p/w780/w0s1EmnmgkBYMSqZIrYgbiRt3j6.jpg"
 },
 "tmdbtv:house calls": {
 "at": "2026-12-17T06:37:19+00:00",
@@ -3949,6 +3944,27 @@
 "tags": [],
 "title": "Tyson Fury has no fear ahead of his fight against Anthony Joshua 😳 #furyjoshua"
 },
+"02f1a85e9316": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "02f1a85e9316",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Why-Ina-Garten-Turned-Down-Gilmore-Girls-Cameo.jpg",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/ina-garten-reveals-she-turned-down-gilmore-girls-cameo/",
+"outlet": "Us Weekly",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-17T15:25:15+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Ina Garten nearly made a cameo in Gilmore Girls,  until she learned the fate of her character. “You probably don’t know this, but I was asked to do a cameo for the Gilmore Girls,” Garten, 78, told guest Melissa McCarthy on the Wednesday, December 16, episode of the “Happy Hour With Ina Garten”...",
+"tags": [],
+"title": "Why Ina Garten Turned Down Unexpected ‘Gilmore Girls’ Cameo"
+},
 "02f7aa3dcf04": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -4120,6 +4136,29 @@
 "Renewal"
 ],
 "title": "Watch: Jimmy Kimmel Confirms ABC Renewal, Takes a Swipe at Trump"
+},
+"03bfc6684100": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "03bfc6684100",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/10/Deepesh-personal-1200-_-675-4.png?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2247969-zendaya-tom-holland-holiday-celebration-plans",
+"outlet": "ComingSoon",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-17T21:31:51+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Zendaya and Tom Holland have their holiday celebration plans all set.",
+"tags": [
+"Interview"
+],
+"title": "Zendaya Reveals Her & Tom Holland’s Holiday Celebration Plans After a Busy Year"
 },
 "03c304fcecb8": {
 "first_seen": "2026-12-14T18:07:54+00:00",
@@ -6620,6 +6659,30 @@
 "tags": [],
 "title": "Queen Latifah Returns To Host 2027 American Music Awards"
 },
+"0b6f51fe0094": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "0b6f51fe0094",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcnIyV3d2a3J3TjY4aEs0TnZVY0RGNFppR0sxSjdsWmlkcnMzYmJUcnlNRW1fVXY0b0lfMEkyeHRnQUp2RUJPRnhOQmgtUGhDalVHTzZPcy1KVDZ5aFd5cmRzWkE3MXUxVmE0TjFOOFZSeGJYY0J4NVJRWU9oakxCdzJHcnMtdEU5MjFoR2JYQVFiSXFqNlFDbzZXX1dZSnNubzBwd2VYU0ptRW5DYzFac0k3bDZxMDQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T08:29:59+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Mockingly Thanks Donald Trump for His Show’s Renewal: ‘Credit Where Credit Is Due’"
+},
 "0b735b083ab0": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -7754,6 +7817,28 @@
 "tags": [],
 "title": "'SNL': Pete Hegseth Bursts Into Tears Over Impeachment Fears in Cold Open: 'I’m Freaking Cooked!'"
 },
+"0ea284eaabf0": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "0ea284eaabf0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzVoUkdla2Z3YzR2VXE0aXg1dG82RUg2MXgyTUh5cXAwVmpGV3BJU0I0LTk1NkZVa3pzMkh0ZzMta2ZtT0hyM1k5TlA0YXgxSGZtN2VUUXlja25ldkRGNTR5bUF1M25ITmpyV3d5WVZzc1lrWlhOdmhNMlVtQ19tUUR4LVBiQjlxeWl1RHNtM0wwbWxreFVfOVJ0TUR0cWM0TzViczh6NnY3MUJ1anc?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Miley Cyrus"
+],
+"published": "2026-12-17T16:41:52+00:00",
+"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Elizabeth Hurley Reportedly Saved Miley Cyrus’ Relationship With Dad,  Source"
+},
 "0eb58182cdf0": {
 "channel_kind": "talk",
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -7823,6 +7908,28 @@
 "summary": "",
 "tags": [],
 "title": "Casting News: Eric McCormack's Acorn TV Mystery, High Potential Season 3 Guest Stars, And More"
+},
+"0ed9caffa54e": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "0ed9caffa54e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDdtMjh2ckVpLWs1ZnpYOWRyemxwXzM1Z0xxbjZGdlQyRUxoLVh2Mk5uS0w5RzcxeFVMemljLVdwQ0R6aUd1QXdmUFpsTDlVRVFEQmp6aFluNUstZG9OaXNOWXM2UUdNdnp4UE1YQThEUHlsS3RNbWc1RHlUMGxXZGpQQ21ZVHQ0U09sYnZwWlNXM3V0d0RmbEtGNzZKTDRsTlltcnlEZw?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-17T19:33:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "All Hail the Queen! Zendaya's 7 Best 'Dune: Part 3' Outfits"
 },
 "0edec3f3cc48": {
 "first_seen": "2026-12-17T07:40:37+00:00",
@@ -12112,28 +12219,6 @@
 "tags": [],
 "title": "Zendaya and Tom Holland Battle Over Who Wears the Hardest Costumes"
 },
-"1aaa8a2a7858": {
-"first_seen": "2026-12-10T20:30:17+00:00",
-"id": "1aaa8a2a7858",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRnZjblI3NHdKM19fNjVrdkpQVjY4WkdrdHhWaDhxdUxkbTNSN0hmaHVWeU43X204WXZMeWFuQUo4MGVoODRtNUxsa2kwTHdoMVBaU25oU1MybnYzTFRvVW9uOHJGY2ZzWU5ja1BnWXBGbk80QU10bTBYTnNyVkwwMW1PaHVuU2ozb1FaTzlNWXg?oc=5",
-"outlet": "LateNighter",
-"people": [],
-"published": "2026-12-10T01:01:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Amanda Seyfried / Don Toliver SNL By The Numbers – S52 E7"
-},
 "1acf140d1c78": {
 "first_seen": "2026-12-16T19:21:05+00:00",
 "id": "1acf140d1c78",
@@ -14521,6 +14606,28 @@
 "tags": [],
 "title": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’"
 },
+"21700495363d": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "21700495363d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aTk9XMU93YkZVd2ttaXBDZmFQZXJRNFpCekhTbk1xRU4wOU81YUR6SWVHV3JsV3hla2h3bFhWbU9BbDdBcHBrUlBQOU03NUxOc0sxaXlBZTM0c3RCZWRBQ3dsYVBjdw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T21:05:26+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennette McCurdy Secretly Marries Longtime Love Ari Katcher!"
+},
 "217bc8b38e44": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "217bc8b38e44",
@@ -15337,6 +15444,27 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu"
+},
+"24628b6eb32e": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "24628b6eb32e",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/jennette-mccurdy-marries-ari-katcher.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/17/jennette-mccurdy-secretly-marries-longtime-love-ari-katcher/",
+"outlet": "Just Jared",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T20:25:20+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Congratulations are in order for Jennette McCurdy, she’s now a married woman! On Thursday (December 17), a source confirmed to...",
+"tags": [],
+"title": "Jennette McCurdy Secretly Marries Longtime Love Ari Katcher!"
 },
 "246423b71ae0": {
 "channel_kind": "streamer",
@@ -17674,6 +17802,28 @@
 "tags": [],
 "title": "'7 Little Johnstons': Liz and Brice Prepare to Find Out if Baby No. 2 Is a Little Person (Exclusive)"
 },
+"2d510ea70c76": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "2d510ea70c76",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbU8ya2Y5eXdjQ3FxYjUxWThkbWwtckhBTHM1bUIwaEZSNDloMHg4bEV2T3pid0JCRlFRUlNhYzRtNElJRkNKdndReFM1MzZYYzJXVldaazN6V3RfLXlBdjY4ZjhtWkc2cTNMcndKUGNmMlJVemtueGEwaFVJUC1NR3RPVVpocC1FN1FxTGhpVkJyb1k5WW43VUl6VE01WTJzVmpQZmkxZnpkS054SEltN1JVZjZEMTlERWZkcA?oc=5",
+"outlet": "ScreenRant",
+"people": [],
+"published": "2026-12-17T20:30:18+00:00",
+"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why There's No New Georgie & Mandy's First Marriage Tonight (Dec 17) & When Fresh Season 3 Episodes Release"
+},
 "2d59ad321909": {
 "first_seen": "2026-12-17T19:52:40+00:00",
 "id": "2d59ad321909",
@@ -19330,6 +19480,28 @@
 "tags": [],
 "title": "Syfy's One-Of-A-Kind Space Series Is 61 Episodes Of Genre-Bending Perfection"
 },
+"32e5f550cadd": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "32e5f550cadd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KNmdOOE5WM0pvZlNoYkNYVGZQZmx1V0tzSmRBZ05RODk0MlJ1ZG9aajFDcDFDY3QwREVTWHJKUWV6NlhweFJ1Z0I0THVmLTdjYjFYaXVBc3dSUHFwaDNxYkpYMkJiVlk?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-17T07:15:07+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'Dune: Part Three' Box Office: Timothée Chalamet, Zendaya Starrer Builds Healthy Momentum, Eyes ₹8-10 Crore Opening"
+},
 "32faeaa3a238": {
 "first_seen": "2026-12-16T22:02:47+00:00",
 "id": "32faeaa3a238",
@@ -20076,30 +20248,6 @@
 "summary": "",
 "tags": [],
 "title": "Guess which two 'Parks and Rec’ scenes make Retta cry-laugh"
-},
-"35448bab9bcf": {
-"first_seen": "2026-12-10T21:00:16+00:00",
-"id": "35448bab9bcf",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVFBuX2dBNUd1blVTYzEweUNhY2RZVmpkd0tsUDdHdmtwRlRvT2pjNWF6cU9WWC12YzRZZ0g2MkkxV2d0bVhRX0FpR2JLSmlHMnZJb1JxcnltVkE4Zk9JOXZrTExySjFqZF9odE5uZXZabVdRbGhDUXg2WElTUWFkbE5CZE9IU3E4RnI3TDdHTkNNaUFyRDRfZG1VUTIzeGxrXzFwRDZfNWdUcjNLR0NwR1pqcXFTZnBCNEE?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-10T20:29:29+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Home Improvement"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
-],
-"title": "‘Home Improvement’ Star Richard Karn Was Not Originally Slated as a Series Regular (Exclusive)"
 },
 "355613791d1d": {
 "first_seen": "2026-12-16T20:48:53+00:00",
@@ -24317,6 +24465,31 @@
 "tags": [],
 "title": "Melora Hardin on 'The Office' and Jan's chaotic relationship with Michael"
 },
+"4472c6474d45": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "4472c6474d45",
+"image": "https://www.tvline.com/img/gallery/alec-baldwin-explains-exactly-why-30-rock-is-an-all-time-great-sitcom/l-intro-1796999713.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2343272/alec-baldwin-why-30-rock-all-time-great-sitcom-tina-fey/",
+"outlet": "TVLine",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-17T21:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"30 Rock"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Few shows have aged quite as well as 30 Rock, and Alec Baldwin believes that the show's enduring legacy can be attributed to one special ingredient.",
+"tags": [
+"Interview"
+],
+"title": "Alec Baldwin Explains Exactly Why 30 Rock Is An All-Time Great Sitcom"
+},
 "447ffcd89c2f": {
 "first_seen": "2026-12-17T15:26:16+00:00",
 "id": "447ffcd89c2f",
@@ -24602,6 +24775,28 @@
 "summary": "SNL star Marcello Hernández and girlfriend Ana Amelia Batlle Cabral have broken up. The 29-year-old comedian and his partner of...",
 "tags": [],
 "title": "SNL’s Marcello Hernández & Ana Amelia Batlle Cabral Split After 2 Years of Dating"
+},
+"454c8b9c2986": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "454c8b9c2986",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenRSaXRQQjVOQkNrcDBETE9yeExGZVZ6WExJdmMzdmZlU05NLVNuS09FT29QLXlZeldNeXVCOWs3M2hUR0hUakc1NndIaDZvb1MzZWtfZEtzRHNHTmFWSzY1bTlEbmtfemM1d2xGNnpzazN1bEIzLWw5Rk5ZMUpZOVI5OGdfa0xyVklpdmIwV09WUQ?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-17T20:38:06+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Meyers’ Amazon Integration Draws Criticism, and Comment Restrictions"
 },
 "455a5c69a0ce": {
 "first_seen": "2026-12-15T15:01:30+00:00",
@@ -26979,6 +27174,27 @@
 ],
 "title": "'The Office' showrunner Greg Daniels explains Jim and Pam's romantic 'Booze Cruise' scene"
 },
+"4c04b515d607": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "4c04b515d607",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/watch-iheartradio-jingle-ball-2026-holiday-special-free-abc-1236779441/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-17T20:17:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The Jonas Brothers, Hilary Duff and Sienna Spiro are also among the performer lineup, while Ezra Frech, Daniella Karagach, Hailey Bieber and dozens more are set to make special appearances.",
+"tags": [],
+"title": "Where to Watch iHeartRadio Jingle Ball 2026 Holiday Special With Sombr, Olivia Rodrigo and More"
+},
 "4c0838e22dfd": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "4c0838e22dfd",
@@ -27919,6 +28135,30 @@
 "summary": "Only Murders in the Building season 6 moves the show from New York City to London, and it has now broken a Rotten Tomatoes audience score trend.",
 "tags": [],
 "title": "Only Murders In The Building Season 6 Breaks A Rotten Tomatoes Audience Trend"
+},
+"4e667ceec658": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "4e667ceec658",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQTVUVnJMekRDTzlxS21qb2RoNnNIUHdqa0wwTDctNTY5bzlHSm8yVEhZUi1mMDhqVzhYSko5OXBzQnVmQ2xqcm9BcEdyeE9Gal9hcHdTVmFpeFVyd082endVb0xyNG5nZ2NNUHR3aDNzVlNGaXdiaEFwcy05bl8zV0diSmk3YzlnOEJSNkhVTEQ0TlNKbzhqdHBzdkRXV1dIWUloWFhHSTZqT2RmMkxXRjBOdw?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T16:23:46+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel thanks Trump for 'support' after chat show is renewed"
 },
 "4e6d44ada255": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -29391,6 +29631,28 @@
 "tags": [],
 "title": "Zendaya Pairs Nipple-Baring, Naked-Illusion Corset Molded to Her Body With Undone Pants"
 },
+"52dc4dc47b78": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "52dc4dc47b78",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWtCNFE5WWdnRFljU29pMU5fZjFQNHJkMmZiX1VaeVp5LW5fYXItUnVTaGxLNEhCRlYwUjFyc29yakVaYXUzWHgtaE45T0IwVnFlZE44UkxiU281a2NlNDZkWFgtdFdIVWh4MnJCN3RTRE5xS0w4dTRTa2FVV1RETDFRd3VZbU56VHpNN1FyZ3BNRldabHk1b0otNnFHZw?oc=5",
+"outlet": "Just Jared",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T20:26:01+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennette McCurdy Secretly Marries Longtime Love Ari Katcher!"
+},
 "52dd82fe611b": {
 "channel_kind": "talk",
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -30806,8 +31068,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30820,6 +31082,32 @@
 "summary": "",
 "tags": [],
 "title": "iCarly & Two and a Half Men Stars Team Up for New Sitcom"
+},
+"567422e29aee": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "567422e29aee",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM1l6YVJpV0poTDB0T0REZTF2T19Wd3ByNkpzcHhWVXFBTU40RC1WeDVLS3Zkc29LTWlMQWs4RDVUREdLdGlwYWpsRTd3dFBfZ0g4Qzhsd0FmemU1MGlFWGxzMGhXUEtPaUhpNW5rNmY0QnZwY1lUSFE3ZjJpZFlWNXJOU0NscVBEYjdRRlNJcnM?oc=5",
+"outlet": "TVLine",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-17T21:12:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"30 Rock"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Alec Baldwin Explains Exactly Why 30 Rock Is An All-Time Great Sitcom"
 },
 "567ebcd8fff1": {
 "first_seen": "2026-12-14T22:32:54+00:00",
@@ -44103,6 +44391,28 @@
 "tags": [],
 "title": "Lacey Chabert’s 'Mean Girls' Thanksgiving, and the Sweet Potato Casserole She Can't Stop Making"
 },
+"813e45941b67": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "813e45941b67",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQby1uMnRrb1lqc2NuMnBMRWl4RHVHbW9kd3I1SFNxRlZNbm0wRXNheTJ3a3d5czAxbWtjMDBKN2hobEhLc3VmaGdkZjExQ2RGWlhUN2xnc2cxWDdWMkxJRXJ2YjRDc0F3T3hiX2sxSFdGYzY3UWpRenBVSHhZWkFRY2VUSHFWQXlhMHhRM0x2bm5LaWh3SF9Ka2Zn?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-17T04:43:00+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Disney+’s Overlooked 4-Part Sitcom Revival Is the Perfect Weekend Binge"
+},
 "815b083e28d8": {
 "first_seen": "2026-12-14T22:05:35+00:00",
 "id": "815b083e28d8",
@@ -51298,7 +51608,7 @@
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZWp0NUI2amtGLVR2aFJINmhDSjNEdU5PUmVheXJESjFJOUVoZkt2Mm02Nmtsc0M5M1NjZ1RFY3VFMW9DYjdjYlF5WTlFS3QtRmdRMWhXSS1meWFmQldMeGtreHdQOUkxTFVRQkJqR3BYclVoWmQ2THVmRkk2by1YWm1fWXRic1dwSG5OSg?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-17T01:52:54+00:00",
+"published": "2026-12-17T01:47:22+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -55368,9 +55678,7 @@
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
-"shows": [
-"Jimmy Kimmel Live"
-],
+"shows": [],
 "sitcom": false,
 "source_type": "gnews",
 "strong": true,
@@ -55378,7 +55686,7 @@
 "tags": [
 "Renewal"
 ],
-"title": "ABC renews 'Jimmy Kimmel Live!' through May 2028"
+"title": "Jimmy Kimmel has a cheeky message for Trump as 'Live!' is renewed through 2028"
 },
 "a4b9af2a90bf": {
 "first_seen": "2026-12-15T21:35:21+00:00",
@@ -58857,6 +59165,29 @@
 "tags": [],
 "title": "FBI Agent Turned Couture Designer Tess Mann Is Fighting Crimes of Fashion with Her Label Worn by Hilary Duff"
 },
+"b103f8151389": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "b103f8151389",
+"image": "https://variety.com/wp-content/uploads/2026/12/The-79th-Annual-Tony-Awards-Arrivals-THE-GREAT-INDOORS-1000.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089/",
+"outlet": "Variety",
+"people": [
+"Joel McHale"
+],
+"published": "2026-12-17T21:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "“Elsbeth” has added a few more suspects in Season 4. Ben Platt, Cynthia Nixon and Joel McHale have joined the CBS crime drama as guest stars. According to the character descriptions, “Ben Platt stars as Byron Reed, a rich young man who wants to be a rock star so bad, he buys a band.",
+"tags": [
+"Casting"
+],
+"title": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)"
+},
 "b1044fd827b0": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "b1044fd827b0",
@@ -59467,6 +59798,28 @@
 "tags": [],
 "title": "Rob Lowe’s Son Matthew Shared This Advice from His Dad in His Wedding Vows (Exclusive)"
 },
+"b2b8bd3bdb55": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "b2b8bd3bdb55",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RUkNmeC16Zm5CVUxlVzVGS3BJVDBKUG16bzVoVXFKMEIwakdELWpiTVotQ21XQnRZb1lPcnp2cEE4d2otS2l5dzhPelFGV0ZjbEFzbnQtSk1YbWowUlBMVkc3TUtpV3Y0eG0yZEN1LW04aHp0LVZQdHRB?oc=5",
+"outlet": "People.com",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T19:55:04+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennette McCurdy Secretly Marries Longtime Love Ari Katcher"
+},
 "b2c482a8f8be": {
 "first_seen": "2026-12-15T16:24:24+00:00",
 "id": "b2c482a8f8be",
@@ -59751,6 +60104,28 @@
 "summary": "",
 "tags": [],
 "title": "Original Ted Star Was \"Insecure\" Returning For Seth MacFarlane's New Series After 11-Year Gap"
+},
+"b40869428dc4": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "b40869428dc4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WMWwxQXlEdnB5RkNQU0x6bkdxV21yZFU0elRYelp0c2Y2QW5HMkg5UjBQS2NpYlFNT1RiaFJjdGtia3dXdUgydXdaR1B0UU5CREZqV3FDMHZzMlU0U3ZiX2hQak55dWVOOXk1NXpBRFRKRzZJZ1Rr?oc=5",
+"outlet": "TMZ",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T20:35:33+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennette McCurdy Weds Longtime Boyfriend Ari Katcher"
 },
 "b4227028e457": {
 "first_seen": "2026-12-15T19:10:34+00:00",
@@ -63968,29 +64343,6 @@
 "tags": [],
 "title": "Alec Baldwin Calls Tom Cruise's Oscar Loss for Magnolia a Major Mistake"
 },
-"bffa55c4840f": {
-"first_seen": "2026-12-10T21:00:16+00:00",
-"id": "bffa55c4840f",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/11/JBR_102_CL_1120_1866_RT3-e1795540895876.jpeg?fit=3006%2C1698&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/the-murder-of-jonbenet-ramsey-netflix-release-date-cast-episodes-5585927/",
-"outlet": "Hollywood Life",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-10T20:40:26+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Melissa McCarthy stars as Patsy Ramsey and Clive Owen as John Ramsey in Netflix's new limited series.",
-"tags": [
-"Upcoming"
-],
-"title": "‘The Murder of JonBenét Ramsey’ on Netflix: Release Date, Cast, Episode Guide & More"
-},
 "c0103e4f06c0": {
 "first_seen": "2026-12-15T02:35:34+00:00",
 "id": "c0103e4f06c0",
@@ -67989,6 +68341,27 @@
 "tags": [],
 "title": "Timothée Chalamet Shares His & Zendaya’s First Dune Line Reading Together, Watch Video"
 },
+"cb96aa768268": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "cb96aa768268",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/montana-jordan-as-georgie-and-emily-osment-as-mandy-in-georgie-mandy-s-first-marriage-season-3-episode-10-1.jpg",
+"kind": "article",
+"link": "https://screenrant.com/georgie-and-mandys-first-marriage-no-new-episode-december-17-2026-season-3-episode-10-11-release/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-17T20:30:18+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "No new episode of Georgie & Mandy's First Marriage season 3 airs tonight as the sitcom is on hiatus, with special programming airing instead on CBS.",
+"tags": [],
+"title": "Why There's No New Georgie & Mandy's First Marriage Tonight (Dec 17) & When Fresh Season 3 Episodes Release"
+},
 "cbad4196a084": {
 "channel_kind": "talk",
 "first_seen": "2026-12-16T06:30:25+00:00",
@@ -71552,6 +71925,28 @@
 ],
 "title": "‘Bridgerton’ Star Nicola Coughlan Addresses 13-Year Age Gap With Boyfriend Jake Dunn"
 },
+"d548016a1978": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "d548016a1978",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xY0ZVaWFENm9HMVZnR1FQWTFmRmoxc3hTNFExN0w1TmZ1VDlfZ25nNGZHampYMkhJOFRsTGRHYlAyRHdFdThGQU1ZejBXVlBqaTJzSDdiWDlJSjB2WVdRXzVUaGw2RkdhN3RGOU1nT1pZSEpJeUNGd1d2dTc?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-17T20:15:36+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Dune 3: Why Zendaya’s Storyline Is So Different From Chani’s Role in the Books"
+},
 "d54fcb8c9dc1": {
 "first_seen": "2026-12-17T15:36:30+00:00",
 "id": "d54fcb8c9dc1",
@@ -74005,6 +74400,30 @@
 "tags": [],
 "title": "All the best cast reunions at 'NBC100' special, from 'The Office' to 'Frasier'"
 },
+"db87631a0c11": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "db87631a0c11",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TSFJHSGluMnRFazlGU2MtcFZJWHJDS2ZtRFg2TzZQVGNSeWZ6Rmx2SVJ3UDZEYUFGaGI5VnAydjNsSVo1YmNZSHVlb19FNThmRnB5dWw1SzlZSVg0RFZPMzJ6V1Y5bFl2enVzdHRIZ1FQd3kxSy1yZ01ZN0M3QQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-17T18:00:48+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Zendaya Reveals in Two Words How She and Tom Holland Plan to Spend Their First Christmas as a Married Couple"
+},
 "db878fb5ea0f": {
 "first_seen": "2026-12-16T18:37:47+00:00",
 "id": "db878fb5ea0f",
@@ -76069,6 +76488,27 @@
 "tags": [],
 "title": "Why Mandy From Young Sheldon Looks So Familiar"
 },
+"e2f7e345f868": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "e2f7e345f868",
+"image": "https://www.tvinsider.com/wp-content/uploads/2022/05/the-orville-seth-macfarlane-adrianne-palicki-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1233650/the-orville-season-4-plot-cast-premiere-date-trailer-details/",
+"outlet": "TV Insider",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-17T21:00:49+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Will the crew of the starship Orville return for further adventures? Maybe. The crew of the starship Orville has spent lightyears exploring the galaxy, navigating interstellar crises, and managing their own interpersonal relationships, but will they be able to conquer their next mission: securing a...",
+"tags": [],
+"title": "Will There Be a Season 4 of ‘The Orville’? Seth MacFarlane Shares New Update"
+},
 "e30cbfa3ad0c": {
 "first_seen": "2026-12-16T15:00:28+00:00",
 "id": "e30cbfa3ad0c",
@@ -76837,27 +77277,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel calls Trump 'hypocrite' for hiring foreign workers at Mar-a-Lago"
-},
-"e5a2c1cf700c": {
-"first_seen": "2026-12-10T20:30:17+00:00",
-"id": "e5a2c1cf700c",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/The-Voice-Coaches-Recommend-What-You-Should-Watch-Next.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/entertainment/news/the-voice-coaches-recommend-what-you-should-watch-next/",
-"outlet": "Us Weekly",
-"people": [
-"Queen Latifah"
-],
-"published": "2026-12-10T14:00:25+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The Voice coaches Kelly Clarkson, Queen Latifah and Riley Green are revealing which programs have them hooked,  and what Us readers should be watching right now.",
-"tags": [],
-"title": "'The Voice’ Coaches Recommend What You Should Watch Next"
 },
 "e5c1832c7561": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -78826,6 +79245,29 @@
 ],
 "title": "Don't mind the hunch. Gary Gulman: Grandiloquent premieres on December 18 on HBO Max."
 },
+"ec145f31e09b": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "ec145f31e09b",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-18T023243.884.png?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2248091-mindy-kaling-glp-1-weight-loss-journey",
+"outlet": "ComingSoon",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-17T21:12:09+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Mindy Kaling is opening up about the heartbreaking reason she started taking a GLP-1 medication. She recently opened up about her weight loss journey after admitting she struggled with her weight for most of her life.",
+"tags": [
+"Interview"
+],
+"title": "‘I Need to Stick Around’: Mindy Kaling Reveals Heartbreaking Reason She Started Taking GLP-1"
+},
 "ec403d950717": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "ec403d950717",
@@ -79197,6 +79639,30 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Squeezes Into a Sculpted Corset That Looks Too Tiny To Hold On"
+},
+"edbea07ba396": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "edbea07ba396",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3hscjBLY2VjdVpMT0thdi15ZHpITlJyOVFBckFYcGR4SG5YNXpvTnR6RXhueURwS2lNYjVDdjVNaEpXazRMSzB3TFE2M0w5WDQ0SDhRZFVPcVdvX0RndWRPMkFiWnI2cmxmTXRYaGxpWk9vQjFLcjZoZ1JmRkRDT0VVY1JKdkVTdmROaGdkSlRUazA5RURXSmNMdThmdw?oc=5",
+"outlet": "Variety",
+"people": [
+"Joel McHale"
+],
+"published": "2026-12-17T21:00:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)"
 },
 "edd0b29e4325": {
 "first_seen": "2026-12-14T01:37:56+00:00",
@@ -82089,27 +82555,6 @@
 "tags": [],
 "title": "Nicola Coughlan Shares Rare Update About Relationship With Jake Dunn"
 },
-"f607443ed6fa": {
-"first_seen": "2026-12-10T21:30:14+00:00",
-"id": "f607443ed6fa",
-"image": "",
-"kind": "article",
-"link": "https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/",
-"outlet": "IndieWire",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-10T21:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The third entry of Villeneuve's sci-fi trilogy earned mixed reviews, and its chances of scoring nominations outside the crafts categories are dropping fast.",
-"tags": [],
-"title": "‘Dune: Part Three’ Oscar Hopes Decline Beyond the Crafts,  What About Denis Villeneuve and Zendaya?"
-},
 "f61a239ed9cf": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -82617,27 +83062,6 @@
 "summary": "",
 "tags": [],
 "title": "Nail Appointment Coming Up? Try a Manicure Trend That We’ve Seen on Taylor Swift, Olivia Colman, and More Celebs"
-},
-"f7d888e1f79d": {
-"first_seen": "2026-12-10T20:30:17+00:00",
-"id": "f7d888e1f79d",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/7_98623d.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/news/2243039-seth-meyers-kids-emmy-awards-second-win",
-"outlet": "ComingSoon",
-"people": [
-"Seth Meyers"
-],
-"published": "2026-12-10T20:17:32+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Seth Meyers‘ kids have a major demand: Get their dad another Emmy Award. They’re making the demand after the talk-show host just won his second Emmy Award. But the reason behind their insistence is enough to baffle fans.",
-"tags": [],
-"title": "Seth Meyers’ Kids Demand Another Emmy After His Second Win, But the Reason Will Baffle Fans"
 },
 "f7f45ddfb60a": {
 "first_seen": "2026-12-16T01:08:06+00:00",
@@ -84730,6 +85154,30 @@
 "Interview"
 ],
 "title": "RHOBH’s Camille Grammer Responds to Ex Kelsey Grammer's ‘Doomsday’ Drama"
+},
+"ff301021d38b": {
+"first_seen": "2026-12-17T21:32:05+00:00",
+"id": "ff301021d38b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTnpLSE9DQ05fTlBMNlNUSTJNcnlXeEZXVmFHODM3RzdQc1BnZUpsLTBWUXYxcWpSVDNMWERDdzB6X29TY3lxdUFXN2xRcWliY09LVVdPMmU4TUJyNURYVE1EZ0FXZ2NoeGlyVDBfLXdsUGdRQjRfcnc2NjRqMWJWeXg5Wm1sWEVQcGpIWHBrUnhKQ2s2Q2h5N0p2bFNWU0ZDNHBWeUJR?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-17T19:27:43+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Ariana Grande Opens Up About Rib Pain During Tour Preparation: 'I'm Broken'"
 },
 "ff4a7cc4100b": {
 "first_seen": "2026-12-17T19:52:40+00:00",
