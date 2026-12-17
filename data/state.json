@@ -1447,7 +1447,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3157,8 +3157,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:33:52+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -4204,6 +4204,28 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers’ Kids Demand Another Emmy After His Second Win, But the Reason Will Baffle Fans"
+},
+"03fffbb0f9ac": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "03fffbb0f9ac",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tWFdBZDhrOGpSWTZoY1hLd1hrM2cyVnItdkNZUjJzWFVnU1JSY3ZRMl9GQ2JyMTRRNGw5OHBHRUpvaVNOZnBrRFg2UlBCWUFRMWl5UmcwZ2pWQXpaWVpoZnpJQm1vUQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T20:19:26+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years"
 },
 "0405dbe3bbbe": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -21943,6 +21965,28 @@
 "tags": [],
 "title": "‘Garfield’ Review: Paramount+’s Lamorne Morris-Voiced Kitty Is Better Than Mondays, Worse Than Lasagna"
 },
+"3a692daabcfc": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "3a692daabcfc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNVh2YmdHemstOXpFME01dGdzUWtlQTFyOVV2UUZkNmktX21sMnBWWm54VWF5N2xSRXN6cE5iNGpyV0ZqcjFESENPS3JBeWcyYVlYR3NxaXhlZ3huRGRweTZTTFhLZk02VDZ5aDkyY3ptQk45WmtkclU4QjNVM1I2MTJiOFNTQ0x2U0hWeXlPX09EaHJvekx6SHBaNzdiY29mbFFvSUlrQkpFOG9qYWVvQQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Stephen Colbert"
+],
+"published": "2026-12-17T20:00:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Stephen Colbert To Present Roadside Attractions’ ‘99th Oscar-Nominated Shorts’ Program: “There Are No Small Films, Just Big Films That Are Short”"
+},
 "3a6c429e2197": {
 "first_seen": "2026-12-14T23:33:54+00:00",
 "id": "3a6c429e2197",
@@ -23749,6 +23793,30 @@
 ],
 "title": "Caroline Rhea reveals her 18-year-old daughter wants to follow in her footsteps and pursue acting"
 },
+"41cdf29bb214": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "41cdf29bb214",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZDhIQUpkMkZHcUl4cDVyN01fY0FLU21vSnhGYzkweDYwSzQwQldPQXRDbFRzeF9LVEM3V2p5YkZUOGlKc2x0dEhsUjlZRTJ3SUhSNW9IaEgwenRXZ3U4Y25wclYwb29FX3BTcm5GTEZDeHlrZG1MaGpiYXBHbWJMbjBtczVFRDRzZzhiajBXWTQwVm5MSmxObXJB?oc=5",
+"outlet": "Variety Australia",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T19:02:39+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Renewed on ABC Through 2028"
+},
 "41ea5ed2b722": {
 "first_seen": "2026-12-13T06:00:13+00:00",
 "id": "41ea5ed2b722",
@@ -24805,8 +24873,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-17T20:38:06+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34841,8 +34909,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T02:27:03+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35448,8 +35516,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:48:26+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38572,8 +38640,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:37:38+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42977,8 +43045,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T09:16:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -46470,8 +46538,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:23:34+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48229,6 +48297,28 @@
 "summary": "why she always yawning though",
 "tags": [],
 "title": "Sarah Paulson gives Kim Kardashian BRUTAL acting advice?? 🤔"
+},
+"8dbc9981cc62": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "8dbc9981cc62",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXoyMXFDUGRWa0FZTWgzTmMtZm90LWZGSEYzT0pLVkloRUczbFJSRDh2bVVicmF2S0RDVHd3cXgtM0xwRlBocFFUaTNxNldaMjE4NThGblJ2SWV6NnEwM29hYlB4Sm1WVzNyWTdHZWp6R3RpcTcwSWlpTGhwVEFZTThyejRicHJEZVpzS0IzbEQ3T0g2ZFd3aW5HSVYzSi1r?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T17:09:13+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel's Sarcastic Thanks to Trump Sparks Viewer Backlash Over Comedy Dependence"
 },
 "8dbf7a9fbd48": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -57564,6 +57654,52 @@
 ],
 "title": "Alec Baldwin Says Donald Trump Has Left Americans “Spiritually Exhausted”"
 },
+"aae4b482e901": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "aae4b482e901",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMkt4N2NMTXdIWUNvSWItaVR3UTJTY25QQmtIZEw2MXRCcmJOWFVibW1FS19ZWXptSXhoWlg4aUh6ZHd6YldpWmdXTkRTYURmeTVPWlViTEZ2aXdZRWlKMks1cnE5WEdMVjY2SDUxVngyMXRaVWZ1ZmpsLURGeEZnRlFKc2duZnhfMzJUY0RfSXdwdERaZ2p2aG9HNVRIMml0?oc=5",
+"outlet": "TheWrap",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-17T15:04:06+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Meyers Roasts Trump Over G20 Summit Behavior: ‘An Obvious Grift’"
+},
+"ab25cc7cb1d8": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "ab25cc7cb1d8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOem82M21ZUVlOMkRwQWNiM2ZCU2lyU2lwcEpPNUYtcFVQRjY5ZmRxNnJ0eDkxaWl3eDhCN0xKazk3aG5iVDBnUjBHU0kwbEtmTlhKcTlNbHlWbmZxaEk0U2s5ZEN1aFNUYVZ5SkhXekRoMmNKUDd5UDducF95VTJ4VkphUENXdzNfRTZ0aGhpX2lvTlZuOXJwdA?oc=5",
+"outlet": "People.com",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-17T19:44:14+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jason Momoa Performs ‘Jingle Balls’ by Thrusting a Bell in His Crotch with Jimmy Fallon on The Tonight Show"
+},
 "ab261cfe7d43": {
 "first_seen": "2026-12-14T13:26:54+00:00",
 "id": "ab261cfe7d43",
@@ -57741,6 +57877,30 @@
 "summary": "",
 "tags": [],
 "title": "Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura"
+},
+"aba39d42c641": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "aba39d42c641",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVVlJVHBBbW5STThSdFNaNmUzV0hVUDkwb0tSckFRWDZiYVZBa2FEOUQzU2thX2hBZ19OUUJqTFkyR1llLTJVdm5VZ0c0Z1lLMUJ2Q3VRTlVDczZ2RGowejh5MW5ua0dPNzhqd1pfdE1BWHhWMnRxYl9WeEJOYW5PT2VzRXBmc0FHd1lpNEF3?oc=5",
+"outlet": "Billboard",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-17T20:49:09+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jason Momoa and Jimmy Fallon Headbanged to KATSEYE on ‘The Tonight Show’"
 },
 "abab4bf13136": {
 "first_seen": "2026-12-16T23:12:06+00:00",
@@ -58224,6 +58384,32 @@
 "summary": "",
 "tags": [],
 "title": "Bridgerton’s Nicola Coughlan Defends 13-Year Age Gap With Boyfriend: ‘I’m Very Happy’"
+},
+"ad5a2473b6b7": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "ad5a2473b6b7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN1VGc0o5eFJQZ2FRc0EwcGs4bzNaWlp3d1BXX3pXNnVsbTFRMFRBSGMzZlo5OUpvZmhtVG1KWF82cTN4WVp4c0lld0dBRExoOTBERG9OWXk0S3lsOWFPM3dXTS1JSmNaSmdjN3N6TjlieC1EbEtlcE5VLUdobHdFUVNxSXdYWGpLU0lZTWs0YnpVTk9waUU0V0dzVHdWS0xWeWV5SXByMkgyZlZycjBOaDF0SHU?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-17T20:18:28+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Late Night with Seth Meyers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Andrew Garfield Tells ‘Late Night With Seth Meyers’ About Getting ‘Naked Tanned’ With Jude Law"
 },
 "ad6dec8ae86f": {
 "first_seen": "2026-12-16T21:15:55+00:00",
@@ -67905,9 +68091,9 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T20:13:50+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"published": "2026-12-16T22:42:16+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -79129,6 +79315,28 @@
 "summary": "Ted Lasso turned Brett Goldstein into a household name, but five years earlier, he was palling around with the Hoff himself in a hilarious mockumentary.",
 "tags": [],
 "title": "Before Ted Lasso, Brett Goldstein Starred In David Hasselhoff's British Comedy Show"
+},
+"eb39ccb47f9f": {
+"first_seen": "2026-12-17T21:39:53+00:00",
+"id": "eb39ccb47f9f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQb1hsN3M4cUhGZlJ4UGN2MHVPT2lyNzVpamJ3bjNXVWJGQjBqaUxoTjBLemNadUxmUmdlRzd6a3hQR2NaWlE3X3hMbEtiMlhveFVqUG82M21DYUlrazhOZlNGWjNMcjdETmNmZ3A5cEtfcFBwZTcwZGZRcWNZVjFjSHFYQ1RVNFFkWXFUSGtVZ1RBZ0xaVEow?oc=5",
+"outlet": "Deadline",
+"people": [
+"Stephen Colbert"
+],
+"published": "2026-12-17T20:00:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Stephen Colbert To Present '99th Oscar-Nominated Shorts' In Theaters"
 },
 "eb468b6d388d": {
 "channel_kind": "outlet",
