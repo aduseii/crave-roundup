@@ -1449,7 +1449,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -4212,7 +4212,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T20:19:26+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -10171,8 +10171,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31292,8 +31292,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38100,6 +38100,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Bridgerton’ Actor Nicola Coughlan Defends Her 13-Year Age Gap With Boyfriend"
+},
+"6ce801ef4e7a": {
+"first_seen": "2026-12-17T23:22:58+00:00",
+"id": "6ce801ef4e7a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUjM2MVpERWVmWm1YNHhKLURjZVJGa2l0QUhuNjFfSlBWQmNLLXNLMmZURUhoVjBCeWR2ZlZCWjFQRTJqV0NkVW1Uc2xMZEpMbVUtQ2N1Rk93NjlXUW5FTDZZU0taQkRlVnl4NkFvTUFPSFBBRVJ4VTNlajdEMkFwd0R5Z3BhOWZTOV9aazF2Q0MyeWFrLTgtbGZqbFBzeVdHa29yZGRzSXpCNVJ5c3ZNT2JOZGRqRkVYWTlFdWM3VWZhQnVCOEJyZA?oc=5",
+"outlet": "USA Today",
+"people": [
+"Hannah Waddingham"
+],
+"published": "2026-12-17T22:02:08+00:00",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Hannah Waddingham, Ella Bright spotted at Elton John's Spotify show"
 },
 "6ceadc0182ad": {
 "channel_kind": "talk",
@@ -50100,6 +50122,28 @@
 "tags": [],
 "title": "Ted Danson Went Back to the ‘Cheers’ Bar, and Frasier Walked In"
 },
+"91df84ea750d": {
+"first_seen": "2026-12-17T23:22:58+00:00",
+"id": "91df84ea750d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRERBenZyem1TMHU4T0MyeUxLUFpqWnNhQ014Wno3cC1lSXdRcE9QeFZ1c1RLU2lqTjZmQS11RElFQ0thSkd2NDZuN0ZXQ2R2NFhCcnJ0SXNseDN4WVRhaWhyNE95Z0FuVVhUei1meEVDRF9YWkZtM2pxLXBpMWpFMzYybEZYYm5HNFpkb2hENnlwcl9xR2oySVVBVC1Ed2tuMlBiLWxvajBaYUlnc1Bqa1FZdw?oc=5",
+"outlet": "People.com",
+"people": [
+"Ellen DeGeneres"
+],
+"published": "2026-12-17T22:10:21+00:00",
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ellen DeGeneres and Portia de Rossi Share Photos from Their Fashionable Christmas Shopping Trip in London"
+},
 "91e57fdea63c": {
 "first_seen": "2026-12-16T13:45:34+00:00",
 "id": "91e57fdea63c",
@@ -58563,8 +58607,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-17T19:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62392,8 +62436,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65699,7 +65743,7 @@
 "Rob Lowe"
 ],
 "published": "2026-12-17T10:42:06+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72477,6 +72521,30 @@
 "summary": "Kelsey Grammer is not happy with his Avengers: Doomsday costume",
 "tags": [],
 "title": "‘I Got No Sexy’: Kelsey Grammer Laments Changes Made to His Avengers: Doomsday Costume"
+},
+"d4a44f882b58": {
+"first_seen": "2026-12-17T23:22:58+00:00",
+"id": "d4a44f882b58",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1ZDU3VMUTN6MF9MeTdsTlEySjNqMFY3R0NwSUJRemdhdlM2RkdkMkdWcEtQU0NRZnVYbTNCLTNORjlBYXlncEk4QTBBSzU1c0VPcGItQTFiLUtMalptV3NCeEpCczV4RGNDNm1URkt5OUxxMEtxUzRiSG9CU0FXeV9EMjhZT0FZQklVcQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Hannah Einbinder"
+],
+"published": "2026-12-17T19:18:21+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Hannah Einbinder & Justin Theroux’s Doomsday Movie Sets Release Date"
 },
 "d4a7a639860a": {
 "first_seen": "2026-12-11T19:00:13+00:00",
@@ -85311,8 +85379,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
