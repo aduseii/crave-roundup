@@ -5,7 +5,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.1
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.42
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 30,
   "resolved": "TV Insider",
-  "fetch_seconds": 0.24
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TheWrap",
-  "fetch_seconds": 0.12
+  "fetch_seconds": 0.11
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Decider",
-  "fetch_seconds": 0.12
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Collider",
-  "fetch_seconds": 0.27
+  "fetch_seconds": 0.13
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 12,
   "resolved": "IndieWire",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -77,7 +77,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.4
+  "fetch_seconds": 0.85
  },
  {
   "type": "feed",
@@ -85,7 +85,7 @@
   "ok": true,
   "count": 25,
   "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.26
  },
  {
   "type": "feed",
@@ -93,7 +93,7 @@
   "ok": true,
   "count": 53,
   "resolved": "AV Club",
-  "fetch_seconds": 0.73
+  "fetch_seconds": 0.81
  },
  {
   "type": "feed",
@@ -101,7 +101,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.28
+  "fetch_seconds": 0.26
  },
  {
   "type": "feed",
@@ -109,7 +109,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.17
  },
  {
   "type": "feed",
@@ -117,7 +117,7 @@
   "ok": true,
   "count": 50,
   "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.29
+  "fetch_seconds": 0.41
  },
  {
   "type": "feed",
@@ -125,7 +125,7 @@
   "ok": true,
   "count": 10,
   "resolved": "ScreenRant - TV",
-  "fetch_seconds": 0.23
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -133,7 +133,7 @@
   "ok": true,
   "count": 10,
   "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.29
  },
  {
   "type": "feed",
@@ -141,7 +141,7 @@
   "ok": true,
   "count": 20,
   "resolved": "ComingSoon.net \u2013 Movie Trailers, TV & Streaming News, and More",
-  "fetch_seconds": 0.37
+  "fetch_seconds": 0.27
  },
  {
   "type": "feed",
@@ -157,7 +157,7 @@
   "ok": true,
   "count": 5,
   "resolved": "News",
-  "fetch_seconds": 0.26
+  "fetch_seconds": 1.49
  },
  {
   "type": "feed",
@@ -165,7 +165,7 @@
   "ok": true,
   "count": 12,
   "resolved": "TV",
-  "fetch_seconds": 0.27
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -173,7 +173,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.39
+  "fetch_seconds": 0.56
  },
  {
   "type": "feed",
@@ -181,7 +181,7 @@
   "ok": true,
   "count": 30,
   "resolved": "Entertainment - CBSNews.com",
-  "fetch_seconds": 0.22
+  "fetch_seconds": 0.21
  },
  {
   "type": "search",
@@ -194,7 +194,7 @@
   "type": "search",
   "name": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
   "ok": true,
-  "count": 5,
+  "count": 4,
   "resolved": ""
  },
  {
@@ -208,7 +208,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
   "ok": true,
-  "count": 57,
+  "count": 58,
   "resolved": ""
  },
  {
@@ -255,42 +255,42 @@
  },
  {
   "type": "search",
-  "name": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+  "name": "\"Jamie-Lee O'Donnell\" OR \"Dylan Llewellyn\" OR \"Lisa McGee\" OR \"Michael McIntyre\" OR \"Lee Mack\" OR \"David Mitchell\"",
   "ok": true,
-  "count": 9,
+  "count": 3,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+  "name": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
   "ok": true,
-  "count": 51,
+  "count": 7,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 429"
- },
- {
-  "type": "search",
-  "name": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+  "name": "\"Hank Azaria\" OR \"Dan Castellaneta\" OR \"Nancy Cartwright\" OR \"Yeardley Smith\" OR \"Julie Kavner\" OR \"Harry Shearer\"",
   "ok": true,
   "count": 1,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Sharon Horgan\" OR \"Aisling Bea\" OR \"Dylan Moran\" OR \"Simon Pegg\" OR \"Nick Frost\" OR \"Phoebe Waller-Bridge\"",
+  "name": "\"Billy West\" OR \"John DiMaggio\" OR \"Maurice LaMarche\" OR \"Tress MacNeille\" OR \"H. Jon Benjamin\" OR \"Kristen Schaal\"",
   "ok": true,
-  "count": 6,
+  "count": 0,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+  "name": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
+  "ok": true,
+  "count": 1,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Trey Parker\" OR \"Matt Stone\"",
   "ok": true,
   "count": 5,
   "resolved": ""
