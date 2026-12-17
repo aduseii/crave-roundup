@@ -15,6 +15,7 @@
 "4a638856c243": "2026-12-11T23:57:30+00:00",
 "50f4805a3e2f": "2026-12-16T20:21:07+00:00",
 "669b40055b74": "2026-12-11T02:00:36+00:00",
+"675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67d522787264": "2026-12-17T02:54:07+00:00",
 "69b93b6553ef": "2026-12-16T20:40:14+00:00",
 "6b846b000672": "2026-12-15T23:03:23+00:00",
@@ -1447,7 +1448,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1908,6 +1909,10 @@
 "tmdbperson:jenna ortega": {
 "at": "2026-12-13T06:37:43+00:00",
 "u": "https://image.tmdb.org/t/p/w300/lftmmrZSSHfWpPxBUEc20On8GH0.jpg"
+},
+"tmdbperson:jennette mccurdy": {
+"at": "2026-12-17T23:12:55+00:00",
+"u": "https://image.tmdb.org/t/p/w300/cBG9ifemTBneYnjSBrWj3fDYi9c.jpg"
 },
 "tmdbperson:jennifer aniston": {
 "at": "2026-12-14T01:30:51+00:00",
@@ -3160,9 +3165,9 @@
 "people": [
 "Jimmy Fallon"
 ],
-"published": "2026-12-17T05:33:52+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"published": "2026-12-17T05:36:30+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -3526,27 +3531,6 @@
 "summary": "",
 "tags": [],
 "title": "Why 'Happy's Place' Isn't On Tonight,  And Why Reba McEntire's Sitcom Is on Break Until January"
-},
-"01eb927eb35f": {
-"first_seen": "2026-12-10T22:00:16+00:00",
-"id": "01eb927eb35f",
-"image": "https://www.avclub.com/wp-content/uploads/2026/10/27/dig-feature.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/amy-poehler-dig-going-on-nbc-for-one-night-only",
-"outlet": "AV Club",
-"people": [
-"Amy Poehler"
-],
-"published": "2026-12-10T12:00:28+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Peacock's Amy Poehler comedy <i>Dig</i> is getting a brief shot at NBC.",
-"tags": [],
-"title": "Peacock's Amy Poehler comedy Dig is headed to NBC for one night only"
 },
 "01f2dd66f26f": {
 "first_seen": "2026-12-14T17:51:34+00:00",
@@ -5017,28 +5001,6 @@
 ],
 "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’"
 },
-"06c599ca66f7": {
-"first_seen": "2026-12-10T22:00:16+00:00",
-"id": "06c599ca66f7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fbmhmRmF3TDZENlIyVjBjRGxwTGFGcHZhYW5ZeUY5dEhjb0lRcTBmMnM1V25ZSGhpeVM2X0g3UGwzbjFLeXBETGE4aEpDYmNjTmJLWl9R?oc=5",
-"outlet": "The Comic's Comic",
-"people": [
-"David Spade"
-],
-"published": "2020-08-18T06:18:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Tag: David Spade"
-},
 "06daec8ff270": {
 "first_seen": "2026-12-17T10:10:47+00:00",
 "id": "06daec8ff270",
@@ -6243,29 +6205,6 @@
 "summary": "",
 "tags": [],
 "title": "Jennifer Aniston Feared Going Silver At 50 - Now She's Everyone's Muse For Gray Blending"
-},
-"0a1a287e2360": {
-"first_seen": "2026-12-10T22:30:21+00:00",
-"id": "0a1a287e2360",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/12_8ec2f8.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/tv/news/2243223-drew-barrymore-childhood-johnny-carson-clip-jimmy-fallon",
-"outlet": "ComingSoon",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-10T22:08:04+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Tonight Show"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Drew Barrymore and Jimmy Fallon couldn’t hold back their laughter over a childhood throwback. During a conversation with Fallon on The Tonight Show Starring Jimmy Fallon, Barrymore revisited her appearance on The Tonight Show Starring Johnny Carson, when she was seven.",
-"tags": [],
-"title": "Drew Barrymore’s Childhood Johnny Carson Clip Has Her & Jimmy Fallon in Stitches"
 },
 "0a205ebe75aa": {
 "channel_kind": "streamer",
@@ -15762,6 +15701,33 @@
 ],
 "title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100"
 },
+"2519e44c59ff": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "2519e44c59ff",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/ghosts-100th-episode-parvati-shallow-matt-walsh-its-getting-hot-in-here-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/gallery/ghosts-100th-episode-parvati-shallow-photos-matt-walsh-elias-ben-feldman-preview/",
+"outlet": "TV Insider",
+"people": [
+"Ben Feldman"
+],
+"published": "2026-12-17T22:52:13+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ghosts"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Plus, Ben Feldman teases what's in store from 'It's Getting Hot in Here's Woodstone visit. Ghosts' 100th episode is nearly here, and CBS is giving fans their first taste of the action surrounding It's Getting Hot in Here's arrival at Woodstone.",
+"tags": [
+"Trailer",
+"Upcoming",
+"Interview"
+],
+"title": "‘Ghosts’ 100th Episode Photos Reveal First Look at ‘Survivor’s Parvati Shallow & Matt Walsh’s Return as Elias"
+},
 "251af0446d96": {
 "first_seen": "2026-12-14T19:21:33+00:00",
 "id": "251af0446d96",
@@ -22919,27 +22885,6 @@
 "tags": [],
 "title": "Charlie Sheen and Denise Richards Say Their Relationship Is 'Peaceful' Decades After Bitter Divorce: 'It Doesn't Have to Stay How It Was'"
 },
-"3e2b1ff7d6de": {
-"first_seen": "2026-12-10T22:30:21+00:00",
-"id": "3e2b1ff7d6de",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2297912514-nick-cannon.jpg?crop=0px%2C139px%2C1333px%2C752px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-shares-health-update-after-hospitalization-amid-lupus-battle-back-to-my-normal-self/",
-"outlet": "Us Weekly",
-"people": [
-"Nick Cannon"
-],
-"published": "2026-12-10T16:17:33+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Nick Cannon is getting back to a sense of normalcy following a recent hospitalization amid his battle with lupus. “I’m feeling amazing right now, I’m back to my normal self,” Cannon, 46, said during a Today show appearance on Thursday, December 10.",
-"tags": [],
-"title": "Nick Cannon Shares Health Update After Hospitalization Amid Lupus Battle"
-},
 "3e3b36cf42ee": {
 "first_seen": "2026-12-15T00:55:31+00:00",
 "id": "3e3b36cf42ee",
@@ -24407,28 +24352,6 @@
 "tags": [],
 "title": "Seth Meyers Marvels at Melania Trump’s Purported Work Ethic: ‘Guess Opposites Do Attract!’"
 },
-"43ff47acbe74": {
-"first_seen": "2026-12-10T22:00:16+00:00",
-"id": "43ff47acbe74",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/watch-nbc-100th-anniversary-special-nbc100-live-stream-free-1236774244/",
-"outlet": "The Hollywood Reporter",
-"people": [],
-"published": "2026-12-10T21:37:45+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office",
-"Friends"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "'NBC100: The Live Celebration' is the network's highly-anticipated three-hour primetime special, reuniting the biggest names in TV, film, music and sports.",
-"tags": [],
-"title": "Where to Stream NBC 100th Anniversary Special: ‘Friends’ Tribute, ‘The Office’ Reunion and More"
-},
 "440243e3c931": {
 "first_seen": "2026-12-17T21:37:18+00:00",
 "id": "440243e3c931",
@@ -25375,6 +25298,27 @@
 "summary": "",
 "tags": [],
 "title": "‘WTF’: Kevin Hart Gives Honest Reaction to His Dwayne Johnson Wax Figure"
+},
+"46c8a8588a41": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "46c8a8588a41",
+"image": "https://deadline.com/wp-content/uploads/2026/12/The-Invite.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/",
+"outlet": "Deadline",
+"people": [
+"Rashida Jones"
+],
+"published": "2026-12-17T23:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Invite, director Olivia Wilde’s dark comedy written by Will McCormack and Rashida Jones, based on Spanish filmmaker Cesc Gay’s 2020 film Sentimental.",
+"tags": [],
+"title": "‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage"
 },
 "46e485ce1f3a": {
 "channel_kind": "talk",
@@ -31269,8 +31213,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36349,6 +36293,27 @@
 "tags": [],
 "title": "Michael J. Fox and Wife Tracy Pollan Attend NBC100 to Celebrate “Family Ties ”37 Years After Sitcom’s End"
 },
+"675f1d09d9be": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "675f1d09d9be",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/9_79ab60.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2248111-matthew-mcconaughey-cast-us-president-netflix-comedy-movie-details-here",
+"outlet": "ComingSoon",
+"people": [],
+"published": "2026-12-17T22:42:28+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Matthew McConaughey‘s next project is reportedly a romantic comedy movie for Netflix. Apparently, the 57-year-old actor is returning to the genre, leading a rom-com for the streaming giant in a surprising role.",
+"tags": [
+"Casting"
+],
+"title": "Matthew McConaughey Cast as the US President in New Netflix Comedy Movie, More Details Here"
+},
 "676c92ad18fc": {
 "first_seen": "2026-12-16T17:26:17+00:00",
 "id": "676c92ad18fc",
@@ -36370,27 +36335,6 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Shares Her & Tom Holland’s 2026 Holiday Plans After Whirlwind Year of Press Tours"
-},
-"678e7e38d6e4": {
-"first_seen": "2026-12-10T22:00:16+00:00",
-"id": "678e7e38d6e4",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/08/2_eedac4.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2243147-james-bond-star-zendaya-a24-sci-fi-movie-alex-garland",
-"outlet": "ComingSoon",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-10T22:00:19+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "A fan-favorite star from the James Bond saga has been cast in A24's latest.",
-"tags": [],
-"title": "Beloved James Bond Star Cast in Zendaya & A24’s Sci-Fi Movie From Civil War’s Alex Garland"
 },
 "679181ceaa74": {
 "first_seen": "2026-12-16T15:49:19+00:00",
@@ -37608,27 +37552,6 @@
 "tags": [],
 "title": "’90s bombshell Tiffani Thiessen sends the internet into meltdown with wildly provocative video: ‘Still has us in a chokehold’"
 },
-"6b94ffccdb5f": {
-"first_seen": "2026-12-10T22:00:16+00:00",
-"id": "6b94ffccdb5f",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/09/melissa-mccarthy-clive-owen.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/the-murder-of-jonbenet-ramsey-review-netflix-melissa-mccarthy",
-"outlet": "AV Club",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-10T08:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Despite some captivating work from Melissa McCarthy, The Murder Of JonBenét Ramsey is nothing more than another star-studded product rolling off the Netflix true-crime assembly line. Our review:",
-"tags": [],
-"title": "The Murder Of JonBenét Ramsey's greatest mystery: Why does this series even exist?"
-},
 "6ba29cbe81a3": {
 "first_seen": "2026-12-11T06:30:13+00:00",
 "id": "6ba29cbe81a3",
@@ -38706,9 +38629,9 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-17T11:39:09+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"published": "2026-12-17T11:01:01+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39234,6 +39157,27 @@
 "summary": "",
 "tags": [],
 "title": "I Can’t Believe Robert De Niro Let ‘SNL’ Smother Him in Peanut Butter"
+},
+"709cb972f6f1": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "709cb972f6f1",
+"image": "https://www.thewrap.com/wp-content/uploads/2026/12/Picture2-2.jpg",
+"kind": "article",
+"link": "https://www.thewrap.com/commentary-analysis/data-analysis/bad-day-netflix-streaming-top-10/",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-17T22:06:30+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Cameron Diaz's new Netflix comedy takes the No. 1 spot",
+"tags": [
+"Streaming"
+],
+"title": "It’s a ‘Bad Day’ for the Competition as Netflix Claims 8 of This Week’s Streaming Top 10"
 },
 "70a7cc31bf09": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -45054,6 +44998,27 @@
 "tags": [],
 "title": "Timothée Chalamet Shares 2019 Clip from ‘Dune: Part One’ Read Through with Zendaya"
 },
+"83077fc5145f": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "83077fc5145f",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261217/89c10525-559f-4e51-82ad-ea7a57789236_1797546504.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438914/jennette-mccurdy-marries-ari-katcher-wears-engagement-wedding-rings?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T22:36:59+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jennette McCurdy is starting a new chapter in her life. The I’m Glad My Mom Died author married her longtime partner Ari Katcher in a private ceremony, multiple outlets confirmed Dec. 17. A source...",
+"tags": [],
+"title": "Jennette McCurdy Marries Ari Katcher in Private Wedding"
+},
 "83088cb86d66": {
 "first_seen": "2026-12-17T08:21:29+00:00",
 "id": "83088cb86d66",
@@ -46647,8 +46612,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:23:34+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50235,6 +50200,28 @@
 "summary": "",
 "tags": [],
 "title": "Sofia Vergara’s Dress Is So Revealing, It Looks Like It’s Barely Holding On"
+},
+"929481d20945": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "929481d20945",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkFMVGtkdHZKVXRTTGl6aktlWEp4UGozSnB1RnhObTIzU0FQckNQbzRoZzF2NEZVY2tFMDlCX01jMnNQMm5IWGpMeGlrclN2SEFnbk11Z2g4ZWhDU2FpVGxhajRwY2ZCNnRmTmpERkJwUlhUMGtHOHFrcDlWWFZNSjEzVXlDMUFIX0JXY2R5SDNlN19GeGkyRG9Gck12Y0g1QVE0bnpIdw?oc=5",
+"outlet": "E! News",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T22:36:00+00:00",
+"query": "\"The Upshaws\" OR \"The Carmichael Show\" OR \"American Housewife\" OR \"Single Parents\" OR \"Better Off Ted\" OR \"Don't Trust the B---- in Apartment 23\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennette McCurdy Marries Ari Katcher in Private Wedding"
 },
 "9296a88be1ca": {
 "first_seen": "2026-12-16T21:32:56+00:00",
@@ -54012,6 +53999,26 @@
 "Interview"
 ],
 "title": "JonBenét Ramsey’s Murder Was the ‘Sporting Event of Trauma,’ Melissa McCarthy Says"
+},
+"9eb8e6ccdf76": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "9eb8e6ccdf76",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMk4zcUtzUXI5bFp2WUVidjZnMnVieWpXR3FNYkxxUExRdjUybnhGelJ3VTBlMDN6X0ZUR2RPMlRtLUlCMGFQM1pDSDVRMVZYYWZ0MmI3d1pYdlhLY3ZfZzhMSWt4QmF5bUs3WkVldU5LRmR5cjJRdWlPeHdqdVFoVmZpMXRDOWNINERnd01EZHZnNjl1T0U3MWctdUpxNzltMmFhWnh5Q21nei1YYjRVSDR0WmE5VUlVX0RlTQ?oc=5",
+"outlet": "Variety Australia",
+"people": [],
+"published": "2026-12-17T21:56:15+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "VicScreen and Melbourne International Comedy Festival Back Four New Television Comedy Projects"
 },
 "9ed6790d4441": {
 "channel_kind": "streamer",
@@ -65965,30 +65972,6 @@
 "Arrest"
 ],
 "title": "Jaime Pressly Officially Charged With DUI After Allegedly Crashing Into Parked Car"
-},
-"c3438d2a402b": {
-"first_seen": "2026-12-10T23:00:16+00:00",
-"id": "c3438d2a402b",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-11T040702.768.png?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2243341-lisa-kudrow-mira-sorvino-romy-michele-2-first-look-update",
-"outlet": "ComingSoon",
-"people": [
-"Lisa Kudrow"
-],
-"published": "2026-12-10T22:47:24+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Lisa Kudrow and Mira Sorvino are bringing Romy and Michele back nearly three decades after the original cult comedy. The first look at Romy and Michele 2 reunites the longtime best friends in Beverly Hills.",
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"title": "Lisa Kudrow & Mira Sorvino First Look for Romy & Michele 2 Comes With a Hilarious Update"
 },
 "c3688ca5eb53": {
 "first_seen": "2026-12-17T02:25:55+00:00",
@@ -83606,6 +83589,27 @@
 "summary": "",
 "tags": [],
 "title": "Tap-In: Zendaya, Alix Earle, Kathy Hilton, Barack Obama, Sofia Franklyn"
+},
+"f784e0debf49": {
+"first_seen": "2026-12-17T23:12:17+00:00",
+"id": "f784e0debf49",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Muppet-Show-Seth-Rogen.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/seth-rogen-wants-keep-making-the-muppet-show-1237253606/",
+"outlet": "Deadline TV",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2026-12-17T22:28:06+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Nearly a year later, Seth Rogen is holding out for more episodes of The Muppet Show following the 50th anniversary variety special. In response to the Sabrina Carpenter-led special landing on a list of the best TV episodes of 2026, the 2x Golden Globe winner confessed he wants to “keep making”...",
+"tags": [],
+"title": "Seth Rogen Wants To “Keep Making” ‘The Muppet Show’: “Would Love Nothing More”"
 },
 "f788dda6da07": {
 "channel_kind": "streamer",
