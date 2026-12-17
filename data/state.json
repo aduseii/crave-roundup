@@ -23,6 +23,7 @@
 "75ec1a6d4094": "2026-12-14T23:30:52+00:00",
 "7686053f7697": "2026-12-10T19:00:45+00:00",
 "769ab8e85b22": "2026-12-13T06:33:11+00:00",
+"77610f3a3cf8": "2026-12-17T05:38:26+00:00",
 "79242cf166c5": "2026-12-15T06:08:29+00:00",
 "7ad676b15510": "2026-12-10T18:30:37+00:00",
 "7c203110d234": "2026-12-15T20:03:41+00:00",
@@ -544,6 +545,12 @@
 "from_article": false,
 "model": "gemini-3.7-flash",
 "text": "Kevin Hart playfully roasted his 'Jumanji' co-star Dwayne Johnson by mixing him up with Vin Diesel while attempting to give a compliment during a recent segment. (via ComingSoon)"
+},
+"77610f3a3cf8": {
+"at": "2026-12-17T05:39:09+00:00",
+"from_article": false,
+"model": "gemini-3.8-flash",
+"text": "Ariana Grande reunited with the cast at the 'Focker-In-Law' premiere. (via USA Today)"
 },
 "79242cf166c5": {
 "at": "2026-12-15T06:10:53+00:00",
@@ -1542,7 +1549,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -8370,7 +8377,7 @@
 "Zendaya"
 ],
 "published": "2026-12-16T11:32:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12555,7 +12562,7 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31451,8 +31458,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31720,8 +31727,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41127,8 +41134,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42787,6 +42794,31 @@
 "Interview"
 ],
 "title": "Chris Evans Reveals Which ‘Avengers’ Co-Star Would Be the Best Babysitter"
+},
+"77610f3a3cf8": {
+"first_seen": "2026-12-17T05:37:55+00:00",
+"id": "77610f3a3cf8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lYktzX05WcWxhLWRwb21jTkUtRmhobTA3NnY3a0JGdFpBSHFDbmNOeG1JcC1YUnJ6WVJEWUE1b0FTNE5nMkRfQWM3RF82dTFaVjcxWjg2THg1VUpNREE?oc=5",
+"outlet": "USA Today",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-17T03:44:59+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Reunion",
+"Upcoming"
+],
+"title": "Ariana Grande reunites with cast at 'Focker-In-Law' premiere"
 },
 "77860a7dbd5a": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -45772,8 +45804,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -71012,8 +71044,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -77400,8 +77432,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:19:53+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81170,8 +81202,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -85791,7 +85823,7 @@
 "Olivia Colman"
 ],
 "published": "2026-12-16T11:30:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -86361,7 +86393,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:22:37+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
