@@ -54,6 +54,7 @@
 "e334438bf463": "2026-12-16T20:17:38+00:00",
 "e473371e7fc0": "2026-12-16T20:29:36+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
+"ebdb32eae046": "2026-12-17T04:45:16+00:00",
 "ebee92cd3741": "2026-12-13T20:23:54+00:00",
 "ee206fd11dc6": "2026-12-16T20:21:07+00:00",
 "efadfd058904": "2026-12-16T22:38:02+00:00",
@@ -1012,6 +1013,12 @@
 "model": "gemini-flash-latest",
 "text": "Mick Jagger joined host Robert De Niro on 'Saturday Night Live' to portray the parents of the Virgin Mary, with the singer appearing in drag as Mary's mother. (via The Hollywood Reporter)"
 },
+"ebdb32eae046": {
+"at": "2026-12-17T04:46:02+00:00",
+"from_article": true,
+"model": "gemini-3-flash-preview",
+"text": "'Malcolm in the Middle: Life’s Still Unfair' is being called the perfect weekend binge on Disney+. The four-part revival picks up 20 years after the original series and follows Malcolm as he reunites with his family for Hal and Lois' 40th wedding anniversary. (via Collider)"
+},
 "ebee92cd3741": {
 "at": "2026-12-13T20:24:17+00:00",
 "from_article": false,
@@ -1535,7 +1542,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12498,7 +12505,7 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55823,6 +55830,30 @@
 "tags": [],
 "title": "\"They know how to flatter a dictator\": Jimmy Kimmel mocks Trump after president receives state honors from Armenia, Azerbaijan, Kazakhstan and Uzbekistan at G20"
 },
+"a0617d976721": {
+"first_seen": "2026-12-17T04:44:42+00:00",
+"id": "a0617d976721",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNldGYkVJS1VsQVZFWTM2emI1czVwbXZWbzRGbktqMXpWbklMY3hhMFdXWTFGOVBIOEdGc21LVFpYaEFzTkxMZ0NKT1lxQnRDYjVBU2JabzhqeTdTMGRod1dzSEpZbXRySnhYTVJVWW9KcGFEdV9WeXNfcDZBOFFlNFJkOEF4REQ0Zmg2Zl9NVkNQU05G?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T22:37:05+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Chris Pratt’s New Sci-Fi Time Travel Movie Casts Oscar-Nominated Spider-Man Star"
+},
 "a0921f8fd6b2": {
 "first_seen": "2026-12-15T18:03:02+00:00",
 "id": "a0921f8fd6b2",
@@ -71826,8 +71857,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73445,7 +73476,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77157,8 +77188,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:19:53+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -80951,8 +80982,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81499,6 +81530,29 @@
 "summary": "Watch Hasan Minhaj and Ronny Chieng tear each other apart for Netflix's benefit.",
 "tags": [],
 "title": "Watch Hasan Minhaj and Ronny Chieng tear each other apart for Netflix's benefit"
+},
+"ebdb32eae046": {
+"first_seen": "2026-12-17T04:44:42+00:00",
+"id": "ebdb32eae046",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/malcom-in-the-middle-lifes-still-unfair-2.jpg",
+"kind": "article",
+"link": "https://collider.com/disney-plus-malcolm-in-the-middle-sitcom-revival/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-17T04:43:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Malcolm in the Middle"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Malcolm in the Middle: Life’s Still Unfair revisited the most dysfunctional family in TV history, and it’s worth checking out.",
+"tags": [
+"Revival"
+],
+"title": "Disney+’s Overlooked 4-Part Sitcom Revival Is the Perfect Weekend Binge"
 },
 "ebe8773b556e": {
 "channel_kind": "streamer",
