@@ -1452,7 +1452,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10044,8 +10044,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23110,6 +23110,30 @@
 "summary": "",
 "tags": [],
 "title": "Timothee Chalamet Shares Sweet Video of 1st ‘Dune’ Read with Costar Zendaya: ‘Time Flies!’"
+},
+"404bfcba3cc4": {
+"first_seen": "2026-12-17T20:08:38+00:00",
+"id": "404bfcba3cc4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN0c3UkNyUVZLd1ZMcDdPUDVwWldES3BBeHNiVk5WdTNIQWtDYXR3aDFHYUFTTV9LQjh4T3dDVGUxeGNYOC1VMlRLbUNUNFVKbkk3Yjd0a0xSaUtacHdNNnZ2eFFZeHdJQzRudWhieEFoaEJ1Y3BxU1Y5aU56UktORExIVE5CZmd5LTlNdQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Hannah Einbinder"
+],
+"published": "2026-12-17T19:19:17+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Hannah Einbinder & Justin Theroux’s Doomsday Movie Sets Release Date"
 },
 "405bb6139049": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -39586,6 +39610,30 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith’s Bad Boys 5 Officially Dead on Arrival After Joe Carnahan’s AI Usage"
+},
+"73a3f0a3e48d": {
+"first_seen": "2026-12-17T20:08:38+00:00",
+"id": "73a3f0a3e48d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ucXZBZDFQSWtOc3BLQ190T190c1JNbjRBTzkyb2pBMk43Ql9FeTdHNzZxeW42SGNjRWdMaFJ1U1I5OTR2X1dmWWJkS3lQNkZrYXF6bEZHZFl3blFmTS13VWhB?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jean Smart"
+],
+"published": "2026-12-17T18:23:38+00:00",
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Hacks"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'Hacks' Star Jean Smart Confirms Role in Sequel to Family Favorite After 20 Years"
 },
 "73a8b889400a": {
 "first_seen": "2026-12-13T20:46:51+00:00",
@@ -61215,8 +61263,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -83818,8 +83866,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
