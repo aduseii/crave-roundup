@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4963,8 +4963,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:27:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -14092,8 +14092,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-16T05:59:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15308,8 +15308,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:30:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16511,7 +16511,7 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -18974,8 +18974,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:07:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -20906,6 +20906,28 @@
 "summary": "",
 "tags": [],
 "title": "'The Office' stars compare Michael Scott to Ted Lasso"
+},
+"35bc609223f3": {
+"first_seen": "2026-12-17T00:54:04+00:00",
+"id": "35bc609223f3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2xEUWdtczhFdHBqQTQ2TlJyVF84WGoyd3pNRzF3bkNzZGQzUkV1dHFyeVlCSC1ycmRhUThqR3ctUWhIN1pHLUZhdGI5ZVNWdVNXNW9wLTFFQWdmbThBaU5ITHViVXdwMkNkdzNwc3JCN0FITFc1eG9Ddzc2SDZHNQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T21:36:57+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s future at ABC decided months after Trump-linked suspension put show in doubt"
 },
 "35cba1699f17": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -24270,8 +24292,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:30:09+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29263,7 +29285,7 @@
 "outlet": "TVGuide.com",
 "people": [],
 "published": "2021-01-16T19:33:29+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -29935,8 +29957,8 @@
 "outlet": "Yahoo News New Zealand",
 "people": [],
 "published": "2026-12-16T12:39:20+00:00",
-"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -31158,8 +31180,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31450,7 +31472,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -31680,7 +31702,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-16T18:38:26+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36907,8 +36929,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:28:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39842,8 +39864,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:14:28+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40770,7 +40792,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -41393,8 +41415,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:49:16+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45417,8 +45439,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -50095,8 +50117,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54432,8 +54454,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:42:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -58968,8 +58990,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:07:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61094,6 +61116,30 @@
 "summary": "",
 "tags": [],
 "title": "Bill Burr extends 2027 tour, adds two Beacon Theatre shows. Get tickets"
+},
+"b2cec341247d": {
+"first_seen": "2026-12-17T00:54:04+00:00",
+"id": "b2cec341247d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVS1CSGw2Y0JYbWRoMmw1QTdxS3lmRktNeF9NcEF5NmJ1UE1KbDh6SkV5MFBHdlVBbUJOeEJCdFVyc0xSWmQ4eUVqWl9Iak8yTEw4cUNqUW8ybDQwVFQ2M1ZGdHBwWDZ1TTBIZVAxeFpfRXpBTE9jcExORkUzOWZCTUVlSHlDdnd3d1VjLUZSUdIBlAFBVV95cUxOZW54ZFBORXJPdFJQUlFVbFY1d2w2YlEtbk9yeHhvNS11ODJWUnVUWHUxME5rWVphdC16WU9ITWw0eXhENjI1NUVaQnkyZ0ZXRWo1T1dFaENzNUVpa0V4eERka3Y3VzJ3Q2doMkRuRG0zWjFwNTBOdVFEaU9fV2pfeENRc0RGYWttdmFodVN5RmhYMGcw?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T22:50:12+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel’s Late-Night Show Gets a Major Renewal Update After Months of Uncertainty"
 },
 "b2d7cede22f5": {
 "first_seen": "2026-12-14T23:18:01+00:00",
@@ -64231,8 +64277,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -67350,8 +67396,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:39:10+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69174,8 +69220,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69499,8 +69545,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:42:16+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69984,8 +70030,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-16T21:53:27+00:00",
-"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70100,7 +70146,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -70771,7 +70817,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-16T17:30:58+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71088,7 +71134,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76421,8 +76467,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:19:53+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -80103,8 +80149,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -83617,7 +83663,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-16T16:50:25+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
