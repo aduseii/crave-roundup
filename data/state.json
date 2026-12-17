@@ -1447,7 +1447,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -6566,7 +6566,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "EXCLUSIVE: CBS has found its Hilda. Mary Steenburgen has been tapped as the lead of CBS’ single-camera comedy pilot Hilda! (In Lights), which veteran comedy director Beth McCarthy-Miller has come on board to direct. Written by Abbey Caldwell, Hilda!",
+"summary": "EXCLUSIVE: CBS has found its Hilda. Oscar winner Mary Steenburgen has been tapped as the lead of CBS’ single-camera comedy pilot Hilda! (In Lights), which veteran comedy director Beth McCarthy-Miller has come on board to direct. Written by Abbey Caldwell, Hilda!",
 "tags": [],
 "title": "Mary Steenburgen To Headline ‘Hilda! (In Lights)’ CBS Comedy Pilot"
 },
@@ -7235,8 +7235,8 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-16T23:05:26+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10173,7 +10173,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11944,8 +11944,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T12:23:46+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13537,6 +13537,26 @@
 "summary": "",
 "tags": [],
 "title": "Jenna Ortega’s New R-Rated Crime Thriller Removed From 490 Theaters"
+},
+"1e1cd020f930": {
+"first_seen": "2026-12-17T21:45:03+00:00",
+"id": "1e1cd020f930",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TTi1MUHA1X3pzUVdtT3REWlpKaDlaV0s1c3B2bjFIY2daNFN4R3cyNlBsNFVyMzlZa1JQdE1TdGYxa0pGSTJpOENrNTU0VUxXZUVaUUFvRW1UQ2g1QUpiWkdvYm5IVTI1SWMxSTRTOGZacHRaSGVjeG90M0o2UQ?oc=5",
+"outlet": "Yahoo News UK",
+"people": [],
+"published": "2026-12-17T19:59:11+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mary Steenburgen to Lead CBS Sitcom ‘Hilda! (In Lights)’"
 },
 "1e2319d93d6f": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -29465,6 +29485,26 @@
 "tags": [],
 "title": "Brooke Shields and Chris Henchy's Family Album With 2 Daughters: Photos"
 },
+"51efa072df40": {
+"first_seen": "2026-12-17T21:45:03+00:00",
+"id": "51efa072df40",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qMTFnUXljQjN0RXlBdnl4YWtiRG05V3dWMENtZ09IV2d1Y3c3MW5LdWRnZTFBV3lsRGtjWnp2SmEyclZ5WVFzMks1OTJNbDB2dTREUzFuZlhVNU0wOS00WnZnMi1LUFdhcHM3Wk5VZFEyVk15VFE?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T12:44:39+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "U.S. Sitcom Cast: Who Would Win?"
+},
 "522a4d627cf3": {
 "first_seen": "2026-12-16T05:20:34+00:00",
 "id": "522a4d627cf3",
@@ -31177,7 +31217,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "\"comedy series\"",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -31202,7 +31242,7 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "\"comedy series\"",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -38639,7 +38679,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-17T11:37:38+00:00",
+"published": "2026-12-17T11:39:09+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -41715,6 +41755,26 @@
 "tags": [],
 "title": "SNL cold open: Pete Hegseth sobs over impeachment fears at holiday party with Aziz Ansari’s Kash Patel"
 },
+"791b58f24e9f": {
+"first_seen": "2026-12-17T21:45:03+00:00",
+"id": "791b58f24e9f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2xNY3BQOEplN3NKYmUxREhxbzktZVFxa1Jkd2FucFZYM1JjT3RNbEFGTzNlYmJIYnFweVdCZzB3dUUweXFWMmJvbzZTT1dzOTYwblNzRFl2bFV5NGZwLTUwSTNYb0dCUFV4ekhOQTE2OC0xWnFWZDJFMlBnTF9JZzQtMmYyOE5YWnFMVVZBYkgwQmkzcmxB?oc=5",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-17T19:59:11+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mary Steenburgen to Lead CBS Sitcom ‘Hilda! (In Lights)’"
+},
 "79242cf166c5": {
 "first_seen": "2026-12-15T06:07:57+00:00",
 "id": "79242cf166c5",
@@ -43045,8 +43105,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T09:16:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47395,8 +47455,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T19:20:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -50782,8 +50842,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T06:34:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52017,6 +52077,28 @@
 "tags": [],
 "title": "Nicola Coughlan goes from 'Bridgerton' gossip queen to 'Only Murders in London' prime suspect"
 },
+"9870bd4b699e": {
+"first_seen": "2026-12-17T21:45:03+00:00",
+"id": "9870bd4b699e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UMFV0akhFRm1sOVgwcTEzM2Jycl9CWFZ6azBLQ1JVa3d2aXZQdUoxaGlEb2VzTGQ0V09xbjVHc2pWM0lHVkozMzNVTTZ5c0pBM2VfTXZhRFpVZDJXTnIxdw?oc=5",
+"outlet": "Netflix",
+"people": [],
+"published": "2026-12-17T17:20:25+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The King of Queens"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Watch The King of Queens"
+},
 "98c17e2289aa": {
 "first_seen": "2026-12-15T14:03:58+00:00",
 "id": "98c17e2289aa",
@@ -52837,8 +52919,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-17T14:30:10+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -62017,7 +62099,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -62612,6 +62694,32 @@
 "summary": "",
 "tags": [],
 "title": "Words of Wisdom by Jenna Ortega"
+},
+"baba6591a3a8": {
+"first_seen": "2026-12-17T21:45:03+00:00",
+"id": "baba6591a3a8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yLVdYcU9jNkdsbTI0VHJBR0lEUC1aazNHQ3dKQlIxQ204UDlCcXVxQ3lMQl9RTTBCN0xoTUhxeWtCOW9JOVhJc09Qby16Y0s0ZjFJZm1RZF9UUkJ3Vlk1SmZDeTZvZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Alec Baldwin"
+],
+"published": "2026-12-17T21:16:01+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"30 Rock"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Alec Baldwin Explains Exactly Why 30 Rock Is An All-Time Great Sitcom"
 },
 "bae9abfc04dd": {
 "first_seen": "2026-12-14T23:47:05+00:00",
@@ -68136,8 +68244,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:42:16+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72802,7 +72910,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-17T16:28:06+00:00",
-"query": "sitcom",
+"query": "sitcom trailer OR \"comedy series\" trailer",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -78155,7 +78263,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-17T11:00:54+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -84758,7 +84866,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
