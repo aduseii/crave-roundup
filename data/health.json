@@ -5,7 +5,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.13
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.06
+  "fetch_seconds": 0.05
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.47
+  "fetch_seconds": 0.58
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Decider",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.14
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Collider",
-  "fetch_seconds": 0.27
+  "fetch_seconds": 0.28
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 12,
   "resolved": "IndieWire",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -77,7 +77,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.72
+  "fetch_seconds": 0.48
  },
  {
   "type": "feed",
@@ -85,7 +85,7 @@
   "ok": true,
   "count": 25,
   "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.17
  },
  {
   "type": "feed",
@@ -93,7 +93,7 @@
   "ok": true,
   "count": 53,
   "resolved": "AV Club",
-  "fetch_seconds": 0.64
+  "fetch_seconds": 0.42
  },
  {
   "type": "feed",
@@ -109,7 +109,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.27
  },
  {
   "type": "feed",
@@ -117,7 +117,7 @@
   "ok": true,
   "count": 50,
   "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.36
+  "fetch_seconds": 0.41
  },
  {
   "type": "feed",
@@ -125,7 +125,7 @@
   "ok": true,
   "count": 10,
   "resolved": "ScreenRant - TV",
-  "fetch_seconds": 0.22
+  "fetch_seconds": 0.33
  },
  {
   "type": "feed",
@@ -133,7 +133,7 @@
   "ok": true,
   "count": 10,
   "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 0.37
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -141,7 +141,7 @@
   "ok": true,
   "count": 20,
   "resolved": "ComingSoon.net \u2013 Movie Trailers, TV & Streaming News, and More",
-  "fetch_seconds": 0.41
+  "fetch_seconds": 0.23
  },
  {
   "type": "feed",
@@ -149,7 +149,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Hollywood Life",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -157,7 +157,7 @@
   "ok": true,
   "count": 5,
   "resolved": "News",
-  "fetch_seconds": 0.12
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -165,7 +165,7 @@
   "ok": true,
   "count": 12,
   "resolved": "TV",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -173,7 +173,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.31
+  "fetch_seconds": 1.25
  },
  {
   "type": "feed",
@@ -181,13 +181,13 @@
   "ok": true,
   "count": 30,
   "resolved": "Entertainment - CBSNews.com",
-  "fetch_seconds": 0.1
+  "fetch_seconds": 0.11
  },
  {
   "type": "search",
   "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
   "ok": true,
-  "count": 20,
+  "count": 19,
   "resolved": ""
  },
  {
@@ -208,7 +208,7 @@
   "type": "search",
   "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
   "ok": true,
-  "count": 67,
+  "count": 70,
   "resolved": ""
  },
  {
@@ -255,44 +255,44 @@
  },
  {
   "type": "search",
-  "name": "\"Nico Santos\" OR \"Nichole Sakura\" OR \"Mark McKinney\" OR \"Joey Bragg\" OR \"Dove Cameron\" OR \"Sofia Carson\"",
+  "name": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
   "ok": true,
-  "count": 2,
+  "count": 11,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Peyton List\" OR \"Debby Ryan\" OR \"Bridgit Mendler\" OR \"Jason Dolley\" OR \"Bradley Steven Perry\" OR \"Mia Talerico\"",
+  "name": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
   "ok": true,
-  "count": 0,
+  "count": 54,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
-  "ok": true,
-  "count": 2,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+  "name": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
   "ok": true,
   "count": 3,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+  "name": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
   "ok": true,
-  "count": 39,
+  "count": 2,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+  "name": "\"Sharon Horgan\" OR \"Aisling Bea\" OR \"Dylan Moran\" OR \"Simon Pegg\" OR \"Nick Frost\" OR \"Phoebe Waller-Bridge\"",
   "ok": true,
-  "count": 5,
+  "count": 6,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+  "ok": true,
+  "count": 9,
   "resolved": ""
  }
 ]
