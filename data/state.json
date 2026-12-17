@@ -1542,7 +1542,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -4245,8 +4245,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T04:21:10+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -11544,6 +11544,30 @@
 "tags": [],
 "title": "for me it's just F*$#%#^ spicy! 🔥🔥"
 },
+"1788811f7f46": {
+"first_seen": "2026-12-17T05:16:31+00:00",
+"id": "1788811f7f46",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnhmOTR3UXIxVEdPR3NNMC01SDFiNVBabWFBN01IUXpfVFdTd0lsbFNPYUYyZzlBSWV1ODFMRmxQZHJJQUNaaDJYV0RLZDFuU1lVRGh5Tmdnc3dxWWh6QXVsNkhBQ3IyazFXSXQzS0gzWFBKUWIzbDZqZjNfMGVFM0NmVkVBZG00aGhONEJseFVFVnFxVHgybXlGU0RKbWRDZUhNcFhRT2p5c1ZlU1lmcXpTS05NUQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-17T01:25:00+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Melissa McCarthy Reflects on JonBenét Ramsey's Tragic Murder"
+},
 "17b161a16216": {
 "first_seen": "2026-12-15T18:30:14+00:00",
 "id": "17b161a16216",
@@ -13746,7 +13770,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T21:56:59+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23191,7 +23215,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-16T19:09:58+00:00",
-"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28341,7 +28365,7 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T18:45:58+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37342,7 +37366,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37902,7 +37926,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40196,8 +40220,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:14:28+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47900,8 +47924,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:22:36+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50585,8 +50609,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -56286,6 +56310,28 @@
 "summary": "",
 "tags": [],
 "title": "Jason Sudeikis, Alison Brie, & More A-Listers Lead Charlie Day’s New Comedy Movie"
+},
+"a191feaed32c": {
+"first_seen": "2026-12-17T05:16:31+00:00",
+"id": "a191feaed32c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONDFIUGdzM0NMSkJoekxuMzF3N29JNmJ2WXNPNEFjX1ZqbHhBcEREVDVNc0NQZWc5YkhKdnJYNElIRUJEUUx4ZzFfaU9lckNOQTNCd1d0RGhSVWRUZDFsWDJpM1dqTG1ZZ21zYTltVkpGX3NjZDZVa3FMbzJiVHFhNmpyYTdtTElDM0ZUYzk0Zw?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-16T23:59:20+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy Shares Challenges of Memorizing Long Scripts on 'Gilmore Girls'"
 },
 "a1b12eff6b05": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -64981,8 +65027,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -84703,7 +84749,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
