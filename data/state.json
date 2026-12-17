@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10078,8 +10078,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53544,6 +53544,30 @@
 "tags": [],
 "title": "Timothée Chalamet Shares Rare Video of His First ‘Dune’ Reading With Zendaya Seven Years Ago"
 },
+"9dd0f7a59e5d": {
+"first_seen": "2026-12-17T14:44:17+00:00",
+"id": "9dd0f7a59e5d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DM1pNa2ZRMmUweEg0cFk4Ynp1TE05OGkyRkRMUzVqOGQ5Z0tuS3pYUXJmNGd6RzJGeE1vWnFtaWhQV2J3QUlObk5BZzEzSGprY2pEQkJKRzJINW9Vbmc?oc=5",
+"outlet": "USA Today",
+"people": [
+"Queen Latifah"
+],
+"published": "2026-12-17T04:59:32+00:00",
+"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Queen Latifah talks ‘You Can Go Home Again’ and hip-hop’s impact"
+},
 "9de24def6728": {
 "first_seen": "2026-12-13T22:30:53+00:00",
 "id": "9de24def6728",
@@ -61890,8 +61914,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84454,8 +84478,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
