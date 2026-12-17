@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -17231,7 +17231,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30447,8 +30447,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34482,6 +34482,31 @@
 "summary": "The worst day of a single mother’s life leads to a tragic, painful exploration of modern misery,  except it's supposed to be funny",
 "tags": [],
 "title": "‘Bad Day’ Review: Cameron Diaz Netflix Comedy Is Oblivious to Its Own Despair"
+},
+"62fe214be043": {
+"first_seen": "2026-12-17T12:32:53+00:00",
+"id": "62fe214be043",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Untitled-design-2026-12-17T180040.134.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2247698-jimmy-kimmel-thanks-donald-trump-message-after-abc-renewal",
+"outlet": "ComingSoon",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T12:31:55+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jimmy Kimmel is not going anywhere, and he has a message for Donald Trump. The late-night host taunted the US president with “bad news” following his show’s ABC renewal. The network has renewed Jimmy Kimmel Live! for another year, keeping him on air through May 2028.",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Has ‘Bad News’ for Donald Trump After ABC Renews His Show"
 },
 "6316fedff244": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -39273,8 +39298,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43833,8 +43858,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -68225,8 +68250,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
