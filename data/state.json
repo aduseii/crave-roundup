@@ -1529,7 +1529,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2299,6 +2299,10 @@
 "at": "2026-12-14T04:53:16+00:00",
 "u": "https://image.tmdb.org/t/p/w300/sPLNz5GGee26tZDFv4eZeyVng6d.jpg"
 },
+"tmdbperson:sebastian maniscalco": {
+"at": "2026-12-17T08:14:08+00:00",
+"u": "https://image.tmdb.org/t/p/w300/bvJQGVOI8fJ9Y4eAvYqoQcOAbHZ.jpg"
+},
 "tmdbperson:selena gomez": {
 "at": "2026-12-10T17:35:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/fLjGtchxniZtAxnZsFzDn2lsWmY.jpg"
@@ -2318,6 +2322,10 @@
 "tmdbperson:simon pegg": {
 "at": "2026-12-13T06:37:43+00:00",
 "u": "https://image.tmdb.org/t/p/w300/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg"
+},
+"tmdbperson:sinbad": {
+"at": "2026-12-17T08:14:08+00:00",
+"u": "https://image.tmdb.org/t/p/w300/heuiXoUOWDvoeBd9VLKryt4C1rs.jpg"
 },
 "tmdbperson:sofia vergara": {
 "at": "2026-12-14T14:49:36+00:00",
@@ -23730,6 +23738,28 @@
 ],
 "title": "Only Murders In the Building: Official Podcast | Episode 3: The Hothouse Flower"
 },
+"44e8e9b063cb": {
+"first_seen": "2026-12-17T08:13:35+00:00",
+"id": "44e8e9b063cb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0ZCakF0ZlR3VktqdmppYmZCWXpGRGdHR0J1Y2xQZENkalY0enVqcGtSNFluc1NyMGVEbTc4RDd4YXlDY2ptS2E5aGh2UEJ2UlBoX3lDV0NrWjh5TGNJOFhNZzVmWlFTMW9vNVByc0hpTDFadXRIdW1jY1o5S1p6M1l6Wi1FY1c5WnBvVHBKZ2tHZFlRd0ROdG1BMHN4N2h3OGtzRQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Sebastian Maniscalco"
+],
+"published": "2026-12-16T19:28:40+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Marcello Hernandez Ripped His Pants Playing Sebastian Maniscalco in Dress Rehearsal"
+},
 "44f1b122d34c": {
 "first_seen": "2026-12-15T14:56:10+00:00",
 "id": "44f1b122d34c",
@@ -24477,7 +24507,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T15:44:07+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41211,7 +41241,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-17T04:08:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53206,7 +53236,7 @@
 "Phylicia Rashad"
 ],
 "published": "2026-12-16T16:50:34+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68105,8 +68135,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -73122,7 +73152,7 @@
 "Tia Mowry"
 ],
 "published": "2026-12-16T14:55:25+00:00",
-"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
+"query": "\"Tia Mowry\" OR \"Tamera Mowry\" OR \"Tahj Mowry\" OR \"Marques Houston\" OR \"Kyla Pratt\" OR \"Countess Vaughn\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82508,8 +82538,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -82706,6 +82736,28 @@
 "summary": "",
 "tags": [],
 "title": "Things go off the rails when #ReginaHall asks Jimmy if he would give up sex, love or money 🤣"
+},
+"fd78bf99433e": {
+"first_seen": "2026-12-17T08:13:35+00:00",
+"id": "fd78bf99433e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DOG5UcEwzZWNSMVpFb1NRX2V0bjJJZ3VsTG1xWTlrVjY1cnJWNHJXRF9Ta0JSczVCY0ltdGJueTE3cE1TQV9EMzVURndmb3c3aXN3RlhaSXRUUWJKVUhSamx1RDh0QTJNa1FTNS15eDB5Zw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Sinbad"
+],
+"published": "2026-12-16T20:01:29+00:00",
+"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sinbad and the Minotaur (2011)"
 },
 "fdbc07d3b22f": {
 "first_seen": "2026-12-15T16:05:07+00:00",
