@@ -1449,7 +1449,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10171,8 +10171,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -29192,6 +29192,28 @@
 "tags": [],
 "title": "Watch Seinfeld Online | Season 4 (1992)"
 },
+"511cd5912190": {
+"first_seen": "2026-12-17T23:25:38+00:00",
+"id": "511cd5912190",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNVVQdDIxVzM0d2dnX2cydGlZQkFIUDhDUUNvd21XSUN4T3FyYzJxbGhoQWVfU3J4VFZzSEhvaTNvSnliYkN3RU8tUUswbUhkNUtxajluZDU0ZHhJbGFVNjNhaEN5VkFRdjFKYlZyWHoxcDYzVlFVYzcyNzlxQUZRazdkOE5jeG1ZMlZrLVZvc1pZS2tUa2J0MU94TTBTV1QtZWg3MWIybw?oc=5",
+"outlet": "Variety",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T20:47:00+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’"
+},
 "5121aa2baaba": {
 "first_seen": "2026-12-17T19:52:40+00:00",
 "id": "5121aa2baaba",
@@ -42459,7 +42481,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-17T04:08:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43185,6 +43207,30 @@
 "Renewal"
 ],
 "title": "Hulu Officially Renews Chad Powers For Third And Final Season"
+},
+"7d8e2d6818dd": {
+"first_seen": "2026-12-17T23:25:38+00:00",
+"id": "7d8e2d6818dd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2l3LVFMdGNmTl9NeXRjb2RHMXBvWHVRT0diMEtCdHBueUFLQ19zYzE3Mkw5QzNMakxFWW81NDNvRl8ydEJOWFpxNkVkSVprNWZlY25MVnFrWEpDd0hQek1KY3hUR3lpMzZPWEpuSFpMcmNqbDF0ZEdpUlREb1hpa0gxc1hqMTYwVEdOQV9UYnhTOUJGYkNnVmtwNlRWekhkVzJuSEI2a0hsYnhxbFdGWm12cnVVdw?oc=5",
+"outlet": "USA Today",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T20:42:32+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Kevin Hart interviewed by Alex Wolff at 'Jumanji' premiere"
 },
 "7d9089efcbbc": {
 "first_seen": "2026-12-16T01:50:38+00:00",
@@ -46352,6 +46398,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Happy Days’ Star Henry Winkler Shares Health Update After Hospital Visit in Ireland"
+},
+"85dce2fe4704": {
+"first_seen": "2026-12-17T23:25:38+00:00",
+"id": "85dce2fe4704",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sQlNNam1pMzBXT2QwbmpGTEk3RV9FaE9GNjZIZGZibWNyVS1ONDFLTnVaMkc2MGdEU1llTDdkaDNLZlhvaWE4XzE2M1V5cnJaOFk1aGt0OFNOaFpzMzlEVw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T20:07:13+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kevin Hart’s Family: A Guide to the ‘Jumanji’ Star’s Wife & 4 Kids"
 },
 "85ea6b1c6402": {
 "first_seen": "2026-12-15T20:19:02+00:00",
@@ -55628,6 +55696,30 @@
 "tags": [],
 "title": "Family Guy’s Christmas special The Peter Clause hits Hulu Nov. 30"
 },
+"a33a0785c166": {
+"first_seen": "2026-12-17T23:25:38+00:00",
+"id": "a33a0785c166",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNczZUZXdXS3FjMHFveFI2dmdmaUZ6bzl0cU1iTENiWjhIUG1IQXlVRVo4TG1nTVJYU1hTdHBsTHVVWmpTSkpYZUZYaFlqWWtlQi1Md0F1NHNTTVVqWXRwcjNIWGFQSXk4c3BYYVNnV3RtTDNEa084NmNwNmVTWUlNeWpDWjNZVDE1MWdBLThn?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T13:03:48+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Dwayne Johnson, Kevin Hart attend 'Jumanji: Open World' premiere"
+},
 "a34479bc7ecc": {
 "first_seen": "2026-12-16T22:44:22+00:00",
 "id": "a34479bc7ecc",
@@ -58416,7 +58508,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-17T03:28:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58607,8 +58699,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-17T19:45:00+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -59831,6 +59923,28 @@
 "summary": "",
 "tags": [],
 "title": "FBI Agent Turned Couture Designer Tess Mann Is Fighting Crimes of Fashion with Her Label Worn by Hilary Duff"
+},
+"b1009fe3d642": {
+"first_seen": "2026-12-17T23:25:38+00:00",
+"id": "b1009fe3d642",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTmJhTFBHZDMzSzFsU204bWtJaTBXNlBiUktaZEJ3bkpzbnd0R1JLczBzbmJmNTNfRmJXWFVCeTRwNElJcjdmVVVVQVJqRlhpR2NBaXM5RnZ4UTNBRll5cnlON2l2WF9FNFE?oc=5",
+"outlet": "IMDb",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T21:37:46+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’"
 },
 "b103f8151389": {
 "first_seen": "2026-12-17T21:32:05+00:00",
@@ -62436,8 +62550,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84687,6 +84801,28 @@
 "summary": "",
 "tags": [],
 "title": "Robert De Niro Slams President Donald Trump in ‘SNL’ Sketch: ‘Destroying This Country’"
+},
+"f9baad5cc4df": {
+"first_seen": "2026-12-17T23:25:38+00:00",
+"id": "f9baad5cc4df",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBEelFfTUExa1Q0NXFsVWptWDl2VGdVWnY1V3JIR29qaWVLN015RFdRMW1FX2JpSm5MOGJjTTdVNjNuUkp6Rjl4Zl9yd2JhamRoSDNTV1AtclE5NjExWWsyaEY5TUF3MjM2SXVueW5LUE9iUmNPcjIwT0RiQmxRdw?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-17T22:51:55+00:00",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kevin Hart’s Daughter Heaven, 21, Towers Over Him During Rare Red Carpet Appearance With Siblings"
 },
 "f9e7f43451b9": {
 "first_seen": "2026-12-15T18:32:54+00:00",
