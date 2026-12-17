@@ -1529,7 +1529,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -29894,8 +29894,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41101,7 +41101,7 @@
 "Kevin Hart"
 ],
 "published": "2026-12-17T04:08:00+00:00",
-"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -43091,8 +43091,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47886,6 +47886,28 @@
 "tags": [],
 "title": "Mindy Kaling shares rare pic of her 3 kids as she celebrates daughter Katherine's 9th birthday"
 },
+"90fd6970d636": {
+"first_seen": "2026-12-17T07:18:30+00:00",
+"id": "90fd6970d636",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHd5NE5DaTRMSzBXUXNfaTJzc3dKaHBqNk80TWxsZExwSktsTmUzNW5JUWZEaHcxaVcyWms4clFDWExvNzNLUWtSMVB5bGF5REw1d2tUSUR6Vnh6WnNVZWJWMVFTUXliMkI5eURPbDBWYnEtRExoakRlVm9YbmgtZ0w2TGYxeXp5N0NNdmdfaERRaWRvOXJOek9zemVSTjBZaEVpcG5vMFdtX0th0gGyAUFVX3lxTE5PZmpVZm5VSVRwWUE2SzRhcW1mYm1pTkloWjZWTktNQjNiYkQzX1dUcjBMUXV4SDQwMlhrbm1Ud3Z3SkpwTmNxbzVjaHZoVDE2QU5nV1BjemRYWkdkQjFnUVpLSDFiM0lPREUzVklYTTJwdFM5NWlTNFhmel9iVGNSQXdUb0YwdkI5V0ZwVXZZY1B3WlNSVDZFSzZUSENJMGhHODhaQ0JaZmRQS0pGRDh4OEE?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Kelsey Grammer"
+],
+"published": "2026-12-16T18:42:23+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘I Got No Sexy’: Kelsey Grammer Laments Changes Made to His Avengers: Doomsday Costume"
+},
 "91278210d50b": {
 "first_seen": "2026-12-15T17:30:16+00:00",
 "id": "91278210d50b",
@@ -51636,7 +51658,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-16T11:00:17+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67883,8 +67905,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -82266,8 +82288,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
