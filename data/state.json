@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7230,8 +7230,8 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-16T23:05:26+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10151,7 +10151,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -14307,6 +14307,28 @@
 ],
 "title": "Jimmy Kimmel makes rare red carpet appearance with his sons at ‘Avengers: Doomsday’ premiere"
 },
+"2028646639d0": {
+"first_seen": "2026-12-17T15:49:09+00:00",
+"id": "2028646639d0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN1Z4RXRrSEVuQ1A3b0ZmQlc4TW1nd18zLUQ5eGVpZ1Z0Q01QeFkxZk9YMUpZemdjVWNLZ2gtWnFlUGRzS05YSHRJV3V4d0FPd3RqLXlEM24wMGQ5dWpGSG9TOXJjc1hBY3VvaGFHN3FMVDN1cnVCSzlsbDlxVTZEUmdxdDFRRHgxdXdEcWliT2JzMUhVZ2lqczVWZGVEQQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-17T08:00:00+00:00",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Thursday: Ted Animated Series, I Love Lucy Special, And More"
+},
 "2030184b178b": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "2030184b178b",
@@ -17465,7 +17487,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30906,7 +30928,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"comedy series\"",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -35402,7 +35424,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T18:31:49+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36718,7 +36740,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39780,7 +39802,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -49171,7 +49193,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "late-night show guests",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -52889,8 +52911,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-17T14:30:10+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57768,7 +57790,7 @@
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ncHVvMXh6VzlyOFNSOE1hel8tN0RYWWdlTGlVTE1lTDlrT0F3WkJXSXNkVE51emhfMVJkeEVIcXBkcS00U2lvak5RNEFGenk3T2htNk0xcm1zeWNXVktwdWtha3ZhQ1h6UmV3NUIwRUxHbjF1NkxmeEJkQnFKYVk?oc=5",
 "outlet": "The New York Times",
 "people": [],
-"published": "2026-12-17T12:00:10+00:00",
+"published": "2026-12-17T15:32:45+00:00",
 "query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
@@ -62147,7 +62169,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:25:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -68516,7 +68538,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:13:50+00:00",
-"query": "late-night show guests",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -68749,6 +68771,28 @@
 "summary": "",
 "tags": [],
 "title": "Why Woody Harrelson skipped the “Cheers” reunion at NBC100"
+},
+"cac786cd6c06": {
+"first_seen": "2026-12-17T15:49:09+00:00",
+"id": "cac786cd6c06",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN0RZRGYzNzBXYl9KWXpnbTdfMmM0UnppREY1c3FmWUdvb0NwNGp2TTgxYks5MC05UTBGSjhKS0c3RWowUFByOU9kMUc0ckQzd3A2VU5KYlhqblMyUXBjU2VnaFNjd1RqaVJFSFdjYk5qakswVE1BeE41MEZyRER0eW9NUTE1SFZxOWhKU2JHWmFUMDdXLVlRMjNYd2RxMUpJOUNGQTRzSUpJZldqemRKR0lTRXU?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-17T15:12:00+00:00",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The ‘I Love Lucy’ Christmas Episode That Disappeared From TV for More Than 30 Years"
 },
 "cade047d154d": {
 "first_seen": "2026-12-16T06:42:25+00:00",
@@ -69204,7 +69248,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -77736,8 +77780,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-17T08:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -78222,7 +78266,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-17T11:00:54+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -84271,7 +84315,7 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-17T05:20:28+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -84848,7 +84892,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
