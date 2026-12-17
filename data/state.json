@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -2152,6 +2152,10 @@
 "tmdbperson:melissa fumero": {
 "at": "2026-12-14T11:38:36+00:00",
 "u": "https://image.tmdb.org/t/p/w300/mKwnGOzHr0lSIs8BzPGoJhT3F7I.jpg"
+},
+"tmdbperson:melissa joan hart": {
+"at": "2026-12-17T00:44:19+00:00",
+"u": "https://image.tmdb.org/t/p/w300/slpAK9Ak1Bvi4FJCLeCdtwPZc3D.jpg"
 },
 "tmdbperson:melissa mccarthy": {
 "at": "2026-12-12T06:37:16+00:00",
@@ -10074,6 +10078,28 @@
 "tags": [],
 "title": "Tim Allen's Shifting Gears Season 3 Marks A 29-Year ABC Comeback For A Groundbreaking Comedian"
 },
+"14afd92cbdce": {
+"first_seen": "2026-12-17T00:43:45+00:00",
+"id": "14afd92cbdce",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM2lOcUhoVXNuemFFZ0RvbzNJNFFyN2RsRm5YTldERDVzcEotOGJEcWpxRjB6VmlmeDM0V0N2WHQ4N3NialB0TmxmZlhvZ3NuSkR1QUZhTW1Fd1I5YlRCQ1VGbTByZFk1WUVGMWNwQXE2QU1aRnBLTVRyclA2STdzaGFscnE5bDVPcnBjaVhSUFN5X0lqSlNGMjVTYkZFTUFsYlE?oc=5",
+"outlet": "Extra",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-17T00:22:02+00:00",
+"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Nick Cannon Breaks Down Over Darkest Days After Mariah Carey Divorce"
+},
 "14b582cb4c27": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "14b582cb4c27",
@@ -17806,7 +17832,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23435,6 +23461,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Bridgerton’ star Nicola Coughlan makes rare comment on age-gap romance with boyfriend 13 years her junior"
+},
+"3f7d01e56958": {
+"first_seen": "2026-12-17T00:43:45+00:00",
+"id": "3f7d01e56958",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vblhoZzRZS2xLcURXcjdCcHY2RUNhdWZOQnJEZWNPY3h3SW55T1RCd3lZaGl0czNIa29IYncyUzQ3TS1faUpKck9NNlJtNTktbVdLRFRhWGQyampqQ3dlWHRLaVJSdTUzVE5QQ0hkM044bnJsYW5CX0RwcXBGUXc?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Melissa Joan Hart"
+],
+"published": "2026-12-17T00:15:00+00:00",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa Joan Hart’s Must-Have Holiday Dessert Is Pure Nostalgia"
 },
 "3f8fad52074c": {
 "first_seen": "2026-12-11T05:00:14+00:00",
@@ -31354,8 +31402,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40648,8 +40696,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45295,8 +45343,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67227,7 +67275,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T20:43:15+00:00",
+"published": "2026-12-16T21:39:10+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -67238,7 +67286,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Jimmy Kimmel Staying at ABC Through 2028, With Budget Cuts"
+"title": "Jimmy Kimmel Staying at ABC Through May 2028, With Budget Cuts"
 },
 "c4becc6aab63": {
 "first_seen": "2026-12-16T16:36:57+00:00",
@@ -69978,8 +70026,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
