@@ -1542,7 +1542,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7309,8 +7309,8 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-16T23:05:26+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -13720,7 +13720,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T21:56:59+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25872,7 +25872,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T15:44:07+00:00",
-"query": "\"John Henton\" OR \"Kadeem Hardison\" OR \"Jasmine Guy\" OR \"Cree Summer\" OR \"Darryl M. Bell\" OR \"Charnele Brown\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29479,7 +29479,7 @@
 "outlet": "TVGuide.com",
 "people": [],
 "published": "2021-01-16T19:33:29+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -31667,8 +31667,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36384,7 +36384,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T18:31:49+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37876,7 +37876,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41074,7 +41074,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -45698,7 +45698,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -50513,7 +50513,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "late-night show guests",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -56177,7 +56177,7 @@
 "Phylicia Rashad"
 ],
 "published": "2026-12-16T16:50:34+00:00",
-"query": "\"Dawnn Lewis\" OR \"Sinbad\" OR \"Phylicia Rashad\" OR \"Malcolm-Jamal Warner\" OR \"Tempestt Bledsoe\" OR \"Keshia Knight Pulliam\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56449,7 +56449,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69919,8 +69919,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T16:53:30+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70891,8 +70891,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -77148,7 +77148,7 @@
 "Tia Mowry"
 ],
 "published": "2026-12-16T14:55:25+00:00",
-"query": "\"Tia Mowry\" OR \"Tamera Mowry\" OR \"Tahj Mowry\" OR \"Marques Houston\" OR \"Kyla Pratt\" OR \"Countess Vaughn\"",
+"query": "\"Mixed-ish\" OR \"The Parkers\" OR \"Living Single\" OR \"Sister, Sister\" OR \"Kenan & Kel\" OR \"That's So Raven\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81599,6 +81599,27 @@
 "summary": "Watch Hasan Minhaj and Ronny Chieng tear each other apart for Netflix's benefit.",
 "tags": [],
 "title": "Watch Hasan Minhaj and Ronny Chieng tear each other apart for Netflix's benefit"
+},
+"ebb707c0b274": {
+"first_seen": "2026-12-17T05:05:38+00:00",
+"id": "ebb707c0b274",
+"image": "https://ew.com/thmb/nLOY_QZCu-8nPdGIrVJHkXVl2m4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/little-house-on-the-prairie-melissa-gilbert-michael-landon-070925-1501a6be5b664a21be31cd2dd51bd344.jpg",
+"kind": "article",
+"link": "https://ew.com/melissa-gilbert-cosigns-frustration-little-house-snub-nbc100-12387992",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-17T05:03:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The broadcast network’s centennial celebration included cast reunions of hits like “The Office” and “ER,” but not the frontier classic.",
+"tags": [],
+"title": "Melissa Gilbert cosigns fan frustration over “Little House on the Prairie”’s absence from NBC100"
 },
 "ebdb32eae046": {
 "first_seen": "2026-12-17T04:44:42+00:00",
@@ -87171,8 +87192,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
