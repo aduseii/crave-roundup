@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -17884,7 +17884,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31524,8 +31524,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32873,29 +32873,6 @@
 "Interview"
 ],
 "title": "Christina Applegate Says She's Screaming in Pain Daily After MS Misdiagnosis"
-},
-"5a65d6cd990b": {
-"first_seen": "2026-12-10T01:30:14+00:00",
-"id": "5a65d6cd990b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmpabDJlVlNKTXdrQkF5ME05eS1vdWZraDQyaEVERU9IYVFkdk5kenhIYU1xVUJaNlBJS3FNaFU0b012Q2Zyd0R0QjVXS0NmbkpNNFNWSkJGMktxWUtNQWtISDNFNms0djBramdGWGowby1zdjI2R2cyTmhuQ0ltNW1BdVlUVjg1UmFqdDdlOWpSLUNSUmlrSlNDcw?oc=5",
-"outlet": "People.com",
-"people": [
-"Bob Saget",
-"John Stamos"
-],
-"published": "2026-12-10T01:19:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "John Stamos and His Family Support Late Bob Saget’s Daughter Lara at Her Art Show: ‘You Are Forever Family’"
 },
 "5a6f8e0eef7f": {
 "first_seen": "2026-12-10T17:30:14+00:00",
@@ -40844,8 +40821,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43026,30 +43003,6 @@
 "summary": "",
 "tags": [],
 "title": "The Game Awards News: 'Cyberpunk,' 'The Simpsons,' and More"
-},
-"79a7f600ed3c": {
-"first_seen": "2026-12-10T01:30:14+00:00",
-"id": "79a7f600ed3c",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/zach-braff-scrubs-interview-christmas-episode-site.jpg",
-"kind": "article",
-"link": "https://collider.com/scrubs-season-2-christmas-finale-zach-braff-interview/",
-"outlet": "Collider",
-"people": [
-"Zach Braff",
-"Donald Faison"
-],
-"published": "2026-12-10T01:30:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Scrubs"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Scrubs' Zach Braff joins Collider to break down the revival's first Christmas episode, including Donald Faison's stop motion and Season 3 storylines.",
-"tags": [],
-"title": "Zach Braff Teases What ‘Scrubs’ Season 2’s Finale Means for J.D. and Elliot"
 },
 "79b407f7f6e0": {
 "first_seen": "2026-12-14T07:25:49+00:00",
@@ -45491,8 +45444,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -51140,30 +51093,6 @@
 "summary": "",
 "tags": [],
 "title": "2026's Best Comedy Series Finally Gets The Mockumentary Format Right"
-},
-"92dbd71d9fed": {
-"first_seen": "2026-12-10T01:30:14+00:00",
-"id": "92dbd71d9fed",
-"image": "https://deadline.com/wp-content/uploads/2026/12/183981_0635.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/scrubs-zach-braff-season-2-finale-jd-elliot-season-3-1237241394/",
-"outlet": "Deadline TV",
-"people": [
-"Zach Braff",
-"John C. McGinley"
-],
-"published": "2026-12-10T01:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Scrubs"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "SPOILER ALERT: The story includes details about the Season 2 finale of ABC’s Scrubs revival, “My Wonderful Life”. Scrubs wrapped its second season with a packed Christmas episode, in which J.D. (Zach Braff) saved Dr. Cox’s (John C. McGinley) life after the two had teamed to save the life of Dr.",
-"tags": [],
-"title": "‘Scrubs’ Zach Braff & Showrunner Aseem Batra Break Down Season 2 Finale & That J.D.-Elliott Moment, Share Season 3 Hopes & To-Do List"
 },
 "92dd8d0c285a": {
 "first_seen": "2026-12-11T04:30:12+00:00",
@@ -70264,8 +70193,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
