@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3278,8 +3278,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:09:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -7160,7 +7160,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-16T23:05:26+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12601,6 +12601,27 @@
 "tags": [],
 "title": "TV tonight: Rob Brydon’s sweet sitcom about a sad-sack landlord"
 },
+"1bd721e41f22": {
+"first_seen": "2026-12-17T11:55:53+00:00",
+"id": "1bd721e41f22",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2308892404-Mindy-Kaling-Shares-Rare-Glimpse-of-Her-Kids-in-Honor-of-Daughter-Kits-9th-Birthday-e1797484469552.jpg?crop=0px%2C55px%2C1333px%2C752px&resize=1000%2C563&quality=40&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-moms/news/mindy-kaling-shares-rare-glimpse-of-her-3-kids/",
+"outlet": "Us Weekly",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-17T05:20:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Mindy Kaling is sharing an intimate look at her life with her three adorable children in honor of her oldest daughter Kit’s 9th birthday. “How on earth?? Kit is 9 today,” Kaling, 47, beamed via Instagram on Wednesday, December 6.",
+"tags": [],
+"title": "Mindy Kaling Shares Rare Glimpse of Her 3 Kids for Daughter Kit's Birthday"
+},
 "1be2f58221af": {
 "first_seen": "2026-12-15T00:03:40+00:00",
 "id": "1be2f58221af",
@@ -14780,7 +14801,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-17T08:26:23+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -14945,8 +14966,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:30:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -18241,8 +18262,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:07:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19194,7 +19215,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-16T18:23:53+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27796,6 +27817,27 @@
 "tags": [],
 "title": "Stream It Or Skip It: ‘Bad Day’ on Netflix, a family action-comedy starring Cameron Diaz"
 },
+"4f4157b8b39c": {
+"first_seen": "2026-12-17T11:55:53+00:00",
+"id": "4f4157b8b39c",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Ted-The-Animated-Series.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2247616-ted-mark-wahlberg-familiar-actors-characters-return-update",
+"outlet": "ComingSoon",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-17T11:55:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Fans of the Ted franchise could soon see several familiar faces return alongside Mark Wahlberg and Seth MacFarlane in Ted: The Animated Series. The Peacock show, released on December 17, already features a mix of returning and new cast members.",
+"tags": [],
+"title": "Are More Ted Franchise Actors Returning With Mark Wahlberg? Showrunners Answer"
+},
 "4f4a0ad2934e": {
 "first_seen": "2026-12-14T15:30:17+00:00",
 "id": "4f4a0ad2934e",
@@ -30224,8 +30266,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T18:31:50+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30587,7 +30629,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-16T18:38:26+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34852,7 +34894,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T18:31:49+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35523,8 +35565,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:28:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36146,7 +36188,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37921,8 +37963,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:00:02+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38281,8 +38323,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:14:28+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39762,8 +39804,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:49:16+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -42505,8 +42547,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T09:16:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43701,8 +43743,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45807,8 +45849,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:23:33+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48401,8 +48443,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49962,8 +50004,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T06:34:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52494,8 +52536,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T22:42:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -54179,7 +54221,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57318,8 +57360,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:46:54+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62261,8 +62303,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65338,8 +65380,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:47:15+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67307,9 +67349,9 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-16T20:13:50+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"published": "2026-12-16T22:42:16+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -68600,7 +68642,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-16T17:30:58+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68849,7 +68891,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-16T16:24:44+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71625,7 +71667,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-17T10:30:12+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77720,8 +77762,8 @@
 "Megyn Price"
 ],
 "published": "2026-12-16T15:00:58+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -78904,8 +78946,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:01:50+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81012,7 +81054,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-16T16:50:25+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83331,8 +83373,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
