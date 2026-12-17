@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -10013,8 +10013,8 @@
 "Eugene Levy"
 ],
 "published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44047,6 +44047,28 @@
 "tags": [],
 "title": "Jimmy Fallon REACTS to Bestie Justin Timberlake’s Tell-All Doc (Exclusive)"
 },
+"8177a2912e68": {
+"first_seen": "2026-12-17T12:18:23+00:00",
+"id": "8177a2912e68",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NOVpncVNxWXRNQnpLVWxyUDh1RGFOamc5UkJTMEZSdldMUTJ1cGVQXzUtZXROMkZBVGY0QXpHb0p1c0VTS2hVRkZtOG1oSzFZWWdXTTc0aDRRVnEyd01JdzZVYXoxVklZUW9zN3hINm1hSUE5QV9J?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Eugene Levy"
+],
+"published": "2026-12-17T11:25:00+00:00",
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "14 Sweet Photos of Eugene Levy with His Kids Dan and Sarah, as the Actor Celebrates His Milestone 80th Birthday"
+},
 "81d470fe4944": {
 "first_seen": "2026-12-10T17:30:14+00:00",
 "id": "81d470fe4944",
@@ -48434,6 +48456,30 @@
 "Interview"
 ],
 "title": "Hilaria Baldwin Explains How Her 26-Year Age Gap With Husband Alec Baldwin Affects Their Marriage & Parenting"
+},
+"90439e45d101": {
+"first_seen": "2026-12-17T12:18:23+00:00",
+"id": "90439e45d101",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcVRzNzZPbDNsQ1JsZFBxVnA0VTFvdGVveEZYZFN6Q1Y1aGVnRWt6TWRuUWJhTk8xM3NibzJnQnVFOUJ4VXhhVEhtUVBISThobUs4SF92emJCOFhibVJQOGI0WjFYRzhVaXREZjRrbkhtWGp6cnVjZlVWUGF5R1VkZVI5eHoyQmViSXlyUGp5VQ?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-17T11:41:39+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Will Smith responds for Sharks, ties game with goal vs. Golden Knights"
 },
 "904eac835f04": {
 "channel_kind": "streamer",
@@ -69007,8 +69053,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -83508,8 +83554,8 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-17T04:43:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
