@@ -1536,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -7160,7 +7160,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-16T23:05:26+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8528,8 +8528,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-16T16:30:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22142,7 +22142,7 @@
 "Bill Hader"
 ],
 "published": "2026-12-16T19:09:58+00:00",
-"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27202,7 +27202,7 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T18:45:58+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30423,8 +30423,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34894,7 +34894,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-16T18:31:49+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35716,7 +35716,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36188,7 +36188,7 @@
 "Chris Perfetti"
 ],
 "published": "2026-12-16T20:25:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38323,8 +38323,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:14:28+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43743,8 +43743,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45849,8 +45849,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:23:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48443,8 +48443,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54221,7 +54221,7 @@
 "outlet": "Us Weekly",
 "people": [],
 "published": "2026-12-16T14:48:34+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56605,6 +56605,30 @@
 "summary": "Three stars of the starry Other Desert Cities on Broadway are billed above the title in the show’s Playbill program – Julia Louis-Dreyfus, Ed Harris and Allison Janney. The other two cast members, Joe Keery and Lily Rabe, are below the title.",
 "tags": [],
 "title": "Is Allison Janney A Leading Actress In Broadway’s ‘Other Desert Cities’? The Tonys Make A Decision"
+},
+"a99189fe3bff": {
+"first_seen": "2026-12-17T12:13:16+00:00",
+"id": "a99189fe3bff",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kUmFqTXJ1RmQyRU5fdnBoTUtLcm9YMkxoM3pBem54d21PUHB4MEhKQlltbmdhLVVtRXBIRGFLNlg4U0d3Q0QyTUgtOHlqTDlHOEpzbUlZdmlRNklWMXM0eXkzcVk3S3JFZ1pXMkI4TkFlRGZnM285a1BOSjBoUQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-17T11:30:15+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Mindy Kaling says she started GLP-1 to stave off diabetes and heart disease, not to ‘look hot,’ because as a single mom, ‘I need to stick around’"
 },
 "a9a541a11b43": {
 "channel_kind": "streamer",
@@ -62303,8 +62327,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69565,6 +69589,27 @@
 "tags": [],
 "title": "Saturday Night Live (1975)"
 },
+"d0e3164ccfa3": {
+"first_seen": "2026-12-17T12:13:16+00:00",
+"id": "d0e3164ccfa3",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/Lucille-Ball-I-Love-Lucy-Season-5-1955-1956-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1326863/i-love-lucy-75-years-of-laughter-iheartradio-jingle-ball-2026-steven-spielberg-birthday-duel-blue-lights-finale/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-17T12:00:46+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "A curated critical checklist of notable Thursday TV. CBS celebrates the classic sitcom I Love Lucy on its 75th anniversary with a retrospective and two classic episodes. ABC presents musical highlights from iHeartRadio's nine-city Jingle Ball 2026 tour.",
+"tags": [],
+"title": "Lucy at 75, iHeartRadio Jingle Ball, Spielberg’s 80th, ‘Blue Lights’ Finale"
+},
 "d0e37c36d4dd": {
 "first_seen": "2026-12-14T18:07:54+00:00",
 "id": "d0e37c36d4dd",
@@ -70743,6 +70788,28 @@
 "summary": "",
 "tags": [],
 "title": "Rob Lowe speaks out after 'unimaginable' death of niece Fiona at 13"
+},
+"d44241108652": {
+"first_seen": "2026-12-17T12:13:16+00:00",
+"id": "d44241108652",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2RtMmdDWlZHVEJrdXQ5TDlqek9jVEphX2VqRmh0aTc4RTY1NjZRYmdYd3loVGEzOEJyM3NGOHRuT09oLVE5Q0kzY2lUUkxpdkVvZmtTd1B5U2l2YW9RM09BQjlMckhidzZELXVaOHJHVXdLTkR6RnExVmxnM0RlZUp1RDJnVkhNWnRn?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Mindy Kaling"
+],
+"published": "2026-12-17T10:33:06+00:00",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mindy Kaling Jokes Negotiating With Daughter Has Made Her an ‘Attorney’"
 },
 "d453c0ebf00d": {
 "first_seen": "2026-12-11T17:30:15+00:00",
@@ -80809,7 +80876,7 @@
 "people": [
 "Ed Helms"
 ],
-"published": "2026-12-16T21:02:06+00:00",
+"published": "2026-12-16T20:32:06+00:00",
 "query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
@@ -81054,7 +81121,7 @@
 "Daisy May Cooper"
 ],
 "published": "2026-12-16T13:16:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82531,7 +82598,7 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:22:37+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82818,7 +82885,7 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-17T05:20:28+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
