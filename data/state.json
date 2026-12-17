@@ -1527,7 +1527,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -12348,7 +12348,7 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16539,8 +16539,8 @@
 "Oliver Hudson"
 ],
 "published": "2026-12-16T02:32:24+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47545,6 +47545,30 @@
 "tags": [],
 "title": "Aaron Taylor-Johnson on Filming Naked in the Cold for Werwulf & Family Gingerbread Competition"
 },
+"87287b2062e0": {
+"first_seen": "2026-12-17T01:25:28+00:00",
+"id": "87287b2062e0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRHVRZFVzQm9QM0hCQlRsdHJLME1qRV9MM1psdG1sd0ZsYlBxTkpVNnJkdGlEQUw5ajNZQmRFR1duWUlDdHFONDhRM2xQSVNXRHJmMnRQTnYyN1pTQWs2UlYzRE5xWDJTaVZydGdqclI?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T01:22:36+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "New ABC Deal Will See 'Jimmy Kimmel Live!' Reach 25th Anniversary"
+},
 "872ea92e15b9": {
 "first_seen": "2026-12-14T21:40:17+00:00",
 "id": "872ea92e15b9",
@@ -71252,8 +71276,8 @@
 "Gillian Jacobs"
 ],
 "published": "2026-12-16T19:00:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-"query_relevant": true,
+"query": "\"Joel McHale\" OR \"Gillian Jacobs\" OR \"Alison Brie\" OR \"Danny Pudi\" OR \"Yvette Nicole Brown\" OR \"Ken Jeong\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72849,7 +72873,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-16T10:06:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77011,6 +77035,30 @@
 "summary": "",
 "tags": [],
 "title": "‘Bad Monkey’s Zavior Phillips is the next great star of the Bill Lawrence-verse"
+},
+"df91ebdcd536": {
+"first_seen": "2026-12-17T01:25:28+00:00",
+"id": "df91ebdcd536",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGZVa2V3YWlCajBzZmhIU0YtY3VhVHV1RXdvMW5xQVRTNjN1bDVSdjZWWVZPUk5nTGMwaWNDbDZsTFJVeVFFZkdPMFljMVA3WjVpZmQ2NjRZWTNnTm50ejl1UDhfdVJld1ZiU1NsZmtwMEF6N253MjRObWtUZ0lVWlhvUURqeVNxdlFmQmp0bzlwakd3TUtwUmNzWUhjRWlLT2c0QmxfSUtNZGF1cWU2Zzh0RGk0Z9IBuwFBVV95cUxOQnY5MGQxYWRVbWc3ZDVKbmRpOFFhekVVOElsWHFseU9PMS01TUJXaHdzTVlvTFlkLU1pRl9UUUFtMHQ4M2lRdnkyUWk0SDVrQV9tR1dVZHpzQ3NSUW85T2tCZURUUXJiUDNqeHlWeDNyTUktNkpzUzloSTloZUt2Q1N3aU8zR1k5NzFZZVZocWg2WGNjc2NEeFNTa0F0amF5cHdFSWNfMlBCT0FjSS12Qml3b1BUd1JLNlJJ?oc=5",
+"outlet": "ComingSoon.net",
+"people": [
+"Chris Pratt"
+],
+"published": "2026-12-16T22:37:05+00:00",
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Chris Pratt’s New Sci-Fi Time Travel Movie Casts Oscar-Nominated Spider-Man Star"
 },
 "dfbd26b8fe3d": {
 "first_seen": "2026-12-10T17:30:14+00:00",
