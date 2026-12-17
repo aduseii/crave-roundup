@@ -9,6 +9,7 @@
 "1b39dac32503": "2026-12-10T18:30:37+00:00",
 "1c2530b7e739": "2026-12-11T17:33:27+00:00",
 "1d768255008f": "2026-12-16T22:26:07+00:00",
+"224eefce66f9": "2026-12-17T08:36:00+00:00",
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
 "35448bab9bcf": "2026-12-10T21:00:40+00:00",
 "405bb6139049": "2026-12-11T17:33:26+00:00",
@@ -244,6 +245,12 @@
 "from_article": false,
 "model": "gemini-flash-lite-latest",
 "text": "The 'Scrubs' series finale leaves J.D. and Elliot holding hands and fans guessing. (via IMDb)"
+},
+"224eefce66f9": {
+"at": "2026-12-17T08:38:23+00:00",
+"from_article": false,
+"model": "gemini-3-flash-preview",
+"text": "'Family Guy' creator Seth MacFarlane has revived his raunchiest movie franchise to make another 'Family Guy'. (via Comic Book Resources)"
 },
 "2258e978480d": {
 "at": "2026-12-13T17:38:00+00:00",
@@ -1529,7 +1536,7 @@
 "time": "2026-12-17T06:30:31+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -3259,8 +3266,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:05:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -14638,6 +14645,32 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ recap: Robert De Niro returns to host for a fourth time"
+},
+"224eefce66f9": {
+"first_seen": "2026-12-17T08:35:25+00:00",
+"id": "224eefce66f9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGVnZPa1BHU2Z1UEVYeFFMZ3ZDa1JXU0d6Um1hZDljXzFScGVwNlZOT1I5LVl0YXpwa3Nzb3hScUZXaF9fMVMxdkRRLUNLYVFKdGxGams0SjRqdGV5Vi1pTg?oc=5",
+"outlet": "Comic Book Resources",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-17T08:26:23+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Seth MacFarlane Just Revived His Raunchiest Movie Franchise to Make Another Family Guy"
 },
 "225390d5e69d": {
 "first_seen": "2026-12-16T13:48:08+00:00",
@@ -37862,8 +37895,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-16T12:14:28+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43234,8 +43267,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45250,8 +45283,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T01:22:36+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47844,8 +47877,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:08:25+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -56718,8 +56751,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T20:46:54+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61616,8 +61649,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:18:27+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64693,8 +64726,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-16T21:42:32+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
