@@ -1542,7 +1542,7 @@
 "time": "2026-12-16T17:30:15+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/2-broke-girls-streaming-hit-netflix-december-2026/": {
 "at": "2026-12-10T17:35:54+00:00",
@@ -17992,7 +17992,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-16T20:43:43+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28312,7 +28312,7 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T18:45:58+00:00",
-"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31664,8 +31664,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-16T23:23:53+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41071,8 +41071,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T17:09:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -45695,8 +45695,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T20:00:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47573,6 +47573,27 @@
 "Upcoming"
 ],
 "title": "Hollywood TAKES OVER Lagos! ‘Children of Blood & Bone’ Premiere Brings A-List to Africa (Exclusive)"
+},
+"8654dc3d509a": {
+"first_seen": "2026-12-17T04:53:31+00:00",
+"id": "8654dc3d509a",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1936134308-christina-applegate.jpg?crop=0px%2C123px%2C1587px%2C896px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/uncategorized/news/christina-applegate-quotes-on-multiple-sclerosis-misdiagnosis/",
+"outlet": "Us Weekly",
+"people": [
+"Christina Applegate"
+],
+"published": "2026-12-16T22:11:28+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Christina Applegate has been candid about the shock, grief and ongoing pain she’s navigating after learning she was misdiagnosed with multiple sclerosis,  an illness she believed she had been living with for nearly six years.",
+"tags": [],
+"title": "Christina Applegate's Most Candid Quotes About Her MS Misdiagnosis"
 },
 "86553c5536c5": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -52503,8 +52524,8 @@
 "Christa Miller"
 ],
 "published": "2026-12-16T17:37:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70845,8 +70866,8 @@
 "Miranda Cosgrove"
 ],
 "published": "2026-12-16T16:45:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72397,6 +72418,29 @@
 "summary": "",
 "tags": [],
 "title": "How I Met Your Mother (2005)"
+},
+"d0988b788ee0": {
+"first_seen": "2026-12-17T04:53:31+00:00",
+"id": "d0988b788ee0",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/jimmy-kimmel-live.jpg?crop=0px%2C42px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/jimmy-kimmel-reaches-deal-with-disney-abc-on-1-year-extension/",
+"outlet": "Us Weekly",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-16T22:37:38+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jimmy Kimmel isn’t saying goodbye to late-night television anytime soon. Us has learned that Kimmel, 59, has signed a one-year extension, allowing Jimmy Kimmel Live! to continue through May 2028.",
+"tags": [],
+"title": "Jimmy Kimmel Reaches Deal With Disney Amid Ongoing Attacks From President Trump"
 },
 "d0a413a66cf0": {
 "first_seen": "2026-12-12T17:30:19+00:00",
