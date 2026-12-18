@@ -1346,7 +1346,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -7398,8 +7398,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9262,8 +9262,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T16:22:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16077,7 +16077,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Jimmy Fallon Crafts Christmas Cards From Trump, JD Vance, Mitch McConnell and Elon Musk"
+"title": "Jimmy Fallon Crafts Christmas Cards From Donald Trump, JD Vance, Mitch McConnell and Elon Musk"
 },
 "27133be2cf15": {
 "first_seen": "2026-12-16T02:38:17+00:00",
@@ -23461,7 +23461,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T09:03:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24254,7 +24254,7 @@
 "outlet": "Billboard",
 "people": [],
 "published": "2026-12-18T22:45:59+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30314,6 +30314,28 @@
 "tags": [],
 "title": "Hilary Duff Pulls Out of Nashville's Jingle Ball Concert Due to Health Issue"
 },
+"53f2e3234ff0": {
+"first_seen": "2026-12-18T23:26:35+00:00",
+"id": "53f2e3234ff0",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oSUhweDBRQXpjdy1GYmd4Q1VqN3NRSlJNY3h1Rlp5Yl9QbUZCSS1mbHlDTjJBemRXRXlEZnZ4RUhyMng1Y2xKSnhZVmxVb1NJQTJ6MDh4NlZBUGlLUnc1NmhNNnhkTjZFTFFxVkh1T3BCajlvczRUOTlCUQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-18T16:13:05+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The 2004 10-Second 'SNL' Disaster That Made a Pop Star a Live TV Legend"
+},
 "53fd00d7169f": {
 "first_seen": "2026-12-18T08:29:09+00:00",
 "id": "53fd00d7169f",
@@ -32969,8 +32991,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T10:47:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36370,8 +36392,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:19:05+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40118,8 +40140,8 @@
 "outlet": "Rolling Stone",
 "people": [],
 "published": "2026-12-18T08:47:03+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40601,6 +40623,28 @@
 "Interview"
 ],
 "title": "Regina King Says Dolly Parton Had the Best Auntie-in-the-World Vibes"
+},
+"73794fbf9ece": {
+"first_seen": "2026-12-18T23:26:35+00:00",
+"id": "73794fbf9ece",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakdMYTRTSFVUVUlMRWVjdDkxY0VLc0k2V014eW9KYmluX21rU2ZxR1RReTNWcE5mbEM1MDdTeFZyZHVqLUZaSXlralNJeVZKUzFVWDQzaVJjNmZVR25KaEhOSzk5XzBUOENQTGo4LUl3ZTZqaHljRlZFOF9PQXBGXzN0bS1yRFZnU1lVckJvRkxQMzhZMmhtaHBVWU9hSDdFd04tdmNMYmN1TTYz?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-18T22:04:00+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards"
 },
 "7384adb206e3": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -45326,6 +45370,28 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon Gets Pulled Into MrBeast’s $5 Million Challenge With 1 Crazy Catch"
+},
+"82e629b2d747": {
+"first_seen": "2026-12-18T23:26:35+00:00",
+"id": "82e629b2d747",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdndCTG5Tdk5oc3ptOS1jbXJLYlRuWkJNV3VzMkJ5TFJQT1RNeE4yZmRZdE54MUtpWG9pa2JxR3BLYVZHODhSaWR6SFpGV0tiUVM3YWJmenRuaEdqZnlTVTVXYmRwd01MNGVqcXI1OUpVbmVpTnNXYldZM0VFM2txNWtHcDZDU0dZMkNzYUduTFpYZw?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-18T20:09:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Saturday Night Live’ Called Out for Playing Fast-and-Loose with Photosensitivity Precautions"
 },
 "82e929edbfbe": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -52075,7 +52141,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:26:03+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54624,8 +54690,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-18T02:43:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55271,6 +55337,30 @@
 "Casting"
 ],
 "title": "Adam Scott Joins ‘Star Wars: Starfighter’ Cast as Ryan Gosling’s Droid Companion, First Photos Revealed"
+},
+"9f8d87c23c5b": {
+"first_seen": "2026-12-18T23:26:35+00:00",
+"id": "9f8d87c23c5b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKd3JzSE9Xand3REQwMTJDcDZIUEdJLW5FamNHTWItYWQ0WUhXb3VDV21QMENfOEJSem94QU9ObUtrLVotSV9Jd2UxRFk2RlJCTE15V2VTcUFGbWJwTXA4UlA1Uy0zdEk?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T03:47:06+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer"
+],
+"title": "‘SNL’ Promo: It Seems Timothée Chalamet Is Still Bitter About Not Winning An Oscar"
 },
 "9f962a1bacd7": {
 "first_seen": "2026-12-15T15:04:18+00:00",
@@ -63170,7 +63260,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65831,8 +65921,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T19:28:04+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -70499,7 +70589,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T09:53:33+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78903,7 +78993,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T13:30:18+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81715,7 +81805,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T22:28:07+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83791,7 +83881,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T19:31:53+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -86682,7 +86772,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:03:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
