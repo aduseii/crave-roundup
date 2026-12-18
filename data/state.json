@@ -1427,7 +1427,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3157,8 +3157,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:37:46+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24945,8 +24945,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-17T20:38:06+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35699,8 +35699,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:48:26+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38800,8 +38800,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:39:05+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67738,6 +67738,30 @@
 ],
 "title": "Delta Burke Recalls Addressing Weight Gain on ‘Designing Women’"
 },
+"c714a8669f8e": {
+"first_seen": "2026-12-18T02:24:22+00:00",
+"id": "c714a8669f8e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RfUnI0OXVuc3BBY2hiWWFxSDY3aThtWk9Ec2FyaHM3Sk1JNlktN1Zqd1U1TFdkT3N0YVhIVlRtSUJOUmJ3S0p5VVVLR0Y2UU1ic3RSYjZTcTlkdmg0eWkwckh3TllkdThWRVRtYTB2NFEtTjRZU2FBYldTb2VkWmVKRjVmQ1hlTTlJLXV4U21DM2xqVnFGQ09zQ2w0anc?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-18T01:03:00+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Ted: The Animated Series Bosses Weigh In On Potential Family Guy Crossover,  And Why The Baby Doesn't Talk"
+},
 "c7156d9621c8": {
 "first_seen": "2026-12-12T17:30:19+00:00",
 "id": "c7156d9621c8",
@@ -73684,7 +73708,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-17T10:30:12+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78520,6 +78544,28 @@
 "Interview"
 ],
 "title": "Zendaya Reveals Her ‘Ongoing Battle’ With Husband Tom Holland Over Their Movie Costumes & Why He Finally Admitted Defeat"
+},
+"e60177b82a17": {
+"first_seen": "2026-12-18T02:24:22+00:00",
+"id": "e60177b82a17",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMExwVk1QSEpDTkVsUS1aczg2RTNJdTU1SkN3Zk1vZFZuTUw4SS1lZWpGUkxCaFNrYzgwLXlZVEtuRUJmSEpMSlYwZ09fcWs5TkhGQmxLbGpvY254N2xRdzlnV3hyREd0RFJwWjdGOF9yeWk2eUd4Q1ZBRVdDS0pCVjJOdkFhUkZF?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-17T16:40:30+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane & Mark Wahlberg Reunite for New Peacock Show Streaming Today"
 },
 "e617452189af": {
 "channel_kind": "talk",
