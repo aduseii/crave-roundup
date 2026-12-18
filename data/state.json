@@ -1352,7 +1352,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3360,8 +3360,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-18T04:08:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -3380,7 +3380,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -7348,8 +7348,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17677,7 +17677,7 @@
 "John Krasinski"
 ],
 "published": "2026-12-18T13:45:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22063,6 +22063,28 @@
 "tags": [],
 "title": "Find The Holiday Thing You Didn’t Know Was a Holiday Thing | What Next? | Netflix"
 },
+"3b5ea5db7aef": {
+"first_seen": "2026-12-18T21:27:12+00:00",
+"id": "3b5ea5db7aef",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVzh5Umw2X0NMcl9pTmZJSHk5MHlZYVhIX2cxMEF4S0ZNdGo5MXVaTS1IdkNYeTZWNTNPZ3lieFI4NGtKU04tNnNnRVkzTlhRaWxVNS1tSV82OVlRZDNwSjV2Z1R6NUlTVmZMNTRVa0ZzUS1ZMWVRZVJlSlJaUU9ncnA4NWZJQnRVN3ZiaU9pRUl0aERpVDVqeU93?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-12-18T20:11:46+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Morgan Wallen, Ashton Kutcher announce touching wager on Tennessee-Iowa CFP game"
+},
 "3b806f4cb154": {
 "first_seen": "2026-12-15T20:56:08+00:00",
 "id": "3b806f4cb154",
@@ -25052,7 +25074,7 @@
 "Selena Gomez"
 ],
 "published": "2026-12-18T12:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26463,8 +26485,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -27149,8 +27171,8 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-18T10:00:02+00:00",
-"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35988,8 +36010,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-18T17:31:41+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36081,7 +36103,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T09:14:26+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37932,6 +37954,30 @@
 "Cancel/End"
 ],
 "title": "I Just Learned How Seinfeld Was Saved From Cancellation (Before It Even Aired)"
+},
+"6c942d678194": {
+"first_seen": "2026-12-18T21:27:12+00:00",
+"id": "6c942d678194",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXdlVmNlM1hQakRidWxJMEVpUGJheGNEbWZQZWI5TEJIS3VkcjY4djdublZRazFyLVk4T3NOdERieExqN21nTG0zdDVHWXhnb1ZPU2JNcHRwX1U0RkdVbGpLbVBPSWFIejN5c0lxV2F5S3g0WHJQX3loT1ZwckE2NGRsMHhUWjcxQ25zVTAxZG9pU1pSNEhnQVdiVQ?oc=5",
+"outlet": "E! News",
+"people": [
+"Charlie Sheen"
+],
+"published": "2026-12-18T19:42:00+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Martin Sheen Addresses Son Charlie Sheen’s Sobriety Journey in Candid Face-to-Face Conversation"
 },
 "6c9a136abc5b": {
 "first_seen": "2026-12-16T18:49:23+00:00",
@@ -47764,7 +47810,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "1970-01-01T00:00:00+00:00",
+"published": "2026-12-18T20:01:29+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -51505,7 +51551,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-18T02:15:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52458,8 +52504,8 @@
 "Leanne Morgan"
 ],
 "published": "2026-12-18T17:00:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57060,8 +57106,8 @@
 "outlet": "Yahoo News Singapore",
 "people": [],
 "published": "2026-12-18T17:31:41+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -61047,8 +61093,8 @@
 "Chuck Lorre"
 ],
 "published": "2026-12-18T17:19:38+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -66884,8 +66930,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-18T17:49:50+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -78530,7 +78576,7 @@
 "people": [
 "Mindy Kaling"
 ],
-"published": "2026-12-17T20:45:28+00:00",
+"published": "2026-12-18T08:07:41+00:00",
 "query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
