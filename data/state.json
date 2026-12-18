@@ -1356,7 +1356,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -7306,8 +7306,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24949,7 +24949,7 @@
 "Selena Gomez"
 ],
 "published": "2026-12-18T12:00:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25998,7 +25998,7 @@
 "strong": true,
 "summary": "EXCLUSIVE: The upcoming untitled film from Matt Stone, Trey Parker and Kendrick Lamar has hit another bump in the road as sources tell Deadline Kendrick Lamar and David Free’s production banner pgLang is no longer involved in the development of the project.",
 "tags": [],
-"title": "Kendrick Lamar & David Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount"
+"title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount"
 },
 "492d906fd933": {
 "first_seen": "2026-12-18T13:49:35+00:00",
@@ -30336,7 +30336,7 @@
 "Tiffani Thiessen"
 ],
 "published": "2026-12-17T20:40:44+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30894,8 +30894,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43666,7 +43666,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T18:26:09+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -44700,6 +44700,28 @@
 "Streaming"
 ],
 "title": "HBO's Greatest Sports Comedy Series Is Now Streaming On Netflix"
+},
+"8245505fb935": {
+"first_seen": "2026-12-18T20:10:08+00:00",
+"id": "8245505fb935",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMXJoTDVzU3ZVczQzbHVNRVZnNHpxanJhLU8xQ1ktODE2ekVXaTMyN1lxTFpXNnJYN1Z5UGRzMUpMOXo5U1M0MjNwR21aS05IZjlQVWJfdEJkR0g5dy04MG4tTDN5djAtMUlDQThKVTNncnJOdEV4N3hhNW5JZ3J2ZA?oc=5",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-18T20:03:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Scrubs’ Producer Found Guilty Of Rape; Eric Weinberg Faces Life Behind Bars"
 },
 "8265c50f8741": {
 "first_seen": "2026-12-15T18:48:45+00:00",
@@ -55618,7 +55640,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T16:30:19+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -62535,7 +62557,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
