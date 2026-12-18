@@ -1345,7 +1345,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1790,6 +1790,10 @@
 "tmdbperson:jason segel": {
 "at": "2026-12-18T08:32:23+00:00",
 "u": "https://image.tmdb.org/t/p/w300/aG6tVNSbl1YEjN65G3luFYnWbUM.jpg"
+},
+"tmdbperson:jason sudeikis": {
+"at": "2026-12-18T23:11:38+00:00",
+"u": "https://image.tmdb.org/t/p/w300/mtyHlptqMhIwnUhTGRQX55evvsz.jpg"
 },
 "tmdbperson:jayden lund": {
 "at": "2026-12-18T08:32:33+00:00",
@@ -11267,8 +11271,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T08:36:59+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12163,7 +12167,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-18T13:49:31+00:00",
+"published": "2026-12-18T19:41:15+00:00",
 "query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
@@ -16128,6 +16132,28 @@
 "summary": "",
 "tags": [],
 "title": "‘South Park’ Season 30 Sets 10 Episodes for 2027; Creators Drop ‘South America’ Title Change to ‘Help Skydance’s Push for $6 Billion in Post-Merger Savings’"
+},
+"2782f8f18e89": {
+"first_seen": "2026-12-18T23:11:00+00:00",
+"id": "2782f8f18e89",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaV9iLVNTV0tiT0Ruc1JabWxBSnIzSUxacnNtUVJ2WEpVRDFYTXdKS1o4RTVNRXAtMlh5WTJxTjllcXVsLWh2bThfdHp1eG96S2Z5ZmExdk1PWWVxS3ZLcmRqNXVpM1hnUFdFa1JmUUMtN28yOFNvNElhWmg5N1l0S1ZGN1dDcGdmYlhNd1dhOEVabG05R2ZUSXZOeFBKMHpGWGZF?oc=5",
+"outlet": "People.com",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-18T19:53:24+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Meyers’ Daughter Adelaide, 5, Performs Surprise Christmas Song on Late Night in Adorable Moment"
 },
 "278842e03ed6": {
 "first_seen": "2026-12-18T15:19:35+00:00",
@@ -27882,6 +27908,28 @@
 "tags": [],
 "title": "Even the ‘Avengers: Doomsday’ Cast Is Confused by MCU Lore"
 },
+"4d8d0e4d2651": {
+"first_seen": "2026-12-18T23:11:00+00:00",
+"id": "4d8d0e4d2651",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2pjeXVLOTlxQ2lHYlVTdnNjU0RpNDc5aVZXSVhzWlkzeldvVlFtRjdtVWRrTGxuWk8wWTFKTTdISFF6RWVQaFgwdE53S2Z0NXJNdUVfNlY4NWphNWZoN1htMDZnTlV1YzF6U2hFMXZhdFJRd2xOeXZNUDN4WHFkelhWQnNiRXc4d0diU3lDNWc0RXpaY2I1ZWROR01MaGFORDNDUlV4VjlnMmFiaXp1RERKdXRDVDBycEZV?oc=5",
+"outlet": "TheWrap",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-18T15:15:21+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Fallon Crafts Christmas Cards From Donald Trump, JD Vance, Mitch McConnell and Elon Musk"
+},
 "4d8fe974e34a": {
 "first_seen": "2026-12-14T08:12:05+00:00",
 "id": "4d8fe974e34a",
@@ -29659,6 +29707,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Pairs Nipple-Baring, Naked-Illusion Corset Molded to Her Body With Undone Pants"
+},
+"52c0f2aeea1a": {
+"first_seen": "2026-12-18T23:11:00+00:00",
+"id": "52c0f2aeea1a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOXdZRi1jRWtLenZjdlpzX3d0RjY4cWlCc2l1dEJ6aWhxOUt5Z21mUzBTS0NWWHdneElUTHNOaUl6YzZtbDdSNWlPdFhaWi1ZUFNfSWpPeks2RW1IYlNISWhLWTVYWHJtSS13eFpnRksxV2gyZW90bHNwVXlUNUtjQVFaVk9rZmw1LVRFWlhPbW52R0xTSjhrTThxa01tc0RsMlJrOTBpRWM5Z2JxNHlNSExn?oc=5",
+"outlet": "TheWrap",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-18T14:46:32+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Meyers Thinks It 'Feels Like the Walls Are Closing in on Trump' After Ceiling Falls at G20 Summit"
 },
 "52dc4dc47b78": {
 "first_seen": "2026-12-17T21:32:05+00:00",
@@ -47910,7 +47980,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-18T22:03:13+00:00",
+"published": "1970-01-01T00:00:00+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -57181,6 +57251,28 @@
 "tags": [],
 "title": "Mary Steenburgen to Lead ‘Hilda! (In Lights!)’ Comedy Pilot at CBS"
 },
+"a60aa38ff744": {
+"first_seen": "2026-12-18T23:11:00+00:00",
+"id": "a60aa38ff744",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY0ZFNGNXSHZublBCajZWNnExcEtOMllFS3lqQXNlVUw5YWNrSXZ1RFRrRE5fRjBEOHVhNjk2Vi1zQ1hCZlBlV1JEMWROcW1HVkxsQmFuWkFoaF9JUkpibEF1RkJJLUsxNV91aFNrT1AyZGNOM0U2RUhxSTRtSW5nUmphZzlCMVJCRmpLcThUT2JwaDVlcnpIamw2MmJ6ZEtjNHlkRGFxWmJFNWRhVDY5NllFZkdaMExPWDlqT3ZHSk9TeUVsRi1NVnlaUQ?oc=5",
+"outlet": "primetimer.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-18T20:02:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "“It’s like they handed grandpa a Nintendo Switch”: Jimmy Kimmel delivers a takedown of Trump in his monologue"
+},
 "a61450e76e63": {
 "first_seen": "2026-12-16T13:21:06+00:00",
 "id": "a61450e76e63",
@@ -58462,8 +58554,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T07:58:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61199,8 +61291,8 @@
 "Chuck Lorre"
 ],
 "published": "2026-12-18T17:19:38+00:00",
-"query": "\"Ethan Suplee\" OR \"Jason Lee\" OR \"Jaime Pressly\" OR \"Martha Plimpton\" OR \"Garret Dillahunt\" OR \"Lucas Neff\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -70170,7 +70262,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T09:53:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79951,6 +80043,31 @@
 "tags": [],
 "title": "Sister Wives: Christine and David STUNNED by Eerie Tarot Card Results (Exclusive)"
 },
+"eca7df1c1f39": {
+"first_seen": "2026-12-18T23:11:00+00:00",
+"id": "eca7df1c1f39",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORENnZGZrTDZucTNiSDJoS1ctZFd6RHREei0yN29iMktVQ01RTjE2NTdXMV9pVmx6SVdwanZxMXZLRm9oaHd5VmV1bVo0THctRlJqQ3ZGMzhfME9HNDZHekJIRWdCb0NJOWVEandLdW44cDAyd2d0cmpWeUpidmFfN05Ocm8wU2Qwc21fNHVfTWVtaUpTVlJWd01WVHdHeEVoM2lyUw?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jason Sudeikis",
+"Jimmy Kimmel"
+],
+"published": "2026-12-18T00:29:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Viola Davis, Jason Sudeikis and Jimmy Kimmel Bring Their Rarely-Seen Children To the Avengers: Doomsday Premiere"
+},
 "ecafd2f0770a": {
 "first_seen": "2026-12-14T16:23:41+00:00",
 "id": "ecafd2f0770a",
@@ -83412,7 +83529,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T19:31:53+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
