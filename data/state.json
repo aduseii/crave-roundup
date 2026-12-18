@@ -2,7 +2,6 @@
 "alerted": {
 "05f51887f972": "2026-12-15T23:03:23+00:00",
 "09aab51baf74": "2026-12-16T19:37:58+00:00",
-"0d615faf1f7c": "2026-12-11T02:00:36+00:00",
 "0f9c61929852": "2026-12-13T00:30:38+00:00",
 "0fd9261ec362": "2026-12-11T23:00:43+00:00",
 "10ffaa7c2c47": "2026-12-17T02:54:07+00:00",
@@ -15,7 +14,6 @@
 "4a638856c243": "2026-12-11T23:57:30+00:00",
 "50f4805a3e2f": "2026-12-16T20:21:07+00:00",
 "61bded11e896": "2026-12-17T23:15:36+00:00",
-"669b40055b74": "2026-12-11T02:00:36+00:00",
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67d522787264": "2026-12-17T02:54:07+00:00",
 "69b93b6553ef": "2026-12-16T20:40:14+00:00",
@@ -42,13 +40,11 @@
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "b103f8151389": "2026-12-17T21:32:39+00:00",
 "b842d9959a10": "2026-12-15T13:33:07+00:00",
-"bf30fda159d3": "2026-12-11T02:00:36+00:00",
 "c2d69980e78b": "2026-12-16T16:46:27+00:00",
 "c9741282e107": "2026-12-16T10:09:59+00:00",
 "caf5fe6ca977": "2026-12-14T00:01:56+00:00",
 "d19ddab17711": "2026-12-16T20:14:22+00:00",
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
-"d6b9b1d77b19": "2026-12-11T00:30:40+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
 "e334438bf463": "2026-12-16T20:17:38+00:00",
 "e473371e7fc0": "2026-12-16T20:29:36+00:00",
@@ -412,12 +408,6 @@
 "model": "gemini-flash-latest",
 "text": "Colin Jost and Michael Che took aim at President Donald Trump during the latest 'Weekend Update' on 'Saturday Night Live', roasting him over his 23-day trip to Mar-a-Lago and recent executive orders. (via TV Insider)"
 },
-"669b40055b74": {
-"at": "2026-12-11T02:02:05+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "The cast of 'The Office' reunited on stage for the first time in 13 years at the NBC100 live TV special. The reunion took place at the Dolby Theatre in Los Angeles to celebrate the network’s 100-year anniversary. (via Variety)"
-},
 "66cd8789542e": {
 "at": "2026-12-15T06:35:47+00:00",
 "from_article": true,
@@ -760,12 +750,6 @@
 "model": "gemini-3-flash-preview",
 "text": "The 'Friends' cast was not in attendance for 'NBC100: The Live Celebration'. Brandi Carlile performed the show's theme song 'I’ll Be There for You' during the special to honor the series. (via Just Jared)"
 },
-"bf30fda159d3": {
-"at": "2026-12-11T02:01:32+00:00",
-"from_article": true,
-"model": "gemini-flash-latest",
-"text": "The cast of 'Parks and Recreation' reunited with Li’l Sebastian during NBC’s live 100th anniversary special, NBC100. (via Variety)"
-},
 "c2d69980e78b": {
 "at": "2026-12-16T16:49:41+00:00",
 "from_article": true,
@@ -855,12 +839,6 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "Lamorne Morris stars as the voice of Garfield in a new animated series now streaming on Paramount+. (via Variety)"
-},
-"d6b9b1d77b19": {
-"at": "2026-12-11T00:31:01+00:00",
-"from_article": true,
-"model": "gemini-flash-latest",
-"text": "Jack Black, Dwayne Johnson, Karen Gillan, and Kevin Hart reunited at the 'Jumanji: Open World' gala screening in London.\n\nThe film hits theaters on December 25. (via Just Jared)"
 },
 "d925e335d346": {
 "at": "2026-12-16T18:19:15+00:00",
@@ -1449,7 +1427,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3178,7 +3156,7 @@
 "people": [
 "Jimmy Fallon"
 ],
-"published": "2026-12-17T05:36:30+00:00",
+"published": "2026-12-17T05:37:46+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -3255,6 +3233,27 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy and #TheRoots join #PaulMcCartney & the Sing cast to sing “Wonderful Christmastime” 🎄"
+},
+"00c13877812a": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "00c13877812a",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/i-love-lucy-streaming.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/17/where-is-i-love-lucy-streaming-for-free-how-to-watch-every-episode-online-now/",
+"outlet": "Just Jared",
+"people": [],
+"published": "2026-12-17T23:58:02+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"I Love Lucy"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "I Love Lucy is one of the most beloved television shows of all time and you can watch every episode...",
+"tags": [],
+"title": "Where is ‘I Love Lucy’ Streaming for Free? How to Watch Every Episode Online Now"
 },
 "00c6368b0939": {
 "first_seen": "2026-12-12T12:30:11+00:00",
@@ -7410,30 +7409,6 @@
 "Interview"
 ],
 "title": "Seth Meyers says he needs another Emmy to avoid ‘Succession-style fight’ among his kids"
-},
-"0d615faf1f7c": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "0d615faf1f7c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vX21zRDM0cjBJbVRYWGFEV2YxUXBERU5UcTJyRDZUcDI4Wk4yOGZNVlFzb0lZcG82TWZaVFBQV1U5Z0lKRzZPc2JaMWhaR25rTlZ6SmpmcE54c3ZYOFhGQVZTaTdkU3U5VW9PMlh3Z1JEWUh6dm5rRQ?oc=5",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-11T01:43:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Reunion"
-],
-"title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at ‘NBC100’"
 },
 "0d73f6190736": {
 "first_seen": "2026-12-14T03:20:37+00:00",
@@ -12725,27 +12700,6 @@
 "tags": [],
 "title": "Jimmy Kimmel Delivers Some ‘Bad News’ Directly To Trump’s Inner Circle"
 },
-"1bb383814303": {
-"first_seen": "2026-12-11T01:00:16+00:00",
-"id": "1bb383814303",
-"image": "https://variety.com/wp-content/uploads/2026/09/MixCollage-16-Sep-2026-07-32-PM-7589.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/ratings/south-park-season-29-grows-ratings-and-viewership-1236971919/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-11T00:45:40+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"South Park"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Twenty-nine seasons in and Comedy Central’s “South Park” continues to grow in ratings and in reach. The long-running animated satirical comedy series outperformed last season by double digits.",
-"tags": [],
-"title": "‘South Park’ Season 29 Grows 21% in Ratings and 3% in Multiplatform Viewership"
-},
 "1bc8fd793726": {
 "first_seen": "2026-12-15T18:10:36+00:00",
 "id": "1bc8fd793726",
@@ -15308,30 +15262,6 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Switches Up Her Pixie With Punk Transformation in Head-to-Toe Leather Cape Look"
-},
-"23decd40e513": {
-"first_seen": "2026-12-11T01:30:13+00:00",
-"id": "23decd40e513",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2309308522-billie-lourd-pregnant-e1797011063963.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-moms/pictures/celebrity-pregnancy-announcements-of-2026-charles-melton-and-more/",
-"outlet": "Us Weekly",
-"people": [
-"Aubrey Plaza"
-],
-"published": "2026-12-11T18:18:21+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Many stars are expanding their families in 2026. In the first half of the year, actresses Bonnie Wright, Aubrey Plaza, Natalie Portman and Anne Hathaway all revealed that they are pregnant.",
-"tags": [
-"Pregnancy",
-"Upcoming"
-],
-"title": "Billie Lourd Debuts Baby Bump, Expecting Baby No. 3 With Austen Rydell"
 },
 "23ee8b6a8f77": {
 "first_seen": "2026-12-16T22:17:59+00:00",
@@ -18486,6 +18416,31 @@
 "tags": [],
 "title": "Why Woody Harrelson skipped NBC100’s ‘Cheers’ reunion"
 },
+"2f8cea7b9b83": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "2f8cea7b9b83",
+"image": "https://www.tvline.com/img/gallery/ted-the-animated-series-bosses-weigh-in-on-potential-family-guy-crossover-and-why-the-baby-doesnt-talk/l-intro-1797454971.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2350100/ted-animated-series-family-guy-crossover-baby-mikey-talking-stewie/",
+"outlet": "TVLine",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-18T01:03:32+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Ted: The Animated Series bosses talk about a potential Family Guy crossover, Seth MacFarlane's decision to keep baby Mikey silent, and casting E.G. Daily.",
+"tags": [
+"Interview"
+],
+"title": "Ted: The Animated Series Bosses Weigh In On Potential Family Guy Crossover,  And Why The Baby Doesn't Talk"
+},
 "2fa3ab0d859e": {
 "first_seen": "2026-12-15T22:02:59+00:00",
 "id": "2fa3ab0d859e",
@@ -18749,28 +18704,6 @@
 "summary": "",
 "tags": [],
 "title": "“If I Was in the Writers’ Room,” – Annie Potts Clears Air Around Her ‘Young Sheldon’ Criticism"
-},
-"308f43538e97": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "308f43538e97",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUp2RUQ5U3J3Q2RlYmdFSl9SVEJFQ1FmSXYyMGlxTGlCNk5hWEJ3R3dFR1c5T3RWQ3JmdTFvQmtaSGwwRnJtcFV6VE9CMkxmZDNsZ2d3UU1GRnA2cWRSUld3RE9ENHpuc21VNFVMRWNZdklWSVExVW5mSG4wUi0tY0ZWTQ?oc=5",
-"outlet": "LateNighter",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-11T02:40:54+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Fallon and The Roots Break Out Classroom Instruments for NBC100"
 },
 "30938fa188de": {
 "first_seen": "2026-12-15T19:26:01+00:00",
@@ -19356,6 +19289,27 @@
 "tags": [],
 "title": "Slayyyter & Robert De Niro Gang Up on Ashley Padilla in New ‘SNL’ Promos: ‘Girl, Stop Glazing’"
 },
+"324b5be26b97": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "324b5be26b97",
+"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261217/cd391338-966a-46dc-8c43-29cff023d79d_1797550330.jpg",
+"kind": "article",
+"link": "https://www.eonline.com/news/1438918/who-is-jennette-mccurdys-husband-ari-katcher-all-about-the-comedy-writer?cmpid=rss-syndicate-genericrss-us-top_stories",
+"outlet": "E! News",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-17T23:45:05+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jennette McCurdy has penned the perfect story. The I’m Glad My Mom Died author officially tied the knot with her partner of 10 years Ari Katcher in a private wedding ceremony, multiple outlets...",
+"tags": [],
+"title": "Who Is Jennette McCurdy’s Husband Ari Katcher? Meet the Comedy Writer"
+},
 "324bfa7659b7": {
 "first_seen": "2026-12-16T10:21:22+00:00",
 "id": "324bfa7659b7",
@@ -19732,31 +19686,6 @@
 "summary": "",
 "tags": [],
 "title": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’"
-},
-"335206bb0387": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "335206bb0387",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/georige-and-mandys-first-marriage-season-3-montana-jordan-emily-osment-ava-allan-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1325483/georgie-and-mandys-first-marriage-jana-return-apartment-montana-jordan/",
-"outlet": "TV Insider",
-"people": [
-"Montana Jordan"
-],
-"published": "2026-12-11T01:31:44+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Georgie & Mandy's First Marriage"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Plus, he details a deleted scene from the midseason finale. Georgie & Mandy's First Marriage put Georgie (Montana Jordan) and Mandy's (Emily Omsent) relationship to the test in the fall finale, \"A Community Center and the Sexiest Kind of Tub.\" Warning: Spoilers for Georgie & Mandy's First Marriage...",
-"tags": [
-"Interview"
-],
-"title": "‘Georgie & Mandy’s First Marriage’: Montana Jordan Breaks Down Jana’s Return & Reveals Deleted Scene"
 },
 "33567f0ed82e": {
 "first_seen": "2026-12-14T15:54:12+00:00",
@@ -20637,6 +20566,29 @@
 "tags": [],
 "title": "‘Avengers: Doomsday’ Cast Takes Over ‘Jimmy Kimmel Live’ This Week: Full Celebrity Guest Schedule Revealed"
 },
+"360f3ee66cfc": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "360f3ee66cfc",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/1_a44bfc.jpg",
+"kind": "article",
+"link": "https://www.usmagazine.com/shopping/news/kristen-bell-polished-trousers-look-for-less/",
+"outlet": "Us Weekly",
+"people": [
+"Kristen Bell"
+],
+"published": "2026-12-17T19:30:45+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Nobody Wants This"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Look, I’ve always appreciated a go-to pair of jeans for easy styling, but after seeing Kristen Bell’s polished look at Netflix’s Nobody Wants This FYC Event, I’m ready to swap them for a fresher style. Bell stepped out wearing chic, tailored-looking plaid trousers, and I quickly became obsessed.",
+"tags": [],
+"title": "Kristen Bell’s Rich Mom Pants Have Us Throwing Out All Our Jeans"
+},
 "362af7b99142": {
 "first_seen": "2026-12-17T06:30:31+00:00",
 "id": "362af7b99142",
@@ -20660,6 +20612,29 @@
 "Casting"
 ],
 "title": "'Parks and Recreation' Star, 53, Joins Cast of New 'Star Wars' Movie"
+},
+"3633628c74e3": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "3633628c74e3",
+"image": "https://www.justjared.com/wp-content/uploads/2026/10/dig-trailer-main-1.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/17/all-dig-tv-episodes-are-streaming-now-how-to-watch-amy-poehlers-show-after-nbc-debut/",
+"outlet": "Just Jared",
+"people": [
+"Amy Poehler"
+],
+"published": "2026-12-18T00:15:48+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Amy Poehler‘s new TV show Dig is already streaming on Peacock, but it’s now going to get its network debut...",
+"tags": [
+"Upcoming"
+],
+"title": "All ‘Dig’ TV Episodes Are Streaming Now: How to Watch Amy Poehler’s Show After NBC Debut"
 },
 "363764af27a1": {
 "first_seen": "2026-12-17T10:10:47+00:00",
@@ -29670,28 +29645,6 @@
 ],
 "title": "Zendaya Bares Her Abs in Plunging Two-Piece Leather Look at ‘Dune: Part Three’ Q&A"
 },
-"525d060c4086": {
-"first_seen": "2026-12-11T01:00:16+00:00",
-"id": "525d060c4086",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmhPOGZKZ19xdGkzMlJlVDdnYzhzbXVtWXM4VlR4QTAyRTRSRUpiOVdFTDVzVEtSV0dSRDlhdlFpbEo4ak1KRmlBM0tPZHhicURXX3g0OGFwajBjRkxzZkhrd2F4d014MEwzblNJalFiaE81N3lsdUNsSG1VU2N4dS1IYWdPenFzdXNub09QOWsxdnpTbS1XblFKdnZHZw?oc=5",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-11T00:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"South Park"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘South Park’ Season 29 Grows 21% in Ratings and 3% in Multiplatform Viewership"
-},
 "5288e6553302": {
 "first_seen": "2026-12-15T22:45:24+00:00",
 "id": "5288e6553302",
@@ -30007,6 +29960,29 @@
 "Interview"
 ],
 "title": "AMC’s Dan McDermott Reveals 3 New ‘The Walking Dead’ Series & Eric McCormack Acorn TV Show, Talks Netflix Deal & Being “Studio-Driven” Company"
+},
+"536f630d2dcb": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "536f630d2dcb",
+"image": "https://www.tvline.com/img/gallery/ted-bosses-talk-franchises-evolution-and-whether-fans-can-expect-a-new-season-of-the-animated-series-every-year/l-intro-1797457532.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2350098/ted-animated-series-season-2-renewal-release-schedule-seth-macfarlane/",
+"outlet": "TVLine",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-18T01:03:01+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Seth MacFarlane and the Ted showrunners talk about the franchise's origins, its evolution, and the prospect of new animated seasons every year.",
+"tags": [
+"Interview"
+],
+"title": "Ted Bosses Talk Franchise's Evolution,  And Whether Fans Can Expect A New Season Of The Animated Series Every Year"
 },
 "537325b83c6c": {
 "first_seen": "2026-12-16T13:10:42+00:00",
@@ -36224,29 +36200,6 @@
 "tags": [],
 "title": "South Park Season 29 Sees Major Ratings Rise After Historic Name Change"
 },
-"669b40055b74": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "669b40055b74",
-"image": "https://variety.com/wp-content/uploads/2026/12/download-23-e1796953327728.jpeg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-11T01:43:13+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the three-hour, live TV special celebrating NBC’s 100-year anniversary.",
-"tags": [
-"Reunion"
-],
-"title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100"
-},
 "66cb7d0a15db": {
 "first_seen": "2026-12-17T19:52:40+00:00",
 "id": "66cb7d0a15db",
@@ -38389,29 +38342,6 @@
 "tags": [],
 "title": "Former Kansas City Chiefs OT Orlando Brown Jr. took to Instagram in an interesting way after his Bengals beat KC"
 },
-"6d914ce5bb05": {
-"first_seen": "2026-12-11T01:00:16+00:00",
-"id": "6d914ce5bb05",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkate-hudson-attends-nbc100-live-151725537.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/10/entertainment/nbc100-red-carpet-photos-amy-poehler-tina-fey-jimmy-fallon-and-more/",
-"outlet": "Page Six",
-"people": [
-"Amy Poehler",
-"Tina Fey",
-"Jimmy Fallon"
-],
-"published": "2026-12-11T00:48:32+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "See all the looks from NBC's 100th anniversary event here.",
-"tags": [],
-"title": "NBC 100th anniversary red carpet photos: Amy Poehler, Tina Fey, Jimmy Fallon, and more turn out to celebrate network milestone"
-},
 "6d9320b899c6": {
 "first_seen": "2026-12-15T14:56:10+00:00",
 "id": "6d9320b899c6",
@@ -38801,7 +38731,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-17T11:01:01+00:00",
+"published": "2026-12-17T11:39:05+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -44993,6 +44923,25 @@
 "summary": "",
 "tags": [],
 "title": "14 Sweet Photos of Eugene Levy with His Kids Dan and Sarah, as the Actor Celebrates His Milestone 80th Birthday"
+},
+"8196962928f0": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "8196962928f0",
+"image": "https://deadline.com/wp-content/uploads/2026/12/safety-first.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/nbc-developing-series-safety-first-1237253669/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-17T23:30:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: NBC is developing the series Safety First, a new half-hour comedy from co-creators Chelsea Frei and Sierra Ornelas (Rutherford Falls) and Universal Television, a division of Universal Studio Group.",
+"tags": [],
+"title": "NBC Developing Comedy Series ‘Safety First’ From Chelsea Frei, Sierra Ornelas & Denis Leary"
 },
 "81f88220ada7": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -54202,6 +54151,28 @@
 "tags": [],
 "title": "Late Night with Seth Meyers (2014)"
 },
+"9e1434a47db2": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "9e1434a47db2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbWhmekhVY2U2UEkzQ3Y4TWJqLUp0MUhvWGEtT0t6dGxWNGVhRnp2RkpZcURNZGUzT1JvZmNfTm9VSGR1TVpBUFBULUlPeVlNQkJuUm11SnMwdmpfUUIwOHh3aENjQzNtWGRfSGJRa0xfMzlqMS1PWTZnMjZFa2RwUw?oc=5",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-18T00:15:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial"
+},
 "9e528f115d77": {
 "channel_kind": "talk",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -57437,6 +57408,27 @@
 "tags": [],
 "title": "The Best TV Performances of 2026"
 },
+"a83adf975057": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "a83adf975057",
+"image": "https://deadline.com/wp-content/uploads/2023/01/GettyImages-1341510578.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/scrubs-producer-rape-trial-to-jury-1237244548/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-18T00:15:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "UPDATE: The jury in Scrubs producer Eric Weinberg’s multiple rape and sex crimes trial has reached a verdict. The news comes at the tail end of a shortened day Thursday for the eight men and four women who hold the fate of the five-time Emmy nominee in their hands.",
+"tags": [],
+"title": "Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial"
+},
 "a848c025d1e5": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "a848c025d1e5",
@@ -58021,6 +58013,30 @@
 "summary": "",
 "tags": [],
 "title": "‘30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show"
+},
+"a9fa932dbcde": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "a9fa932dbcde",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81bDVqY1NqU3NKNFhrZGlfVG85Y3FFTDUyeXpyU19KSjQxNU53RGw3eWNFR1A0U0tHRmJDNDJPZU9LUy1mZHk2NlBqVlA5VXozWXdSNG1JdTdUYS1TdEl3T0JNRlpRVjZEbEUzdHBaTFVLelBlQ1dZSHN5dllTQQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-17T14:45:26+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Rubs ABC Renewal in Donald Trump’s Face"
 },
 "aa126595ab6b": {
 "first_seen": "2026-12-16T14:11:00+00:00",
@@ -60856,27 +60872,6 @@
 "tags": [],
 "title": "Zendaya Steps Out for Last Day of Press in 2026, Promotes ‘Dune 3’ with Multiple Appearances"
 },
-"b30cfc43e86f": {
-"first_seen": "2026-12-11T00:30:16+00:00",
-"id": "b30cfc43e86f",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsinger-songwriter-don-mclean-performs-151703448_274242.jpg",
-"kind": "article",
-"link": "https://pagesix.com/celebrity-news/celebrity-deaths-2026-actors-singers-and-stars-we-lost-this-year/",
-"outlet": "Page Six",
-"people": [
-"Catherine O'Hara"
-],
-"published": "2026-12-11T00:21:58+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Michael Caine, Mike Love, Veruschka, Dolly Parton, Hayden Panettiere, Sam Neill, Catherine O'Hara, and more celebrities died in 2026.",
-"tags": [],
-"title": "Celebrity deaths 2026: Actors, singers and stars we lost this year"
-},
 "b3100810428a": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -61418,6 +61413,29 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel Thanks Trump for His Show Renewal: “Without You, I Would Be at Home Enjoying My Life”"
+},
+"b58500e65477": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "b58500e65477",
+"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/01/GettyImages-1715746564_bdd619-e1767896095349.jpeg?fit=2913%2C1646&quality=89&ssl=1",
+"kind": "article",
+"link": "https://hollywoodlife.com/feature/jennette-mccurdy-boyfriend-5497409/",
+"outlet": "Hollywood Life",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-18T00:23:08+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"iCarly"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jennette's relationship history became a topic of discussion among readers after she published her 2026 novel, 'Half His Age.' Now, she's married!",
+"tags": [],
+"title": "Jennette McCurdy’s Husband & Ex-Boyfriends: The Former ‘iCarly’ Star’s Dating History"
 },
 "b592f2031f89": {
 "channel_kind": "streamer",
@@ -62568,6 +62586,31 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles"
+},
+"b82c62db1f28": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "b82c62db1f28",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/jesse-butt.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/17/jesse-tyler-ferguson-talks-modern-family-group-chat-which-co-star-butt-dials-him/",
+"outlet": "Just Jared",
+"people": [
+"Jesse Tyler Ferguson"
+],
+"published": "2026-12-18T01:54:31+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Modern Family"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jesse Tyler Ferguson is spilling some tea about the Modern Family group chat! The 51-year-old Tony award-winning actor and his...",
+"tags": [
+"Interview"
+],
+"title": "Jesse Tyler Ferguson Talks ‘Modern Family’ Group Chat & Which Co-Star Butt Dials Him"
 },
 "b8379220b251": {
 "first_seen": "2026-12-15T17:08:03+00:00",
@@ -65026,29 +65069,6 @@
 "tags": [],
 "title": "Rob and Michele Reiner’s son Jake denies there was a fight with brother Nick at Conan O’Brien’s party before murders"
 },
-"bf30fda159d3": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "bf30fda159d3",
-"image": "https://variety.com/wp-content/uploads/2026/12/NBC100_-The-Live-Celebration-8_43_07-pm-2026-12-10.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/parks-and-recreation-cast-reunites-nbc-100-lil-sebastian-1236969319/",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-11T01:56:24+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Parks and Recreation"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Pawnee’s most famous miniature horse, Li’l Sebastian, joined the stars of “Parks and Recreation” at NBC100, the live 100th anniversary special on Thursday night.",
-"tags": [
-"Reunion"
-],
-"title": "‘Parks and Recreation’ Cast Reunites With Li’l Sebastian for NBC’s 100th Anniversary: ‘The Greatest Star in NBC History’"
-},
 "bf4ea5642333": {
 "first_seen": "2026-12-16T21:23:46+00:00",
 "id": "bf4ea5642333",
@@ -65613,28 +65633,6 @@
 "summary": "Seth takes a closer look at Trump losing it during a press conference at the G20 Summit, falling asleep during meetings and telling the world leaders assembled there that he doesn't like some of them. Late Night with Seth Meyers.",
 "tags": [],
 "title": "Trump Melts Down, Falls Asleep and Charges for Water at Embarrassing G20 Summit: A Closer Look"
-},
-"c119e238fc15": {
-"first_seen": "2026-12-11T00:30:16+00:00",
-"id": "c119e238fc15",
-"image": "https://deadline.com/wp-content/uploads/2026/12/nbc100-photos-red-carpet.jpg",
-"kind": "article",
-"link": "https://deadline.com/gallery/nbc100-red-carpet-photos/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-11T00:13:30+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"30 Rock",
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "NBC is celebrating 100 years with the special NBC100: The Live Celebration, which will include homages to shows like ER, Family Ties, Parks and Recreation, and more. The special will also feature stars from shows like 30 Rock, Law & Order, The Office, This Is Us, and Saturday Night Live.",
-"tags": [],
-"title": "NBC100 The Live Celebration: Best Of The Red Carpet"
 },
 "c11b1bc9cd68": {
 "first_seen": "2026-12-14T06:16:15+00:00",
@@ -66861,29 +66859,6 @@
 "Upcoming"
 ],
 "title": "Andrew Garfield and Monica Barbaro Stun at the ‘Artificial’ Premiere"
-},
-"c48f21f93f75": {
-"first_seen": "2026-12-11T01:30:13+00:00",
-"id": "c48f21f93f75",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Nick-Cannon-Says-He-and-Ex-Mariah-Carey-Are-Closer-Than-Ever-Weighs-In-on-Reconciliation-raising_the_cannons_n_s1_e1_00_15_53_13_1024_1024RC.jpg",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-addresses-mariah-carey-reconciliation-rumors/",
-"outlet": "Us Weekly",
-"people": [
-"Nick Cannon"
-],
-"published": "2026-12-10T19:26:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Nick Cannon is aware that some fans are shipping him and ex-wife Mariah Carey,  but does he want a reconciliation? “That’s a one of a kind love,” Cannon, 46, said of Carey, 57, during the Thursday, December 10, episode of the Today show while promoting his new Raising the Cannons docuseries.",
-"tags": [
-"Interview"
-],
-"title": "Nick Cannon Says He and Mariah Carey Are 'Closer' Than Ever: '1 of a Kind Love'"
 },
 "c4a89495cf5f": {
 "first_seen": "2026-12-16T20:45:29+00:00",
@@ -68916,27 +68891,6 @@
 "summary": "",
 "tags": [],
 "title": "Are Nick Cannon & Brittany Bell Together? Their Relationship Status, Kids & More"
-},
-"ca5c027618ff": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "ca5c027618ff",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2309275770_616269.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/10/celebrity-news/mindy-kaling-shows-off-dramatic-weight-loss-days-after-glp-1-admission/",
-"outlet": "Page Six",
-"people": [
-"Mindy Kaling"
-],
-"published": "2026-12-11T01:53:44+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The actress turned heads in a plunging black gown days after opening up about the weight-loss medication she credits with transforming her health.",
-"tags": [],
-"title": "Mindy Kaling shows off dramatic weight loss days after GLP-1 admission"
 },
 "ca70fff62cb6": {
 "first_seen": "2026-12-12T20:00:13+00:00",
@@ -73523,27 +73477,6 @@
 "tags": [],
 "title": "Mick Jagger Dons Drag in Shock ‘SNL’ Cameo as the Virgin Mary’s Mother"
 },
-"d62b4b084f62": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "d62b4b084f62",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/11/newbalance.jpg",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/amazon-winter-sale-best-deals/",
-"outlet": "Us Weekly",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-10T19:55:11+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Amazon’s winter sale is here, and it’s giving Us plenty of reasons to refresh our wishlists! We spotted impressive deals on Jennifer Aniston’s go-to sneaker brand and Meghan Markle’s Medicube collagen cream, with savings across fashion, beauty, home and more.",
-"tags": [],
-"title": "Amazon's Winter Sale Is Packed With 91+ Deals Starting at $7"
-},
 "d63f43112933": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -73778,29 +73711,6 @@
 "summary": "",
 "tags": [],
 "title": "Sombr, Hilary Duff, more unite generations at Jingle Ball 2026"
-},
-"d6b9b1d77b19": {
-"first_seen": "2026-12-11T00:30:16+00:00",
-"id": "d6b9b1d77b19",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/jumanji-gala-screening-london.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/10/jack-black-jumps-for-joy-as-he-joins-dwayne-johnson-karen-gillan-kevin-hart-at-jumanji-open-world-gala-screening-in-london/",
-"outlet": "Just Jared",
-"people": [
-"Kevin Hart"
-],
-"published": "2026-12-11T00:15:48+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jack Black is thrilled to be back with his Jumanji co-stars! The 57-year-old actor jumped for joy and did high...",
-"tags": [
-"Casting"
-],
-"title": "Jack Black Jumps for Joy as He Joins Dwayne Johnson, Karen Gillan, & Kevin Hart at ‘Jumanji: Open World’ Gala Screening in London"
 },
 "d6c0ee88415a": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -74183,29 +74093,6 @@
 "summary": "",
 "tags": [],
 "title": "Disney Reportedly Seeks Up to 20% Cut to Jimmy Kimmel’s Show Budget"
-},
-"d7f71bddff9e": {
-"first_seen": "2026-12-11T01:00:16+00:00",
-"id": "d7f71bddff9e",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/melissa-mccarthy-public-lost-their-minds-speculating-about-jonbenet-ramsey-death/",
-"outlet": "TheWrap",
-"people": [
-"Melissa McCarthy"
-],
-"published": "2026-12-11T00:37:07+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The actress plays JonBenét's embattled mother Patsy in the new Netflix series",
-"tags": [
-"Interview"
-],
-"title": "Melissa McCarthy Says the Public ‘Lost Their Minds’ Speculating About JonBenét Ramsey’s Death"
 },
 "d7ff4dbf0d2b": {
 "first_seen": "2026-12-15T15:15:44+00:00",
@@ -75646,29 +75533,6 @@
 ],
 "title": "Nicola Coughlan Reveals How Selena Gomez Helped Her Feel at Ease on ‘Only Murders in the Building’ Set"
 },
-"dbb7d6b1c4b7": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "dbb7d6b1c4b7",
-"image": "https://www.tvline.com/img/gallery/georgie-mandys-first-marriage-star-montana-jordan-unpacks-the-return-of-georgies-ex-girlfriend-could-veronica-be-next/l-intro-1796860492.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2341683/georgie-and-mandys-first-marriage-jana-return-veronica-montana-jordan/",
-"outlet": "TVLine",
-"people": [
-"Montana Jordan"
-],
-"published": "2026-12-11T01:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Georgie & Mandy's First Marriage"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Montana Jordan breaks down the return of Georgie's ex-girlfriend Jana, weighs in on a potential Veronica return, and previews the January 14 midseason premiere.",
-"tags": [],
-"title": "Georgie & Mandy's First Marriage Star Montana Jordan Unpacks The Return Of Georgie's Ex-Girlfriend,  Could Veronica Be Next?"
-},
 "dbd5ec767a81": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "dbd5ec767a81",
@@ -75783,28 +75647,6 @@
 "Casting"
 ],
 "title": "Casting News: The Pitt Star Joins Elisabeth Moss Drama, Miranda Cosgrove To Play Charlie Sheen's Daughter, And More"
-},
-"dc72b4c6f4d8": {
-"first_seen": "2026-12-11T00:00:15+00:00",
-"id": "dc72b4c6f4d8",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-11T051326.194.png?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2243392-ted-danson-nick-offerman-comedy-movie-streaming-free",
-"outlet": "ComingSoon",
-"people": [
-"Nick Offerman",
-"Ted Danson"
-],
-"published": "2026-12-10T23:46:55+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "A critically acclaimed comedy starring Ted Danson and Nick Offerman is now available to stream for free on YouTube. Featuring an ensemble cast, the film explores themes of music, family, and the changes that come with growing up.",
-"tags": [],
-"title": "Ted Danson & Nick Offerman’s Critically-Acclaimed Comedy Movie Is Now Streaming for Free"
 },
 "dc81331695b0": {
 "first_seen": "2026-12-14T18:53:01+00:00",
@@ -79628,6 +79470,26 @@
 "tags": [],
 "title": "Zendaya shares her 'ongoing battle' with Tom Holland"
 },
+"e98de8af8290": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "e98de8af8290",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUmtrUUtuMHQyejhzaVlIQTJVQnFBYVlqck9WVFpNV041SkFrMkFTMm9xU3JVOW51djFzNE9lcTladzBkcGF1Y0RqeVBZT1NkV21PV3o0b1ZxUkxiY1huem80XzR1Y1FHNkdxQU5jWXNCemEydTZ3Vk1rbDZReWxqVQ?oc=5",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-17T23:30:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "NBC Developing Comedy Series ‘Safety First’ From Chelsea Frei, Sierra Ornelas & Denis Leary"
+},
 "e99bd0313b7a": {
 "first_seen": "2026-12-14T14:30:15+00:00",
 "id": "e99bd0313b7a",
@@ -79880,6 +79742,29 @@
 "tags": [],
 "title": "Truth behind rumors Larry David’s daughter is dating comic who played her famous father on ‘Curb Your Enthusiasm’"
 },
+"ea22a1da2d30": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "ea22a1da2d30",
+"image": "https://www.tvline.com/img/gallery/ted-the-animated-series-bosses-talk-bringing-matty-and-susan-into-the-present-day-and-whether-well-see-lori-or-blaire/l-intro-1797452962.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2350099/ted-animated-series-mila-kunis-lori-giorgia-whigham-blaire-return/",
+"outlet": "TVLine",
+"people": [
+"Mila Kunis"
+],
+"published": "2026-12-18T01:03:17+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The Ted: The Animated Series bosses talk about bringing back Scott Grimes and Alanna Ubach, and potential returns for Mila Kunis and Giorgia Whigham.",
+"tags": [
+"Interview"
+],
+"title": "Ted: The Animated Series Bosses Talk Bringing Matty And Susan Into The Present Day,  And Whether We'll See Lori Or Blaire"
+},
 "ea2433623170": {
 "first_seen": "2026-12-16T15:37:42+00:00",
 "id": "ea2433623170",
@@ -79947,25 +79832,6 @@
 "summary": "",
 "tags": [],
 "title": "Nick Cannon makes it a family affair with Mariah Carey's twins at screening"
-},
-"ea535375fa99": {
-"first_seen": "2026-12-11T02:00:15+00:00",
-"id": "ea535375fa99",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/barbara-eden-nbc100-december-2026-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1325643/barbara-eden-i-dream-of-jeannie-red-carpet-nbc100-event/",
-"outlet": "TV Insider",
-"people": [],
-"published": "2026-12-11T01:25:49+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": false,
-"summary": "The beloved sitcom star, 95, stepped out for NBC’s centennial celebration. At 95 years old, Barbara Eden is still working her magic on the red carpet. The beloved I Dream of Jeannie star made a rare red carpet appearance at NBC100: The Live Celebration on Thursday, December 10, at the Dolby Theatre...",
-"tags": [],
-"title": "’I Dream of Jeannie’s Barbara Eden Makes Rare Red Carpet Appearance at NBC100 Event"
 },
 "ea7da3c8d54d": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -85058,6 +84924,28 @@
 "tags": [],
 "title": "Jennifer Aniston"
 },
+"fa3a7fb88ef8": {
+"first_seen": "2026-12-18T02:19:10+00:00",
+"id": "fa3a7fb88ef8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY2EzUzk0TU9GdXlLbWpIaG42d19mYWpmdmw4anNOWFNyVEV0c1Rad1k3enMtbWo2cDhfa0J4MDd6VGVDalluVWpRYS1sTzhmNURhZE8wS2c4MU1XaU1QN2RQSTZRRVJWR2FzdUtlM0s0dmg3SGtma3djQV9TcUVGS0dyOE8?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T19:42:56+00:00",
+"query": "\"Elizabeth Berkley\" OR \"Lark Voorhies\" OR \"Dustin Diamond\" OR \"Ben Savage\" OR \"Danielle Fishel\" OR \"Rider Strong\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Boy Meets World"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Boy Meets World (1993)"
+},
 "fa5675c53f0a": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -86236,31 +86124,6 @@
 "Interview"
 ],
 "title": "Ariana Grande Reveals Intense Rehearsals Left Her in Pain Before Her Tour Launch"
-},
-"fe80607b4209": {
-"first_seen": "2026-12-11T01:00:16+00:00",
-"id": "fe80607b4209",
-"image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309271007.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/news/rainn-wilson-the-office-got-him-out-of-debt-1236971983/",
-"outlet": "Variety",
-"people": [
-"Rainn Wilson"
-],
-"published": "2026-12-11T00:59:39+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "“The Office” star Rainn Wilson says it was thanks to NBC that he managed to pay off his student loans and buy a house. Wilson says that thanks to his salary from the hit show, he was able to pay back $17,000 in student loan debt and buy a house in L.A.’s Van Nuys neighborhood...",
-"tags": [
-"Interview"
-],
-"title": "Rainn Wilson Says ‘The Office’ Got Him Out of $17,000 Debt"
 },
 "fe92626f574d": {
 "first_seen": "2026-12-16T06:30:25+00:00",
