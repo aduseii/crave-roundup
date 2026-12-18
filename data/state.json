@@ -57,11 +57,13 @@
 "b842d9959a10": "2026-12-15T13:33:07+00:00",
 "ba6b5ffa6477": "2026-12-18T19:49:31+00:00",
 "c2d69980e78b": "2026-12-16T16:46:27+00:00",
+"c558642549c5": "2026-12-18T21:20:02+00:00",
 "c569e6fc3a50": "2026-12-18T19:49:32+00:00",
 "c9741282e107": "2026-12-16T10:09:59+00:00",
 "caf5fe6ca977": "2026-12-14T00:01:56+00:00",
 "cfb6321a34d4": "2026-12-18T19:49:32+00:00",
 "d19ddab17711": "2026-12-16T20:14:22+00:00",
+"d41c15acaf7d": "2026-12-18T21:20:02+00:00",
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
 "dd77aef73c8e": "2026-12-18T19:49:32+00:00",
@@ -73,12 +75,12 @@
 "edbea07ba396": "2026-12-17T21:32:39+00:00",
 "ee206fd11dc6": "2026-12-16T20:21:07+00:00",
 "efadfd058904": "2026-12-16T22:38:02+00:00",
-"f2f37e3dfe9e": "2026-12-11T20:30:44+00:00",
 "f3d60c1aeb2f": "2026-12-16T17:33:44+00:00",
 "f4b556dfd27f": "2026-12-18T19:49:32+00:00",
 "f869530610c9": "2026-12-17T19:55:36+00:00",
 "f8a274e74b26": "2026-12-16T16:57:30+00:00",
-"fb9f3aa00265": "2026-12-18T19:49:32+00:00"
+"fb9f3aa00265": "2026-12-18T19:49:32+00:00",
+"fff3fb1a625b": "2026-12-18T21:20:02+00:00"
 },
 "drafts": {
 "009bc9995924": {
@@ -867,12 +869,6 @@
 "model": "gemini-3.8-flash",
 "text": "Mindy Kaling has admitted to losing weight via GLP-1. (via Yahoo News UK)"
 },
-"f2f37e3dfe9e": {
-"at": "2026-12-11T20:31:43+00:00",
-"from_article": true,
-"model": "gemini-flash-latest",
-"text": "“If it’s a Scream Queens scene, I can’t scream. I can’t ****ing hoot and holler all day,” Ariana Grande says on why she was unable to appear in ‘American Horror Story’ Season 13.\n\nShe explained that she did not want to perform “slasher girl” type material while singing on her tour. (via Just Jared)"
-},
 "f2fcd9c91b09": {
 "at": "2026-12-15T06:34:43+00:00",
 "from_article": true,
@@ -1356,7 +1352,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1837,6 +1833,10 @@
 "tmdbperson:joel brooks": {
 "at": "2026-12-17T06:37:20+00:00",
 "u": "https://image.tmdb.org/t/p/w300/202IdzSEDlz3dlqFEWKQvAarCmc.jpg"
+},
+"tmdbperson:joel mchale": {
+"at": "2026-12-18T21:20:02+00:00",
+"u": "https://image.tmdb.org/t/p/w300/jFtqHLCrmGSIJtwdxloO3KM98iC.jpg"
 },
 "tmdbperson:john krasinski": {
 "at": "2026-12-18T19:49:35+00:00",
@@ -4727,6 +4727,27 @@
 ],
 "title": "Tim Baltz, Tom Segura and Luke Wilson to Star in Comedy Series ‘Layover’ From Fox Creator Studios"
 },
+"06016b31957b": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "06016b31957b",
+"image": "https://deadline.com/wp-content/uploads/2026/12/The-Debut.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/",
+"outlet": "Deadline",
+"people": [],
+"published": "2026-12-18T21:15:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Debut, A24’s musical comedy from writer-director-actor Jesse Eisenberg starring Julianne Moore and Paul Giamatti.",
+"tags": [
+"Upcoming"
+],
+"title": "‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes"
+},
 "0627d3b56d41": {
 "channel_kind": "talk",
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -5289,6 +5310,27 @@
 "summary": "",
 "tags": [],
 "title": "Favorite Character from \"New Girl\""
+},
+"077d1f72927b": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "077d1f72927b",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2309292888.jpg?crop=0px%2C365px%2C3724px%2C2105px&resize=1000%2C563&quality=74&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/nick-cannon-mariah-careys-daughter-clarifies-sibling-comment/",
+"outlet": "Us Weekly",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-18T15:00:54+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nick Cannon and Mariah Carey‘s daughter, Monroe, clarified a comment she made that made others think she only acknowledged having one sibling. “Not too long ago, I posted something on my story that everybody took the completely wrong way,” Monroe, 15, explained in Raising the Cannons, which...",
+"tags": [],
+"title": "Nick Cannon, Mariah Carey's Daughter Clarifies Comment About Having 1 Sibling"
 },
 "07879fe60719": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -7306,8 +7348,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8566,29 +8608,6 @@
 "summary": "Selena Gomez has been booked and busy, but that doesn’t mean she’s neglected the holiday season. She’s welcoming the festive time with open arms, posting Christmas tree flicks and a picture of herself wearing one of the coziest pajama sets we’ve seen in a minute.",
 "tags": [],
 "title": "Selena Gomez Wore the Dreamiest Holiday PJs,  Grab Her Exact Print While It's Still in Stock"
-},
-"10e3e6ccd024": {
-"first_seen": "2026-12-11T20:30:15+00:00",
-"id": "10e3e6ccd024",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/copy-of-collider-template-2026-12-11t131204-520.jpg",
-"kind": "article",
-"link": "https://collider.com/ghosts-season-6-richie-moriarty-pete-possession/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-11T20:25:16+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ghosts"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "In an exclusive interview, Ghosts star Richie Moriarty explains Pete’s Season 6 transformation and the Christmas special’s wild possession.",
-"tags": [
-"Interview"
-],
-"title": "‘Ghosts’ Just Changed Pete Forever, Richie Moriarty Explains How"
 },
 "10ffaa7c2c47": {
 "first_seen": "2026-12-17T02:53:35+00:00",
@@ -10863,6 +10882,25 @@
 "tags": [],
 "title": "Robert De Niro Embodies ‘Taxi Driver’ for Method Acting ‘SNL’ Monologue"
 },
+"177cb57f84c8": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "177cb57f84c8",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/tcdrupo_zx062.jpg",
+"kind": "article",
+"link": "https://screenrant.com/eastbound-and-down-netflix-number-1-sitcom-replacement-for-running-point/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-18T20:30:18+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Running Point won't be back for new episodes until 2028, but Netflix has the perfect sports comedy replacement in the meantime: Eastbound & Down.",
+"tags": [],
+"title": "Netflix's New #1 Sitcom Fills The Void Left By Running Point"
+},
 "177e7100ce32": {
 "channel_kind": "talk",
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -11211,7 +11249,7 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-18T09:00:55+00:00",
+"published": "2026-12-18T08:36:59+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -11573,7 +11611,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "Over a week after starting deliberations, a Los Angles jury has found former Scrubs producer Eric Weinberg guilty of multiple rape and sexual crimes claims. However, with the partially logjamed jurors spending more time behind closed doors early Friday the verdict is not all together clear cut.",
+"summary": "Over a week after starting deliberations, a Los Angeles jury has found former Scrubs producer Eric Weinberg guilty of multiple rape and sexual crimes claims. However, with the partially logjammed jurors spending more time behind closed doors early Friday the verdict is not all together clear cut.",
 "tags": [],
 "title": "Guilty!: ‘Scrubs’ Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict"
 },
@@ -14087,6 +14125,27 @@
 "tags": [],
 "title": "Charlie Sheen's Daughter Sami Becomes the First Legal 'Sheen' in Family History"
 },
+"204ec986aecc": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "204ec986aecc",
+"image": "https://ew.com/thmb/WvkK429XhNz_xFUZjZRjedoolfM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Eric-Weinberg47-05212024-33eca57c00024d8e9cccddb85901c6e1.jpg",
+"kind": "article",
+"link": "https://ew.com/scrubs-producer-eric-weinberg-found-guilty-in-sexual-assault-trial-12358694",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-18T20:41:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Weinberg is a five-time Emmy nominee who also worked on “Californication” and “Politically Incorrect.”",
+"tags": [],
+"title": "“Scrubs” producer Eric Weinberg found guilty in rape and sexual assault trial"
+},
 "2054a073fe71": {
 "first_seen": "2026-12-14T02:23:36+00:00",
 "id": "2054a073fe71",
@@ -15865,7 +15924,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-18T15:15:21+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23120,7 +23179,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T09:03:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24427,6 +24486,28 @@
 "Interview"
 ],
 "title": "Only Murders In the Building: Official Podcast | Episode 3: The Hothouse Flower"
+},
+"44e2da155207": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "44e2da155207",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZTlxUUVkRjlNV2QxRnVzOTJQYk95UWZOakxkTWtuX05xRElkOVhsd2tseVV3Ym5Fd0pNNFlhdDVIaWViSmlOUnlRYVdObFlnSXdQengxSWVuS2VocmprRGQ3LVd2dnM4RldoTThHQUQ1S3dTWU9TaHlPdkhUNmtnRkI4R3owdm1McHhsdUJEZzVKRVJpbk9FTW9jSVotZVRVWkVka1dUVW5ZbWNz?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-18T16:13:05+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The 2004 10-Second 'SNL' Disaster That Made a Pop Star a Live TV Legend"
 },
 "44e8e9b063cb": {
 "first_seen": "2026-12-17T08:13:35+00:00",
@@ -25981,7 +26062,7 @@
 "48fdd4e6dfaa": {
 "first_seen": "2026-12-18T20:07:32+00:00",
 "id": "48fdd4e6dfaa",
-"image": "https://deadline.com/wp-content/uploads/2025/03/matt-stone-and-trey-parker-and-kendrick-lamar.jpg",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Trey-Parker-Matt-stone-and-Kendrick-Lamar-and-Dave-Free.jpg",
 "kind": "article",
 "link": "https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/",
 "outlet": "Deadline",
@@ -25996,7 +26077,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "EXCLUSIVE: The upcoming untitled film from Matt Stone, Trey Parker and Kendrick Lamar has hit another bump in the road as sources tell Deadline Kendrick Lamar and David Free’s production banner pgLang is no longer involved in the development of the project.",
+"summary": "EXCLUSIVE: The upcoming untitled film from Matt Stone, Trey Parker and Kendrick Lamar has hit another bump in the road as sources tell Deadline Kendrick Lamar and Dave Free’s production banner pgLang is no longer involved in the development of the project.",
 "tags": [],
 "title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount"
 },
@@ -28312,25 +28393,6 @@
 "Interview"
 ],
 "title": "Christina Applegate Explains Why She’s ‘Screaming in Pain’ Every Day After MS Misdiagnosis"
-},
-"4f3666d344cf": {
-"first_seen": "2026-12-11T20:30:15+00:00",
-"id": "4f3666d344cf",
-"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F11%2FBad-Day-2026.jpg?quality%3D90%26strip%3Dall",
-"kind": "article",
-"link": "https://decider.com/2026/12/11/bad-day-netflix-review/",
-"outlet": "Decider",
-"people": [],
-"published": "2026-12-11T20:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Diaz plays the world’s most put-upon mom in this (possibly accidental) riff on ‘Falling Down.’",
-"tags": [],
-"title": "Stream It Or Skip It: ‘Bad Day’ on Netflix, a family action-comedy starring Cameron Diaz"
 },
 "4f4157b8b39c": {
 "first_seen": "2026-12-17T11:55:53+00:00",
@@ -32532,8 +32594,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T10:47:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34733,6 +34795,28 @@
 "tags": [],
 "title": "‘Cheers’ Cast Then & Now: See Photos of Ted Danson & More"
 },
+"62d5a2c28e0a": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "62d5a2c28e0a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTFVBWmtwTkJrSDFfQ09qaGphMWZsZ1UyODU2NUF5OHR1b2I5eDF6MmxiT241R3lBSmdFR3ZselRUM0N1Y3RCcFRFR1Bfbk1UMW9ITlphakdtaTRGS3U0WGwzVTRlUXZrbUxtTXdLSXNMRmdsZ3N3eFUxVkJtRnRXWnpKa2dOV2duZE5SbkdNTFdRdw?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-18T17:14:33+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Happy Days"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ron Howard on Why 'Happy Days' Episode 'Jump the Shark' is Considered the Worst"
+},
 "62f5a3f426f6": {
 "first_seen": "2026-12-18T02:45:03+00:00",
 "id": "62f5a3f426f6",
@@ -35897,6 +35981,28 @@
 "Cancel/End"
 ],
 "title": "‘Leanne’ Canceled at Netflix, Could Move to CBS"
+},
+"66c3205c927b": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "66c3205c927b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWtwOFVlVmRXVnkzaUFQOHhnM05fLWpoZVdLYlgtZlJUTXFFY2doMTZva215SGJfLXhTMGxHaGNwMkVuVkppMUxwTzY1eWJDY3ZrQ3pBd29WVzdZMEtCU1VPMmdZX0NJdmNNbF9EOE1JQVBad3F4Ny1BRXFnR2NCMVhXNGVXQlh5OGl3?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2026-12-18T20:19:05+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Hosts SNL : Five Storylines to Watch (S52 E9)"
 },
 "66cb7d0a15db": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -40114,6 +40220,30 @@
 "tags": [],
 "title": "Will Smith’s Bad Boys 5 Officially Dead on Arrival After Joe Carnahan’s AI Usage"
 },
+"7388211f54fe": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "7388211f54fe",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVDJJLUt2YmowUjlrY2FQalRFek9EUENGR01ZWHltTk03eTJUQ01nWXhfSWZrZjE3aFNSSThVWmk4OGcyXzBFODg2RW5iQmdYMzZ2elZsWFdVRU1ZOTRPOXNTeFJON2VLV1BLSDVZM3A1NU5LcHh3dUFmZ3dXUWRiOU9XblFjb1VqQWR6a3U5U1dYZDhGN0FHSw?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-18T17:35:47+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Eddie Murphy is starring in his first TV series since leaving 'SNL' more than 40 years ago."
+},
 "73a3f0a3e48d": {
 "first_seen": "2026-12-17T20:08:38+00:00",
 "id": "73a3f0a3e48d",
@@ -42586,27 +42716,6 @@
 "tags": [],
 "title": "Paul Rudd’s 8-Part Netflix Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge"
 },
-"7c07a7b36900": {
-"first_seen": "2026-12-11T20:30:15+00:00",
-"id": "7c07a7b36900",
-"image": "",
-"kind": "article",
-"link": "https://www.indiewire.com/features/interviews/lily-tomlin-george-schlatter-laugh-in-snl-donald-trump-1235235821/",
-"outlet": "IndieWire",
-"people": [],
-"published": "2026-12-11T20:05:54+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"Sock It to Me\" explores a sketch comedy show that revolutionized comedy.",
-"tags": [],
-"title": "Lily Tomlin and George Schlatter on the Legacy of ‘Laugh-In,’ ‘SNL,’ and Donald Trump"
-},
 "7c1726207c83": {
 "first_seen": "2026-12-14T19:13:34+00:00",
 "id": "7c1726207c83",
@@ -44790,28 +44899,6 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie"
-},
-"829af0d545f1": {
-"first_seen": "2026-12-11T21:00:16+00:00",
-"id": "829af0d545f1",
-"image": "https://deadline.com/wp-content/uploads/2026/12/dario-amodei-jane-wickline-snl.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/anthropic-dario-amodei-snl-jane-wickline-impersonation-1237248651/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-11T20:57:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live",
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Anthropic CEO Dario Amodei might not like his Saturday Night Live impersonation, but he thinks any public figure is “fair game” for satire. The A.I. researcher and entrepreneur was named Person of the Year by Time magazine and suggested other tech bros get thicker skin when they see parodies of...",
-"tags": [],
-"title": "Anthropic’s Dario Amodei On ‘SNL’s Jane Wickline Impersonation: “If You’re A Public Figure, You’re Fair Game”"
 },
 "82a08fa78e35": {
 "first_seen": "2026-12-15T13:23:33+00:00",
@@ -47648,6 +47735,26 @@
 ],
 "title": "Mindy Kaling's Before-And-After Photos Go Viral As Fans Speculate About 'Cosmetic Procedures' After She Admits To Taking GLP-1: 'No Way That's Her'"
 },
+"8b3718b527a2": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "8b3718b527a2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-18T20:01:29+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sitcom"
+},
 "8b45d4cdf2a6": {
 "first_seen": "2026-12-15T19:23:28+00:00",
 "id": "8b45d4cdf2a6",
@@ -49163,27 +49270,6 @@
 "summary": "",
 "tags": [],
 "title": "Sydney Sweeney & Scooter Braun Recreate Iconic Fuller House Intro in Viral Video"
-},
-"8fe3cb293da6": {
-"first_seen": "2026-12-11T21:00:16+00:00",
-"id": "8fe3cb293da6",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/Deepesh-personal-1200-_-675-2026-12-12T015816.109.png?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2244072-avengers-doomsday-kelsey-grammer-backlash-viral-second-job-comments",
-"outlet": "ComingSoon",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-11T20:44:35+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Avengers: Doomsday star Kelsey Grammer has responded to the online debate surrounding his recent remarks on financial struggles in the United States. The actor previously drew widespread criticism on social media after telling Americans concerned about the cost of living to “get a second job.”...",
-"tags": [],
-"title": "Avengers: Doomsday’s Kelsey Grammer Reacts to Backlash Over Viral ‘Get a Second Job’ Comments"
 },
 "8feeb1c49a6c": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -54010,6 +54096,28 @@
 "tags": [],
 "title": "‘South Park’ Fires ‘America,’ Reverts to Original Name as “Part of Skydance’s $6B Cuts”"
 },
+"9cef86b06d82": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "9cef86b06d82",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoVkRRblNUVzloLWNyaXk3MEs3Mlo3Z3hqakc0OHA5Nl9QejJLak1VMWt3V1Rael9IUXh4S2pCWTdKWUxWQkMyX0Yxal9TTTRYcXFTYWdPZXAzTGo4azJaMQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T19:36:39+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Big Bang Theory Creator’s Netflix Sitcom Canceled After 2 Seasons, But There’s A Catch"
+},
 "9cf9aa33b7ef": {
 "first_seen": "2026-12-16T05:34:25+00:00",
 "id": "9cf9aa33b7ef",
@@ -54059,8 +54167,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-18T02:43:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -62557,7 +62665,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65195,8 +65303,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T19:28:04+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65744,27 +65852,6 @@
 "summary": "",
 "tags": [],
 "title": "With Rob Lowe Out of the Running, Who Should Replace Charlie Sheen?"
-},
-"c1fc1c433617": {
-"first_seen": "2026-12-11T20:30:15+00:00",
-"id": "c1fc1c433617",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FCT-WP-Thumb.jpg?quality%3D90%26strip%3Dall",
-"kind": "article",
-"link": "https://pagesix.com/video/the-best-looks-from-dune-part-3-press-tour-zendaya-florence-pugh-anya-taylor-joy-and-more/",
-"outlet": "Page Six",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-11T20:08:30+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The stylish stars of “Dune” pulled out all the stops for the film trilogy’s final chapter. On this episode of “Currently Trending” Page Six Style & Shopping Director Elana Fishman is breaking down all the best looks from the “Dune: Part Three” press tour.",
-"tags": [],
-"title": "The best looks from the ‘Dune: Part 3’ press tour: Zendaya, Florence Pugh, Anya Taylor-Joy and more"
 },
 "c20646791f73": {
 "first_seen": "2026-12-15T10:50:08+00:00",
@@ -66718,6 +66805,30 @@
 "Interview"
 ],
 "title": "Savannah Chrisley Hints at Family Estrangement With Chase Following SURPRISE Baby & Marriage Reveal"
+},
+"c558642549c5": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "c558642549c5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-18T20:50:00+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Arrest"
+],
+"title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
 },
 "c569e6fc3a50": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -67964,6 +68075,29 @@
 "summary": "",
 "tags": [],
 "title": "Anthropic CEO Dario Amodei Criticizes ‘SNL’ Impression, but Understands Tech Billionaires Are 'Fair Game'"
+},
+"c8a782d9928d": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "c8a782d9928d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0JyWllWU1dnWDk4dEI2RTg5dGtELTVPelA0Nm1YUkJwQ0FER0xfSmxQbmE1VHRwOUNoaTVacGVzMk5iQ3NCb2tvdjBfM2NmU1Yxdm1XMHpac3d5Z1F6a2pUN3dhN0ZXc0pOYnh4S0swRFhqZUFrTWNKbTYwdnMzZ0QzYkdrLUJnbnI4aUQ4cUpvd2hRQjlLVzU5WTVFZDJnNkE?oc=5",
+"outlet": "Deadline",
+"people": [
+"Trey Parker",
+"Matt Stone"
+],
+"published": "2026-12-18T20:00:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount"
 },
 "c8c207ee663e": {
 "first_seen": "2026-12-16T21:23:46+00:00",
@@ -69837,7 +69971,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T09:53:33+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72043,6 +72177,29 @@
 "summary": "'Heroes' stars Masi Oka, Jack Coleman and Adrian Pasdar mourn their late co-star, Hayden Panettiere, while chatting with ET's Cassie DiLaura on the red carpet at 'NBC100: The Live Celebration,' airing Thursday, Dec.",
 "tags": [],
 "title": "'Heroes' Cast Mourns Hayden Panettiere as They Reunite for NBC 100 (Exclusive)"
+},
+"d41c15acaf7d": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "d41c15acaf7d",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Frobert-maschio-attends-premiere-abc-152592436.jpg?w%3D1024",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/18/celebrity-news/scrubs-actor-robert-maschio-arrested-on-suspicion-of-domestic-violence/",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-18T20:50:03+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "The actor is best known for playing Dr. Todd \"The Todd\" Quinlan on the medical sitcom.",
+"tags": [
+"Arrest"
+],
+"title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
 },
 "d41e473114a4": {
 "first_seen": "2026-12-13T16:00:17+00:00",
@@ -81568,29 +81725,6 @@
 "tags": [],
 "title": "Stephen Colbert Takes The Colbert Questionert - PART FOUR"
 },
-"f2f37e3dfe9e": {
-"first_seen": "2026-12-11T20:30:15+00:00",
-"id": "f2f37e3dfe9e",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/ariana-grande-ryan-murphy.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/11/ariana-grande-american-horror-story-exit/",
-"outlet": "Just Jared",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-11T19:58:05+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Ariana Grande‘s The Eternal Sunshine Diaries: The Making of the Tour was released on Peacock, and a moment from the...",
-"tags": [
-"Exit"
-],
-"title": "Ariana Grande Shares New Detail About Her ‘American Horror Story’ Exit: Why It Didn’t Work Out"
-},
 "f2fcd9c91b09": {
 "first_seen": "2026-12-15T00:16:13+00:00",
 "id": "f2fcd9c91b09",
@@ -82976,6 +83110,30 @@
 "tags": [],
 "title": "Jason Momoa Literally Rings In the Holidays With Jimmy Fallon and Fans Are Thirsting"
 },
+"f63df340fc98": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "f63df340fc98",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lNWV2WmM2Z1ZLaE5jZnFmaWM5UjFlWkxOSlhCTUVaTUR0SlNoR3RaSEE5ZWRVOXZWSVZBdDNGWHNTbWh1Qy16WE1DZW02S0dMX2R1NmlyaG5yTUNtVFJaU1ZlZlo1REZ1UVFGX2k3cEJYR1hmUG1rRWxB?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-18T19:31:53+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Late Night with Seth Meyers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Charli XCX Brings Erdem’s Eerie Glamour to ‘Late Night With Seth Meyers’ in a Sheer Minidress"
+},
 "f6583e1010c4": {
 "first_seen": "2026-12-16T14:41:02+00:00",
 "id": "f6583e1010c4",
@@ -84278,6 +84436,27 @@
 "summary": "",
 "tags": [],
 "title": "Michael McIntyre set to bring new material to Southampton"
+},
+"fade3db56220": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "fade3db56220",
+"image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2152478804.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/patti-lupone-brad-garrett-jo-koy-the-resurrection-club-1237254583/",
+"outlet": "Deadline TV",
+"people": [],
+"published": "2026-12-18T20:13:56+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Everybody Loves Raymond"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "EXCLUSIVE: The Resurrection Club, a fantasy adventure series for free streamer The Network, is rounding out its cast with more stars. Patti LuPone (Palme Royale), Brad Garrett (Everybody Loves Raymond), Jo Koy (Easter Sunday), Kelli O’Hara (The Gilded Age) and Dagmara Dominczyk (Tony) have joined...",
+"tags": [],
+"title": "Patti LuPone, Brad Garrett & Jo Koy Join The Network’s ‘The Resurrection Club’"
 },
 "fae3c8c83bb6": {
 "first_seen": "2026-12-18T15:29:52+00:00",
@@ -85798,6 +85977,33 @@
 "summary": "",
 "tags": [],
 "title": "Jenna Ortega’s New R-Rated Crime Thriller Removed From 490 Theaters"
+},
+"fff3fb1a625b": {
+"first_seen": "2026-12-18T21:19:29+00:00",
+"id": "fff3fb1a625b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2sxRnFwRHpZYlNJVXZTZ3NZdGJQUWUzenl6enlqWnVxdXR3MEw5MTZxLWlSdk5HaEJfLUpYQ3VPczE3VHlfc0V1STJDdFVNZDdhS1RNZmpZakZBRTR2Ynh5dk13LTEwazBNZGItWXA3MGtDM2dnbzdENENaSlB4SGZ0RGQ4dDJBbkxDS1QxZjJNc3gtQ0xTb3N2VU5DSnRpd3ZuQl9qcEV3MXhiaDROSXY2N0psRGc?oc=5",
+"outlet": "Variety",
+"people": [
+"Trey Parker",
+"Matt Stone"
+],
+"published": "2026-12-18T21:03:00+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Kendrick Lamar Exits Movie From 'South Park's Trey Parker & Matt Stone"
 },
 "fff979da585b": {
 "first_seen": "2026-12-16T04:30:03+00:00",
