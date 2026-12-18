@@ -1346,7 +1346,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -13355,7 +13355,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T03:45:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33163,7 +33163,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T18:11:56+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36413,7 +36413,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T09:14:26+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39434,8 +39434,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-18T21:30:41+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -48478,7 +48478,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T01:44:00+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48564,7 +48564,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-17T23:45:00+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48684,6 +48684,30 @@
 "summary": "",
 "tags": [],
 "title": "SNL cold open: Pete Hegseth sobs over impeachment fears at White House holiday party"
+},
+"8cefb4c4bc0b": {
+"first_seen": "2026-12-18T23:21:25+00:00",
+"id": "8cefb4c4bc0b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXZfRzZyYlVJRzBsS252OFpzOFZjQzFVTUZ1RS1FYm8xa05UTTJfWlljeUpUQ0JqR3RfR3dScEltUG5zUUpFRU1NR1JXcjF5OTZsdm1DSDBidHY0S3dVZkF2UWxhRWVGb1k4MzBGWkZzak5mTlRLTl9xNzFZYXhoekZPZHpjRm02Skl0TElwdFJNNy1sQUpFdV82NHM4Z2FOZG1RTHBTRXpJbWpReUE?oc=5",
+"outlet": "E! News",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-18T21:31:00+00:00",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Will Smith Reveals Where He Stands With Jada Pinkett Smith 3 Years After Separation Reveal"
 },
 "8cf92e42ac66": {
 "first_seen": "2026-12-13T21:07:59+00:00",
@@ -49615,8 +49639,8 @@
 "outlet": "ComingSoon.net",
 "people": [],
 "published": "2026-12-18T16:52:16+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54511,8 +54535,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T19:36:39+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61436,8 +61460,8 @@
 "Chuck Lorre"
 ],
 "published": "2026-12-18T17:19:38+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62581,8 +62605,8 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T17:59:53+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63586,8 +63610,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-18T17:12:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
