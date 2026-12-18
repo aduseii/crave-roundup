@@ -1345,7 +1345,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1742,6 +1742,10 @@
 "tmdbperson:gillian jacobs": {
 "at": "2026-12-16T19:05:15+00:00",
 "u": "https://image.tmdb.org/t/p/w300/tKpXn260glPElCKlFekKAACNWYn.jpg"
+},
+"tmdbperson:greg davies": {
+"at": "2026-12-18T23:14:12+00:00",
+"u": "https://image.tmdb.org/t/p/w300/fjpb97YWHZKgPx6BmbiPYd1nWa7.jpg"
 },
 "tmdbperson:greg hemphill": {
 "at": "2026-12-14T06:42:27+00:00",
@@ -11271,8 +11275,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T08:36:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24123,6 +24127,30 @@
 "summary": "",
 "tags": [],
 "title": "NBC100 Crops Bill Cosby Out Of 'The Cosby Show' Cast Photo"
+},
+"430f009a5a13": {
+"first_seen": "2026-12-18T23:13:41+00:00",
+"id": "430f009a5a13",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGtTbjNSMml5WWwxeDBmbHJIUkRsVFh1NVNCczRXTGtNaUhZb2g0bllEZjhmU2w2Z0xKc3ltSHpsalo2NUs5T0lrdVY4NTJyZzdwNE0tUmcybWc2c254WU44SXYtSURvU1pXTXJpUkxBSGRHNURuaTAyUWJNQXpjQUlkVlRvSkNvM29iajE3Z05pdkY5VFlmVkpQZmdUM3lvaHVHcU5tNjRjMm9hRGc?oc=5",
+"outlet": "Billboard",
+"people": [],
+"published": "2026-12-18T22:45:59+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Kendrick Lamar & Dave Free Exit as Producers of Movie With ‘South Park’ Creators After Years of Delays"
 },
 "4310c7935001": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -47980,7 +48008,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "1970-01-01T00:00:00+00:00",
+"published": "2026-12-18T22:03:13+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -51893,6 +51921,31 @@
 "summary": "",
 "tags": [],
 "title": "Inside Late Night: Marc Liepis on the Trials of Being SNL’s Publicist"
+},
+"95d59f652ddd": {
+"first_seen": "2026-12-18T23:13:41+00:00",
+"id": "95d59f652ddd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqNVg1anpGSm02azF4aGlEVE4ySml0STc5VHJiQ19hVnEwbVFLMmZKakFwY1FKazZpdU9LQ1BwbWtnUkNhc0xEX1FuZFdaZXI3dFQtRWp1dUhId0ExeUp1RGhlVVZqUQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Trey Parker",
+"Matt Stone"
+],
+"published": "2026-12-18T21:26:03+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone"
 },
 "95f686a4b5a6": {
 "first_seen": "2026-12-17T13:53:19+00:00",
@@ -58554,8 +58607,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T07:58:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65092,6 +65145,28 @@
 "tags": [],
 "title": "Zendaya Goes Braless in a Futuristic Cage Dress With a Corset Bodice During a Night Out in London"
 },
+"beece89e3c7e": {
+"first_seen": "2026-12-18T23:13:41+00:00",
+"id": "beece89e3c7e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1EbE00bG9xdDlXRkRiZVBTU2M3M0Z5ZXQyZkx0aHFvX2Y3VzZmbnd2S1FyMEZSMy1Rek9iNkljUFhQbHVzVXNtNFJjVDA4NFdnWlB0WTBsRnNJVm9SMGRzTGFvNjZ5RHVGbk9nV1FSQWxnQTc2NjBqdzVR?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Greg Davies"
+],
+"published": "2026-12-18T22:11:36+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Greg Davies to return as Mr Gilbert in new Inbetweeners movie on Netflix"
+},
 "bf003b6e8865": {
 "first_seen": "2026-12-14T22:15:41+00:00",
 "id": "bf003b6e8865",
@@ -68378,8 +68453,8 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -78666,7 +78741,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T13:30:18+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -79060,8 +79135,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-17T23:30:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81466,6 +81541,31 @@
 "summary": "",
 "tags": [],
 "title": "Book Meets World: A look into the 90s sitcom"
+},
+"f0a92ad919d9": {
+"first_seen": "2026-12-18T23:13:41+00:00",
+"id": "f0a92ad919d9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iekFKV2RHbEFuSTBSS1RubXpvWEgyQ0xYUWVLS0tBT2pQYzg1UFFXcFkwRmt5b0dyNzVZMnl6TUdpd1VqbkQxUjQ5TGdKZnVnT09oTS05dVAtdkhJSlRuVkIxQ2pyeG1BTmc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Trey Parker",
+"Matt Stone"
+],
+"published": "2026-12-18T22:28:07+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone"
 },
 "f0acad55676e": {
 "first_seen": "2026-12-12T06:30:13+00:00",
@@ -86398,7 +86498,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:03:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
