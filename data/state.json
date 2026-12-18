@@ -1396,7 +1396,7 @@
 "time": "2026-12-18T08:29:09+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2117,6 +2117,10 @@
 "tmdbperson:robert lindsay": {
 "at": "2026-12-13T06:37:58+00:00",
 "u": "https://image.tmdb.org/t/p/w300/7BRYggQuwUVfs3ncuVTcw7QgaDw.jpg"
+},
+"tmdbperson:robert webb": {
+"at": "2026-12-18T13:29:07+00:00",
+"u": "https://image.tmdb.org/t/p/w300/5JORWTd5gT1tQmPsRC36mDeiOOd.jpg"
 },
 "tmdbperson:sabrina carpenter": {
 "at": "2026-12-14T03:30:43+00:00",
@@ -11197,8 +11201,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T08:55:40+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24263,8 +24267,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-17T21:37:30+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38964,6 +38968,28 @@
 "Interview"
 ],
 "title": "Only Murders' Steve Martin And Martin Freeman Talk Battle Of The Brazzoses,  Plus, Martin Short And Showrunner Unpack Oliver Twist"
+},
+"731e5c51cab7": {
+"first_seen": "2026-12-18T13:28:30+00:00",
+"id": "731e5c51cab7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEtvaFZTSTRVRnhLMlIxVDZzS2dtRWZYSmtZMzRzSXdLa1Bpb2MxTFJmdUx4ZE83dU9HWVBIVENZT2hxWEFPNFZQQm1IUTZ4cTMtWjVURl9ocmZxM2dnU2dDaE5sMmxBWEJ6NnloOTNfOGE1TzI2dk1ZLW5sdUFGc0FJSQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Robert Webb"
+],
+"published": "2026-12-18T04:42:06+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Robert Webb"
 },
 "732a92ffbbeb": {
 "channel_kind": "streamer",
@@ -56793,8 +56819,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T07:21:37+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
