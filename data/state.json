@@ -1396,7 +1396,7 @@
 "time": "2026-12-18T08:29:09+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2457,6 +2457,10 @@
 "tmdbtv:i'm alan partridge": {
 "at": "2026-12-16T06:40:13+00:00",
 "u": "https://image.tmdb.org/t/p/w780/8zMRVkDWcVDIdjEeMza9vqrujuY.jpg"
+},
+"tmdbtv:icarly": {
+"at": "2026-12-18T13:37:01+00:00",
+"u": "https://image.tmdb.org/t/p/w780/u3rph1KVUOKbOtrPIgCb27H08Fy.jpg"
 },
 "tmdbtv:jimmy kimmel live": {
 "at": "2026-12-14T07:26:24+00:00",
@@ -13170,7 +13174,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T03:45:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -30414,8 +30418,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35324,6 +35328,30 @@
 "Interview"
 ],
 "title": "Jimmy Fallon Admits Justin Timberlake’s Documentary Revealed Things Even He Didn’t Know About His Best Friend"
+},
+"66d551d769b9": {
+"first_seen": "2026-12-18T13:36:27+00:00",
+"id": "66d551d769b9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPenZ4U096VWIyZFdmc0wxd1NDVlNJNmpoNjhCM0YzTFdINktxRkZzY2hDTVhWQ2sxZ0pUUkdrWFR2aXpCZHhHNUVFUjRpd1pFYUg5c1ZwMm0zM1JET3pLdW8tc2RYMlZHZDJVNHNtU3hGRlRDSzk4NU9TX0xlZWh4VU15QkFaRFM4bi1tbHZwQlo1amxXTmJHcEg1WGdSR0lxTEE?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-18T09:14:26+00:00",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"iCarly"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘iCarly’ Alum Jennette McCurdy Quietly Marries Longtime Partner Ari Katcher: Reports"
 },
 "66ea5dbd24f4": {
 "channel_kind": "outlet",
@@ -47087,7 +47115,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-17T23:45:00+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49306,7 +49334,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-17T22:36:00+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59629,7 +59657,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-17T20:35:33+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61953,8 +61981,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:16:01+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
