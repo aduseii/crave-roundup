@@ -1427,7 +1427,7 @@
 "time": "2026-12-17T19:52:40+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2421,6 +2421,10 @@
 "at": "2026-12-15T06:36:29+00:00",
 "u": "https://image.tmdb.org/t/p/w500/SWUELIz7LsG2VsYpeNow1MfAYa.jpg"
 },
+"tmdbtv:derry girls": {
+"at": "2026-12-18T02:37:50+00:00",
+"u": "https://image.tmdb.org/t/p/w780/nQyQ4c8DUvXra1LDWnNfV9QJluD.jpg"
+},
 "tmdbtv:designing women": {
 "at": "2026-12-13T20:24:23+00:00",
 "u": "https://image.tmdb.org/t/p/w780/n2g2XEvPYKpbo7MXvV6AoCG5OkA.jpg"
@@ -3157,8 +3161,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T05:37:46+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -7602,7 +7606,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T15:09:02+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -14082,7 +14086,7 @@
 "outlet": "Gold Derby",
 "people": [],
 "published": "2026-12-17T17:00:00+00:00",
-"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22762,6 +22766,30 @@
 "tags": [],
 "title": "“We face that tragedy as a family”: Rob Lowe breaks silence on brother Chad’s 13-year-old daughter’s death"
 },
+"3d0999a2dfe3": {
+"first_seen": "2026-12-18T02:37:19+00:00",
+"id": "3d0999a2dfe3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CZzZJSWJDUU9YaGdueUlCWS1kcTFxNmFGN29wa0VMcXN6dnhqMC1oREhsU2VKTWZSa1FuWU5PbEdiVTFadVlHRVVvckVCYkJzR0h4RjdNdjJELXlTY2xiTzlkWklGdw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T01:15:43+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Ted: The Animated Series Bosses Weigh In On Potential Family Guy Crossover,  And Why The Baby Doesn't Talk"
+},
 "3d0cdea1d7c7": {
 "first_seen": "2026-12-16T19:57:54+00:00",
 "id": "3d0cdea1d7c7",
@@ -25187,7 +25215,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T14:24:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31356,8 +31384,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33041,6 +33069,28 @@
 "summary": "Every episode of \"The Late Show\" is special, so Stephen Colbert thought it would be best to begin his series finale with a regular monologue focused on the national conversation, free from forced celebrity cameos.",
 "tags": [],
 "title": "There's Nothing Special About Stephen Colbert's Final Monologue At \"The Late Show\""
+},
+"5c1bb060d37b": {
+"first_seen": "2026-12-18T02:37:19+00:00",
+"id": "5c1bb060d37b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbTJOOEs1UHIwazB0bTJlSGJabWdOd3UyenlvRXM4VUtNbzdmdjJMcVFZbUZuSlQtSnp6RFlRSVFXNTFZeGtQT0lwMzRkNmhQSGdqNGpkeGwtdjJ4cExZd08xNFBPR0xsUFNITHNHbG1wMm5EWTVNZ2NnWFp2NnR6RElDamYtbUtM?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T08:37:38+00:00",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Derry Girls"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Favorite 'Derry Girls' Main Character"
 },
 "5c1e6c46ea61": {
 "first_seen": "2026-12-15T13:05:27+00:00",
@@ -35494,7 +35544,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T15:59:17+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38817,8 +38867,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T11:39:05+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47198,7 +47248,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T08:00:57+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47811,8 +47861,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T19:20:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -51268,8 +51318,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T06:34:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53382,6 +53432,28 @@
 "tags": [],
 "title": "Why Lisa Robin Kelly's Laurie Forman Was Recast In That '70s Show"
 },
+"9acf0f07a7ef": {
+"first_seen": "2026-12-18T02:37:19+00:00",
+"id": "9acf0f07a7ef",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBWQ1B5QU9yemkxNDJ5YmZuTENPLWpwQlpTMlRWUi01bzZWYVNIYW9XNU11YVR1UHNDZ0puSUM1cjAxS0t0ZXBaeUJNbVM?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [],
+"published": "2026-12-17T21:55:50+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'The Simpsons' debuted on this day in 1989"
+},
 "9adb93bb665a": {
 "first_seen": "2026-12-11T17:30:15+00:00",
 "id": "9adb93bb665a",
@@ -53779,6 +53851,28 @@
 "summary": "",
 "tags": [],
 "title": "Tina Fey, Amy Poehler & More NBC Stars Reunite for 100th Anniversary Celebration, See the Photos!"
+},
+"9c4329de197f": {
+"first_seen": "2026-12-18T02:37:19+00:00",
+"id": "9c4329de197f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wNTh2bW55LUU5Mi1OcG95d1RrZjMzZllFNGJMRDF1MEZCOEhreEIxMkoyZXJQSkMxb2JwSDI1dDVjb25uNTdMeERKSkprMDRJTkpPeUg2c3lrdmhBZVI3dmZUMHZSMXkyeW90TDNBMHphLU1E?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T15:52:27+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Favorite SNL Weekend Update Anchor"
 },
 "9c4f4f889ee5": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -54517,6 +54611,28 @@
 "summary": "",
 "tags": [],
 "title": "Tracy Morgan shares an update on his love life 🤭"
+},
+"9efe0acea6c9": {
+"first_seen": "2026-12-18T02:37:19+00:00",
+"id": "9efe0acea6c9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbW5NZ1o5amVyRFUyOHRKTUpVUFlkREJwQkZpYm9ESnV5T0tpTEY5eEpxdE83TnRUaXNQam1tcldDLXVNeVcwOHV1TnR2Nnl0T0I3Tkk1eFVqNlRPUE51RGRQeHBoZ2ZYWC1TTUd4MDZZWFBjZVlRVXh0bE5zTVRLNi1qYklsaXNPTTRKVw?oc=5",
+"outlet": "Yahoo Tech",
+"people": [],
+"published": "2026-12-17T17:20:10+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "A GTA-style 'The Simpsons' Game is Coming Soon"
 },
 "9f0281017bdb": {
 "first_seen": "2026-12-11T06:30:13+00:00",
@@ -56075,6 +56191,28 @@
 "summary": "",
 "tags": [],
 "title": "SNL's questionable Nativity scene with Mick Jagger"
+},
+"a39492fa6976": {
+"first_seen": "2026-12-18T02:37:19+00:00",
+"id": "a39492fa6976",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xS1hWNmUyVjBBX0lSWEdTbTlPUU5iYjh2S1VCT3hjbzNnRS1fM1FfYmd0VjZkUlVJMjg5U0pKTmhNMkRVMHpKd1FfbXdZYkNROUkzcjY2cjZ3UVFBYXlaQnJlX0dXSEU0aUE5NXJjeDZfT0ZN?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T12:48:42+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Saturday Night Live Holiday Songs"
 },
 "a3ae4230dae6": {
 "first_seen": "2026-12-15T14:24:42+00:00",
@@ -58462,7 +58600,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T19:44:14+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58664,7 +58802,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-17T20:49:09+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61506,7 +61644,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T14:25:40+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64598,8 +64736,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T13:15:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -67422,7 +67560,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T15:51:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67782,7 +67920,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-18T01:03:00+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69075,7 +69213,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-17T17:00:00+00:00",
-"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70875,7 +71013,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-17T21:45:38+00:00",
-"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73788,7 +73926,7 @@
 "Seth MacFarlane"
 ],
 "published": "2026-12-17T10:30:12+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -78697,8 +78835,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-17T08:00:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -82533,7 +82671,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-17T09:17:13+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
