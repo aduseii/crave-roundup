@@ -1396,7 +1396,7 @@
 "time": "2026-12-18T08:29:09+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3368,7 +3368,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-18T04:08:00+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -5293,6 +5293,28 @@
 "Upcoming"
 ],
 "title": "Jimmy Kimmel Steps Out With His Sons, 33 and 9, for Rare Family Outing at Marvel Premiere"
+},
+"07f9e23237a4": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "07f9e23237a4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNGdNTml0X1pOMU01bUZ4UXlLMFRVUGVlZ000YnhldzhBOERpZ3RQSlJiamYyQVo1U0pPalUzQjBFbFhhRnZ2NWlRajRORDVpVlE3QWszbHUtbF93NnVIdHYyVzFaZFd3RkNMNm1iNVg4TWE2RUk1d1FzaGQyenZmOTIxVFNpcUFIb1JHVUJLNA?oc=5",
+"outlet": "InStyle",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-18T13:32:25+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy Has Rare Red-Carpet Outing With Teenage Daughters"
 },
 "0806ff666607": {
 "first_seen": "2026-12-14T09:21:21+00:00",
@@ -13042,8 +13064,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T11:06:54+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23676,6 +23698,28 @@
 "tags": [],
 "title": "Who’s the Most Iconic Debby Ryan Look?"
 },
+"4341c4ed23f4": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "4341c4ed23f4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORnRRdnJfTnFVbUlsazJxb19vNTNUV21BTnNodmFOUExnM1c0b01BNlZaYWpzWGloNUFKbkVscnU1dFNuazU1T0xyVVZ2UzNzbFlTQlNCdk83WWN1OU9lRWZqbDlac2JjY3ZBc1lJVlV5THBOZm1HX2p4ajR6OXZEZ3lUbF9EMVl5ZVFwX2pybmtkVGMwSjBn?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-18T10:26:33+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy's emotional reaction to Golden Globes honor"
+},
 "434c7fe722b8": {
 "first_seen": "2026-12-16T19:31:30+00:00",
 "id": "434c7fe722b8",
@@ -24359,8 +24403,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-17T21:37:30+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26615,8 +26659,8 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-18T10:00:02+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30464,8 +30508,8 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32038,8 +32082,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T10:44:28+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35800,6 +35844,28 @@
 ],
 "title": "Hilaria Baldwin Opens Up About Large Age Gap with Husband Alec Baldwin"
 },
+"6848390b2501": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "6848390b2501",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0UxNVREdG1sN1ZOSkkwZGpUNnlmSTVvdEc2U2hnWHZudXlwVDNMNXJzQWtMUjdpN0tHUGxSUXE0Y0dEUE4wR1lmdTNhaHJQZGJkamt3SW1ZVlZ1ckRFZnBpSkI1alBsTk9YbTRkcGo1eWE2emtEOExlRE1pSVVhRFRYYjFCdjVwTDZVekdOcUthM3lFSGdTaFl1UXNXMjVzeFE?oc=5",
+"outlet": "Yahoo Sports",
+"people": [
+"Leanne Morgan"
+],
+"published": "2026-12-17T20:20:42+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Leanne Morgan to join College GameDay in Knoxville before Tennessee-Iowa"
+},
 "684f32162ca0": {
 "first_seen": "2026-12-15T13:50:32+00:00",
 "id": "684f32162ca0",
@@ -35821,6 +35887,28 @@
 "summary": "",
 "tags": [],
 "title": "Why The Big Bang Theory's Johnny Galecki Had His Lines Removed From A 2008 Superhero Movie"
+},
+"686838d9cf19": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "686838d9cf19",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXNJMVdELVBTN1ZWc2pzcTU5MWEydnJtZUZ0VHVSVUFvUnl3RzlBZ1BGZkdSVTQ1UWw5LTdhbDhxRThQQ3ZqX3NNT1RSWXAxYzdkQ3ZmX3E1cnVQLXhOdjFKeDVENFFXZUU5LXppbURuWlcyQzJicXUyX0FRMVJSTUFqY1VyUWkxLWNXcVFrUGtKZE1KWmppRjByUzU3NWM2?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-18T10:30:00+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy's Incredible Journey From Farm Girl to Hollywood Stardom"
 },
 "68730755cf90": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -41398,7 +41486,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-18T05:22:52+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46231,6 +46319,28 @@
 ],
 "title": "Zendaya Reveals Her ‘Ongoing Battle’ With Husband Tom Holland Over Their Movie Costumes & Why He Finally Admitted Defeat"
 },
+"89088fc4519e": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "89088fc4519e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTBRZk9ENkUyS3lhTV9xdGwwLWRpMWxINW5STHQycUswX3U4dHlfcDZzU3llREZ0T3JSWTg5NGtjREFJSk1pMkN2NzZoSXQ0dlRBYUlrMG1fc1NKWi00V1VUSnJ3R1Y0OG5ybFpjNTh1NGRfN20xVS1VZlhQSEc4SHB5alRaSmZwcTA2bg?oc=5",
+"outlet": "Yahoo News Canada",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-18T09:25:53+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy's emotional reaction to Golden Globes honor"
+},
 "891ff80a208c": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "891ff80a208c",
@@ -49380,7 +49490,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-17T22:36:00+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"The Upshaws\" OR \"The Carmichael Show\" OR \"American Housewife\" OR \"Single Parents\" OR \"Better Off Ted\" OR \"Don't Trust the B---- in Apartment 23\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72469,6 +72579,28 @@
 "tags": [],
 "title": "Ryan Reynolds’ Near-Perfect Action Movie Is a 100-Day Streaming Hit"
 },
+"d82102b69371": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "d82102b69371",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbnVtMWFqckxQbXJYaXNPY3liWDJUYkJBclBUdmFmSjNpMlIyN1JkdUNobE85bEo1WWdJM1N5UjFmc1ZZU3ZfdVJKcUZCS0oxOTRzak5TclBpVkJOU2NQX1BEMmxBaGdQLWVNNUUwUGNOWEx1N0NBdDNWcGt3aWI2aTFTNjBaSThScHBHR0Z4WGczWFNmRnlOUzJQU2JtYTg3WGtWbUJEaG9zMWU2Zy1sYWN1VQ?oc=5",
+"outlet": "TV Insider",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-18T04:55:31+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy & Ben Falcone Have Rare Family Night Out With Daughters"
+},
 "d8329a68f9d8": {
 "channel_kind": "talk",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -82243,6 +82375,28 @@
 "summary": "",
 "tags": [],
 "title": "Your Winter Wardrobe Is Missing This Bag Color,  Mindy Kaling, Katie Holmes, and Hailey Bieber Styled It Well"
+},
+"f815039154df": {
+"first_seen": "2026-12-18T13:46:55+00:00",
+"id": "f815039154df",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZDRvSTllR3haeU55UV9GNGdSVno2TjdBRVpDVzlXVldFVXJiUkdCZGY1UkJtNEtKV1ZONjZ1d005NVBQbEdyTUhNaUtZRzc2VmJKNlJsSmRwZndQMzFGNVRYcThZN3hZTE05c0NOTE9FOThsY0ZuUUpwWE1fdmJMRnZuZVVVNmdPZWc?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-18T12:00:00+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Melissa McCarthy dazzles in burgundy gown at Golden Eve red carpet after 95-lb weight loss"
 },
 "f82b1fc547cc": {
 "first_seen": "2026-12-12T18:30:11+00:00",
