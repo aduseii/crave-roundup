@@ -1396,7 +1396,7 @@
 "time": "2026-12-18T08:29:09+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3375,6 +3375,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Golden Eve’ Red Carpet: Sylvester Stallone, Melissa McCarthy, Anthony Ippolito & More"
+},
+"01ac5aada9fc": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "01ac5aada9fc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLS1lUVN6UTcwZXF6MnA3UnhpQmxIQ0JtMHdZQm9yYXZBQ3JZbGk0aDFYUHBHVzkxQTRkT3ZkWVBTTUxHbjQzcG1iZ3VGVmVjQjdOdmpROHgwQ1lZZXFCSkNTc3ZIRE44ZDlwNnAxT2VWYmtMZ2tZdXNfQVNGYnZJRFp0ODNoUQ?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-18T08:59:02+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The inspiration behind the cheese balls cold open on 'The Office'"
 },
 "01b6722ae161": {
 "channel_kind": "outlet",
@@ -17426,7 +17448,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-17T20:30:18+00:00",
-"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18137,6 +18159,28 @@
 "summary": "Backed into a corner. #TheGildedAge About HBO Max: HBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies,...",
 "tags": [],
 "title": "The Gilded Age Season 4 | Episode 8 Preview | HBO Max"
+},
+"2ffe50e32e63": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "2ffe50e32e63",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CWXF0RDhPUmg1dTlFTnB4M3BXZm5ORWtETDZIQTlkOXBCMVNqZWVIZzRyRnZiV2M0Uy03TXBhMlNMenBiWTN5bjBRaW9adk8wRHhqR3FfR1JVd2hQR283RA?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T20:11:12+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"How I Met Your Mother"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "How I Met Your Mother (2005)"
 },
 "301b584ec4e1": {
 "first_seen": "2026-12-14T16:23:41+00:00",
@@ -20162,7 +20206,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T01:56:09+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23548,7 +23592,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-17T19:05:42+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26521,7 +26565,7 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-18T10:00:02+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -30370,7 +30414,7 @@
 "Alec Baldwin"
 ],
 "published": "2026-12-17T21:12:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -31944,7 +31988,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T10:44:28+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -33897,6 +33941,27 @@
 "tags": [],
 "title": "A Very Beloved CBS Sitcom Series Just Scored Over 870M Minutes Watched on Streaming 6 Years After Ending"
 },
+"62376e4307bc": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "62376e4307bc",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/stan-and-kyle-look-at-each-other-in-a-room-full-of-babies-from-south-park.jpg",
+"kind": "article",
+"link": "https://screenrant.com/south-park-season-30-format-change-good/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-18T13:30:18+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Recent seasons packed timely gags beside standalone stories and left the show with no clear through line but South Park's big change fixes this issue.",
+"tags": [],
+"title": "South Park's Season 30 Format Change Fixes A 14-Year Problem"
+},
 "623d67af20b8": {
 "first_seen": "2026-12-14T14:00:13+00:00",
 "id": "623d67af20b8",
@@ -34371,6 +34436,28 @@
 "summary": "",
 "tags": [],
 "title": "Rob and Michele Reiner’s son Jake denies there was a fight with brother Nick at Conan O’Brien’s party before murders"
+},
+"636d72df495d": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "636d72df495d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhTDRLdXhBbHFLeDVFZnNCNVV6T21qRzNCOU1GVU9ZS0RZMnQ2MUtsY1ZKeUR5XzJkMFpxZzhLUDhxZVlqODhUUjJSaEJHM2VBVHUtUTJQV0lTUG1KN1NQVURhZ3g0QUdBbkhhazlhNklQcFlkZDBXZGQyaVo?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-18T08:59:02+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Paul Lieberstein on playing Toby Flenderson and how 'The Office' taught him to act"
 },
 "6380259d40f3": {
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -41039,7 +41126,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-17T17:21:22+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41495,6 +41582,28 @@
 "Interview"
 ],
 "title": "Nick Cannon reality show reveals his week-long hospital stay: ‘Six nurses came and thought that I was about to die’"
+},
+"7b63daf1d7ea": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "7b63daf1d7ea",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pREczbHhyNWlhcFh4TG4ydEhiYzNMSHphMVROWE13RHBaaXF1YjVwRGEtejNRd19IVmlvZ0ZwdXYzRkhsdEo0ZFBNSlE3ZU1iODFHaWoyX20zcllQTGtqeVkzMlROOFlFbHRSaEhSdldaUG5fMkE?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-17T14:56:45+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Who Stole the Show in \"Young Sheldon\"?"
 },
 "7b724714dc9c": {
 "first_seen": "2026-12-16T09:56:28+00:00",
@@ -50132,7 +50241,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-18T02:15:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52099,7 +52208,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T02:47:42+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56884,7 +56993,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T07:21:37+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -61612,6 +61721,27 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Weekend Update Rips Into Former Israel Pm Benjamin Netanyahu"
+},
+"ba22f6408c69": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "ba22f6408c69",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/jimmy-kimmel-8-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1344315/jimmy-kimmel-eviscerates-trump-with-brutal-monologue-takedown/",
+"outlet": "TV Insider",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-18T13:29:45+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "'It's like they handed grandpa a Nintendo Switch.'. Jimmy Kimmel said that \"MAGA fever\" had \"finally broken\" after Congress voted on Thursday (December 17) to override President Donald Trump's veto of the Epstein Files Transparency Act II.",
+"tags": [],
+"title": "Jimmy Kimmel Eviscerates Trump With Brutal Monologue Takedown"
 },
 "ba23b3f206be": {
 "first_seen": "2026-12-15T19:30:13+00:00",
@@ -74522,7 +74652,7 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-17T21:45:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -77252,7 +77382,7 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-17T23:30:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -77274,7 +77404,7 @@
 "Kelsey Grammer"
 ],
 "published": "2026-12-17T16:30:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80008,6 +80138,28 @@
 "Upcoming"
 ],
 "title": "South Park Officially Changes Its Title Again Ahead Of Season 30, Premiering In 2027"
+},
+"f2839e1150e1": {
+"first_seen": "2026-12-18T13:33:50+00:00",
+"id": "f2839e1150e1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUVU1NE4wT0hLaHJrcGpPb0xER1ZsbEphRFd4cC1NWU8xLVYzTDl3UDlpUEh3LUdMY2MtemM0NE9MV1NUX09ReGIwaEZILUo2NUViSGN1cm8zR1YwZkRqeDh2RjZCOEk2QmxRSzVXRWl2c3NiMnJKOTFRNWQ2blZzZk9yaw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T02:29:29+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"How I Met Your Mother"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Best Love Interest in \"How I Met Your Mother\""
 },
 "f2850eaa842f": {
 "first_seen": "2026-12-12T06:30:13+00:00",
