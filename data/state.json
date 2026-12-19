@@ -1225,7 +1225,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1754,6 +1754,10 @@
 "tmdbperson:larry david": {
 "at": "2026-12-16T17:34:14+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ojPx93eaDcanOVi4AH14uAFwXhn.jpg"
+},
+"tmdbperson:laura marano": {
+"at": "2026-12-19T18:06:51+00:00",
+"u": "https://image.tmdb.org/t/p/w300/fpW1Swq6BfAoAw88ZhKf1pssu30.jpg"
 },
 "tmdbperson:leanne morgan": {
 "at": "2026-12-17T23:15:37+00:00",
@@ -13529,8 +13533,8 @@
 "Nick Cannon"
 ],
 "published": "2026-12-18T23:04:50+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32757,8 +32761,8 @@
 "John Ritter"
 ],
 "published": "2026-12-19T13:00:00+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -44006,6 +44010,28 @@
 "Interview"
 ],
 "title": "Zendaya Reveals Tap Dance Inspiration for Her Sandworm Scene in 'Dune: Part Three'"
+},
+"81c3a7eb10e2": {
+"first_seen": "2026-12-19T18:06:23+00:00",
+"id": "81c3a7eb10e2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93Z2xqSFhvSG5JS04yT0RmUURDWk8ybVNQb1Y0S0FXX1FGYk55blFWMDhGRkhRTXNkSDM3MzlSUlZ5YzlNanF3RzRTNFlDbXVjYzdtWVdSYTJZdVczRnZ4V3lyM1lET3RDMkE?oc=5",
+"outlet": "IMDb",
+"people": [
+"Chris Rock"
+],
+"published": "2026-12-19T18:05:14+00:00",
+"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’"
 },
 "820886b08ebe": {
 "channel_kind": "streamer",
@@ -66310,8 +66336,8 @@
 "Jane Leeves"
 ],
 "published": "2026-12-19T11:30:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69780,6 +69806,30 @@
 "summary": "Talk about bad passport photos… The Man with the Bag is now streaming on Prime Video. About The Man with the Bag: When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk.",
 "tags": [],
 "title": "Classic 100% human being moment. #TheManWithTheBag #Awkwafina #PrimeVideo"
+},
+"d14ba9c2b12d": {
+"first_seen": "2026-12-19T18:06:23+00:00",
+"id": "d14ba9c2b12d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1MTTJLelUyLTZ5OG9hRlJTblFYdHZCZS1KaW9sRDN2U05wVzZzcFF4RnVXNE5CR2NUN3U3aDZEaFlfbHdKbEc4SGNqR2k?oc=5",
+"outlet": "ABC News - Breaking News, Latest News and Videos",
+"people": [
+"Laura Marano"
+],
+"published": "2026-12-19T18:04:34+00:00",
+"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Video A very Purple and Red Christmas: Laura Marano and Afsheen talk new holiday music"
 },
 "d162da3105a7": {
 "first_seen": "2026-12-17T02:51:02+00:00",
