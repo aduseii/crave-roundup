@@ -11,13 +11,14 @@
 "2155c4446096": "2026-12-18T19:49:31+00:00",
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
+"2ca4bbe31648": "2026-12-19T02:03:48+00:00",
 "30bb7b3ac077": "2026-12-18T19:49:31+00:00",
 "3daa69130035": "2026-12-17T19:55:36+00:00",
 "3ffa8c651b2e": "2026-12-18T19:49:31+00:00",
 "47bf718ead75": "2026-12-18T19:49:31+00:00",
-"4a638856c243": "2026-12-11T23:57:30+00:00",
 "4fb4adf6449f": "2026-12-18T19:49:31+00:00",
 "50f4805a3e2f": "2026-12-16T20:21:07+00:00",
+"5a4fd8e53e45": "2026-12-19T02:03:48+00:00",
 "5ab42b243af4": "2026-12-18T19:49:32+00:00",
 "5aea847e24a2": "2026-12-18T19:49:31+00:00",
 "61bded11e896": "2026-12-17T23:15:36+00:00",
@@ -322,12 +323,6 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "Director Christian Breslauer says Ariana Grande’s ‘Eternal Sunshine’ tour was a “corrective experience” that reignited her excitement for live performance following years away from touring. (via TheWrap)"
-},
-"4a638856c243": {
-"at": "2026-12-11T23:58:15+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "'Frasier' stars have reunited with Kelsey Grammer on NBC after skipping the Paramount+ revival. (via Comic Book Resources)"
 },
 "4ee1ca2b0c46": {
 "at": "2026-12-13T17:35:41+00:00",
@@ -1346,7 +1341,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 42,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2556,10 +2551,6 @@
 "at": "2026-12-16T06:40:13+00:00",
 "u": "https://image.tmdb.org/t/p/w780/xq4CjUKiz5EPKeTiOsb7r1Q7kwN.jpg"
 },
-"tmdbtv:parks and recreation": {
-"at": "2026-12-12T02:00:36+00:00",
-"u": "https://image.tmdb.org/t/p/w780/v7FPlZuuwJZ6YwJggf3Jx5pZNAz.jpg"
-},
 "tmdbtv:peep show": {
 "at": "2026-12-15T06:36:29+00:00",
 "u": "https://image.tmdb.org/t/p/w780/pYEFwZj6YDR8OhX9tyO78IoJADe.jpg"
@@ -3366,8 +3357,8 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-18T04:08:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -3386,7 +3377,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4463,6 +4454,27 @@
 "summary": "",
 "tags": [],
 "title": "Will Smith Gets Candid on Fear, AI, Jada Pinkett Smith and His Future"
+},
+"04cf25468bd1": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "04cf25468bd1",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1388060436-will-smith-jada-pinkett-smith.jpg?crop=0px%2C31px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-news/news/will-smith-makes-rare-comment-about-jada-pinkett-smith/",
+"outlet": "Us Weekly",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-18T18:11:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Will Smith and Jada Pinkett Smith’s romance has experienced ups and downs over the years, but he’ll always be grateful for their partnership. “Partnering is everything.",
+"tags": [],
+"title": "Will Smith Makes Rare Comment About Jada Pinkett Smith Relationship"
 },
 "04e930caf36c": {
 "channel_kind": "talk",
@@ -7420,8 +7432,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -8002,7 +8014,7 @@
 "people": [
 "Will Smith"
 ],
-"published": "2026-12-18T21:31:32+00:00",
+"published": "2026-12-18T21:31:00+00:00",
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10295,6 +10307,25 @@
 "tags": [],
 "title": "Mick Jagger Plays Virgin Mary’s Mother, Roasts Mikey Day’s Joseph in ‘SNL’ Christmas Sketch"
 },
+"159480d99467": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "159480d99467",
+"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2FMT-MG-N-pic.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://decider.com/2026/12/18/nimrods-peacock-review-stream-it-or-skip-it/",
+"outlet": "Decider",
+"people": [],
+"published": "2026-12-19T00:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The punk rockers’ music is the foundation for a road-trip comedy about a budding punk band.",
+"tags": [],
+"title": "Stream It Or Skip It: ‘Nimrods’ on Peacock, a goofy Green Day comedy starring Mason Thames and Mckenna Grace"
+},
 "1596ab7d7729": {
 "first_seen": "2026-12-12T06:30:13+00:00",
 "id": "1596ab7d7729",
@@ -11705,7 +11736,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "Over a week after starting deliberations, a Los Angeles jury has found former Scrubs producer Eric Weinberg guilty of multiple rape and sexual crimes claims. However, with the partially logjammed jurors spending more time behind closed doors early Friday the verdict is not all together clear cut.",
+"summary": "(Updated with D.A. & Defense lawyer statements) Over a week after starting deliberations, a Los Angeles jury has found former Scrubs producer Eric Weinberg guilty of multiple rape and sexual crimes claims.",
 "tags": [],
 "title": "Guilty!: ‘Scrubs’ Producer Eric Weinberg Faces Life Behind Bars After Jury Returns With Verdict"
 },
@@ -13161,7 +13192,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T21:40:37+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13731,29 +13762,6 @@
 "summary": "",
 "tags": [],
 "title": "Gwyneth Paltrow and Hilary Duff Wore the Cozy Sweater Style I’m Adding to My Wardrobe,  Lookalikes Start at $25"
-},
-"1f3f49fee05c": {
-"first_seen": "2026-12-12T01:30:25+00:00",
-"id": "1f3f49fee05c",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2309292851-nick-cannon-monroe-moroccan.jpg?crop=0px%2C200px%2C1200px%2C678px&resize=1000%2C563&quality=78&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/entertainment/news/nick-cannons-twins-reveal-mariah-careys-reaction-to-show/",
-"outlet": "Us Weekly",
-"people": [
-"Nick Cannon"
-],
-"published": "2026-12-11T18:58:36+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Nick Cannon’s twins, Monroe and Moroccan, are setting the record straight on whether their mom, Mariah Carey, has seen their new Netflix reality show, Raising the Cannons.",
-"tags": [
-"Interview"
-],
-"title": "Nick Cannon and Mariah Carey's Twins Reveal Her Reaction to New Reality Show"
 },
 "1f4546c5a4a5": {
 "first_seen": "2026-12-16T05:04:23+00:00",
@@ -17574,6 +17582,28 @@
 "tags": [],
 "title": "Player 831, Jeff Allen, runs Elimination City now. #BeastGames #MrBeast #PrimeVideo"
 },
+"2ca4bbe31648": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "2ca4bbe31648",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSlNFTTVoOTFuZWQ5YmhkOWpNaFA1czNGVkFFSkRMZVNaOWljZkd2TVZyRFdlc0hrR29oekhwQ0NuSVpEWTcwbExxQjZaRlE5RFQ3bjByaGFTNXI3Z0pOcVZqVXEyS2dHUlgyOVhXbTRyY3JxMXhXT3AzaThsOVY1Si1LdjZaWjFRRkE?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T00:52:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "This Obscure Fantasy Sitcom Was Actually A Happy Days Spin-Off"
+},
 "2ccaf6ab909b": {
 "first_seen": "2026-12-15T21:45:29+00:00",
 "id": "2ccaf6ab909b",
@@ -17842,7 +17872,7 @@
 "John Krasinski"
 ],
 "published": "2026-12-18T13:45:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18237,30 +18267,6 @@
 "Interview"
 ],
 "title": "Nick Cannon Reflects on His Marriage to Mariah Carey, Explains Why He Filed for Divorce"
-},
-"2f2e8673c875": {
-"first_seen": "2026-12-12T01:00:13+00:00",
-"id": "2f2e8673c875",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3MyMnVReHpKb0ExbjRUdVllUUpJX1hnay1PeGZRQmNSRm5Za3hORXQ2ZU9FMTZPajMwUUNtYm1fVjIzZ2lISHM2WHpYOHFCSlZCMjA4TnVFbVFqVFg1TUQzZHk0NG52c1RpR05zUTFkd3daLVpEd1p4ZmJib2w5OEp6ZHplMkZWenBabUdrTVI0Vm1VeTd6ZkJPaUJoZEMyREJHLTlwU1QxMnYyalE?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Reba McEntire"
-],
-"published": "2026-12-11T21:31:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Happy's Place"
-],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Why 'Happy's Place' Isn't On Tonight,  And Why Reba McEntire's Sitcom Is on Break Until January"
 },
 "2f3e0729b14b": {
 "first_seen": "2026-12-14T23:30:15+00:00",
@@ -25380,7 +25386,7 @@
 "Selena Gomez"
 ],
 "published": "2026-12-18T12:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26813,8 +26819,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26892,32 +26898,6 @@
 "summary": "",
 "tags": [],
 "title": "Ted Danson and swimsuit-clad Mary Steenburgen hit the beach for celebratory reason,  see photos"
-},
-"4a638856c243": {
-"first_seen": "2026-12-11T23:57:04+00:00",
-"id": "4a638856c243",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yZUd0SUE2bExIcURTdzhQN0ZHUTlBeWxPeHNIMG1POHp2SnVtZl8tQjZaQ19relZDMVAxRjZkeXN1dVRzdWZqelhOdGNvNWQ1SG0zN2ZQSjZRRER5SVFlRFUzVzMtT0tnTUI5TDdrM3plbDE4LVIwRg?oc=5",
-"outlet": "Comic Book Resources",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-12T04:40:05+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Frasier"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Revival"
-],
-"title": "Frasier Stars Reunite With Kelsey Grammer on NBC After Skipping Paramount+ Revival"
 },
 "4a93d698d339": {
 "first_seen": "2026-12-14T18:23:08+00:00",
@@ -27499,8 +27479,8 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-18T10:00:02+00:00",
-"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -28724,6 +28704,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Spots New Signs of Marital Strain Between Trump & Melania"
 },
+"4f23436200b6": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "4f23436200b6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1BULXBPQnphMFVndmppWnFoMklJakxHLXRYYXdURDZhM2Y0aGh0TV9DVnBXQkpCbTVETXFQSENOa0JBMm5VUzVhaXRreVpmcGd5YW1rYTRtV3hNNFA2Mm5aazQ2R2c5WWEtd3NfMVhGYURlM2JFU2NDdHJQUGw4UWY4d0RJWFdS?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-12-18T22:15:24+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Morgan Wallen, Ashton Kutcher bet big on Vols-Iowa game"
+},
 "4f32f8cc6c93": {
 "first_seen": "2026-12-16T06:10:33+00:00",
 "id": "4f32f8cc6c93",
@@ -29468,6 +29470,28 @@
 "summary": "we’ve all had a game of Bop it! like this 🔥",
 "tags": [],
 "title": "we’ve all had a game of Bop it! like this 🔥"
+},
+"5188cd86bf42": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "5188cd86bf42",
+"image": "https://www.tvline.com/img/gallery/ghosts-star-danielle-pinnock-played-a-very-different-character-on-young-sheldon/l-intro-1797301739.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2346347/ghosts-danielle-pinnock-different-character-young-sheldon/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T01:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon",
+"Big Bang Theory"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Before Danielle Pinnock was shining as Alberta Haynes in \"Ghosts,\" she played this authoritative figure in the \"Big Bang Theory\" spinoff series \"Young Sheldon.\"",
+"tags": [],
+"title": "Ghosts Star Danielle Pinnock Played A Very Different Character On Young Sheldon"
 },
 "519975de26cc": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -32583,6 +32607,27 @@
 ],
 "title": "\"He Sang\" - 'The Office's Kate Flannery Recalls Helping An Adorable Tom Cruise in an Audition"
 },
+"5a4fd8e53e45": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "5a4fd8e53e45",
+"image": "https://www.tvline.com/img/gallery/this-obscure-fantasy-sitcom-was-actually-a-happy-days-spin-off/l-intro-1797537233.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2349782/happy-days-obscure-fantasy-spinoff-out-of-the-blue/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T00:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "This Happy Days spin-off had a guardian angel on its side and a guest appearance by Robin Williams in its premiere. And yet, only eight episodes aired.",
+"tags": [
+"Revival"
+],
+"title": "This Obscure Fantasy Sitcom Was Actually A Happy Days Spin-Off"
+},
 "5a5c9ba542b2": {
 "first_seen": "2026-12-16T03:48:26+00:00",
 "id": "5a5c9ba542b2",
@@ -32970,7 +33015,7 @@
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXpnaW9HRmhYTEhuMWdKWHVCRHVoN2VYRGFST0s5dW1TQktCSk9ySFc3UzQydHRuYWZRejVoZ1BEMUp5cFUyMVd1cnV0T2N4ZUd5eEpEc2tNTjdKSWVRc1RWQ0l2dzRtX0lKbGlaOF8xUXpqOTBYYmQxUFp2TmVjRkdGdE5wcmRYTHd0bkZ5ZkdfbFh3XzBSM0ZISQ?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-18T10:47:21+00:00",
+"published": "2026-12-18T11:24:22+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -35847,6 +35892,30 @@
 "tags": [],
 "title": "Charlie Day Directs, Stars In 'It's Only A Love Story' (EXCLUSIVE)"
 },
+"64f2929a7a41": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "64f2929a7a41",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DTGRoY2o2bXdHWjFYQjJZOXpGbmlxVFNKdllhTFI1b1NtM1RsZ0x1d2duN1F6OXhydUdnWFp2bFhheE5wVGJqN1B5eVVvM2x2SjRZUHlqN3BhUQ?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2024-02-27T00:43:39+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Live! Archives"
+},
 "64fc3b74421e": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -36046,6 +36115,28 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor"
+},
+"658efd15798c": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "658efd15798c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRnVZZlBfMEhDVjNYdFJKb0VoLU9saU1xTVdwaFI5aVZJTjRkX3BNdWl3Y1hicjFNZXBjYzNNWWZtN0RNZjhSaHp1QW02bTZXdXBZNzRWWXpsRUJuU0pOZEJTdVdva0RJaG9nMkZ2YjNCM3c0eTR2TTFRSVBDRTJrQzZSTEFDTGswek8wN3REbFhBUGM?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T01:12:00+00:00",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ghosts Star Danielle Pinnock Played A Very Different Character On Young Sheldon"
 },
 "6598a1c84a2c": {
 "first_seen": "2026-12-17T12:26:05+00:00",
@@ -36370,8 +36461,8 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-18T17:31:41+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36393,7 +36484,7 @@
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWtwOFVlVmRXVnkzaUFQOHhnM05fLWpoZVdLYlgtZlJUTXFFY2doMTZva215SGJfLXhTMGxHaGNwMkVuVkppMUxwTzY1eWJDY3ZrQ3pBd29WVzdZMEtCU1VPMmdZX0NJdmNNbF9EOE1JQVBad3F4Ny1BRXFnR2NCMVhXNGVXQlh5OGl3?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-18T20:19:05+00:00",
+"published": "2026-12-18T20:20:20+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -36463,7 +36554,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T09:14:26+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37631,6 +37722,27 @@
 "summary": "Despite a game host in Robert De Niro, this week’s “Saturday Night Live” was a pretty brutal affair, from its uninspired cold open sending up the White House Christmas party and opening monologue-turned-digital short riffing on “Taxi Driver” to, in one of the night’s better sketches, some...",
 "tags": [],
 "title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu"
+},
+"6a3187b32e78": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "6a3187b32e78",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/nick-cannon-dating.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/18/who-is-nick-cannon-dating-meet-the-6-mothers-of-his-children-find-out-which-3-hes-still-in-relationships-with/",
+"outlet": "Just Jared",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-19T01:21:51+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nick Cannon is introducing Netflix viewers to his family in his new reality series, Raising the Cannons, and some might...",
+"tags": [],
+"title": "Who Is Nick Cannon Dating? Meet the 6 Mothers of His Children & Find Out Which 3 He’s Still in Relationships With"
 },
 "6a6c69f78abd": {
 "first_seen": "2026-12-14T19:18:54+00:00",
@@ -39483,7 +39595,7 @@
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5URHVWR0hoT1gyQUlBMThMUE0xUm5STjFvcjV4ZDk3OF9KQmJnbEJoQkw2N08xTUJmdUZwcmM3aG9kd19OZ28zRnc2SUlYWjk0TUFiLUs2Zld1RjFpTFVWUmlnUFU?oc=5",
 "outlet": "Comic Book Resources",
 "people": [],
-"published": "2026-12-18T21:30:41+00:00",
+"published": "2026-12-18T22:35:31+00:00",
 "query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
@@ -42258,7 +42370,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-18T17:52:00+00:00",
-"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -46104,6 +46216,30 @@
 "tags": [],
 "title": "Who’s the Most Iconic Debby Ryan Look?"
 },
+"847b35be2c10": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "847b35be2c10",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nLUJPT2RsalNwNVF1dUFSaVdGR2REZThzdHZoWDFPcEUxT2ZsanhpV01uMlNRR3gzaTFRTFlBcmJPNHdGYVBnLWc4UVZCTHU3NmNsZVI3TUJSQ0p5ZWo4QU83ZWVRN3RxOFJpeTctVFV6ZmNzYUE?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2024-02-27T02:16:17+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Tonight Show Starring Jimmy Fallon Archives"
+},
 "849d4916566c": {
 "first_seen": "2026-12-17T04:12:26+00:00",
 "id": "849d4916566c",
@@ -48194,7 +48330,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-18T22:03:13+00:00",
+"published": "2026-12-18T22:39:48+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -49127,6 +49263,30 @@
 "summary": "",
 "tags": [],
 "title": "Exclusive | How Tatyana Ali’s drastic body transformation on ‘DWTS’ changed her life"
+},
+"8dcb2086f0fb": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "8dcb2086f0fb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGJuTElIZmhNX3RKU0VfbmpxaVFCWjk5ZTRkVW93bWoyVjJ4QnRFMk0xR1hBZk9rWGtQU1NiQjNRMGxka0hSQ3JqRTFERlhNcHpLYXdFNEJvY0JVbm5KQ0k5Qk1Md3BSTVlNZGtMQ2lsQWtuNkd0dmdOR19uZDR3czFZVDh0NzhWZFlzSW93RFJjQzIwZGxsRlM5cmZMLUFjRm14cmlYZE9jdTJ0b0xTTXpyeFg?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-18T17:31:41+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Leanne"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "‘Leanne’ Canceled at Netflix, Could Move to CBS"
 },
 "8e05f87ea5ba": {
 "first_seen": "2026-12-15T09:31:50+00:00",
@@ -51798,25 +51958,6 @@
 "tags": [],
 "title": "Mindy Kaling shares rare pic of her 3 kids as she celebrates daughter Katherine’s 9th birthday"
 },
-"94a898973bf5": {
-"first_seen": "2026-12-12T02:00:13+00:00",
-"id": "94a898973bf5",
-"image": "https://www.tvline.com/img/gallery/classic-60s-sitcom-bewitched-had-a-crossover-with-a-hit-animated-series/l-intro-1796741080.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2339173/60s-sitcom-bewitched-crossover-animated-series-the-flintstones/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T01:52:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Once upon a time, Bewitched was able to use some of its spectacular sitcom magic to cross over with a downright iconic cartoon.",
-"tags": [],
-"title": "Classic '60s Sitcom Bewitched Had A Crossover With A Hit Animated Series"
-},
 "94b5eb4a4f7a": {
 "first_seen": "2026-12-16T16:34:16+00:00",
 "id": "94b5eb4a4f7a",
@@ -51983,7 +52124,7 @@
 "Rainn Wilson"
 ],
 "published": "2026-12-18T02:15:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52961,8 +53102,8 @@
 "Leanne Morgan"
 ],
 "published": "2026-12-18T17:00:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -59294,25 +59435,6 @@
 "tags": [],
 "title": "Watch The King of Queens"
 },
-"ac045446765c": {
-"first_seen": "2026-12-12T02:00:13+00:00",
-"id": "ac045446765c",
-"image": "https://deadline.com/wp-content/uploads/2026/12/Family-Ties-Meredith-Baxter.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/family-ties-meredith-baxter-missed-nbc100-ill-1237248863/",
-"outlet": "Deadline TV",
-"people": [],
-"published": "2026-12-12T01:36:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": false,
-"summary": "As generations of network stars returned to the screen for NBC100: The Live Celebration, at least one familiar face was missing. Family Ties alum Meredith Baxter, who played matriarch Elyse Keaton on the sitcom, missed the onstage reunion with her co-stars during Thursday’s special because she...",
-"tags": [],
-"title": "‘Family Ties’ Alum Meredith Baxter Missed NBC100 Because She “Became Ill”"
-},
 "ac748ff764ea": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "ac748ff764ea",
@@ -61553,8 +61675,8 @@
 "Chuck Lorre"
 ],
 "published": "2026-12-18T17:19:38+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -64127,26 +64249,6 @@
 "tags": [],
 "title": "Inside Hollywood Stars' Festive Hanukkah 2026 Celebrations: See Photos"
 },
-"bb82a4b19f41": {
-"first_seen": "2026-12-12T02:00:13+00:00",
-"id": "bb82a4b19f41",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjBEMVpJTXZveFRLYlV4dG56SW91eGpRVjZaNXo1R29ka1ZqREhiRzJuTWtrMXdiTVlodk40ZG9xSUdyLVFXdm5pbDNPSy01WnRjS3ZTdmdhb01JVHlwNHZoT19LZGxCUXplVlZLdWJ3cW5OZlZqcy00Ulp3SkU3aVRZSzdSTUdQOE9VSncwVnVGbkZIdkx2RlB3?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T01:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Classic '60s Sitcom Bewitched Had A Crossover With A Hit Animated Series"
-},
 "bb8a3519b6d0": {
 "first_seen": "2026-12-15T18:40:49+00:00",
 "id": "bb8a3519b6d0",
@@ -65286,6 +65388,28 @@
 "tags": [],
 "title": "Robert De Niro Hosts ‘Saturday Night Live’ With Surprise Guest"
 },
+"bea35ede3fd6": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "bea35ede3fd6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY3A3X3FYV1FFa3Zoa3BZeElLRjhaTnNwR3V1VDROQ09IWDVCekZ4a1FrY05JZWRUZTJOTmIwUWQ5bzBzVVpsZU55czFOUTNWZzFPZVhsdEJ1UXFfb29TZ0pwNEJWWlVBU0dMZ0ViV29IMlpJZm1OanRDZlYtZ1dUT2NQYkVNQnl4dDZacy0yam1OSzJEXzIzemtTQnI3S3BEalE?oc=5",
+"outlet": "People.com",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-12-19T01:34:43+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Morgan Wallen, Ashton Kutcher Bet $150K on Tennessee-Iowa Game for Charity"
+},
 "beb02d01887d": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "beb02d01887d",
@@ -65897,7 +66021,7 @@
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZR21VOTEwU0l5TE9QRkpWOEg1a2lEUGxxVi04WnpDZjZmazczZFQxSXNrQTBMSTRIVzg3eTBHLU9FV0FDSE1WOTU3SVJ5c1RaaW1uRUFPRjh5LWtwNEpidGdDWGJ4X243TUpfeFZGMW5JdjN1a0Q4?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-18T19:28:04+00:00",
+"published": "2026-12-18T19:29:51+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -67455,8 +67579,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-18T17:49:50+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -74936,6 +75060,30 @@
 "tags": [],
 "title": "‘The Voice’ Finale, The Magi’s Journey, a ’30 Rock’ Reunion, a Perilous ‘CIA’ Mission"
 },
+"da4565b62240": {
+"first_seen": "2026-12-19T02:03:18+00:00",
+"id": "da4565b62240",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0REei1pa3M5cko2UFdrQjNUeXk4QkNHaFpPaXE0WUp0ZWo3dDdyeDAzMXR2T1A4UnhReFVNYU05dnZ0WmlmcXpzOXdsOXFPTGVVOGk4NGVXSjduZ3Y1Vml4Vml4dkRzWlQxY1VwbGNjLV90LVgwSDMtTGpoLTZ5SzZxNzZaSUJDMUtzcXo4Uk45WXlweXJv?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Charlie Sheen"
+],
+"published": "2026-12-18T21:42:03+00:00",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Martin Sheen Addresses Son Charlie Sheen’s Sobriety Journey in Candid Face-to-Face Conversation"
+},
 "da4832e5a2f9": {
 "first_seen": "2026-12-12T12:30:11+00:00",
 "id": "da4832e5a2f9",
@@ -78622,29 +78770,6 @@
 "tags": [],
 "title": "‘The Price Is Right’ Live Special: What You Didn’t See on TV"
 },
-"e6f1af3d6b80": {
-"first_seen": "2026-12-11T23:57:04+00:00",
-"id": "e6f1af3d6b80",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261211/863164b0-44e9-42aa-a638-687263a54102_1797031118.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438782/dancing-with-the-stars-tatyana-ali-details-body-change-weight-loss?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Tatyana Ali"
-],
-"published": "2026-12-11T23:28:02+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Fresh Prince"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Tatyana Ali’s body has cha-cha-changed. Since competing on season 35 of Dancing With the Stars, the Fresh Prince of Bel-Air alum has noticed the impact the ballroom had on her physique. “My body...",
-"tags": [],
-"title": "Tatyana Ali Shares How DWTS Changed Her Body Amid Weight Loss"
-},
 "e708d1a05bed": {
 "first_seen": "2026-12-16T03:00:18+00:00",
 "id": "e708d1a05bed",
@@ -80803,7 +80928,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T02:38:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
