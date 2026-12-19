@@ -1288,7 +1288,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -32701,7 +32701,7 @@
 "Greg Davies"
 ],
 "published": "2026-12-18T22:11:00+00:00",
-"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51360,7 +51360,7 @@
 "Trey Parker",
 "Matt Stone"
 ],
-"published": "2026-12-19T03:05:59+00:00",
+"published": "2026-12-19T08:00:41+00:00",
 "query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
@@ -57799,6 +57799,28 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel Rubs ABC Renewal in Donald Trump’s Face"
+},
+"a9fc458e1b34": {
+"first_seen": "2026-12-19T13:11:47+00:00",
+"id": "a9fc458e1b34",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Fa01HS3BDV29VbF9iVmkxRWVBLTNjRTlieE9MVy1rMVMzVjFHbFl2MlBMOUJ4Wld3VUdpQlgxbThCeUFDT1dPR1AwNWsyZ3ZZLXNTM18tME5fQVdUa0ppZVBIai1KZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T11:12:52+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "einon must watch south park jaksot !!"
 },
 "aa126595ab6b": {
 "first_seen": "2026-12-16T14:11:00+00:00",
@@ -69563,7 +69585,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-19T01:19:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74040,7 +74062,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-19T01:46:25+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82856,8 +82878,8 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -85451,7 +85473,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:03:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
