@@ -1286,7 +1286,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2640,6 +2640,10 @@
 "at": "2026-12-16T18:11:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
 },
+"tmdbtv:the suite life on deck": {
+"at": "2026-12-19T08:02:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/zclNcr7DdxJqt3Xq6eGeuF1QFqz.jpg"
+},
 "tmdbtv:the tonight show": {
 "at": "2026-12-14T20:14:01+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qFfWFwfaEHzDLWLuttWiYq7Poy2.jpg"
@@ -3342,7 +3346,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4233,7 +4237,7 @@
 "Stephen Colbert"
 ],
 "published": "2026-12-18T14:43:40+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6123,7 +6127,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T19:31:53+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -7311,7 +7315,7 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -9105,8 +9109,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T16:22:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12681,29 +12685,6 @@
 "tags": [],
 "title": "‘Plastic Looking Graphics’: The Simpsons Hit & Run Remaster Isn’t Winning Over Fans"
 },
-"1d0d74bf226d": {
-"first_seen": "2026-12-12T08:00:17+00:00",
-"id": "1d0d74bf226d",
-"image": "https://www.tvline.com/img/gallery/w2w-saturday-1212/l-intro-1796998749.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2343251/what-to-watch-december-12-2026-tv-shows-movies-streaming/",
-"outlet": "TVLine",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-12T08:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "On TV this Saturday: Robert De Niro hosts SNL, Snow Globe Town premieres on Hallmark Channel, and Ariana Grande's concert film hits Peacock.",
-"tags": [],
-"title": "What To Watch Saturday: Robert De Niro Hosts SNL, New Hallmark Movie, And More"
-},
 "1d10488016a3": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -12892,7 +12873,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T21:40:37+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13336,7 +13317,7 @@
 "Will Smith"
 ],
 "published": "2026-12-19T00:36:15+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17040,8 +17021,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T00:52:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17346,7 +17327,7 @@
 "John Krasinski"
 ],
 "published": "2026-12-18T13:45:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18585,8 +18566,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T01:09:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19300,7 +19281,7 @@
 "Ariana Grande"
 ],
 "published": "2026-12-18T15:06:02+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -19999,7 +19980,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T18:14:52+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -22060,7 +22041,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-18T15:40:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22767,7 +22748,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T09:03:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23647,7 +23628,7 @@
 "outlet": "Billboard",
 "people": [],
 "published": "2026-12-18T22:45:59+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24771,7 +24752,7 @@
 "Selena Gomez"
 ],
 "published": "2026-12-18T12:00:00+00:00",
-"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26155,7 +26136,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -28680,7 +28661,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T23:30:10+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31252,8 +31233,8 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-19T04:30:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32168,8 +32149,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T11:26:41+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32410,7 +32391,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T18:11:56+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35556,7 +35537,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-18T17:31:41+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -35580,8 +35561,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:23:15+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35671,7 +35652,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T09:14:26+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35739,8 +35720,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-18T15:45:42+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36695,7 +36676,7 @@
 "William Jackson Harper"
 ],
 "published": "2026-12-18T15:00:34+00:00",
-"query": "\"Chelsea Peretti\" OR \"Dirk Blocker\" OR \"Joel McKinnon Miller\" OR \"D'Arcy Carden\" OR \"William Jackson Harper\" OR \"Jameela Jamil\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38643,7 +38624,7 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-18T22:35:31+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -39169,7 +39150,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-18T14:52:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -39255,8 +39236,8 @@
 "outlet": "Rolling Stone",
 "people": [],
 "published": "2026-12-18T08:47:03+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41344,7 +41325,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-18T17:52:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -42258,25 +42239,6 @@
 "summary": "",
 "tags": [],
 "title": "#JasonMomoa adds a little bit of *spice* to Jimmy’s warm-up routine. #FallonTonight"
-},
-"7be2ab05b809": {
-"first_seen": "2026-12-12T08:00:17+00:00",
-"id": "7be2ab05b809",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/paul-rudd-looking-at-himself-in-netflix-s-looking-at-yourself.jpg",
-"kind": "article",
-"link": "https://screenrant.com/netflix-living-with-yourself-paul-rudd-8-part-sci-fi-masterpiece-weekend-binge/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-12T07:45:18+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Netflix’s Living With Yourself stars Paul Rudd in an inventive 8-part sci-fi comedy that explores identity & self-acceptance that's perfect to binge.",
-"tags": [],
-"title": "Paul Rudd’s 8-Part Netflix Sci-Fi Masterpiece Is The Perfect One-Night Weekend Binge"
 },
 "7c1726207c83": {
 "first_seen": "2026-12-14T19:13:34+00:00",
@@ -47584,7 +47546,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T21:31:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47870,8 +47832,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-19T03:27:22+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47958,7 +47920,7 @@
 "outlet": "Yahoo",
 "people": [],
 "published": "2026-12-18T17:31:41+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -48467,7 +48429,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-18T15:52:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51827,7 +51789,7 @@
 "Leanne Morgan"
 ],
 "published": "2026-12-18T17:00:00+00:00",
-"query": "\"comedy series\"",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -53473,7 +53435,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T19:36:39+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -54982,7 +54944,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T17:43:37+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55141,7 +55103,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T16:30:19+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56818,6 +56780,28 @@
 "tags": [],
 "title": "Jake Reiner Denies Dad Rob Reiner, Brother Nick Reiner Fought at Conan O'Brien's Party Before Murders"
 },
+"a84f791ec832": {
+"first_seen": "2026-12-19T08:01:27+00:00",
+"id": "a84f791ec832",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWnVIZHhSaDlDSjdBQ1dUeUJvVVh4TWc5dlZhejJrWmF2blBERHlDeTE3OE5zck1YV19yeXF6MVVFRUsyN2RadTc3TDh5cjRhNVZMeUlCOVdDSV9GVU1ESE9fdG5LLWhfbXF5UW84UWtUcVlEQkFLUFlEZGlPU1BibkN4ZGQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T13:37:23+00:00",
+"query": "\"Shake It Up\" OR \"The Suite Life of Zack & Cody\" OR \"The Suite Life on Deck\" OR \"Sonny with a Chance\" OR \"That's My Jam\" OR \"Sam & Cat\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Suite Life on Deck"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Suite Life on Deck (2008)"
+},
 "a8548f9c803c": {
 "first_seen": "2026-12-14T19:21:33+00:00",
 "id": "a8548f9c803c",
@@ -57568,7 +57552,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T07:58:00+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -58281,8 +58265,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-18T16:53:31+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -60216,7 +60200,7 @@
 "Chuck Lorre"
 ],
 "published": "2026-12-18T17:19:38+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -60595,8 +60579,8 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T20:30:18+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61316,7 +61300,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T17:59:53+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -64388,8 +64372,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T19:29:51+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65877,7 +65861,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-18T17:49:50+00:00",
-"query": "\"comedy series\"",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -66202,6 +66186,27 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel Trolls Donald Trump With Theory For His Weird Coin-Tossing"
+},
+"c6686d9a4074": {
+"first_seen": "2026-12-19T08:01:27+00:00",
+"id": "c6686d9a4074",
+"image": "https://www.tvline.com/img/gallery/w2w-sat-dec-19/l-intro-1797613511.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2350613/what-to-watch-december-19-2026-tv-shows-movies-streaming/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T08:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "On TV this Saturday: ﻿Timothée Chalamet returns to SNL, an NCIS: Hawai'i vet debuts her new Hallmark movie, and cablers honor the late Lee Majors.",
+"tags": [],
+"title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More"
 },
 "c66b74df4bf2": {
 "first_seen": "2026-12-18T15:14:25+00:00",
@@ -68854,7 +68859,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T09:53:33+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68899,7 +68904,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-19T01:19:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71404,7 +71409,7 @@
 "William Jackson Harper"
 ],
 "published": "2026-12-18T15:10:05+00:00",
-"query": "\"Chelsea Peretti\" OR \"Dirk Blocker\" OR \"Joel McKinnon Miller\" OR \"D'Arcy Carden\" OR \"William Jackson Harper\" OR \"Jameela Jamil\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73417,7 +73422,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-19T01:46:25+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77097,7 +77102,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T13:30:18+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80868,7 +80873,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T18:06:23+00:00",
-"query": "\"comedy series\"",
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -81180,7 +81185,7 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-18T17:43:30+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -82208,7 +82213,7 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -84233,7 +84238,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T14:41:00+00:00",
-"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -84779,7 +84784,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:03:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
