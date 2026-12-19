@@ -1342,7 +1342,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -11478,8 +11478,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-18T08:36:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24457,7 +24457,7 @@
 "outlet": "Billboard",
 "people": [],
 "published": "2026-12-18T22:45:59+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33597,7 +33597,7 @@
 "Greg Davies"
 ],
 "published": "2026-12-18T22:11:00+00:00",
-"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42606,6 +42606,28 @@
 "Trailer"
 ],
 "title": "T.J. Miller, Bo Burnham, & Kumail Nanjiani Feature in Funny: The Documentary Trailer | Exclusive"
+},
+"77f6a742d7e6": {
+"first_seen": "2026-12-19T02:28:43+00:00",
+"id": "77f6a742d7e6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GVXpKTU1iTkExSnp3dzJQRy1JeEcwc3l5aXZZOU9wRHNiUHVRRFpsSlFlTUVhSEo2Ni1SUEh5Uk5kN1ZvbzBON2dDNEhmQUtJdG9LQnNKRFByTWRQd2tNdQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-18T16:38:56+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane's New Ted Series Gets Exciting Season 2 Update"
 },
 "78148a96e183": {
 "first_seen": "2026-12-14T22:18:14+00:00",
@@ -52774,7 +52796,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:26:03+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -59563,8 +59585,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T07:58:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69503,8 +69525,8 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -71445,6 +71467,28 @@
 "summary": "SNL writers Allie Levitan and Ceara O'Sullivan give a behind-the-scenes look at the \"I Won't Be a Bitch to My Mom This Christmas ft. Slayyyter\" sketch starring Veronika Slowikowska and Jane Wickline. Saturday Night Live.",
 "tags": [],
 "title": "Behind the Sketch: I Won't Be a Bitch to My Mom This Christmas ft. Slayyyter - SNL"
+},
+"ce1fba437e60": {
+"first_seen": "2026-12-19T02:28:43+00:00",
+"id": "ce1fba437e60",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcTJueEppWUtDSkk0dU1pTFNkRUhnVjl1eHBGcXF4M1pkSEtIRHNmMXlQbnRfd0NjYWNPQXFmVnY1VVRWRkk0VjV2dmhIbjZ4d1NfZ1UxM3VUQWtEbVBoY3UwQTFCNF9wOGk0d1cyMFdBVkk4elFJdGJHaXdLdVhxczFhalIzME5QZnFGOHFxTEI1VC1jb2R5MlhsZmJyRGd6enY3MnJKYW1EdTBmeTlYMDJxT1Nud0NLNldzbXZiMWd6SlByNUxXQmpmWkI5eFE?oc=5",
+"outlet": "Netflix Junkie",
+"people": [],
+"published": "2026-12-19T01:19:00+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘South Park’ Creators Lose Kendrick Lamar as Their Long-Delayed Movie Hits Another Setback"
 },
 "ce4ae4054d67": {
 "first_seen": "2026-12-15T11:43:05+00:00",
@@ -79886,7 +79930,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-18T13:30:18+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82722,7 +82766,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T22:28:07+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -87757,7 +87801,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:03:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
