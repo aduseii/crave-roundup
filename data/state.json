@@ -1217,7 +1217,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -13317,7 +13317,7 @@
 "Will Smith"
 ],
 "published": "2026-12-19T00:36:15+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25091,8 +25091,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26434,7 +26434,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-19T13:03:12+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28701,7 +28701,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T23:30:10+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35241,8 +35241,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T01:12:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38816,7 +38816,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T23:45:57+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47681,7 +47681,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T21:31:00+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52335,7 +52335,7 @@
 "people": [
 "Hannah Waddingham"
 ],
-"published": "2026-12-19T01:50:44+00:00",
+"published": "2026-12-19T06:05:47+00:00",
 "query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
@@ -54014,8 +54014,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -56597,7 +56597,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-19T06:50:01+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67126,7 +67126,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-19T01:33:18+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -84171,6 +84171,28 @@
 "Upcoming"
 ],
 "title": "South Park Gets Another Title Change Fans Will Like, Season 30 Release Date Window Set"
+},
+"fe2a5d116247": {
+"first_seen": "2026-12-19T20:53:38+00:00",
+"id": "fe2a5d116247",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVGxxR1VBX2lSaDlWaWdudk9NRGZKWmJ4WER0YlRKQVhuWC04RXNvb1MzeUM0cGRMb3pQWk03S2FxaWY5YXBJZ3RLYjN6OFJvR0lqYktycHlXUXJiQmNTa2lyMWlRYzBsV2lHcXp3ZlVfTXV6TTF3NlhhNjhWUy1RZ1lxTVBWRllPTG5MMUJrTlF5bkxXakhLZ3dCZWpickVWUW1ELUt6QmlOR0pudDAtSVdUVQ?oc=5",
+"outlet": "The Guardian",
+"people": [
+"Jason Sudeikis"
+],
+"published": "2026-12-19T19:03:00+00:00",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Lano and Woodley: ‘Jason Sudeikis thought that I was a complete idiot’"
 },
 "fe371c260fef": {
 "first_seen": "2026-12-17T15:36:30+00:00",
