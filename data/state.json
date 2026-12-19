@@ -1225,7 +1225,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -13529,8 +13529,8 @@
 "Nick Cannon"
 ],
 "published": "2026-12-18T23:04:50+00:00",
-"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -16762,8 +16762,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T00:52:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17474,8 +17474,8 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T19:00:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19765,8 +19765,8 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T18:14:52+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24043,6 +24043,30 @@
 "Interview"
 ],
 "title": "Only Murders In the Building: Official Podcast | Episode 3: The Hothouse Flower"
+},
+"44e24de7d051": {
+"first_seen": "2026-12-19T18:01:02+00:00",
+"id": "44e24de7d051",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbXY4ZXVPYzFRSXdJTHlEOE5haktmdEk4Q0VrdUtCeXRRNUt0NnBlVWl3Y2Y0THJQUzFYV2t0Vkstc0hoQzF4NXFMVEgtYlpwTnRaSXBxbTRscXU2WnFXY0UzVFFHYUtiR1NVZ3VmTjM3QVRINXMxdDhrMkwyZDh1eE1YRi1PVmNZWVhGSC1nSUpfRndJbzNKY3pSMVpjeHhOVW5WNEk2TzByNHZj?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-18T19:42:36+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Chevy Chase Cancels Christmas Vacation Appearance Due to Flu, Refunds Offered"
 },
 "44e2da155207": {
 "first_seen": "2026-12-18T21:19:29+00:00",
@@ -35042,8 +35066,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T01:12:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35403,8 +35427,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:27:21+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38459,8 +38483,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-18T22:35:31+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44453,8 +44477,8 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T15:51:05+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -53252,8 +53276,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T19:36:39+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -64044,8 +64068,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T19:29:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65550,8 +65574,8 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-18T20:50:00+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -66668,8 +66692,8 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T20:00:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69437,8 +69461,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -71777,27 +71801,6 @@
 "Trailer"
 ],
 "title": "My Next Guest Needs No Introduction With David Letterman: Season 7 | Sneak Peek #4 | Netflix"
-},
-"d6b34cc5bb8a": {
-"first_seen": "2026-12-12T17:58:16+00:00",
-"id": "d6b34cc5bb8a",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/ariana-grande-dating-history.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/12/ariana-grande-dating-history/",
-"outlet": "Just Jared",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-12T17:49:45+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Ariana Grande‘s dating history includes some very familiar faces, including her current boyfriend, Ricky Alvarez! The 33-year-old singer and actress...",
-"tags": [],
-"title": "Ariana Grande Dating History: All of Her Famous Exes & Who She’s Dating Now"
 },
 "d6b507aaf29a": {
 "first_seen": "2026-12-13T06:30:12+00:00",
