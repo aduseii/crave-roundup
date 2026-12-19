@@ -1288,7 +1288,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -4258,7 +4258,7 @@
 "Stephen Colbert"
 ],
 "published": "2026-12-18T14:43:40+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -7358,8 +7358,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13518,7 +13518,7 @@
 "Will Smith"
 ],
 "published": "2026-12-19T00:36:15+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17958,8 +17958,8 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T19:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22309,7 +22309,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-18T15:40:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25393,7 +25393,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-18T16:43:23+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26426,8 +26426,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26686,7 +26686,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-19T13:03:12+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27210,6 +27210,28 @@
 "summary": "The Jonas Brothers, Hilary Duff and Sienna Spiro are also among the performer lineup, while Ezra Frech, Daniella Karagach, Hailey Bieber and dozens more are set to make special appearances.",
 "tags": [],
 "title": "Where to Watch iHeartRadio Jingle Ball 2026 Holiday Special With Sombr, Olivia Rodrigo and More"
+},
+"4c1a42901474": {
+"first_seen": "2026-12-19T14:00:43+00:00",
+"id": "4c1a42901474",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS256RHpiMTF0RzhXaGlobnRCTVJ3c2o1VmF1d2hpaDhZZUxjam9YT0tpWkN1ejN5MUZRZld5emNDSzVhckpiN1JNbjM4ZHAwcVpkY0k2RzQxdEhDVnF1RVVkOUlCcEotUFA1ekNkRzd3NGt4YWFqUW5VbWJhd0h5eG44dzBrQTRGUFJrOWNGQktEOEY2eV9OQWVqWlpTUU5OTFJlZU9pTHB3Ump3aDBVS2Rn?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Will Smith"
+],
+"published": "2026-12-18T15:58:36+00:00",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Will Smith Blames His Public Image After Years of Self-Inflicted Drama"
 },
 "4c1ef4e790bb": {
 "first_seen": "2026-12-15T17:18:17+00:00",
@@ -28997,7 +29019,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T23:30:10+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -32773,7 +32795,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T18:11:56+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35628,8 +35650,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T01:12:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35989,8 +36011,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:30:44+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39248,7 +39270,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T23:45:57+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48191,7 +48213,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T21:31:00+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57444,7 +57466,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-19T06:50:01+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68211,7 +68233,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-19T01:33:18+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83337,8 +83359,8 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -85384,7 +85406,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T14:41:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
