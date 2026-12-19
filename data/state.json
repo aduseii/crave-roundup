@@ -12,6 +12,7 @@
 "2155c4446096": "2026-12-18T19:49:31+00:00",
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
+"2c649c29de4b": "2026-12-19T23:33:06+00:00",
 "2ca4bbe31648": "2026-12-19T02:03:48+00:00",
 "30bb7b3ac077": "2026-12-18T19:49:31+00:00",
 "3250defa2294": "2026-12-19T20:36:19+00:00",
@@ -69,6 +70,7 @@
 "d19ddab17711": "2026-12-16T20:14:22+00:00",
 "d41c15acaf7d": "2026-12-18T21:20:02+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
+"da5ecc42b02a": "2026-12-19T23:33:06+00:00",
 "dd77aef73c8e": "2026-12-18T19:49:32+00:00",
 "e226b816391a": "2026-12-19T12:48:50+00:00",
 "e24b8ff2907d": "2026-12-19T20:36:19+00:00",
@@ -1217,7 +1219,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1282,6 +1284,10 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/watch-iheartradio-jingle-ball-2026-holiday-special-free-abc-1236779441/": {
 "at": "2026-12-17T21:32:39+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/sombr.jpg?crop=0px%2C308px%2C4995px%2C2797px&resize=1440%2C810"
+},
+"og:https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/": {
+"at": "2026-12-19T23:33:06+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/snl-timmy.jpg?crop=0px%2C158px%2C2997px%2C1679px&resize=1440%2C810"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/why-woody-harrelson-missed-cheers-reunion-nbc100-1236775774/": {
 "at": "2026-12-14T03:55:52+00:00",
@@ -3555,6 +3561,29 @@
 "Interview"
 ],
 "title": "'Grossly negligent training' led to Letterkenny soldier's death, coroner says"
+},
+"028bcedbeba9": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "028bcedbeba9",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/gettyimages-156646646nickcannonexclusive.jpg?crop=0px%2C53px%2C1343px%2C759px&resize=1000%2C563&quality=43&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-addresses-chance-of-mariah-carey-reconciliation/",
+"outlet": "Us Weekly",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-19T16:29:07+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nick Cannon is opening up about this painful split from Mariah Carey and what he believes hinders any chance of a potential romantic reconciliation. “Our coparenting experience has been amazing,” Cannon, 46, exclusively told Us on December 10 while attending a special screening event and red carpet...",
+"tags": [
+"Interview"
+],
+"title": "Nick Cannon Addresses Claim Other Kids Hinder Mariah Carey Reconciliation"
 },
 "028edb4f6cc2": {
 "first_seen": "2026-12-16T13:37:56+00:00",
@@ -8856,30 +8885,6 @@
 "tags": [],
 "title": "Did Zendaya’s Issey Miyake Spring 2027 Breastplate Runway Look Deserve a Bolder Shoe?"
 },
-"121a231abbc5": {
-"first_seen": "2026-12-12T22:45:08+00:00",
-"id": "121a231abbc5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOblpVZEs3OE1KQUV2cXZFQ2drQS1WVmItVHBRRHhyYUlzMjZ2QUVVZlZjNzZBd2ZXbDFQTmppbVBBUmFTSUFkWVpLckcwX25mcVV1WlVMOERBVE9yczVXXzUzZVdCWXk5VnlkUklhNndCT3h6aUo2ZGMyeUtEQWdxZWJLdzBBVTYyakJqUEdKSDNRYXF0cGJaSE1WODdWYXFXT2hOZGJkU3Fic0hlRHJPUjRvSQ?oc=5",
-"outlet": "People.com",
-"people": [
-"Rainn Wilson"
-],
-"published": "2026-12-12T22:33:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Rainn Wilson Reveals The Office Helped Him Pay Off His Student Loans and Buy His First House"
-},
 "122995ef4c21": {
 "first_seen": "2026-12-19T12:50:54+00:00",
 "id": "122995ef4c21",
@@ -9973,29 +9978,6 @@
 "tags": [],
 "title": "All 18 Episodes Of Prime Video’s Spy Thriller Series Are Perfect From Start To Finish"
 },
-"1572b585445b": {
-"first_seen": "2026-12-12T22:30:14+00:00",
-"id": "1572b585445b",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/ariana-grande-tour-injury.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/12/ariana-grande-rib-eternal-sunshine-tour-rehearsals/",
-"outlet": "Just Jared",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-12T21:54:57+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Ariana Grande is sharing what it was really like behind the scenes of her Eternal Sunshine Tour, including the physical...",
-"tags": [
-"Interview"
-],
-"title": "Ariana Grande Reveals Her Rib Was ‘Popping Out’ During Eternal Sunshine Tour Rehearsals, Says She Felt ‘Broken’"
-},
 "1591c1c18a71": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "1591c1c18a71",
@@ -10311,6 +10293,31 @@
 "summary": "",
 "tags": [],
 "title": "Why Woody Harrelson Was Absent from ‘Cheers’ Reunion at NBC100"
+},
+"1686afadb5d7": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "1686afadb5d7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43RTE5dWItd1E1M0U5M1Ntd1pJTWJjNmE0bnFrdHh6QUx6cEhsODRoUFpoVDVFMjktLUZPN09GRFJ0LU1tRjZCR01FU05IMUY2T3ZEM2NoYXo0ZXF5MHpodkl1c3ZBdw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T16:00:44+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Leanne"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End",
+"Streaming"
+],
+"title": "‘Leanne’ May Move to CBS Following Cancellation at Netflix After 2 Seasons"
 },
 "168f3ada7b06": {
 "first_seen": "2026-12-15T10:50:08+00:00",
@@ -10756,6 +10763,25 @@
 "Interview"
 ],
 "title": "Melissa McCarthy Reflects on JonBenét Ramsey's Tragic Murder"
+},
+"179297486513": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "179297486513",
+"image": "https://www.tvline.com/img/gallery/don-knotts-only-dramatic-role-lasted-nearly-800-episodes/l-intro-1797435403.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2347947/don-knotts-dramatic-role-nearly-800-episodes-search-for-tomorrow/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T22:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "Don Knotts is best known for his comedic roles in sitcoms, but one of the star's longest-lasting roles was in a CBS soap opera from the 1950s.",
+"tags": [],
+"title": "Don Knotts' Only Dramatic Role Lasted Nearly 800 Episodes"
 },
 "17990ee9a63c": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -14683,6 +14709,29 @@
 "tags": [],
 "title": "Zendaya Switches Up Her Pixie With Punk Transformation in Head-to-Toe Leather Cape Look"
 },
+"23decd40e513": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "23decd40e513",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Aja-Wilson-and-Bam-Adebayo-Pregnancy-GettyImages-2226030101.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=78&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-moms/pictures/celebrity-pregnancy-announcements-of-2026-charles-melton-and-more/",
+"outlet": "Us Weekly",
+"people": [
+"Aubrey Plaza"
+],
+"published": "2026-12-19T16:51:21+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Many stars are expanding their families in 2026. In the first half of the year, actresses Bonnie Wright, Aubrey Plaza, Natalie Portman and Anne Hathaway all revealed that they are pregnant.",
+"tags": [
+"Pregnancy"
+],
+"title": "WNBA Star A'ja Wilson Announces Pregnancy, Engagement With Bam Adebayo"
+},
 "23ee8b6a8f77": {
 "first_seen": "2026-12-16T22:17:59+00:00",
 "id": "23ee8b6a8f77",
@@ -15204,28 +15253,6 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet Shares His & Zendaya’s First Dune Line Reading Together, Watch Video"
-},
-"2597ba8d75e8": {
-"first_seen": "2026-12-12T22:45:08+00:00",
-"id": "2597ba8d75e8",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/cable-guy-pilot-canceled.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/12/cable-guy-pilot-starring-jake-johnson-damon-wayans-jr-not-moving-forward-at-hulu/",
-"outlet": "Just Jared",
-"people": [
-"Jake Johnson",
-"Damon Wayans"
-],
-"published": "2026-12-12T22:36:24+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Sad news for fans hoping to see Jake Johnson and Damon Wayans Jr sharing the screen again. On Friday (December...",
-"tags": [],
-"title": "‘Cable Guy’ Pilot Starring Jake Johnson & Damon Wayans Jr Not Moving Forward at Hulu"
 },
 "25c0a3e6048b": {
 "first_seen": "2026-12-19T21:01:19+00:00",
@@ -16965,6 +16992,29 @@
 "tags": [],
 "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’"
 },
+"2c649c29de4b": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "2c649c29de4b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVU5RVGxYTTN0YlhaWXZhamQ5T1IxRnVwMVpHY3dKVUl3bktVTFVlcFlVRG5lckdDNDhLS3pGenVGdDNUZDY3bEhPTk1TVEZyNko5UzRIaWRDREFEY1JjSnlHcjVCaTJRcjZURmI4endydzR2TVc0dTE5NmpyQkF6X2IyOEVhU1BsTUl2QV8xMFBoTW9PdDI5TjZLY2FLRGluM29UZjNWUjgtaU5xNEwxQ1BqR0todEU?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T22:12:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival",
+"Interview"
+],
+"title": "The Andy Griffith Show Was A Spin-Off Of A Hit '50s Sitcom That Nobody Talks About Today"
+},
 "2c7e89543ca5": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -16993,8 +17043,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T00:52:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38846,28 +38896,6 @@
 "tags": [],
 "title": "Mindy Kaling Shares Rare Photos of Her 3 Kids as She Celebrates Daughter Kit’s 9th Birthday"
 },
-"6fb0a8d1ec4d": {
-"first_seen": "2026-12-12T22:45:08+00:00",
-"id": "6fb0a8d1ec4d",
-"image": "https://www.tvline.com/img/gallery/is-snl-new-tonight-december-12-2026-host-musical-guest-episode-details/l-intro-1796838729.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2341148/is-snl-new-tonight-december-12-2026-host-musical-guest-watch-details/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T22:30:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live",
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "After Amanda Seyfried hosted Saturday Night Live for the first time last week, a returning host will be coming back for their fourth time this week.",
-"tags": [],
-"title": "Is SNL New Tonight (December 12, 2026)? Host, Musical Guest, Episode Details"
-},
 "6fd854d89b3a": {
 "first_seen": "2026-12-15T17:23:24+00:00",
 "id": "6fd854d89b3a",
@@ -45056,9 +45084,10 @@
 "strong": true,
 "summary": "",
 "tags": [
-"Cancel/End"
+"Cancel/End",
+"Streaming"
 ],
-"title": "‘Leanne’ Canceled at Netflix After 2 Seasons, May Move to CBS"
+"title": "‘Leanne’ May Move to CBS Following Cancellation at Netflix After 2 Seasons"
 },
 "83bdc05dfea6": {
 "first_seen": "2026-12-14T15:05:31+00:00",
@@ -47591,7 +47620,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-19T21:04:44+00:00",
+"published": "2026-12-19T21:01:50+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -50150,6 +50179,25 @@
 "summary": "",
 "tags": [],
 "title": "photoshoot bts 📸 slayyyter!"
+},
+"91f271c21e74": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "91f271c21e74",
+"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/saoirse-monica-jackson-as-erica-quinn-in-derry-girls.jpg",
+"kind": "article",
+"link": "https://screenrant.com/derry-girls-netflix-best-1990s-period-sitcom/",
+"outlet": "Screen Rant",
+"people": [],
+"published": "2026-12-19T21:45:17+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Nineties nostalgia has taken hold on TV today, but this ingenious three-season sitcom was ahead of the curve, and does it better than the rest.",
+"tags": [],
+"title": "Netflix’s 19-Episode Period Sitcom Captures The ’90s Better Than Any Other Show On Streaming"
 },
 "920b527f7d28": {
 "first_seen": "2026-12-16T19:28:54+00:00",
@@ -56943,29 +56991,6 @@
 ],
 "title": "Will Smith Calls Jada Pinkett Smith ‘the Greatest Partner,’ Admits Their Relationship ‘Hasn’t Been Easy’"
 },
-"a66e1798b3a2": {
-"first_seen": "2026-12-12T22:00:13+00:00",
-"id": "a66e1798b3a2",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-12-Dec-2026-08-41-AM-4239.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/hulu-drops-cable-guy-pilot-jake-johnson-damon-wayans-jr",
-"outlet": "AV Club",
-"people": [
-"Jake Johnson",
-"Damon Wayans",
-"Damon Wayans Jr."
-],
-"published": "2026-12-12T15:17:45+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jake Johnson and Damon Wayans Jr. won't be getting intensely friendly and then increasingly antagonistic in The Cable Guy remake after all.",
-"tags": [],
-"title": "Hulu cuts the cord on Jake Johnson and Damon Wayans Jr.'s Cable Guy remake"
-},
 "a69dcfb3feff": {
 "first_seen": "2026-12-14T12:09:21+00:00",
 "id": "a69dcfb3feff",
@@ -61034,6 +61059,25 @@
 ],
 "title": "Dwayne Johnson Crashes Kevin Hart’s “Tonight Show” Interview with Freaky Wax Figure: ‘It’s Like I’m Seeing Double’"
 },
+"b521b231c088": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "b521b231c088",
+"image": "https://www.avclub.com/wp-content/uploads/2026/12/18/2026-tv-shows-1.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/best-tv-hidden-gems-2026-different-world-small-prophets-st-denis-medical",
+"outlet": "AV Club",
+"people": [],
+"published": "2026-12-19T15:00:55+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "2026's hidden TV gems include British imports, a broadcast sitcom, and a couple of streaming treasures canceled too soon.",
+"tags": [],
+"title": "Best of the rest: 8 hidden TV gems from 2026"
+},
 "b52c65b951d6": {
 "first_seen": "2026-12-18T02:45:03+00:00",
 "id": "b52c65b951d6",
@@ -61366,6 +61410,28 @@
 "summary": "Only Murders in London is now streaming on Hulu and Hulu on Disney+. SUBSCRIBE TO HULU'S YOUTUBE CHANNEL Subscribe to our YouTube for the latest shows & updates.",
 "tags": [],
 "title": "The investigation continues with TWO new episodes, out now on Hulu. #OnlyMurdersInLonon"
+},
+"b63bcbb925e7": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "b63bcbb925e7",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/watch-timothee-chalamet-snl-christmas-episode-dec-2026-free-1236780502/",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-19T23:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live",
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Musical guest Charli xcx joins the fourth time host in the final 'Saturday Night Live' episode of the year.",
+"tags": [],
+"title": "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online"
 },
 "b63e0d49d304": {
 "channel_kind": "talk",
@@ -65438,6 +65504,27 @@
 "summary": "",
 "tags": [],
 "title": "Justin Timberlake May Tour in 2027 with Help from Jimmy Fallon, Insider Claims"
+},
+"c1d0bcaa61b6": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "c1d0bcaa61b6",
+"image": "https://img.pastemagazine.com/wp-content/avuploads/2025/02/11212425/kendrick-lamar-super-bowl-feature.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/kendrick-lamar-drops-out-of-south-park-guys-movie-whitney-springs",
+"outlet": "AV Club",
+"people": [],
+"published": "2026-12-19T20:43:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Kendrick Lamar finally just drops out of his long-delayed movie with the <i>South Park</i> guys",
+"tags": [],
+"title": "Kendrick Lamar finally just drops out of his long-delayed movie with the South Park guys"
 },
 "c1e6ae06233b": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -73753,6 +73840,28 @@
 "tags": [],
 "title": "‘Jimmy Kimmel Live!’ Locks in Another Year at ABC"
 },
+"da5ecc42b02a": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "da5ecc42b02a",
+"image": "https://www.tvline.com/img/gallery/the-andy-griffith-show-was-a-spin-off-of-a-hit-50s-sitcom-that-nobody-talks-about-today/l-intro-1797357577.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2346981/the-andy-griffith-show-spin-off-50s-sitcom-that-nobody-talks-about-danny-thomas-show/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T22:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Before Andy Griffith became television's favorite sheriff, he was a guest star in another hugely successful sitcom that many have since forgotten.",
+"tags": [
+"Revival",
+"Interview"
+],
+"title": "The Andy Griffith Show Was A Spin-Off Of A Hit '50s Sitcom That Nobody Talks About Today"
+},
 "da631027c882": {
 "first_seen": "2026-12-15T00:52:59+00:00",
 "id": "da631027c882",
@@ -77371,6 +77480,29 @@
 ],
 "title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
 },
+"e6d8f5ba4407": {
+"first_seen": "2026-12-19T23:32:35+00:00",
+"id": "e6d8f5ba4407",
+"image": "https://www.tvline.com/img/gallery/marshals-star-luke-grimes-made-his-tv-debut-in-a-soap-opera-alongside-rob-lowe/l-intro-1797359477.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2347025/marshals-luke-grimes-tv-debut-soap-opera-rob-lowe-brothers-and-sisters/",
+"outlet": "TVLine",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-19T23:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Long before he was best known as Kayce Dutton, Luke Grimes made his television debut alongside Rob Lowe in a popular family drama series.",
+"tags": [
+"Upcoming"
+],
+"title": "Marshals Star Luke Grimes Made His TV Debut In A Soap Opera Alongside Rob Lowe"
+},
 "e6da73767428": {
 "first_seen": "2026-12-15T11:43:05+00:00",
 "id": "e6da73767428",
@@ -80004,28 +80136,6 @@
 "summary": "",
 "tags": [],
 "title": "Conan O'Brien Forgoes Hosting Annual Star-Studded Christmas Party 1 Year After Friends Rob and Michele Reiner Were Murdered: Source"
-},
-"efa687c6bac5": {
-"first_seen": "2026-12-12T22:00:13+00:00",
-"id": "efa687c6bac5",
-"image": "https://www.avclub.com/wp-content/uploads/2026/12/12/MixCollage-11-Dec-2026-04-34-PM-4856.jpg",
-"kind": "article",
-"link": "https://www.avclub.com/saturday-night-live-snl-robert-de-niro",
-"outlet": "AV Club",
-"people": [],
-"published": "2026-12-12T17:00:55+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live",
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The curious case of Robert De Niro: Great Saturday Night Live cameo player, bad SNL host.",
-"tags": [],
-"title": "Robert De Niro is Saturday Night Live's gift that stopped giving"
 },
 "efa746e92403": {
 "channel_kind": "talk",
@@ -83693,30 +83803,6 @@
 "tags": [],
 "title": "British TV sensation ‘Taskmaster’ takes New York by storm – selling MSG out in minutes as second Barclays show is announced"
 },
-"f9f8b1736328": {
-"first_seen": "2026-12-12T21:30:13+00:00",
-"id": "f9f8b1736328",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSmxna2ZXbTBaQm5MWTMzcjFrYWlYQWM5YndTSG8xZG81akE0alE5bkRVR0g1eEVvWEtBcEF4YWxUWjRuNWRPUXh2ZVpKZUlRb2xabzNva1ZfS1pNNHlQQnVPd2diY2w0dExNUWY1QVEzWFdUZzhWNnNiQzdONlRPd1Y3eE9QZl9rOVRxMXNaWXRlaUxFaXVxd0l3?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-12T21:01:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Designing Women"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "‘Designing Women’ Star Delta Burke Recalls ‘Screaming and Crying’ After Learning Role of Suzanne Initially Went to Someone Else"
-},
 "fa06d5cdeaea": {
 "first_seen": "2026-12-17T19:52:40+00:00",
 "id": "fa06d5cdeaea",
@@ -85276,30 +85362,6 @@
 "Upcoming"
 ],
 "title": "Kelsey Grammer, 71, and Wife Kayte Make Rare Red Carpet Appearance With 3 of His Daughters and His Grandson at the 'Avengers: Doomsday' Premiere"
-},
-"ff8d5192769c": {
-"first_seen": "2026-12-12T23:00:24+00:00",
-"id": "ff8d5192769c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmxkYnA5dnNyck1GWGIwdUkyM3hMclNfY2tlbDdpY2xTdFRxVmo3bkJWSVh2RnJKVmFlS3pZaTRPZjYtZElGUFo5WU1fMUdYNzZlM1o4dzJhTzFwVUZCQ1JfaHRCNjF5cXduRHA1d01ScDFHYlpLdmNiYzMweC16ZFJsOGQwSVJscW9HdTlReUhSZEcxUFlqUHkyaVhxLURzZjBRS0VVeGoxczlUOGxB?oc=5",
-"outlet": "TVLine",
-"people": [
-"Brett Goldstein"
-],
-"published": "2026-12-12T22:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted Lasso"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Before Ted Lasso, Brett Goldstein Starred In David Hasselhoff's British Comedy Show"
 },
 "ffa973bc3d18": {
 "first_seen": "2026-12-19T07:45:24+00:00",
