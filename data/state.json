@@ -1341,7 +1341,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2734,6 +2734,10 @@
 "tmdbtv:will & grace": {
 "at": "2026-12-15T14:27:40+00:00",
 "u": "https://image.tmdb.org/t/p/w780/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
+},
+"tmdbtv:wizards of waverly place": {
+"at": "2026-12-19T02:19:03+00:00",
+"u": "https://image.tmdb.org/t/p/w780/7CVy5uTj3JNF8wqb2VnfQdjL07V.jpg"
 },
 "tmdbtv:wodehouse playhouse": {
 "at": "2026-12-12T06:37:22+00:00",
@@ -20616,8 +20620,8 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T18:14:52+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25482,7 +25486,7 @@
 "Selena Gomez"
 ],
 "published": "2026-12-18T12:00:00+00:00",
-"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33659,6 +33663,28 @@
 "tags": [],
 "title": "‘Young Sheldon’s Annie Potts Gets Candid About the Series Finale"
 },
+"5cdbcfac8807": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "5cdbcfac8807",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmh5LU1McE9ES0lkYmZtNDNMYW1wX2p1am41elpvc1hjc0hQaDBDQy03eHpfU1VPYXZRZGxWTEMtLUdEbXI5UEpFWHVhckg1bzZpMWg0S3VzU0IwbEhydEVibF9QcDBtVEhZSFg4X3I5VVJaeDBjYzFGX1JtMzVoZm9XaVI2QnNlUHVsM1YwLXNfSFRXZlpiVmtkbUhuQXM?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-18T03:45:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What Happens to Zendaya’s Chani in DUNE: PART THREE?"
+},
 "5cdf9ba7eedf": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -36700,7 +36726,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T09:14:26+00:00",
-"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50185,6 +50211,28 @@
 "tags": [],
 "title": "Breaking Bad Almost Lost Bryan Cranston To Malcolm In The Middle"
 },
+"9027f0332bea": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "9027f0332bea",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53ejBrVXBKdkhYUFVLa3lqRHJheGVyTXNhV0ZNMXRBTUZabFZWV3VmZl85R2gwdkU5V1ZyekhRTFlhSXpnQko4OEZkTXVEbmJneHplb2hmZVhqVm81NUV1M1RCWjZhUGNsUVF0VTg4TkVxdw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T15:04:27+00:00",
+"query": "\"Leigh-Allyn Baker\" OR \"Eric Allan Kramer\" OR \"Selena Gomez\" OR \"David Henrie\" OR \"Jake T. Austin\" OR \"Jennifer Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Wizards of Waverly Place"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Wizards of Waverly Place: The Movie (2009)"
+},
 "9035a5cfb7af": {
 "first_seen": "2026-12-13T01:00:12+00:00",
 "id": "9035a5cfb7af",
@@ -55622,6 +55670,30 @@
 "summary": "",
 "tags": [],
 "title": "A Nova Viagem de Sinbad - Golden Voyage of Sinbad"
+},
+"9f55fa78d914": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "9f55fa78d914",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHBGNUpyZmNCdDJRNTBwblVKUXJKZzlldHBRamJGQ2xWV1JGMGN2VktTMVEwVHBXcHB5MGpQdWRNWjdKZHNVUFhOR2gwcnF6b3ZXeTQ5VldWVW84Nm5lb0JWMmlob3VvZUZaY1BJeHBYaXM4eWtITjJZZE92cV95TFh3?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-18T09:00:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Zendaya reveals how she will spend Christmas holidays with husband Tom Holland"
 },
 "9f65a832309c": {
 "first_seen": "2026-12-14T08:47:17+00:00",
@@ -64118,6 +64190,28 @@
 "summary": "",
 "tags": [],
 "title": "The South East London palace used for Disney+ Only Murders in the Building"
+},
+"ba8b937edce6": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "ba8b937edce6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYk91YTRqZldaVWtaTnVWZzItZWNIMkhYRUpxbFZvUzFLTnEtZjFrMzlNTGdSamxYdll2WFFKLTNTRW9aOHgxVjZGbkYtWEo4WWZ5Q0hhTHdZdEpKR3pCbW1oMkd5QWxRV3RaVU5mQWY3S3dqejRsVy14Q2dhUHZqckpSNnY2djhsYTZzRnF0ekdndkE?oc=5",
+"outlet": "Cinemablend",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-18T23:15:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya Revealed One Thing She Does That ‘Annoys’ Tom Holland (And Sassy Response Is A+)"
 },
 "ba919713515e": {
 "first_seen": "2026-12-15T00:47:56+00:00",
@@ -74422,6 +74516,30 @@
 ],
 "title": "Nicola Coughlan Addresses Criticism of Her 13-Year Age Gap With Jake Dunn"
 },
+"d7309b9330fb": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "d7309b9330fb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTlmS1B1Yl9ucUh3TmRVaEtGbFJBdjdZcks2S3owX3MtaWxSM2Y0WmItT3FKUU1lYmRjQ1UwWHM0bjRZSnRNNTdqVmtFMGFORE1VVU9rNWd1Y0tvUnhaWnNsaVdyVk9WdG9WTVN1YmZDY2dCUWR0SHJKanZJX1Q2SXN3MHJiVGFzT3ZXaG1tYTlYSmRQS2pVM2ljRkY0c3lWSUtMMUtZaUVBUnVlY1E0Ym5Kck5LbTh2YlA3cA?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-18T21:06:50+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Watch The Reader’s Digest Escalator Interview with Author and Actress Jennette McCurdy"
+},
 "d748783a3722": {
 "first_seen": "2026-12-15T00:03:40+00:00",
 "id": "d748783a3722",
@@ -83208,6 +83326,28 @@
 "tags": [],
 "title": "Christina Applegate shares painful health update amid ongoing search for diagnosis"
 },
+"f3fe1d40b4c1": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "f3fe1d40b4c1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTnJIdlFuTW9kRExtYVB5MkZlaWtWUzFLTHhabXBITjl3ejVsQ3hORU9CYm0zZjdUSE9JcnVkQ3hfZU53VlhBOEx4U0JrWEhCZE1vLVhvbGlmNzE5SEs4OEx2am1DTnRCWnk4X0ktWHh1aVVnRVZ3bHZob09ZM1hpZkNtR1NnZi1GdFZNZXhxaTd6Wk5YSHFmLQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-18T14:47:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya and Tom Holland’s First Christmas as Newlyweds Might Surprise You!"
+},
 "f40655f966bc": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "f40655f966bc",
@@ -83992,6 +84132,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Extends His ABC Deal,  But There’s One Caveat Fans Will Notice"
 },
+"f57c887fce19": {
+"first_seen": "2026-12-19T02:18:34+00:00",
+"id": "f57c887fce19",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2ZNZnYyVVNFZms4VnBEUFhpTDhwMkpIb1RFcllTeHBINDhqN1hLdGEyRFZtYlNJYktZLVl5MEttWGZnRFRLNmU0ZUtQZXdORjB2Q2d1RERHSkRXZmJpZkRSOUJUV2RvQjNCR1A1VEZKbDZjSHZVeThsSmg0RU9yeGpDQUlfd3ZTVXJoVjA4QjZLdmpvS09iRnpONVA?oc=5",
+"outlet": "Los Angeles Times",
+"people": [
+"Jennette McCurdy"
+],
+"published": "2026-12-18T22:04:41+00:00",
+"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jennette McCurdy and ‘Ramy’ creator Ari Katcher, her longtime beau, marry in secret"
+},
 "f585b2aba768": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "f585b2aba768",
@@ -84578,8 +84740,8 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
