@@ -68,6 +68,7 @@
 "d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
 "dd77aef73c8e": "2026-12-18T19:49:32+00:00",
+"e226b816391a": "2026-12-19T12:48:50+00:00",
 "e334438bf463": "2026-12-16T20:17:38+00:00",
 "e473371e7fc0": "2026-12-16T20:29:36+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
@@ -1286,7 +1287,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3099,25 +3100,6 @@
 "summary": "I Love Lucy is one of the most beloved television shows of all time and you can watch every episode...",
 "tags": [],
 "title": "Where is ‘I Love Lucy’ Streaming for Free? How to Watch Every Episode Online Now"
-},
-"00c6368b0939": {
-"first_seen": "2026-12-12T12:30:11+00:00",
-"id": "00c6368b0939",
-"image": "https://www.tvline.com/img/gallery/jodie-fosters-short-lived-70s-sitcom-was-based-on-an-oscar-winning-movie/l-intro-1796750098.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2339638/jodie-foster-70s-sitcom-based-oscar-winning-movie-paper-moon/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T12:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Long before she was an Oscar-winning star in Hollywood, one of Jodie Foster's earliest acting roles came on this little-known sitcom.",
-"tags": [],
-"title": "Jodie Foster's Short-Lived '70s Sitcom Was Based On An Oscar-Winning Movie"
 },
 "00f20e444456": {
 "first_seen": "2026-12-16T20:13:44+00:00",
@@ -7315,8 +7297,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15720,6 +15702,27 @@
 "tags": [],
 "title": "Who Is Ida Brooke? All About the ‘Dune: Part Three’ Star Who Plays Zendaya’s Daughter"
 },
+"2773d1d758d8": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "2773d1d758d8",
+"image": "https://www.avclub.com/wp-content/uploads/2026/12/18/leanne-feature.jpg",
+"kind": "article",
+"link": "https://www.avclub.com/netflix-cancels-leanne-after-two-seasons",
+"outlet": "AV Club",
+"people": [
+"Leanne Morgan"
+],
+"published": "2026-12-19T00:06:20+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "Netflix has canceled Leanne, the multi-cam sitcom starring comedian Leanne Morgan, after the show returned for a reduced second season last summer.",
+"tags": [],
+"title": "Netflix dumps Leanne in Friday Night TV Murder Pile"
+},
 "2781a1234b8c": {
 "first_seen": "2026-12-16T19:52:35+00:00",
 "id": "2781a1234b8c",
@@ -16406,25 +16409,6 @@
 "summary": "",
 "tags": [],
 "title": "Charlie Day's New Movie With 4 It's Always Sunny In Philadelphia Stars Hits Major Production Milestone After Season 18 Finale"
-},
-"29dabdd5e799": {
-"first_seen": "2026-12-12T12:00:15+00:00",
-"id": "29dabdd5e799",
-"image": "https://www.tvline.com/img/gallery/farrah-fawcetts-final-tv-role-was-playing-herself-on-a-tori-spelling-sitcom/l-intro-1796749763.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2339527/farrah-fawcett-final-tv-role-tori-spelling-sitcom-so-notorious/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T11:52:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "\"Charlie's Angels\" star Farrah Fawcett appeared in the first episode of Tori Spelling's forgotten sitcom \"So Notorious\" in what would be her final credit.",
-"tags": [],
-"title": "Farrah Fawcett's Final TV Role Was Playing Herself On A Tori Spelling Sitcom"
 },
 "29de63d17000": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -18262,6 +18246,25 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy to Receive Golden Globes’ Carol Burnett Award"
+},
+"31035178c05e": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "31035178c05e",
+"image": "https://www.tvline.com/img/gallery/the-andy-griffith-show-was-created-because-of-a-failing-western-musical/l-intro-1797254722.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2344838/the-andy-griffith-show-created-failing-musical-destry-rides-again/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T11:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "Despite its massive place in TV history, The Andy Griffith Show only exists because the iconic sitcom's star didn't want to bomb on Broadway.",
+"tags": [],
+"title": "The Andy Griffith Show Was Created Because Of A Failing Western Musical"
 },
 "311924d8c9c0": {
 "first_seen": "2026-12-13T22:58:50+00:00",
@@ -22041,7 +22044,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-18T15:40:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25103,7 +25106,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-18T16:43:23+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26136,8 +26139,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -28661,7 +28664,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T23:30:10+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35200,8 +35203,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T01:12:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35560,7 +35563,7 @@
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbWtwOFVlVmRXVnkzaUFQOHhnM05fLWpoZVdLYlgtZlJUTXFFY2doMTZva215SGJfLXhTMGxHaGNwMkVuVkppMUxwTzY1eWJDY3ZrQ3pBd29WVzdZMEtCU1VPMmdZX0NJdmNNbF9EOE1JQVBad3F4Ny1BRXFnR2NCMVhXNGVXQlh5OGl3?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-18T20:23:15+00:00",
+"published": "2026-12-18T20:30:44+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -36993,6 +36996,27 @@
 "summary": "",
 "tags": [],
 "title": "Hilary Duff Drops Out of Nashville’s Jingle Ball Concert Due to Health Concerns"
+},
+"6b14a2a00d38": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "6b14a2a00d38",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1244220411Scrubs-Producer-Eric-Weinberg-Found-Guilty-in-Rape-and-Sexual-Assault-Trial.jpg?crop=0px%2C32px%2C3006px%2C1700px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/crime-news/news/scrubs-producer-eric-weinberg-found-guilty-in-rape-trial/",
+"outlet": "Us Weekly",
+"people": [],
+"published": "2026-12-19T04:12:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Former Scrubs producer Eric Weinberg has been found guilty of multiple sexual assault charges following a trial in Los Angeles. Weinberg was facing 23 counts of rape and sexual assault stemming from allegations involving multiple women.",
+"tags": [],
+"title": "‘Scrubs’ Producer Eric Weinberg Found Guilty in Rape and Sexual Assault Trial"
 },
 "6b207bdaa796": {
 "first_seen": "2026-12-16T21:23:46+00:00",
@@ -38735,7 +38759,7 @@
 "people": [
 "Hilary Duff"
 ],
-"published": "2026-12-19T05:19:10+00:00",
+"published": "2026-12-19T07:03:10+00:00",
 "query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
@@ -40077,27 +40101,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Boy Meets World’ Star Ben Savage Shares Sweet Holiday Family Photos With Wife and 1-Year-Old Daughter: ‘Tis the Season’"
-},
-"747b8fd8d960": {
-"first_seen": "2026-12-12T09:00:13+00:00",
-"id": "747b8fd8d960",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/anya-taylor-joy-1.jpg",
-"kind": "article",
-"link": "https://collider.com/anya-taylor-joy-the-menu-leaving-netflix-january-2027/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-12T09:00:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "The director of HBO's new Harry Potter series made an acclaimed dark comedy that's about to be removed from Netflix. Find out more.",
-"tags": [
-"Interview"
-],
-"title": "Netflix Officially Says Goodbye to Anya Taylor-Joy’s Very R-Rated Psychological Thriller"
 },
 "749d081c7628": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -42693,6 +42696,27 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel Thanks Trump for ABC Show Renewal: ‘Without You, I Would Be at Home Enjoying My Life’"
+},
+"7dd3e63770fc": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "7dd3e63770fc",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/barry-bill-hader.jpg",
+"kind": "article",
+"link": "https://collider.com/cat-in-the-hat-removed-from-3500-theaters/",
+"outlet": "Collider",
+"people": [
+"Bill Hader"
+],
+"published": "2026-12-19T10:45:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The Warner Bros. animated feature The Cat in the Hat, featuring Bill Hader, has officially lost more than 3,500 theaters ahead of \"Dunesday.\"",
+"tags": [],
+"title": "Bill Hader’s New Fantasy Remake Removed From Over 3,500 Theaters"
 },
 "7dd97618e94d": {
 "first_seen": "2026-12-16T20:48:53+00:00",
@@ -46997,7 +47021,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-19T02:29:08+00:00",
+"published": "2026-12-19T12:15:12+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -56606,27 +56630,6 @@
 "tags": [],
 "title": "‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles"
 },
-"a73dc9e3e088": {
-"first_seen": "2026-12-12T11:30:17+00:00",
-"id": "a73dc9e3e088",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F151705357.jpg?quality%3D90%26strip%3Dall",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/12/entertainment/watch-ariana-grande-eternal-sunshine-tour-concert-film-for-free/",
-"outlet": "Page Six",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-12T11:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The concert film debuts one day after its making-of documentary.",
-"tags": [],
-"title": "How to watch ‘Ariana Grande: The Eternal Sunshine Tour’ concert film for free"
-},
 "a782921a067b": {
 "first_seen": "2026-12-16T14:49:02+00:00",
 "id": "a782921a067b",
@@ -56683,7 +56686,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-19T06:50:01+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63020,6 +63023,27 @@
 "tags": [],
 "title": "Kelsey Grammer Is Defended by Ex-Wife Camille Amid ‘Avengers: Doomsday’ Rumors"
 },
+"bc8d12fb4b59": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "bc8d12fb4b59",
+"image": "https://www.tvline.com/img/gallery/before-euphoria-zendaya-kept-her-role-in-a-netflix-sci-fi-series-top-secret/l-intro-1797287870.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2346357/euphoria-zendaya-netflix-sci-fi-series-the-oa/",
+"outlet": "TVLine",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-19T12:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Before collecting accolades as Rue Bennett in HBO's \"Euphoria,\" Zendaya was actually in this Netflix sci-fi series that she never talks about.",
+"tags": [],
+"title": "Before Euphoria, Zendaya Kept Her Role In A Netflix Sci-Fi Series Top Secret"
+},
 "bc90e9cac55d": {
 "first_seen": "2026-12-16T04:35:08+00:00",
 "id": "bc90e9cac55d",
@@ -63210,26 +63234,6 @@
 "summary": "Netflix’s latest release, Bad Day, is already making headlines. The action-comedy starring Cameron Diaz has grabbed the number one spot on the streaming giant, beating several popular Christmas movies.",
 "tags": [],
 "title": "Netflix’s No. 1 Action Comedy Is Beating All Christmas Movies on Streaming"
-},
-"bd2d3ca1b707": {
-"first_seen": "2026-12-12T12:30:11+00:00",
-"id": "bd2d3ca1b707",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb0czVGF0c05vTTgxRXdqTWg4R3JLTndKb1Fzb01NellkRUhfNU1zWGRoY1l4UVd0RC10TGVIZkN4a1RGbkt1ZUVXVnQ0b3dkSG9nVkVIS2xIMkhhUzFreElmbkFhblo0N3I4eWNBeE9UMm1wTmtEdGhVdUtUTGFuNi0zVXhUN1NnX3lyWXNTOFJqMlBUODFF?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T12:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jodie Foster's Short-Lived '70s Sitcom Was Based On An Oscar-Winning Movie"
 },
 "bd2e0474d1be": {
 "channel_kind": "streamer",
@@ -66652,6 +66656,32 @@
 "tags": [],
 "title": "Jimmy Kimmel Shares FCC Chair’s ‘Biggest Mistake’ In Battle Over Charlie Kirk Comments"
 },
+"c7d5d8fbd51a": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "c7d5d8fbd51a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMkY5OG12ZzhYaDFTWjVEVGFwZFdackltZmdLcS1QY2xZN1hPTlVid1RwNkFic2FRTmpvMjlQTjdwcGY2d05HNzFzMENYRFA1T3U4Z0J4RjBVN2ZBdlVfSlUtWjNReDFySGFfbGtTYUIyald2YVAtLVhFRV9qQkRpVnBINnpqSGxUcm1TRkN5YnN0MmNwdUxIYklPcnNsS2FiUm1nd0RycGN6bHEyU2ExUk8tbkdPeWZKcmk2c0xuQk9fRWlsMk12czBaYUFTVWYtb3ppU3RMVm4xSG5OakYw?oc=5",
+"outlet": "People.com",
+"people": [
+"Jane Leeves"
+],
+"published": "2026-12-19T11:30:00+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Frasier"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Jane Leeves Says ‘Frasier’ Cast Couldn’t Get Through This Series Finale Scene Without Crying (Exclusive)"
+},
 "c7d82395010f": {
 "first_seen": "2026-12-14T18:07:54+00:00",
 "id": "c7d82395010f",
@@ -66740,6 +66770,27 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Layers Up on Leather in an Ab-Baring Edgy Two-Piece as She Switches Up Her Hair Yet Again"
+},
+"c803a5f54cd9": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "c803a5f54cd9",
+"image": "https://variety.com/wp-content/uploads/2026/12/Ultimate-Exorcist-Kiyoshi.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-19T09:52:09+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the cast of supernatural comedy “Phantom Busters.” The “Jujutsu Kaisen” trailer introduces Hana Kurusu, a new...",
+"tags": [
+"Trailer"
+],
+"title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’"
 },
 "c80b4ecf469e": {
 "first_seen": "2026-12-12T17:30:19+00:00",
@@ -70329,28 +70380,6 @@
 ],
 "title": "Zendaya Says She’s ‘Earned’ a Bit More Openness While Navigating Fame: ‘Spent So Much of My Life Guarded’"
 },
-"d2186cbf43aa": {
-"first_seen": "2026-12-12T12:30:11+00:00",
-"id": "d2186cbf43aa",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xcVRRZFFIclB1TjlxTFl2aTZPVTZBOWlTODFJQ2dnckNNY0g1ZU55VlFhV0FGRTFmWlFmQkJCdV9jUzBmNkgwVjlJVFN1U3g4Tlp1Z1A1WkpsLWJ3NFpON3lIOG4tcFNjQ2c2YW5welN6MkdIMzc1Qg?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-12T12:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Watch the 20 Best ‘Saturday Night Live’ Holiday Sketches"
-},
 "d2268d7a5368": {
 "first_seen": "2026-12-16T17:23:43+00:00",
 "id": "d2268d7a5368",
@@ -73186,25 +73215,6 @@
 ],
 "title": "Martin Sheen Addresses Son Charlie Sheen’s Sobriety Journey in Candid Face-to-Face Conversation"
 },
-"da4832e5a2f9": {
-"first_seen": "2026-12-12T12:30:11+00:00",
-"id": "da4832e5a2f9",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/jim-carrey-smiling-while-having-dinner-in-the-cable-guy.jpg",
-"kind": "article",
-"link": "https://screenrant.com/jim-carrey-the-cable-guy-hulu-remake-series-order-cancelled-report/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-12T12:15:18+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Hulu was considering a TV remake of Jim Carrey's cult classic, but a report reveals that the streamer is no longer moving forward with the comedy.",
-"tags": [],
-"title": "Hulu's New TV Remake Of Jim Carrey’s Cult Classic Is No Longer Moving Forward"
-},
 "da51640ad4fc": {
 "first_seen": "2026-12-16T22:17:59+00:00",
 "id": "da51640ad4fc",
@@ -74238,26 +74248,6 @@
 "Interview"
 ],
 "title": "Melissa McCarthy Says She Goes Through Same Preparation Process for Both Dramatic and Comedic Roles"
-},
-"dd57e5fc2b30": {
-"first_seen": "2026-12-12T12:00:15+00:00",
-"id": "dd57e5fc2b30",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSGxqcHVlaERMRXFKbGNOMlVyZGpZRXVVVkhGUURjcEZYTkpGMnpZY1NydGpsT0xVSWthaV9TNmZXSzUyUzZvbGVWbnhEbVRfUVNzTTBmVXZKclZjdFRpbEN1NjNsXzJFUG1oM1AyTVVFNy16d2lBVVpCaDFFaEVKOHRxTU9NYzU3MkZMOEpPcXBFMXpiMEpMX0dB?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-12T11:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Farrah Fawcett's Final TV Role Was Playing Herself On A Tori Spelling Sitcom"
 },
 "dd77aef73c8e": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -75668,6 +75658,30 @@
 "Upcoming"
 ],
 "title": "Mick Jagger Makes Surprise SNL Return, 48 Years After His Debut"
+},
+"e226b816391a": {
+"first_seen": "2026-12-19T12:48:17+00:00",
+"id": "e226b816391a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPelNPbTdwUVJJQURMYnJ2RHI0SE1aOHVKTDlVVkVhV1JDWHNabk95WFFxdXNObG4zMHEyUVFCc18wTFdoOGxmYnJiVzMzNExnQ0FaRnhBTTR0SEMycms0cm5wc1BiRERwZ29KUmc5RzVJUkw2c0ZtczM4dlNwYkpWNFpsZ3hNb1djUlFFdzViQTJKSHZ5cDlGOU52OU1yamxqY3FtUjdOLWVGVHhSVVlJaQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-19T11:29:37+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Hilary Duff cancels Nashville Jingle Ball appearance after medical advice"
 },
 "e246efd6723f": {
 "first_seen": "2026-12-15T23:35:31+00:00",
@@ -78002,29 +78016,6 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Just Taught Me to Always Add a Sprinkle of This to Popcorn"
-},
-"eb16d6b2abde": {
-"first_seen": "2026-12-12T08:57:32+00:00",
-"id": "eb16d6b2abde",
-"image": "https://deadline.com/wp-content/uploads/2026/06/cable-guy.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/the-cable-guy-pilot-hulu-dead-jake-johnson-damon-wayans-jr-1237248897/",
-"outlet": "Deadline TV",
-"people": [
-"Jake Johnson",
-"Damon Wayans",
-"Damon Wayans Jr."
-],
-"published": "2026-12-12T08:41:09+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Hulu is not proceeding with its comedy pilot starring and executive produced by Jake Johnson and Damon Wayans Jr., which was inspired by the 1996 Jim Carrey movie The Cable Guy, Deadline has confirmed.",
-"tags": [],
-"title": "‘The Cable Guy’-Inspired Pilot Not Moving Forward At Hulu"
 },
 "eb1fcabeb052": {
 "first_seen": "2026-12-15T20:13:34+00:00",
@@ -82235,8 +82226,8 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84260,7 +84251,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T14:41:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
