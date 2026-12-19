@@ -1341,7 +1341,7 @@
 "time": "2026-12-18T19:46:37+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -18350,8 +18350,8 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T19:00:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22180,6 +22180,30 @@
 "tags": [],
 "title": "Nicola Coughlan: I watch Only Murders in the Building religiously"
 },
+"3a7588c8a38e": {
+"first_seen": "2026-12-19T02:16:02+00:00",
+"id": "3a7588c8a38e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVjF0LVZTWmlCRFFSbWcxRHJweVVHRGI0OW1TeHJpc3VBckFEOUhtZ1l5Z2lQdG56VFVlYlVyaWJQMnZTbV80TzdaSFUxMTJSM0RrODZnUjBGdWVrYWFhWGpjVm9jVFM4UTVYUW1Wd0FpdERPNVZ0WWkyMC1OVzdKdURkclc4NTNJQ2c?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-18T19:42:36+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Chevy Chase Cancels Christmas Vacation Appearance Due to Flu, Refunds Offered"
+},
 "3a79b37d63b5": {
 "first_seen": "2026-12-14T21:37:45+00:00",
 "id": "3a79b37d63b5",
@@ -22810,7 +22834,7 @@
 "Jane Leeves"
 ],
 "published": "2026-12-18T15:40:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25831,7 +25855,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-18T16:43:23+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -29486,7 +29510,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T23:30:10+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36607,8 +36631,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:20:20+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -37700,7 +37724,7 @@
 "William Jackson Harper"
 ],
 "published": "2026-12-18T15:00:34+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Chelsea Peretti\" OR \"Dirk Blocker\" OR \"Joel McKinnon Miller\" OR \"D'Arcy Carden\" OR \"William Jackson Harper\" OR \"Jameela Jamil\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -73566,7 +73590,7 @@
 "William Jackson Harper"
 ],
 "published": "2026-12-18T15:10:05+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"Chelsea Peretti\" OR \"Dirk Blocker\" OR \"Joel McKinnon Miller\" OR \"D'Arcy Carden\" OR \"William Jackson Harper\" OR \"Jameela Jamil\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -74696,7 +74720,7 @@
 "Melissa McCarthy"
 ],
 "published": "2026-12-18T04:55:31+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query": "\"Nate Bargatze\" OR \"Sebastian Maniscalco\" OR \"Kevin Hart\" OR \"Bill Burr\" OR \"Damon Wayans\" OR \"Damon Wayans Jr.\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76302,6 +76326,30 @@
 "summary": "Everybody but Robert Pattinson’s in ‘Avengers: Doomsday.’ Unless…👀 The cast dishes on who they want joining the MCU.",
 "tags": [],
 "title": "The ‘Avengers: Doomsday’ Cast Want Robert Pattinson in the MCU"
+},
+"dcc1ea91f60c": {
+"first_seen": "2026-12-19T02:16:02+00:00",
+"id": "dcc1ea91f60c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RcTVhSUFIakJPMFpWbFlGMVVsN2FvejAxdFlDU0otSnBZNDN3blQ1a29JVnVqaG1KSUVtRERXUkNoSmpadWhQTVVhMkY4MU9YY1I2ekRvUVVkMDlJemhDSG1B?oc=5",
+"outlet": "IMDb",
+"people": [
+"Rob Lowe"
+],
+"published": "2026-12-18T21:33:45+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer"
+],
+"title": "The Third Parent: red-band trailer arrives for Rob Lowe and Crispin Glover horror movie ahead of January release"
 },
 "dcdcf8ef74fc": {
 "channel_kind": "streamer",
@@ -81206,7 +81254,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T02:38:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -84530,8 +84578,8 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jack McBrayer\" OR \"Tracy Morgan\" OR \"Alec Baldwin\" OR \"Scott Adsit\" OR \"Judah Friedlander\" OR \"Donald Glover\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -86628,7 +86676,7 @@
 "Jesse Tyler Ferguson"
 ],
 "published": "2026-12-18T14:41:00+00:00",
-"query": "\"Julie Bowen\" OR \"Jesse Tyler Ferguson\" OR \"Eric Stonestreet\" OR \"Ariel Winter\" OR \"Sarah Hyland\" OR \"Steven Levitan\"",
+"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
