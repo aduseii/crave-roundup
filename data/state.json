@@ -1286,7 +1286,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 48,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3346,7 +3346,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-18T08:59:02+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -7315,8 +7315,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12848,8 +12848,8 @@
 "Chuck Lorre"
 ],
 "published": "2026-12-18T18:25:15+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12873,7 +12873,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T21:40:37+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -12961,8 +12961,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-18T11:06:54+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17021,8 +17021,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T00:52:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17327,7 +17327,7 @@
 "John Krasinski"
 ],
 "published": "2026-12-18T13:45:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18200,8 +18200,8 @@
 "Leanne Morgan"
 ],
 "published": "2026-12-18T17:20:08+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24752,7 +24752,7 @@
 "Selena Gomez"
 ],
 "published": "2026-12-18T12:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -24971,7 +24971,7 @@
 "Bryan Cranston"
 ],
 "published": "2026-12-18T11:00:00+00:00",
-"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26136,8 +26136,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26818,8 +26818,8 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-18T10:00:02+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32149,8 +32149,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T11:26:41+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32507,7 +32507,7 @@
 "Greg Davies"
 ],
 "published": "2026-12-18T22:11:00+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35200,8 +35200,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T01:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35561,8 +35561,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:23:15+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35652,7 +35652,7 @@
 "Jennette McCurdy"
 ],
 "published": "2026-12-18T09:14:26+00:00",
-"query": "\"Raven's Home\" OR \"iCarly\" OR \"Hannah Montana\" OR \"Wizards of Waverly Place\" OR \"Wizards Beyond Waverly Place\" OR \"Arrested Development\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39718,6 +39718,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Kingdom Hearts 4,’ ‘The Simpsons: Hit & Run’ Remake and More Big News From 2026 Game Awards"
+},
+"73815ae0886b": {
+"first_seen": "2026-12-19T08:09:39+00:00",
+"id": "73815ae0886b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xNjdpeFI1Y2RnNWdEWWVhdkN2ZV80aGtjSmJDSTZNbEpYQUFBcGt2VUVWb2ZZU1BXUDBfd2p6UU81SWlhS2F6NU1oWDZlbnVlZWx4U2k0Y1VXLTYxLVhMalF1NWxnOGloTUMybDE5UEFBRExreVh1UXJlMGJ6QQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-19T04:47:00+00:00",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Friends"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Matthew Perry Names Sean Penn as His Favorite Guest Star on 'Friends'"
 },
 "7384adb206e3": {
 "first_seen": "2026-12-13T06:30:12+00:00",
@@ -47832,7 +47854,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-19T03:27:22+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64372,8 +64394,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T19:29:51+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
