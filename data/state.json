@@ -1288,7 +1288,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1497,6 +1497,10 @@
 "tmdbperson:bill burr": {
 "at": "2026-12-15T16:24:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
+},
+"tmdbperson:bill hader": {
+"at": "2026-12-19T13:09:44+00:00",
+"u": "https://image.tmdb.org/t/p/w300/qyT50vQ9PQIEctE1IxDTEsBKstU.jpg"
 },
 "tmdbperson:billy ray cyrus": {
 "at": "2026-12-13T20:58:17+00:00",
@@ -4224,7 +4228,7 @@
 "Stephen Colbert"
 ],
 "published": "2026-12-18T14:43:40+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6114,7 +6118,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T19:31:53+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -9140,7 +9144,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T16:22:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13759,8 +13763,8 @@
 "Nick Cannon"
 ],
 "published": "2026-12-18T23:04:50+00:00",
-"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15872,8 +15876,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T19:53:24+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22382,6 +22386,28 @@
 ],
 "title": "Matthew McConaughey and Rosamund Pike to Star in New Netflix Romantic Comedy 'Affairs of State'"
 },
+"3db0a22be292": {
+"first_seen": "2026-12-19T13:09:13+00:00",
+"id": "3db0a22be292",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91M1VPMXMwUmcteUhfY2l2X0tpeHh0TC1OUXE1TUdUbmV0cDltbEoyRzczOXdqYVdZbDQyb1pXTFdnYl9YQWo2ZnZKTHBPWjRlWm82NzBhbVdRaG5OQVE2MHR4OFUzM0RWc25zNnNFY3E?oc=5",
+"outlet": "Collider",
+"people": [
+"Bill Hader"
+],
+"published": "2026-12-19T10:45:12+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Bill Hader’s New Fantasy Remake Removed From Over 3,500 Theaters"
+},
 "3dc10d5894d8": {
 "first_seen": "2026-12-15T22:20:56+00:00",
 "id": "3dc10d5894d8",
@@ -23842,8 +23868,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T15:01:13+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -27529,8 +27555,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-18T15:15:21+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40241,6 +40267,28 @@
 ],
 "title": "Timothée Chalamet Jokes About Oscar Loss in SNL Rap Battle Promo with Charli XCX"
 },
+"7416296a702a": {
+"first_seen": "2026-12-19T13:09:13+00:00",
+"id": "7416296a702a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4QWdIOUxHUU1qVHgtZlBqY2QwMDJpNzY0QXNnNXpURHRRVjVBd1RwYTloTzZycmtrLTZaLWdRSFRJc3dYNHhBQ0E1cjEtdGZ4djN2Yy1ObGNpMElndVpUaWZYUUtBdWRyTDBvSUd4R2w?oc=5",
+"outlet": "Mashable",
+"people": [
+"Olivia Colman"
+],
+"published": "2026-12-19T07:02:04+00:00",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'The Fox' review: Olivia Colman has cornered the market on horny fairy tales"
+},
 "741b017787d6": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -48749,7 +48797,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-18T15:52:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52476,6 +52524,28 @@
 "tags": [],
 "title": "Aisha Tyler"
 },
+"995188c0e3b4": {
+"first_seen": "2026-12-19T13:09:13+00:00",
+"id": "995188c0e3b4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmdNM0FVRFRJanNDUlNrMlJmVkQyTHdCX0d1ejN5WTVySmI2bjYtbDg4TnpINW1vaFUtZ3pPMXo2WHRHQklFVVh5VFVrRkFMSFlERXRCM2JrMl9takV3TmI0ZHljVTN2dm1RbzE0STNhSVpZeHh5VWtBTXp0Y0ZNUTN0aUpfV0FKclNWZkdhRU1sVjFxeE1hTHBkUHlGZ25XUkp2SlN1VVlpdWxoNmc?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-19T11:21:04+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "ABC extends Jimmy Kimmel’s show through 2028 but cuts summer programming"
+},
 "995628ad18b1": {
 "first_seen": "2026-12-14T11:35:36+00:00",
 "id": "995628ad18b1",
@@ -53031,6 +53101,28 @@
 "summary": "Some viewers called the sketch \"gross\" and \"disgusting.\"",
 "tags": [],
 "title": "‘SNL’ slammed by viewers for ‘bestiality’ sketch with Robert De Niro and a dog puppet in space"
+},
+"9ab502d53fa5": {
+"first_seen": "2026-12-19T13:09:13+00:00",
+"id": "9ab502d53fa5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BV3MwcnNwdzVfRndiYW5xbi13SkszWUl6ZUhoX1BTdTg4aC12UzRKVmVuVUFfYWN6MXFKa0QwVDF0QXN3NnpmRVYtcTFzMVh5SHUwODFGSWx6SjZaVG14RTZqU3FjcU9ETU83Y2xDakNVcGc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Bill Hader"
+],
+"published": "2026-12-18T16:37:34+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Bill Hader (2013)"
 },
 "9ac61f714f79": {
 "first_seen": "2026-12-14T20:55:40+00:00",
@@ -63997,6 +64089,28 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya and Anya Taylor-Joy love red carpet dressing"
+},
+"be243032f9b9": {
+"first_seen": "2026-12-19T13:09:13+00:00",
+"id": "be243032f9b9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrc01USXZtdkpJYVhCd0pJV0JxRTI1TEExZ0pXNXlicFVGRXpRZTl2WW1DWlpXa3NvUzZkaTFyenFMeFRGR3R0Zl8zbnVqZ05JTzQwdDRZZE5VTlI0MFJpRGZJZzJyVTVQTU12ckcwZUxpbDhJdjlpUQ?oc=5",
+"outlet": "Yahoo Lifestyle Canada",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-19T11:37:00+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Meyers Adds a Bongo Beat to Pete Hegseth's ‘No Beardos, No Weirdos' Rhyme, Asking if He Workshopped His ‘Incel Poetry' at a Coffee House"
 },
 "be2bedb5c1ce": {
 "channel_kind": "outlet",
@@ -82742,8 +82856,8 @@
 "Tracy Morgan"
 ],
 "published": "2026-12-18T15:46:33+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84894,6 +85008,30 @@
 "summary": "",
 "tags": [],
 "title": "Hannah Waddingham Proves “Sugar Plum Eyeliner” Is the Party Look of the Season"
+},
+"fec76807699a": {
+"first_seen": "2026-12-19T13:09:13+00:00",
+"id": "fec76807699a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CYW13QnN1YWkxNkxGaENabERJVko4YzZwdURlUlAzRHB3NWo5c3dCZWp2d1Y2RDkwN0IxaFh0bHJPZFlsWDFqbW9NS18xQWVWMGpscV9QU0hQVnM2bUxsLW01U3JBbDJZdUlhRW85WkVoMV96Tnc2cUZPdVhWRDA?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-19T10:56:51+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Jimmy Kimmel Says Donald Trump Pulled J.D. Vance Off Iran Talks So He Wouldn't 'Get the Credit for Ending This War': 'He Almost Had a Real Job'"
 },
 "fed2f641870a": {
 "first_seen": "2026-12-18T15:27:18+00:00",
