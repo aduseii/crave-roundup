@@ -1288,7 +1288,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2417,6 +2417,10 @@
 "tmdbtv:letterkenny": {
 "at": "2026-12-16T19:50:32+00:00",
 "u": "https://image.tmdb.org/t/p/w780/wdHK7RZNIGfskbGCIusSKN3vto6.jpg"
+},
+"tmdbtv:m*a*s*h": {
+"at": "2026-12-19T13:48:28+00:00",
+"u": "https://image.tmdb.org/t/p/w780/8nkOWsMtWZvp7IGuYdVbJeoWzQx.jpg"
 },
 "tmdbtv:madigan men": {
 "at": "2026-12-15T06:36:29+00:00",
@@ -4232,7 +4236,7 @@
 "Stephen Colbert"
 ],
 "published": "2026-12-18T14:43:40+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -6122,7 +6126,7 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T19:31:53+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -7310,8 +7314,8 @@
 "Mindy Kaling"
 ],
 "published": "2026-12-18T17:29:47+00:00",
-"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -9148,8 +9152,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-18T16:22:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17130,8 +17134,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T00:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -18694,8 +18698,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T01:09:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -21698,6 +21702,28 @@
 "Interview"
 ],
 "title": "Video Zendaya talks 'Dune: Part Three’ and more"
+},
+"3b0e2227f312": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "3b0e2227f312",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2pZdTVqZjdIX2dUVUY2YnBBaThRWXRzMkRaNDV4Nmc0NGFobGpJci1TZ0dMRXB0M19RYXZPVTBkTDJ6VE9hRFljWERqNEhfelJqaE5femxaRU1nS2xVNnlTR2dmbEp6b2lOc0hvNFM1cmhIMm5NNDdoemY1RDRSbkE3WTJBcy1QT0xvSzFKb3Utdw?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-19T08:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More"
 },
 "3b2aeb0a68f4": {
 "channel_kind": "talk",
@@ -26310,8 +26336,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-18T16:47:31+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35873,8 +35899,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:30:44+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36032,8 +36058,8 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-18T15:45:42+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46233,8 +46259,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-19T13:30:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49378,6 +49404,28 @@
 "summary": "",
 "tags": [],
 "title": "Michael Jackson is still alive. Gematria said so #JordanKlepper #DailyShow"
+},
+"909f150c0469": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "909f150c0469",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8wNkJTcWplYmF1emJ3dGpQbW1fQmJpU3U0ZGhFWU95NVNHZ1RtNTBLNy1BcHJOSjlHTDZzX0dkTExqcEFHYWxkNjBMTkhGZEIwc01OV0FMM1FoaDlxYmxwN1R6WTRjM1k?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T00:54:42+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Simpsons returns to PaleyFest LA for the first time since 2007"
 },
 "90adfe477d71": {
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -57891,6 +57939,28 @@
 "tags": [],
 "title": "Dune: Part Three Twitter Review: Timothee Chalamet, Zendaya's Film Gets \"10/10\" As Fans Praise Stunning Visuals"
 },
+"a9e5f9031dcc": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "a9e5f9031dcc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tcUlNbmtTRTNMeWlHQUJOcmpEMm1IM1JLS0REc3ZNbXB4ekNCUTBaUk9XQks1d1pHMjB1eDBfNVRVNmd3MXRjWVZqWlMzMWlFMGJlU1BUaFA2VVpXMUtreFZaa3Rrb3c?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T08:47:39+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More"
+},
 "a9fa932dbcde": {
 "first_seen": "2026-12-18T02:19:10+00:00",
 "id": "a9fa932dbcde",
@@ -61952,6 +62022,28 @@
 ],
 "title": "Big Bang Theory Creator’s Netflix Sitcom Canceled After 2 Seasons, But There’s A Catch"
 },
+"b78555ac5746": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "b78555ac5746",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEpVbXNtRkExclRZOWFWeU5hbGxTM3Y3YW9TdXhqcnZwNncxNXZLTWxjZ0Rlb090b29BNWY4OTctbUVJVWdZdUU2X01ISFBGMnVvdHNOekNrMHRxZ095SGxFT0I0WU9uZUZIVmIxYXRNRjZPWGg0R2hqcWs2M1ZINF93?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-19T08:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More"
+},
 "b795ed69dbb8": {
 "first_seen": "2026-12-18T02:34:41+00:00",
 "id": "b795ed69dbb8",
@@ -65055,8 +65147,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T19:29:51+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69722,7 +69814,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-19T01:19:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70042,6 +70134,28 @@
 "summary": "#HarryPotterHBOThe HBO Original Series Harry Potter and the Philosopher’s Stone premieres this Christmas on HBO Max. About HBO Max: HBO Max is the premier global streaming platform from Skydance that delivers the most unique and...",
 "tags": [],
 "title": "Leading the way."
+},
+"cf4fec99d4a4": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "cf4fec99d4a4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XRVczZ2dXTFBvN24wVWRzTjdaWUlzWmRwQzh6M19jMnFHeHBKMVA1UHdmZG10VVRQRlVBZzE0d2UxT3FsQjM0dy1iSG13Ylp4ampkUkFtSVIwN204TnNlcFZ0NjdxQQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T12:30:24+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘The Gilded Age’ Finale, Remembering Lee Majors, Holiday Movies, ‘Dune’ Dude on ‘SNL’"
 },
 "cf599683d45c": {
 "channel_kind": "talk",
@@ -81645,6 +81759,30 @@
 "tags": [],
 "title": "Zendaya and Tom Holland’s First Christmas as Newlyweds Might Surprise You!"
 },
+"f4007e1560f4": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "f4007e1560f4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ3RjaXhmWnBNWmxtZ05HcG5jSlJ2N1JBdzVxbkRONU96SFdrVG9yZEwyajR6Njc4ckozcGlFTE0zS1RVajZpdklBc015R2l5SDdjci1RTVNZcHl1Y0VqTm9uZkNSOFFweVlhcVQ4UmE2UDRWbGkta3hFNC1jSGs3SmhERTQxdGtoanRBMXJybU9MTnl5RXhOYW5IT2E5cmdYT1cwQndtV3NhLXlUREpQYjZlaXZndw?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-18T15:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "How the Designer Behind ‘The Tonight Show Starring Jimmy Fallon’ Christmas Sweaters Brought ‘A Little Fantasy’ to Late Night"
+},
 "f40655f966bc": {
 "first_seen": "2026-12-13T17:30:13+00:00",
 "id": "f40655f966bc",
@@ -83926,6 +84064,28 @@
 "tags": [],
 "title": "Boy Meets World (1993)"
 },
+"fa4c6312dfcb": {
+"first_seen": "2026-12-19T13:47:57+00:00",
+"id": "fa4c6312dfcb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb2pPRXJCUjVHYi1zYzlheGdDYWNBMXpPTWpfVi03Sld4NVJfal9BQ2NxQm9UZXB6RWdxNWtPdWFoMGVHODRHbHJ2NlZYMWN3Yk5uN2Z6c2ZpRjF3Q28tM1Z2RUQ2UlYwaW9YelMycmJSaGRwbW9rdzdBUHZGUl9MYTBrTm5Gdw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-18T21:05:02+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "M*A*S*H (1972)"
+},
 "fa5675c53f0a": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -85610,7 +85770,7 @@
 "Matt Stone"
 ],
 "published": "2026-12-18T21:03:00+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
