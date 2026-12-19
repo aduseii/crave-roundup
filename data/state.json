@@ -1287,7 +1287,7 @@
 "time": "2026-12-19T07:45:24+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 66,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1456,6 +1456,10 @@
 "tmdbperson:andy samberg": {
 "at": "2026-12-14T17:53:37+00:00",
 "u": "https://image.tmdb.org/t/p/w300/1IMFL7zYX793TsKOeGbIrlB0uiZ.jpg"
+},
+"tmdbperson:annie murphy": {
+"at": "2026-12-19T12:54:09+00:00",
+"u": "https://image.tmdb.org/t/p/w300/1cQ9Piq6kcTzmzJ9I4oGd7oFEdS.jpg"
 },
 "tmdbperson:ariana grande": {
 "at": "2026-12-17T08:06:11+00:00",
@@ -10693,6 +10697,28 @@
 "tags": [],
 "title": "Keisha Lance Bottoms makes late-night stop on 'Jimmy Kimmel Live'"
 },
+"174fccdf6910": {
+"first_seen": "2026-12-19T12:53:39+00:00",
+"id": "174fccdf6910",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFNPY1FDaWctZW0yMEJuaWdHUEl6OHBlYl9PMVB5NURnZkRSbm5COElvX00tOXNJRVkwNEpsVGFKU3lsNDRGLTdtX2dGaEpuZkszVy0xSWlWTWpmWUNDWXNFWWJVOENhYzRkTFM0RThQNjNxZkxXcnFlbTRjWm02dUhhUkc5b1E?oc=5",
+"outlet": "The New York Times",
+"people": [
+"Sarah Sherman"
+],
+"published": "2026-12-19T10:00:57+00:00",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sarah Sherman Wears a ‘Junk Drawer’ Around Her Neck"
+},
 "175958689ba0": {
 "first_seen": "2026-12-15T20:53:36+00:00",
 "id": "175958689ba0",
@@ -17783,8 +17809,8 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-18T19:00:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35608,8 +35634,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-18T20:30:44+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77460,6 +77486,28 @@
 "summary": "",
 "tags": [],
 "title": "Josh Radnor (tie) - 2015-03-16 - The Highest-Paid TV Actors Of 2014"
+},
+"e8e0b068bc30": {
+"first_seen": "2026-12-19T12:53:39+00:00",
+"id": "e8e0b068bc30",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVW9SQzZyaW5vd3FoM1Q5LWVrOGt4OGYyd3J1QVkyQ1M3ZkJfS1p6SUd5Zm9aVVVQUmtneVFZZ2VPeEZ0NHRqbGlyb25VekpaaVZxRy04ckdYUW5pNjdwMEFzSmNYNFlDZkxRRjVLTmh4Wl9HNWJoWjRpajg5bnBzTTZtaXBoejNzQ29HRlZwcDZxVWRFTWZPVVk2NFBrcVFl?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Annie Murphy"
+],
+"published": "2026-12-19T08:00:06+00:00",
+"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Famous birthdays for Dec. 19: Annie Murphy, Robert MacNaughton"
 },
 "e8fff796d4a1": {
 "first_seen": "2026-12-15T16:40:19+00:00",
