@@ -6,6 +6,7 @@
 "0f9c61929852": "2026-12-13T00:30:38+00:00",
 "10ffaa7c2c47": "2026-12-17T02:54:07+00:00",
 "16eb32b54889": "2026-12-18T23:16:47+00:00",
+"1d117f108f08": "2026-12-19T20:36:19+00:00",
 "1d768255008f": "2026-12-16T22:26:07+00:00",
 "1d8b6c167d19": "2026-12-18T19:49:31+00:00",
 "2155c4446096": "2026-12-18T19:49:31+00:00",
@@ -13,8 +14,10 @@
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
 "2ca4bbe31648": "2026-12-19T02:03:48+00:00",
 "30bb7b3ac077": "2026-12-18T19:49:31+00:00",
+"3250defa2294": "2026-12-19T20:36:19+00:00",
 "38cb8ac35773": "2026-12-19T13:04:39+00:00",
 "3daa69130035": "2026-12-17T19:55:36+00:00",
+"3e43905ae936": "2026-12-19T20:36:20+00:00",
 "3ffa8c651b2e": "2026-12-18T19:49:31+00:00",
 "47bf718ead75": "2026-12-18T19:49:31+00:00",
 "4fb4adf6449f": "2026-12-18T19:49:31+00:00",
@@ -30,13 +33,13 @@
 "6b846b000672": "2026-12-15T23:03:23+00:00",
 "7005e715fa22": "2026-12-18T19:49:31+00:00",
 "7288a019f954": "2026-12-16T19:32:07+00:00",
-"742a656d6a36": "2026-12-12T19:00:39+00:00",
 "75ec1a6d4094": "2026-12-14T23:30:52+00:00",
 "769ab8e85b22": "2026-12-13T06:33:11+00:00",
 "77610f3a3cf8": "2026-12-17T05:38:26+00:00",
 "79242cf166c5": "2026-12-15T06:08:29+00:00",
 "7c203110d234": "2026-12-15T20:03:41+00:00",
 "80c21ab11f1d": "2026-12-16T20:07:20+00:00",
+"83a2043ae806": "2026-12-19T20:36:20+00:00",
 "84185b3a93bc": "2026-12-17T03:25:54+00:00",
 "84dc0598769d": "2026-12-16T20:21:07+00:00",
 "865d92fe292d": "2026-12-14T17:52:10+00:00",
@@ -46,6 +49,7 @@
 "9856a3056197": "2026-12-18T19:49:31+00:00",
 "9c90893acec9": "2026-12-16T11:12:55+00:00",
 "9d831cbd33b7": "2026-12-13T06:33:11+00:00",
+"9ef7a6c1a1ca": "2026-12-19T20:36:19+00:00",
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a34479bc7ecc": "2026-12-16T22:44:57+00:00",
 "a3ae4230dae6": "2026-12-15T14:25:19+00:00",
@@ -64,10 +68,10 @@
 "cfb6321a34d4": "2026-12-18T19:49:32+00:00",
 "d19ddab17711": "2026-12-16T20:14:22+00:00",
 "d41c15acaf7d": "2026-12-18T21:20:02+00:00",
-"d660bd984b4a": "2026-12-12T20:00:45+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
 "dd77aef73c8e": "2026-12-18T19:49:32+00:00",
 "e226b816391a": "2026-12-19T12:48:50+00:00",
+"e24b8ff2907d": "2026-12-19T20:36:19+00:00",
 "e334438bf463": "2026-12-16T20:17:38+00:00",
 "e473371e7fc0": "2026-12-16T20:29:36+00:00",
 "eb0c73de3fa6": "2026-12-13T06:33:11+00:00",
@@ -390,12 +394,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'Only Murders in the Building' stars Steve Martin and Martin Freeman discuss the 'Brazzos' rivalry in Season 6. \"When he comes here and someone is playing his role, there's a natural built-in jealousy, no matter how he tries to suppress it,\" Steve Martin says. Martin Short also reacts to the revelation in S6 E3 that Oliver's mother"
 },
-"742a656d6a36": {
-"at": "2026-12-12T19:01:25+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "'Cheers' actor Tim Cunningham has passed away. He was recognized for playing a bar patron across multiple episodes of the series. 🕊️ (via Hollywood Life)"
-},
 "74cc3f384741": {
 "at": "2026-12-15T17:40:33+00:00",
 "from_article": true,
@@ -635,12 +633,6 @@
 "from_article": true,
 "model": "gemini-flash-latest",
 "text": "Robert De Niro bashed Donald Trump while hosting ‘SNL’:\n\n“Trump Is Destroying This Country!” (via Variety)"
-},
-"d660bd984b4a": {
-"at": "2026-12-12T20:01:30+00:00",
-"from_article": true,
-"model": "gemini-flash-latest",
-"text": "Lamorne Morris stars as the voice of Garfield in a new animated series now streaming on Paramount+. (via Variety)"
 },
 "d925e335d346": {
 "at": "2026-12-16T18:19:15+00:00",
@@ -1225,7 +1217,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -6970,28 +6962,6 @@
 "tags": [],
 "title": "Camille Grammer Weighs in on Rumors Her Ex-Husband Kelsey Grammer Caused Tension on ‘Avengers: Doomsday’ Set"
 },
-"0cf19cea3a0d": {
-"first_seen": "2026-12-12T20:30:11+00:00",
-"id": "0cf19cea3a0d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0NaaWVWa056U0hldDNCRklkUWZ1RkQ0Z0wtU0pQdkI5ay1WREtYRV96VE1WY3JIWi1mR3NTaHRsRGVwMnUzY0tRTnMxaGY3eDhaQzJRVVVYeXhOSjRseWlYQmpibmpEUzkyYk02N3JoZm1hV2REZkFhb3M2M2dLeHNlVTlEUlRvejJJVkItXzA3SW9Salhv?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [],
-"published": "2026-12-12T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘The Office’ star Kate Flannery played piano to help Tom Cruise practice for an audition"
-},
 "0cf472c75d5d": {
 "first_seen": "2026-12-17T02:32:49+00:00",
 "id": "0cf472c75d5d",
@@ -12600,6 +12570,29 @@
 "tags": [],
 "title": "Jordan Firstman & Guitarricadelafuente | Actors on Actors"
 },
+"1d117f108f08": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "1d117f108f08",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/chevy-chase-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1344674/chevy-chase-cancels-national-lampoons-christmas-vacation-appearance-health/",
+"outlet": "TV Insider",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-19T18:29:27+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The 'National Lampoon's' star reportedly pulled out of the event at the last minute. Chevy Chase canceled his appearance at a National Lampoon's Christmas Vacation event at the last minute for health reasons.",
+"tags": [
+"Cancel/End"
+],
+"title": "Chevy Chase, 83, Cancels ‘Christmas Vacation’ Event for Health Reasons"
+},
 "1d1f9cd67364": {
 "first_seen": "2026-12-19T13:01:17+00:00",
 "id": "1d1f9cd67364",
@@ -13212,7 +13205,7 @@
 "Will Smith"
 ],
 "published": "2026-12-19T00:36:15+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18390,6 +18383,30 @@
 "summary": "",
 "tags": [],
 "title": "One of the most expensive jokes in 'The Office' history"
+},
+"3250defa2294": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "3250defa2294",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xS2dkN29Xb2NoRTdqaXl1VUFtYWZRMWg3NVk2U1R3cG51ZkpHWnVGT0ZwQ1RWRV9VSVFnTHQ2QnhrZmgzdTQwUTJUYXgyUDg4X1BvcWV4eGVOajRKVXVrZzZsd3VfUQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-19T20:16:33+00:00",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival"
 },
 "32654c05b484": {
 "first_seen": "2026-12-14T21:02:55+00:00",
@@ -27246,29 +27263,6 @@
 ],
 "title": "‘SNL’: Talk Show Host Robert De Niro Keeps Talk to a Minimum"
 },
-"4d574a592242": {
-"first_seen": "2026-12-12T18:30:11+00:00",
-"id": "4d574a592242",
-"image": "https://www.tvline.com/img/gallery/this-canceled-donald-glover-tv-series-is-one-of-marvels-biggest-missed-opportunities/l-intro-1796071500.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2331514/donald-glover-canceled-tv-series-marvel-biggest-missed-opportunities-deadpool/",
-"outlet": "TVLine",
-"people": [
-"Donald Glover"
-],
-"published": "2026-12-12T17:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "This not-fully-realized animated series with enormous potential would have featured Donald Glover's unique humor, a popular Marvel antihero, and lots of gore.",
-"tags": [
-"Cancel/End"
-],
-"title": "This Canceled Donald Glover TV Series Is One Of Marvel's Biggest Missed Opportunities"
-},
 "4d6325f24d73": {
 "first_seen": "2026-12-13T18:30:14+00:00",
 "id": "4d6325f24d73",
@@ -27551,27 +27545,6 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie"
-},
-"4e62d9e19009": {
-"first_seen": "2026-12-12T20:00:13+00:00",
-"id": "4e62d9e19009",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/steve-martin-as-charles-haden-savage-leaning-against-a-bookcase-in-only-murders-in-the-building-season-6.jpg",
-"kind": "article",
-"link": "https://screenrant.com/only-murders-in-the-building-season-6-rotten-tomatoes-audience-score/",
-"outlet": "Screen Rant",
-"people": [],
-"published": "2026-12-12T19:52:27+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Only Murders in the Building season 6 moves the show from New York City to London, and it has now broken a Rotten Tomatoes audience score trend.",
-"tags": [],
-"title": "Only Murders In The Building Season 6 Breaks A Rotten Tomatoes Audience Trend"
 },
 "4e667ceec658": {
 "first_seen": "2026-12-17T21:32:05+00:00",
@@ -29142,6 +29115,27 @@
 "Interview"
 ],
 "title": "Christina Applegate Opens Up About Daily Pain and Misdiagnosis Struggles on Podcast"
+},
+"531e23c7a60b": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "531e23c7a60b",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/06/GettyImages-2263967380-nick-cannon.jpg?crop=0px%2C98px%2C1333px%2C752px&resize=1000%2C563&quality=55&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/entertainment/news/nick-cannon-cries-on-new-reality-show-while-revealing-biggest-regret-after-son-zens-death/",
+"outlet": "Us Weekly",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-19T13:01:33+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Nick Cannon broke down on screen while revealing the regrets he had about how he handled son Zen’s sudden death at 5 months old. During Raising the Cannons, which premiered on Friday, December 18, Cannon, 46, got visibly emotional while addressing his decision to share news of Zen’s death with the...",
+"tags": [],
+"title": "Nick Cannon Cries While Sharing Biggest Regret After Son Zen's Death"
 },
 "534d5b9ae2a9": {
 "first_seen": "2026-12-14T18:15:31+00:00",
@@ -32177,6 +32171,27 @@
 "tags": [],
 "title": "Christina Applegate’s Most Candid Quotes About Her MS Misdiagnosis: ‘Screaming in Pain’ and More"
 },
+"5b895fada93d": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "5b895fada93d",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/movies/chevy-chase-christmas-vacation-screening-health-issue/",
+"outlet": "TheWrap",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-19T20:15:45+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The 83-year-old actor was scheduled to appear for a post-screening conversation in Virginia",
+"tags": [],
+"title": "Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue"
+},
 "5b89784c421a": {
 "first_seen": "2026-12-16T22:10:25+00:00",
 "id": "5b89784c421a",
@@ -33204,28 +33219,6 @@
 "Interview"
 ],
 "title": "Hollywood star Mindy Kaling reveals why she turned to GLP-1"
-},
-"5ef63b2e4dd3": {
-"first_seen": "2026-12-12T20:00:13+00:00",
-"id": "5ef63b2e4dd3",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MTGU3OVdJSndpUDJOSmphazV6WDc4dzFfM0RidGdqSWpYYlNmOG1SQ1ZwRF9vbVBtZVlOQzV1QjJtY0dFOG1QSloxMUhrSnBIdm84OHZOZ01aYTJ3LUJicThLVzRidw?oc=5",
-"outlet": "IMDb",
-"people": [
-"Steve Carell"
-],
-"published": "2026-12-12T19:52:41+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Steve Carell Nearly Starred On A Hit Fox Sitcom 5 Years Before The Office"
 },
 "5f1486b1b464": {
 "first_seen": "2026-12-15T12:25:43+00:00",
@@ -34324,27 +34317,6 @@
 ],
 "title": "Jimmy Kimmel Has ‘Bad News’ for Donald Trump After ABC Renews His Show"
 },
-"6327e400e26a": {
-"first_seen": "2026-12-12T19:30:12+00:00",
-"id": "6327e400e26a",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/collider-bts-bad-day-02.jpg",
-"kind": "article",
-"link": "https://collider.com/video/bad-day-how-cameron-diaz-directed-her-own-director-collider-bts/",
-"outlet": "Collider",
-"people": [
-"Ed O'Neill"
-],
-"published": "2026-12-12T19:15:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Cameron Diaz and the cast of Bad Day take us behind the scenes of the 2026 action comedy, revealing how improvised jokes, unexpected character choices, and uncontrollable laughter shaped the movie.In this Collider interview, Cameron Diaz, Ed O’Neill, Danielle Brooks, Rhenzy Feliz, John Higgins, and...",
-"tags": [],
-"title": "Bad Day: How Cameron Diaz Directed Her Own Director | Collider BTS"
-},
 "6343a4be8f06": {
 "first_seen": "2026-12-18T21:40:05+00:00",
 "id": "6343a4be8f06",
@@ -35091,8 +35063,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T01:12:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36706,27 +36678,6 @@
 ],
 "title": "Anya Taylor-Joy Reveals Special Reason Why She REALLY Loves Playing Princess Peach (Exclusive)"
 },
-"6a13de2c1626": {
-"first_seen": "2026-12-12T19:30:12+00:00",
-"id": "6a13de2c1626",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Queen-Latifah-GettyImages-2304676808.jpg?crop=0px%2C127px%2C1333px%2C753px&resize=1000%2C563&quality=62&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/celebrity-news/news/queen-latifah-details-her-holiday-traditions-with-son-rebel/",
-"outlet": "Us Weekly",
-"people": [
-"Queen Latifah"
-],
-"published": "2026-12-12T13:00:33+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Queen Latifah is looking forward to a cozy Christmas with her family by her side. “Oh man, just my son waking up in the morning and waking us up,” Latifah, 56, exclusively told Us at The Voice semifinals on Monday, December 7, of what she is anticipating. “Just being ready for him to wake up...",
-"tags": [],
-"title": "Queen Latifah Details Her Favorite Holiday Traditions With Son Rebel"
-},
 "6a2c73625d76": {
 "first_seen": "2026-12-13T06:30:12+00:00",
 "id": "6a2c73625d76",
@@ -37903,8 +37854,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T16:16:23+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -38371,27 +38322,6 @@
 "tags": [],
 "title": "Mindy Kaling Shares Rare Photos of Her 3 Kids as She Celebrates Daughter Kit’s 9th Birthday"
 },
-"6f85c471e8c2": {
-"first_seen": "2026-12-12T19:00:14+00:00",
-"id": "6f85c471e8c2",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/cheers-ted-danson.jpg",
-"kind": "article",
-"link": "https://collider.com/perfect-cheers-cast-2026/",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-12T18:58:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "From Winston Duke as Sam Malone to Elle Fanning as Diane Chambers, this is who would be cast in the legendary sitcom if Cheers were made today.",
-"tags": [],
-"title": "Recasting 10 ‘Cheers’ Characters for 2026"
-},
 "6fb0a8d1ec4d": {
 "first_seen": "2026-12-12T22:45:08+00:00",
 "id": "6fb0a8d1ec4d",
@@ -38508,8 +38438,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-18T22:35:31+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39960,29 +39890,6 @@
 "Interview"
 ],
 "title": "Shane Gillis Says His Controversial ‘SNL’ Joke Is Now Following Him Down the Street"
-},
-"742a656d6a36": {
-"first_seen": "2026-12-12T19:00:14+00:00",
-"id": "742a656d6a36",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/GettyImages-2294192777-1-e1796412299971.jpeg?fit=970%2C550&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/who-was-tim-cunningham-cheers-actor-5588407/",
-"outlet": "Hollywood Life",
-"people": [],
-"published": "2026-12-12T18:59:43+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Cunningham was recognized for playing a bar patron on 'Cheers' for multiple episodes.",
-"tags": [
-"Death"
-],
-"title": "Who Was Tim Cunningham? 5 Things to Know About the ‘Cheers’ Actor Who Died"
 },
 "742b3c626795": {
 "first_seen": "2026-12-14T04:18:24+00:00",
@@ -42279,29 +42186,6 @@
 "tags": [],
 "title": "Nick Cannon’s Big Family of 12 Children : ⁠Everything to Know About"
 },
-"7c6fe118acaa": {
-"first_seen": "2026-12-12T20:30:11+00:00",
-"id": "7c6fe118acaa",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2026/12/GettyImages-2294192777-1-e1796412299971.jpeg?fit=970%2C550&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/tim-cunningham-cause-of-death-updates-5590143/",
-"outlet": "Hollywood Life",
-"people": [],
-"published": "2026-12-12T20:09:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Tim Cunningham died in July 2026, but news of his passing surfaced months later. Find out more about what's been shared about the 'Cheers' actor’s death.",
-"tags": [
-"Death"
-],
-"title": "Tim Cunningham’s Cause of Death: Updates on How the ‘Cheers’ Actor Died"
-},
 "7c7613323b12": {
 "first_seen": "2026-12-16T06:30:25+00:00",
 "id": "7c7613323b12",
@@ -44524,8 +44408,8 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T15:51:05+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47049,7 +46933,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-19T17:09:41+00:00",
+"published": "2026-12-19T19:21:22+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -47575,7 +47459,7 @@
 "Will Smith"
 ],
 "published": "2026-12-18T21:31:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53874,6 +53758,30 @@
 "tags": [],
 "title": "Tracy Morgan shares an update on his love life 🤭"
 },
+"9ef7a6c1a1ca": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "9ef7a6c1a1ca",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVG5fdVNKdmZXb3N2dUQzN0tJS1p5SC0zMnRleXdDZjhXQXM1UXJUNjZSaXZqc1RoQ2xwLXBnR2RmLWdoYVNDNThxRGROTzhOd3dMd3hhMTNCRjlaeG5rNFFvTEY3OUJyNFlmN2dqcmtWczM5STRGUmVJeVc1MHRQQ3E1YzVVa2xhYVE?oc=5",
+"outlet": "TVLine",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-19T20:12:00+00:00",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival"
+],
+"title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival"
+},
 "9efe0acea6c9": {
 "first_seen": "2026-12-18T02:37:19+00:00",
 "id": "9efe0acea6c9",
@@ -58458,6 +58366,25 @@
 "tags": [],
 "title": "Zendaya Shares Her & Tom Holland’s 2026 Holiday Plans After Whirlwind Year of Press Tours"
 },
+"af090a483d24": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "af090a483d24",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/12/toni-collette-in-krampus.jpg",
+"kind": "article",
+"link": "https://collider.com/toni-collette-krampus-netflix-global-top-10-december-2026/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-19T19:30:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Toni Collette’s Krampus hits No. 10 on FlixPatrol’s worldwide Netflix movie chart, 11 years after the Christmas horror comedy opened in theaters.",
+"tags": [],
+"title": "Toni Collette’s Very Twisted Christmas Horror Movie Is Officially a Streaming Hit"
+},
 "af0d448435c6": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -60895,28 +60822,6 @@
 "summary": "",
 "tags": [],
 "title": "How I Met Your Mother (2005)"
-},
-"b726f050ee5c": {
-"first_seen": "2026-12-12T19:30:12+00:00",
-"id": "b726f050ee5c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTUk1c1lkbGFQUGtIeVdBQlVzUjB3bWFqRjFPWTVtMU5IM0hLR1ZyYTlBV0pFTTFVNTdIZTg5MThIUGV0WGEtUUxTUmh0b3Z5aFVrSkpHcnV5aF9TbThsaFNpZUZQN183U2tkQ05ydHVQeUREUnh5VUlZZkk4a1d5WUhndElWWjZsc1NSOUpYajNDUnBfWmZCcXQ2QQ?oc=5",
-"outlet": "TVLine",
-"people": [
-"Steve Carell"
-],
-"published": "2026-12-12T19:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Steve Carell Nearly Starred On A Hit Fox Sitcom 5 Years Before The Office"
 },
 "b72b587fdc2e": {
 "first_seen": "2026-12-15T17:08:03+00:00",
@@ -64655,8 +64560,8 @@
 "Chris Rock"
 ],
 "published": "2026-12-19T17:00:00+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -65732,27 +65637,6 @@
 ],
 "title": "‘Leanne’ Canceled at Netflix After Two Seasons"
 },
-"c591cc528ae0": {
-"first_seen": "2026-12-12T20:30:11+00:00",
-"id": "c591cc528ae0",
-"image": "https://www.justjared.com/wp-content/uploads/2026/12/ariana-grande-peacock-docs.jpg",
-"kind": "article",
-"link": "https://www.justjared.com/2026/12/12/how-to-watch-ariana-grandes-the-eternal-sunshine-tour-documentary-concert-film-for-free-online/",
-"outlet": "Just Jared",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-12T20:25:14+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Ariana Grande‘s new films have been released! On Friday (December 11), the 33-year-old Grammy-winning singer released her Eternal Sunshine Diaries:...",
-"tags": [],
-"title": "How to Watch Ariana Grande’s ‘The Eternal Sunshine Tour’ Documentary & Concert Film for Free Online"
-},
 "c59418a9dc2b": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -66428,8 +66312,8 @@
 "Jane Leeves"
 ],
 "published": "2026-12-19T11:30:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -66974,7 +66858,7 @@
 "Eugene Levy"
 ],
 "published": "2026-12-19T01:33:18+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67369,29 +67253,6 @@
 "summary": "",
 "tags": [],
 "title": "How about a double feature? #AnyaTaylorJoy #LetitiaWright #Questlove #Dune #Avengers #FallonTonight"
-},
-"ca70fff62cb6": {
-"first_seen": "2026-12-12T20:00:13+00:00",
-"id": "ca70fff62cb6",
-"image": "https://www.tvline.com/img/gallery/steve-carell-nearly-starred-on-a-hit-fox-sitcom-5-years-before-the-office/l-intro-1796076706.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2331699/steve-carell-nearly-star-hit-fox-sitcom-titus-before-the-office/",
-"outlet": "TVLine",
-"people": [
-"Steve Carell"
-],
-"published": "2026-12-12T19:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Office"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Michael Scott is arguably Steve Carell's most character, but he almost landed a role on a different fan-favorite sitcom several years before \"The Office.\"",
-"tags": [],
-"title": "Steve Carell Nearly Starred On A Hit Fox Sitcom 5 Years Before The Office"
 },
 "ca727626774c": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -69579,8 +69440,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -70185,6 +70046,27 @@
 "summary": "",
 "tags": [],
 "title": "Robert De Niro Unleashes on Donald Trump During 'SNL' Appearance as Actor Insists President Is 'Destroying This Country'"
+},
+"d1e3567869d5": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "d1e3567869d5",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fchevy-chase-40th-annual-fort-152673891.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/19/celebrity-news/chevy-chase-misses-christmas-vacation-screening-due-to-health-issues/",
+"outlet": "Page Six",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-19T19:26:03+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Chase previously fell off a stage at a 2023 screening of the 1989 holiday classic.",
+"tags": [],
+"title": "Chevy Chase, 83, abruptly pulls out of ‘Christmas Vacation’ screening due to last-minute health issues"
 },
 "d1f55ad68155": {
 "channel_kind": "talk",
@@ -71833,29 +71715,6 @@
 "summary": "Julia Roberts hints at retiring from acting on longtime friend David Letterman’s ‘My Next Guest Needs No Introduction.’ The 59-year-old Oscar winner tells David, ‘There’s only so many scripts of data space in here, so I’m probably winding...",
 "tags": [],
 "title": "Julia Roberts Hints at RETIREMENT! How Many More Movies She Plans to Do"
-},
-"d660bd984b4a": {
-"first_seen": "2026-12-12T20:00:13+00:00",
-"id": "d660bd984b4a",
-"image": "https://variety.com/wp-content/uploads/2026/12/Garfield-S1-World-Premiere-in-LA-1000.jpg",
-"kind": "article",
-"link": "https://variety.com/2026/tv/columns/lamorne-morris-garfield-spider-noir-golden-globe-noms-cancellation-1236972938/",
-"outlet": "Variety",
-"people": [
-"Lamorne Morris"
-],
-"published": "2026-12-12T19:44:39+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Everybody’s favorite grumpy, lasagna-loving cat, Garfield, is back in a new animated series on Paramount+, with Emmy-winning Lamorne Morris voicing the famous feline. “I played a clip for my daughter [Lily, who is 6], and she freaked out,” Morris told me at the show’s premiere on Dec.",
-"tags": [
-"Cancel/End"
-],
-"title": "Lamorne Morris on Voicing Garfield and ‘Spider-Noir’ Golden Globe Noms Following Cancellation: ‘The Love Is Still Pouring In’"
 },
 "d6689abcc1f4": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -75465,6 +75324,29 @@
 "tags": [],
 "title": "John Leguizamo & Jaafar Jackson | Actors on Actors"
 },
+"e24b8ff2907d": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "e24b8ff2907d",
+"image": "https://www.tvline.com/img/gallery/tim-allen-had-one-demand-for-last-man-standings-fox-revival/l-intro-1797357426.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2346960/tim-allen-one-demand-fox-revival-last-man-standing/",
+"outlet": "TVLine",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-19T20:12:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Fox revived Last Man Standing for Season 7 in 2018, a year and a half after it had been canceled by ABC. Tim Allen explained his condition for returning.",
+"tags": [
+"Revival"
+],
+"title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival"
+},
 "e26af10ef34a": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -76558,9 +76440,9 @@
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOclowV0o2dWpJV0JpTlU2S1kxeUItRmJrT1QwbmszcWpDc0FJTjBUSVZXU3N2YVU0MFRHUUdfbEpuNzZCY053amd2d1VTSjNTYWd5RDFiX0ZmdW1OZTJ3R05RX2Z0ZVA4aDRDOGZ5NWVGbnlhNHdYWkF3OWVfQW9ROUw0MzkzbEk?oc=5",
 "outlet": "AOL.com",
 "people": [],
-"published": "2026-12-18T21:24:28+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
-"query_relevant": false,
+"published": "2026-12-18T21:53:54+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -82304,29 +82186,6 @@
 "tags": [],
 "title": "Melissa McCarthy dazzles in burgundy gown at Golden Eve red carpet after 95-lb weight loss"
 },
-"f82b1fc547cc": {
-"first_seen": "2026-12-12T18:30:11+00:00",
-"id": "f82b1fc547cc",
-"image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/07/mayim-bialik-and-jim-parsons-in-young-sheldon-s-finale.jpg",
-"kind": "article",
-"link": "https://screenrant.com/young-sheldon-finale-jim-parsons-criticism-annie-potts-response/",
-"outlet": "Screen Rant",
-"people": [
-"Jim Parsons"
-],
-"published": "2026-12-12T18:04:32+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Young Sheldon"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "One of the stars of the hit CBS comedy Young Sheldon defends herself after her recent criticism of the series finale made headlines this fall.",
-"tags": [],
-"title": "Jim Parsons’ Young Sheldon Finale Return Criticism Clarified By Franchise Star"
-},
 "f860d0092418": {
 "first_seen": "2026-12-14T19:05:35+00:00",
 "id": "f860d0092418",
@@ -83823,6 +83682,28 @@
 "summary": "Nikki Glaser is weighing up whether she sees motherhood in her future. The comedian was quizzed about the subject by former First Lady Michelle Obama on the Wednesday, December 16, episode of the “IMO” podcast that Obama cohosts with her brother, Craig Robinson.",
 "tags": [],
 "title": "Nikki Glaser Gets Candid About Whether She Wants to Have Kids"
+},
+"fd494e29a036": {
+"first_seen": "2026-12-19T20:35:44+00:00",
+"id": "fd494e29a036",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNTI5ZTVtYUN3TXg5VGx1ZGx6N19zTDEzYl9FamRmRDItSGdZd2VhbHUyZ3FHS3RzM0FoZGxZWDhseUxvazBfaWtaR0FnVWJheWswRUFvWlhWZ3gzR3RUYXg2TEthN3FpLWUwNDRXSHUtSUZ6S2N6OHkxanRzdnNlWDZ1WXlpZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T13:31:40+00:00",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Malcolm in the Middle"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Malcolm in the Middle (2000)"
 },
 "fd631a0afa67": {
 "first_seen": "2026-12-18T23:18:50+00:00",
