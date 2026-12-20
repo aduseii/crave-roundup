@@ -1098,7 +1098,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -6603,6 +6603,28 @@
 "tags": [],
 "title": "Reliable Insider Suggests The Simpsons Game Is Getting A Remake"
 },
+"0c83fd7aaf78": {
+"first_seen": "2026-12-20T21:06:22+00:00",
+"id": "0c83fd7aaf78",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb3k2Mkh4blB4Q2xvSjZwSXR6TVhwT2pIUl9sVXBOV0lOUnA2eVJyRzVEX0lOX2oxejNGRE5OdXpRTDNEc2tONS1yU1FYamh5dTJkQjUxakVIdEJreHBHb2lnbGRjUGtnWjZ3QnNKRFZWNllidG1wbmx4am9MalRuVEtzLTFwZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T12:19:12+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Frasier"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Frasier (1993)"
+},
 "0c88cbc1a8c1": {
 "first_seen": "2026-12-14T17:30:16+00:00",
 "id": "0c88cbc1a8c1",
@@ -10723,8 +10745,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T20:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -11171,7 +11193,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T07:42:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13227,6 +13249,30 @@
 "summary": "",
 "tags": [],
 "title": "Gwyneth Paltrow and Hilary Duff Wore the Cozy Sweater Style I’m Adding to My Wardrobe,  Lookalikes Start at $25"
+},
+"1f3ff55404c9": {
+"first_seen": "2026-12-20T21:06:22+00:00",
+"id": "1f3ff55404c9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdk9vM241QWJwYUFBTTFIN2tzUzlYc0p2LUZCWUtlRzJMWnFCY1hhcHhLRTBGajFZUl9TVXhmUzFmZ3oxenh6WVlnRFIzVXV2SEV2NEVOa1FYNkpMZzFVcnN1cVBjSjE0RGw0eEFYbFlKMEswajZOWkExQUVMM1lfMnc2eC1QZ1pTMWFBM2w3Qm1OSTJlTHk1aFBySEthd25keDVpQXJCdDBXSXJV?oc=5",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-20T19:56:12+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Annie Potts Says 'Young Sheldon' Costars Forced to Drive Ubers & Tend Bars"
 },
 "1f4546c5a4a5": {
 "first_seen": "2026-12-16T05:04:23+00:00",
@@ -17026,7 +17072,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T22:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -18794,7 +18840,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T07:29:52+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -20102,7 +20148,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T15:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -22327,8 +22373,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22518,7 +22564,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -23331,8 +23377,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -27338,7 +27384,7 @@
 "outlet": "Gold Derby",
 "people": [],
 "published": "2026-12-20T14:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27350,7 +27396,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "‘A Benihana Christmas’ at 20: ‘The Office’ writer re-opens the comedy’s Season 3 holiday episode"
+"title": "‘A Benihana Christmas’ at 20: ‘The Office’ writer reopens the comedy’s Season 3 holiday episode"
 },
 "4bdde1df9ac3": {
 "first_seen": "2026-12-16T00:42:59+00:00",
@@ -31782,7 +31828,7 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -32989,6 +33035,30 @@
 "tags": [],
 "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’"
 },
+"5bd6bbd07c87": {
+"first_seen": "2026-12-20T21:06:22+00:00",
+"id": "5bd6bbd07c87",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5EQl85RmVWbHF5a09VcHRPWlRTSkdFUVdOeUhEX3A0Z1dLUE94T05hLXhRNUJ3WjRYZjl2bngxNFZPY3V4RHdEWmR0Q1djZw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Quinta Brunson"
+],
+"published": "2026-12-20T10:14:37+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Abbott Elementary"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Quinta Brunson and ‘Abbott Elementary’ Team on Pulling Off the Longest Disneyland Shoot in History for 100th Episode"
+},
 "5c10c0457c5c": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -33177,7 +33247,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T04:53:07+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -38558,6 +38628,28 @@
 "tags": [],
 "title": "How Rashida Jones and Will McCormack Brought Dirty Jokes to ‘The Invite’"
 },
+"6d2fc5ef92de": {
+"first_seen": "2026-12-20T21:06:22+00:00",
+"id": "6d2fc5ef92de",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtSzRyNVVsSDREWWFrcWJSUVVmM3VwbFBNeWZWWU9NdjFBdnJFYjhyazVOaWVHS2EtUEk5VlotUU9iOWZiN1Z5QzJ5RVV6Zi1DQmtFOE4yWFBKWEc1d3Q3ZzRraXM5TjNmQ3NJTHkzNDFSbjg?oc=5",
+"outlet": "Vulture",
+"people": [],
+"published": "2026-12-20T21:00:40+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "All the Cameos From Timothée Chalamet’s SNL"
+},
 "6d34b5fa361c": {
 "first_seen": "2026-12-16T19:18:29+00:00",
 "id": "6d34b5fa361c",
@@ -40474,7 +40566,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T18:00:41+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44875,7 +44967,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T15:43:56+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47839,30 +47931,6 @@
 "summary": "",
 "tags": [],
 "title": "Rob Lowe’s Son Johnny Slams Viral Post About Late Cousin’s Death: ‘Read a Room’"
-},
-"89b8bd67e0f0": {
-"first_seen": "2026-12-13T21:05:27+00:00",
-"id": "89b8bd67e0f0",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BN2N1U0pmZDRIeEVWQkZGRDlSUzBidldwTndhMHV2T0N1bU8wN2hUR1JEZDZtQ09TN19GQ1VBc1FMWDFFT3JEbDZ3RHZ5SnUtYkZqV2ZuWGV2UC1yRnV4R3hkUWVkVlNiaWpVb0EtU3dPQQ?oc=5",
-"outlet": "Collider",
-"people": [],
-"published": "2026-12-13T19:30:12+00:00",
-"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Shrinking"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Upcoming"
-],
-"title": "The BBC’s New ‘Shrinking’ Replacement Officially Sets 2027 Release Date"
 },
 "89d44c88432a": {
 "channel_kind": "outlet",
@@ -55004,28 +55072,6 @@
 "tags": [],
 "title": "Memorable supporting characters-TV sitcoms"
 },
-"9d71019f6be5": {
-"first_seen": "2026-12-13T21:05:27+00:00",
-"id": "9d71019f6be5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmVWVEVSLTdwNXRESFdkYmVKeHBhLU1oMGh2X0lsV3BjME5ldDlZdFoyX1B1RVcwa0VRUFhabjFsWkNhT3JVOXM4czVEaDd3QnlFQU1PazI2dllvY2gyNmhOOGc0WVpVVGMwb2RMbUVJc2V3ajdjN0dQb3dLSHJXVVBnX0taR083SGJtdFpJbWZOSWlxRnZHVlQ5UXpuX3FQeXA4ZE5n?oc=5",
-"outlet": "Us Weekly",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-13T18:10:09+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Fallon Shares His Candid Reaction to Friend Justin Timberlake’s Docuseries: ‘He Goes There’"
-},
 "9dc1df4b8619": {
 "first_seen": "2026-12-14T11:01:37+00:00",
 "id": "9dc1df4b8619",
@@ -61655,7 +61701,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-20T01:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63051,8 +63097,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T20:22:42+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63725,7 +63771,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:55:43+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -66031,30 +66077,6 @@
 "tags": [],
 "title": "'Only Murders in the Building' Season 3: Here's all the lyrics to the 'Pickwick Triplets' song"
 },
-"bf9832c7cafb": {
-"first_seen": "2026-12-13T21:05:27+00:00",
-"id": "bf9832c7cafb",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Bc1lOVzdZaHlNRGpPa05lQkpHS3RBM1E4WEpvUzlaUzJoNTBxRTJwaFdDYWJTWVYtcEEyX2lUV2tEa0pzb1VFejlGQnhFam9ERjd1ay15dVhRSnhjczZQSnZ3X0ZjYVBsdnNiVTk3d1J1MHN6S2VCZ3hrdw?oc=5",
-"outlet": "Yahoo News UK",
-"people": [
-"Daisy May Cooper"
-],
-"published": "2026-12-13T00:01:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Daisy May Cooper recalls being ‘humiliated’ by teacher while studying at Rada"
-},
 "bfbc7dfd9269": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -67998,6 +68020,28 @@
 ],
 "title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
 },
+"c55c5769967c": {
+"first_seen": "2026-12-20T21:06:22+00:00",
+"id": "c55c5769967c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeXFKS3phM05tdDRMRnhrSjdCb21iMkFNdG9STjJoVzJVS1RSa0JFTExXaU1zNXJnLWZlZDZHcjBzWnZZQlJ0OGpfbGxnRVNKN3JRSTVSbk50TENxVy1WVGRNV3FBR2lBVmtQeDdCQUljLXBmVGZnNDVGcUlwNl9DTkNHdW15bjlIR3BRSWp0N1o4QUo3RXc?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-20T19:12:00+00:00",
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Why Tim Allen Believes Grief Is Important To Shifting Gears"
+},
 "c569e6fc3a50": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "c569e6fc3a50",
@@ -68294,7 +68338,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-20T04:37:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -71945,8 +71989,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T14:01:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77724,6 +77768,28 @@
 ],
 "title": "Hilary Duff cancels Nashville Jingle Ball appearance after medical advice"
 },
+"e22aafb06ccb": {
+"first_seen": "2026-12-20T21:06:22+00:00",
+"id": "e22aafb06ccb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0b19scHpCckZrZ08zbHNYTkxUQlFqa1NFWGZHTHM4anlVTkM5bnoyblJ4X1hjdm9LSTdMMEE1OHVLNndXSXAxRXdRS1FaTXZQN01INE1vczlhNWxNS3cxNnoyc2Jvdw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T20:22:06+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Annie Potts Issues Grim Warning Involving ‘Young Sheldon’ Costars"
+},
 "e246efd6723f": {
 "first_seen": "2026-12-15T23:35:31+00:00",
 "id": "e246efd6723f",
@@ -79540,7 +79606,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T09:28:07+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -85602,8 +85668,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
