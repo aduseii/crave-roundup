@@ -1105,7 +1105,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -3287,7 +3287,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T13:44:22+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11195,7 +11195,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T07:42:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18866,8 +18866,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T06:38:47+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33277,8 +33277,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T04:53:07+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36102,7 +36102,7 @@
 "Chevy Chase"
 ],
 "published": "2026-12-19T19:26:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38212,6 +38212,28 @@
 "summary": "",
 "tags": [],
 "title": "Danny DeVito Shares What It Was Like Having His Kids as His ‘Boss’ in New Movie: ‘I Follow Orders Really Well’ (Exclusive)"
+},
+"6bc289cd3b50": {
+"first_seen": "2026-12-20T19:07:22+00:00",
+"id": "6bc289cd3b50",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNzhqOVBoc3VlU0k0Ti1tU1JmWXN5QzNFYXFpZDd0M28xX0ItRVdzUkZfb2pVVVR4NmV0QjYzeFNhM3lZbW1QN1d6LXdpdkphNnNiS1VUOGcyTktQampzNnpRVXpBcUd6U0J5WDJoMkpPN1A3Mi1Nb1dvdko4M1Z6T3QtcHNEYmE0ODZ3?oc=5",
+"outlet": "Vulture",
+"people": [],
+"published": "2026-12-20T18:58:54+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Calls for Guardrails on AI During SNL Goodnights"
 },
 "6bcbc49b283c": {
 "first_seen": "2026-12-16T14:11:00+00:00",
@@ -59551,7 +59573,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T06:21:07+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63829,8 +63851,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:55:43+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64427,6 +64449,30 @@
 "Interview"
 ],
 "title": "Alec Baldwin Explains Exactly Why 30 Rock Is An All-Time Great Sitcom"
+},
+"bad42962a25a": {
+"first_seen": "2026-12-20T19:07:22+00:00",
+"id": "bad42962a25a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mcDlJVGo1X2ZrSFAyX2QyM3MxYWxBZUh5TVJkejJSY3kxX25mbXBqWVNvcHdqZE1xRnp2OEJ1WTNwZzhiV2ZhRjNyMmtVT2JJb0h6Rm5rOHhWQjdZWERQd3ppZzIzU1p4Uy1RX2d2SzNvUDI1OXFwek5UQ1g?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Tina Fey"
+],
+"published": "2026-12-20T04:57:00+00:00",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan"
 },
 "bae9abfc04dd": {
 "first_seen": "2026-12-14T23:47:05+00:00",
@@ -66255,7 +66301,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-20T10:38:33+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66725,7 +66771,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T08:16:01+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70629,7 +70675,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-19T21:08:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -77587,7 +77633,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T18:20:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81714,7 +81760,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T04:57:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -85541,7 +85587,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T05:12:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
