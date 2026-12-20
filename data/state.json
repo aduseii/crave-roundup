@@ -1215,7 +1215,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2184,6 +2184,10 @@
 "tmdbtv:detectorists": {
 "at": "2026-12-13T06:37:57+00:00",
 "u": "https://image.tmdb.org/t/p/w780/AcwI0dQaPEiU4a4l3kQqUI1070.jpg"
+},
+"tmdbtv:disenchantment": {
+"at": "2026-12-20T02:19:45+00:00",
+"u": "https://image.tmdb.org/t/p/w780/hHEqDPbO6z4Xje5tOf3Wm1mdMtI.jpg"
 },
 "tmdbtv:dr willoughby": {
 "at": "2026-12-13T06:37:58+00:00",
@@ -4796,7 +4800,7 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-19T18:32:42+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18881,7 +18885,7 @@
 "people": [
 "Tim Allen"
 ],
-"published": "2026-12-19T20:16:33+00:00",
+"published": "2026-12-19T20:52:46+00:00",
 "query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
@@ -31279,6 +31283,30 @@
 "summary": "",
 "tags": [],
 "title": "Ryan Reynolds and Chris Pratt trade blows on Twitter over their fantasy football league"
+},
+"56d8f58f7127": {
+"first_seen": "2026-12-20T02:19:16+00:00",
+"id": "56d8f58f7127",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LXzdNZzBPT2FuQ3kxaVlPQnd0NEtmU2pvOWwzNW9LdmFDTGtjZ3RzaUtyNnRCc2p4RkFsS19WZjh5ekhtUFJOR19LNjN1amRIMzU4ZW1Ed0o1SEszRnAxV21DLThZTFQ0blJrSmVaSWdUMFpp?oc=5",
+"outlet": "IMDb",
+"people": [
+"Matt Groening"
+],
+"published": "2026-12-19T12:59:19+00:00",
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Disenchantment"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Matt Groening's Guide to \"Disenchantment\""
 },
 "56f72fe9f47a": {
 "first_seen": "2026-12-14T05:30:13+00:00",
@@ -53134,8 +53162,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-19T11:21:04+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -68200,6 +68228,29 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya Wins Costume Debate with Tom Holland: Who Had the Tougher Outfit?"
+},
+"c90612a6521d": {
+"first_seen": "2026-12-20T02:19:16+00:00",
+"id": "c90612a6521d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjZWZmNlRuVzdoQjZqc1hpOGpPbll3Z2hmTGxHQklzYXRabHQ1UHVRZC1XRTJiMHE3Qm1SZTVmQ0wwdzhPRnFzSG9EZ1NMQ3ZJdl9nLV9xY3dDcDZ5RXV1NVAycjB2Ty1LdnhRWnFpRjNXTUR6dzBmN1Braw?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Trey Parker",
+"Matt Stone"
+],
+"published": "2026-12-19T14:42:16+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Wait for Matt Stone and Trey Parker’s Live-Action Film Gets Even Longer"
 },
 "c93508ccea0f": {
 "first_seen": "2026-12-14T21:05:34+00:00",
