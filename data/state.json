@@ -1157,7 +1157,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -15192,8 +15192,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -18688,8 +18688,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T06:38:47+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33266,8 +33266,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T04:53:07+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -36414,8 +36414,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T06:03:43+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45672,8 +45672,8 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T15:51:05+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49138,6 +49138,28 @@
 "Interview"
 ],
 "title": "Charlie Sheen Addresses New Two And A Half Men Replacement Series' Potential Jon Cryer Reunion Role"
+},
+"8db46ad30668": {
+"first_seen": "2026-12-20T13:12:01+00:00",
+"id": "8db46ad30668",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMnlJblpvUk5BSjUzT2NCcmx5eXZxa0JPV01jREpVZlBqaTc4VFhINXRqeEhBMkpYbkJINjhFZzh4eE9UME9Ib2c1ZEJ2ckNGcFFZaUJ1U2RKWkdqQlVlV0JQTTkzbHpzSUkyQWFPTFpIVVJHNUxJQVNjSjM3Q1NkczA5T05CUQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T07:30:13+00:00",
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Rick and Morty"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rick and Morty (2013)"
 },
 "8dbc9981cc62": {
 "first_seen": "2026-12-17T21:39:53+00:00",
@@ -63540,8 +63562,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:52:21+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -69000,6 +69022,28 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Star Marcello Hernández and Ana Amelia Batlle Cabral Break Up (Exclusive Source)"
+},
+"c93909bece27": {
+"first_seen": "2026-12-20T13:12:01+00:00",
+"id": "c93909bece27",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMlBqT3YwRFFmUUtnc3ZhbnZRMGhVZ1FXYUVEaW1PV3VNbkhHQlhHdk0tSTJ4VUpyVTFPTlZlSjc4eWk1WG9YZjg2eWt6RFJ4RnZCRTNPUjNBMDNOajBCclpVcGZDOXJUMDdITVpyNWpfWkotMndodEkxbw?oc=5",
+"outlet": "People.com",
+"people": [
+"Melissa McCarthy"
+],
+"published": "2026-12-20T11:35:00+00:00",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "See 5 Rare Photos of Melissa McCarthy with Her Daughters Over the Years"
 },
 "c93921005852": {
 "first_seen": "2026-12-16T14:57:56+00:00",
@@ -79292,8 +79336,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T09:27:34+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
