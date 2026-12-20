@@ -1159,7 +1159,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10178,8 +10178,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T16:00:44+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11304,7 +11304,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T07:42:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15417,7 +15417,7 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -17191,7 +17191,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T22:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -18935,7 +18935,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T07:18:26+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -22609,8 +22609,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23634,8 +23634,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -27741,6 +27741,28 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Marvels at Melania Trump’s Purported Work Ethic: ‘Guess Opposites Do Attract!’"
+},
+"4bc3d73b7a46": {
+"first_seen": "2026-12-20T15:03:27+00:00",
+"id": "4bc3d73b7a46",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMWMwbnJxODc0LU0tUnpkMjdGcEotV3MySVRVdUw1cVhrZEpfY1dFUk01TERZTzZVLWQwbGEyeEVUdkthSDJQak5GdVdCZ0QxcFlzSmR0SzQ0dHhobzN4d0JCWWZEMm1JMjJQS2s2YnhvNGpnR3JxSG84T1QwTzFNMWpwNVFUSzNVTEJpRTIyclZVZw?oc=5",
+"outlet": "Gold Derby",
+"people": [],
+"published": "2026-12-20T14:00:00+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘A Benihana Christmas’ at 20: ‘The Office’ writer re-opens the comedy’s Season 3 holiday episode"
 },
 "4bdde1df9ac3": {
 "first_seen": "2026-12-16T00:42:59+00:00",
@@ -32260,7 +32282,7 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -33656,7 +33678,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T04:53:07+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -41565,6 +41587,29 @@
 "tags": [],
 "title": "Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue"
 },
+"74596b94f91f": {
+"first_seen": "2026-12-20T15:03:27+00:00",
+"id": "74596b94f91f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uOWUxWktOb0NJanlqSDY2UmJHUk84cmMxc3BqalVrd2Y5cVhjcWoySGRKV2p5QTg5Z0hvQ2xrLUtFT0ZQSzVpZmtjNnc5dXM?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T01:46:54+00:00",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Friends",
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Face-Off: \"Seinfeld\" / \"Friends\" Guest Star Crossover"
+},
 "746bf9078e8e": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "746bf9078e8e",
@@ -46130,7 +46175,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T15:51:05+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -55874,7 +55919,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -62062,7 +62107,7 @@
 "Amy Poehler"
 ],
 "published": "2026-12-20T01:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68689,7 +68734,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-20T04:37:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -69420,7 +69465,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T05:28:33+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72414,8 +72459,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72434,8 +72479,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T14:01:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -80148,7 +80193,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T10:22:36+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -86094,8 +86139,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
