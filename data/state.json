@@ -1098,7 +1098,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10860,7 +10860,7 @@
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBbUhMYmY4NGxTZkl5ZWVfbFh6S1BsQmt1OEVJUmh1LWUyWDZ4Z2ExeHVOSlNZMGgxNFN4YzdVdlBNMjBnWDM1Tm9CUTRRbkxmV3ZETw?oc=5",
 "outlet": "Vulture",
 "people": [],
-"published": "2026-12-20T18:59:30+00:00",
+"published": "1970-01-01T00:00:00+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -15843,28 +15843,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel Eviscerates Trump With Brutal Monologue Takedown"
-},
-"2832817b127c": {
-"first_seen": "2026-12-13T20:50:11+00:00",
-"id": "2832817b127c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLTdLblV4b1paeEhXRFVSVUNhXzhlYy1JbkRwTnVacXg5Nm5rWGptbmQ3SlhwLVJUaWZRemxkeVdOelhqa0hnS3RLZ29wYmhvM3g3RkpoU0RDQl82MGN0c1dKMDg2N0lLcER4UnFxUEhudHVSSGp6SFRrQURlWXM1THJzODFLN19QcFZaZ1g4cERJS0lZQkdhckRHRG5HQQ?oc=5",
-"outlet": "ScreenRant",
-"people": [
-"Jenna Ortega"
-],
-"published": "2026-12-13T20:30:32+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jenna Ortega & Natalie Portman’s New Movie Gets Official Rotten Tomatoes Audience Verdict"
 },
 "2863e9a1e955": {
 "first_seen": "2026-12-15T19:10:34+00:00",
@@ -23317,8 +23295,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -31960,6 +31938,28 @@
 "tags": [],
 "title": "The Petite-Friendly Jeans Katie Holmes and Selena Gomez Wear on Repeat Are Shockingly Still on Amazon"
 },
+"58be2812d12a": {
+"first_seen": "2026-12-20T20:50:23+00:00",
+"id": "58be2812d12a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGU0dTZVamFFQWFDNkNsMjNDbmZGNVM3TVBPREhkMDNvWmduanlZOV84Z3kycjRUaHpiM3h4eWFQMlhfc2FTZDJOSDVKMmFaRUpRWUtXOUg0UUF5Mi1SdUplYXZmTDhCTHV3QUcwQnlGY1NfSDJtZjVTdTVQZHFjcnBCNnRZYnJ6N0tudlZTUFJEbWwtUnpzMjlZQ3ZHM1RNRlE1cU55akRDa1lXRDdHbXlmNy1GazFpc1FR?oc=5",
+"outlet": "Variety India",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-20T18:51:37+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Best Red Carpet Looks of 2026: From Aishwarya Rai Bachchan to Zendaya, Fashion Moments That Stole the Show"
+},
 "58db4957cf70": {
 "first_seen": "2026-12-15T11:00:14+00:00",
 "id": "58db4957cf70",
@@ -33803,6 +33803,30 @@
 "Interview"
 ],
 "title": "Zendaya talks 'Dune: Part Three'"
+},
+"5e52186f7e37": {
+"first_seen": "2026-12-20T20:50:23+00:00",
+"id": "5e52186f7e37",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdm55bFN4RHJiSG1veHZOeXhpV0tGQ25YdVVqMWtGd1BOQ2drQ1pTWG9LQ016S1JZOENQenB1MjhXVGE0ajlWWlctNWtubmtSMFAxaGNEc2FnMl9CWWpNRUs3b1ZJLUlrblpPR2xYUUp5YkFfR0Fsbi1leHNjaEVna0VaTTd0YXhxRUtFYkdPUVFoQXo4SlpSa012YjA5VWM2Qy00dlNvVE02dkZHbmt3b3R5dHhxRFRwZlZ4T2VPbXVxTDhIVUN3MWczNllxZlFvUUNfU0RFTDZ5U2pudFBV?oc=5",
+"outlet": "primetimer.com",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-20T14:45:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "“I can do other things!”: Zendaya reveals how she used Euphoria to prove herself to Dune director Denis Villeneuve"
 },
 "5e69b5f5e8ba": {
 "first_seen": "2026-12-14T14:00:13+00:00",
@@ -40712,6 +40736,30 @@
 "tags": [],
 "title": "Enemies to Soulmates: Ruby Bell & James Beaufort | Maxton Hall | Prime Video"
 },
+"73f33a6a3204": {
+"first_seen": "2026-12-20T20:50:23+00:00",
+"id": "73f33a6a3204",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1BycjVZb0xXcldCdmp2NGxKajdEd3N6cmtkTHFvSGZoLUFNazVIZEpsbmRldDlsWHYwUUoyVUlmd2hvaWVPTTMtQ19YZ3FNR0kwTEpRdGVKQzcwOXZ3V1ZuRjNGd2tXRXBjLVlob1BWeXBuOHNsTi05ZzZYV3dhXzV1X09TdkVqdVlnbGxlLWhORlZOd1ExUVNOTko2S2VWVXVN?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-20T15:00:00+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Zendaya Reveals How She and Tom Holland Are Spending Their Holiday as Newlyweds"
+},
 "741466a9730c": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "741466a9730c",
@@ -45022,6 +45070,29 @@
 "summary": "EXCLUSIVE: NBC is developing the series Safety First, a new half-hour comedy from co-creators Chelsea Frei and Sierra Ornelas (Rutherford Falls) and Universal Television, a division of Universal Studio Group.",
 "tags": [],
 "title": "NBC Developing Comedy Series ‘Safety First’ From Chelsea Frei, Sierra Ornelas & Denis Leary"
+},
+"819dfed1147c": {
+"first_seen": "2026-12-20T20:50:23+00:00",
+"id": "819dfed1147c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Eb0UtYUJUbEkyQ21vSWdUMjhRNEVUajNkT1IydEtlOWdRRzQ2ZDV5bUY0RWlYeFFMVWdrNkloWnhQYnlhR19TX1ZFUWpncmtFTTRudnBlYnN6RlVRc3IwQVdwcFEyNXhTRkh6UGx6WQ?oc=5",
+"outlet": "IMDb",
+"people": [
+"Larry David",
+"Miley Cyrus"
+],
+"published": "2026-12-20T08:44:59+00:00",
+"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Larry David/Miley Cyrus (2017)"
 },
 "81bc20f24958": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -76306,6 +76377,30 @@
 "summary": "The Comedy Central series returns with 10 episodes split across spring and fall 2027",
 "tags": [],
 "title": "‘South Park’ Returns to Its Original Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
+},
+"ddd58a35cf2b": {
+"first_seen": "2026-12-20T20:50:23+00:00",
+"id": "ddd58a35cf2b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KM3NiakNQbFRIbS1Zb1dVTmY4c3lvbUxiZFNZWFp0NU5GUG93SW03c1NLN28yRFRsT2xIUTdLazYyajB0VjNka29Bay1DYXBmZWc?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-20T06:44:50+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "‘Dune: Part Three’ Premiere Red Carpet Photos: Zendaya, Timothée Chalamet, Anya Taylor-Joy, Florence Pugh & More"
 },
 "dde3279876ed": {
 "first_seen": "2026-12-16T23:12:06+00:00",
