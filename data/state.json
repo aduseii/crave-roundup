@@ -1215,7 +1215,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -4800,7 +4800,7 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-19T18:32:42+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -5916,8 +5916,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-19T23:06:23+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10354,8 +10354,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T16:00:44+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10670,7 +10670,7 @@
 "Sarah Sherman"
 ],
 "published": "2026-12-19T10:00:57+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15474,8 +15474,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -21860,8 +21860,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T08:00:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22484,8 +22484,8 @@
 "outlet": "Hollywood Life",
 "people": [],
 "published": "2026-12-19T14:57:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23368,8 +23368,8 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T18:00:18+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25166,8 +25166,8 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-19T21:45:17+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25646,8 +25646,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26965,7 +26965,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-19T13:03:12+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28835,6 +28835,28 @@
 "tags": [],
 "title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’"
 },
+"5021655eab12": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "5021655eab12",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLVVvaloxX1MwcFZseW1seEpVSFR1dmtRQy1VRlR5Rk5CdVlld1FoUVVPSlNqczNGWThXbE1UaDczLWhnbmtFQzJ1ZGJVN2hmSkNRMHk2bUp4WGFkT3RQeU5XUFJ4VUcxdVR0WlhxS3hDUGVlSVpNQTI0emFIaE9xbjZONU1ZQQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T21:43:30+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "M*A*S*H (1972)"
+},
 "50633d9d6fa2": {
 "first_seen": "2026-12-15T08:09:28+00:00",
 "id": "50633d9d6fa2",
@@ -29512,6 +29534,28 @@
 "summary": "",
 "tags": [],
 "title": "‘SNL’ Icon Chevy Chase, 83, Pulls Out of Event Last Minute for Health Reasons"
+},
+"526a180b61b7": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "526a180b61b7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3VGdkUxZHhXc1ZneUpLUWNjek01Zll3bUZJTVhFdzRBQWI5NHQzcG0wRUROa09ZWm1JcHdsODR3VTg5UVp6UDJqSFY3OG1fLURLc0JYbjNYenlKZHB4SnRYSDFud2ZRWmNDalVCa2daYWxUNUtleEU5NHd4dXJpeHBRa0tnOGdwellKbmc1bmJyOGJMM0JTbDlhVS1KTWpzSk9VcThjR01VRWtoWVk5X0dEMkVFNnM?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-19T23:00:47+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Where to Stream Timothée Chalamet’s 2026 ‘SNL’ Christmas Episode Live Online"
 },
 "5272bb616e8b": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -31627,7 +31671,7 @@
 "outlet": "The Guardian",
 "people": [],
 "published": "2026-12-19T14:00:00+00:00",
-"query": "\"Trevor Noah\" OR \"Hasan Minhaj\" OR \"Ricky Gervais\" OR \"Stephen Merchant\" OR \"Rob Brydon\" OR \"James Corden\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -33633,6 +33677,28 @@
 "summary": "",
 "tags": [],
 "title": "'That '90s Show's coming-out scene proves Kitty Forman is the heart of the show"
+},
+"5d6599695e47": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "5d6599695e47",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbXp6WVEyRWdQOVpVRUhiTUlWWTNqREVHelZ0UEdWcS1ja21fazc2TEZaLVNTM2FlOWMtRWRJeHctaTZDTHV4MEhHQmpmZ0kzMzY0X3B3QzljMlpiekVJLS1YUWdJQWgwSWpRdE1wZG5sYlFfakgzcW1IcFg0ZDd5NU9hWVdfYmlwMmxjd1p3aw?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-19T22:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Is ‘SNL’ New Tonight (Dec. 19, 2026)? Host, Musical Guest Details"
 },
 "5d6d04c0f859": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -37913,6 +37979,28 @@
 "Trailer"
 ],
 "title": "Timothée Chalamet Storms Off Stage During 'SNL' Promo"
+},
+"6b38a8c75a68": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "6b38a8c75a68",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeDFtd1lMV1pHYjhEdzdyVmFycHgzSXZxVGEwZlctek5Sd3ZpWC1XVV9HNjlNamhkRVV4TldQWFA0eHp0SzliQjBHbm1DWDhSZjZoWXNjZ0t3SkZZM0dxY1IzeE40LUlSUXlSazJtWUR3bHhuajVpNzBsWUZHY2lyOFpWOHNud2xK?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-19T22:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Is ‘SNL’ New Tonight (Dec. 19, 2026)? Host, Musical Guest Details"
 },
 "6b6377dbab9c": {
 "channel_kind": "outlet",
@@ -42461,28 +42549,6 @@
 "tags": [],
 "title": "‘Sunset P.I.’ Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson | Exclusive"
 },
-"79ed6e45697e": {
-"first_seen": "2026-12-13T02:30:14+00:00",
-"id": "79ed6e45697e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NcUhKMGdUb3dhMEpOQXU5bk9RYWQ0Tm1wVno1aW0xT2IxX3YzMUc1M25UUFhVQzlldmpvN09DX0FqNGtPaDFFZlliM2NLZkFyVzV3?oc=5",
-"outlet": "LateNighter",
-"people": [
-"Martin Short"
-],
-"published": "2024-04-08T14:59:28+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Martin Short Archives"
-},
 "7a106bf594fc": {
 "first_seen": "2026-12-16T16:43:10+00:00",
 "id": "7a106bf594fc",
@@ -46776,8 +46842,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-19T13:30:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48126,6 +48192,28 @@
 "tags": [],
 "title": "You Might’ve Missed the Boots Zendaya Wore With Her Brooklyn Museum-Sourced Iris van Herpen Look"
 },
+"8b50d7991fb8": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "8b50d7991fb8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU0lUTzk3aTRjOGRHQklSR3loejVmM1l4UkRPMHN0THA3aGloWDhBYjVRUkQ1ZmN5VDl2WnZ6NWQ2bW0zNTJObjZjUnc1SWtlTkF2OGJ3SXZ4eHZKMFZqNkIwOFRBTVF1aFZ3cFlOcjhMUXRjNWNzakFFWmlwc1B4X0JYdUY1UDdJVHZkcm92cWlvZEZrSGsxNHVBdW5VVXhGX20zTQ?oc=5",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-20T00:30:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet hosts the last ‘SNL’ of 2026, Here’s where to watch it"
+},
 "8b62ab55b2f1": {
 "first_seen": "2026-12-16T03:37:21+00:00",
 "id": "8b62ab55b2f1",
@@ -48281,6 +48369,30 @@
 "Cancel/End"
 ],
 "title": "Netflix Officially Cancels Leanne After 2 Seasons,  But Could CBS Save The Chuck Lorre Sitcom?"
+},
+"8beeeeb83d28": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "8beeeeb83d28",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdFNXdXF2SEtWRlJCd2VfMHVPNkhNQlRZRFNwelZGdlo4LUFMd25VdnB0cF9fUTMzY3NUOVh2X1pxaHlrMUFZRDJDUE1RVFk0Q2JjVUs2Mk44UXJoMVZGRXhqS3NsT1BMVk5pNFROSWMtUDJrUlFKUFdHRHlfNG1BOG9oV0xwUlVSaGFBLTU3WkdJM21XeGZtX1hiWHl0UW5acFdTdWRINHdUaFpRT1NWcWxMLTF1UGRGZlpkOHJqejBid3NsMWI3WXZnc3NNZw?oc=5",
+"outlet": "USA Today",
+"people": [],
+"published": "2026-12-19T20:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "'SNL' reveals host, musical guest ahead of Christmas show. Guess who?"
 },
 "8c078bff91f4": {
 "first_seen": "2026-12-16T16:40:36+00:00",
@@ -52156,6 +52268,28 @@
 "Interview"
 ],
 "title": "Ariana Grande Admits She Could Barely Move During Grueling Tour Rehearsals!"
+},
+"9665a7a75997": {
+"first_seen": "2026-12-20T02:31:49+00:00",
+"id": "9665a7a75997",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVRlVEpuNjJDQ3RUSHR1a2wzdHJuRzRwbFBwdkQ1TVRhZms1Y1Z2YUMycjN2VXU5bTMwMy1TSjB5cElEdDFKa2tRRjdtTkdyOERjMDRFNVZNSU5KbHR0aE14eXNtNjJYSDk0Rk1ZWnZBSE96Y1dYNDI3TmpHdmVFMjVpTHc5X0I4bG94MDZnRnIxeEpHN2pJ?oc=5",
+"outlet": "Cinemablend",
+"people": [],
+"published": "2026-12-19T22:24:35+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "I Just Found Out How The SNL Team Celebrates Christmas Ahead Of Their Winter Break"
 },
 "966763b9487b": {
 "channel_kind": "talk",
@@ -58385,7 +58519,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T11:12:52+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63076,8 +63210,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:42:45+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -67876,8 +68010,8 @@
 "Jane Leeves"
 ],
 "published": "2026-12-19T11:30:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -71139,8 +71273,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -79413,8 +79547,8 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T12:00:43+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -84537,8 +84671,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -85596,7 +85730,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T13:31:40+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
