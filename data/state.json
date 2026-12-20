@@ -1157,7 +1157,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -9976,8 +9976,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T16:00:44+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -12312,26 +12312,6 @@
 "tags": [],
 "title": "Forget 'Only Murders in the Building,' These 7 Mystery Shows Are Better"
 },
-"1c9bf62c34d5": {
-"first_seen": "2026-12-13T13:00:14+00:00",
-"id": "1c9bf62c34d5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV2ZhdVdVaTNDT3pPUW1YcE10c0NUeGpJRlJEWDJnQnU4aXd0YlJRdDY5M1ZXOE9Ec2tBbFZhTnhneWk5ZUhEZ1NHYW1vek1Pa0FmcHJPLVdrLTl6eXd4LVFkUXJzNjZBNDBmV0k2LWdSZEtENFhFb1hBUU9MSUdNb1FYZVJGSkJUVjItSGcxYjJ1N2xaQUY1NVprbHBOR1JfT0xhVVAzZl9haktYV0NDRTNhOXllX0NqMGZpOHlZTnY?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-13T12:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "'60s Sitcom Bewitched Inspired The Anime Series That Launched The Magical Girl Genre"
-},
 "1ca1afae273e": {
 "channel_kind": "talk",
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -12948,25 +12928,6 @@
 "summary": "",
 "tags": [],
 "title": "Drew Carey reacts to hosting ‘The Price Is Right’ live for the first time"
-},
-"1e61eead368e": {
-"first_seen": "2026-12-13T13:00:14+00:00",
-"id": "1e61eead368e",
-"image": "https://www.tvline.com/img/gallery/a-hit-60s-sitcom-inspired-the-anime-series-that-launched-an-entire-genre/l-intro-1796828221.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2340772/hit-60s-sitcom-inspired-anime-series-create-magical-girl-genre-bewitched-little-witch-sally/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-13T12:52:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "A beloved American sitcom from the '60s helped launch one of anime's most popular genres. Here's everything you need to know about what happened.",
-"tags": [],
-"title": "A Hit '60s Sitcom Inspired The Anime Series That Launched An Entire Genre"
 },
 "1e6588b47627": {
 "first_seen": "2026-12-14T20:13:25+00:00",
@@ -18611,8 +18572,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T03:24:44+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22798,29 +22759,6 @@
 ],
 "title": "Melissa McCarthy Calls Husband Ben Falcone Her ‘Rock' as She Reveals Why She Still Loves Working With Him After 21 Years of Marriage"
 },
-"3f2e743da658": {
-"first_seen": "2026-12-13T13:00:14+00:00",
-"id": "3f2e743da658",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/ted-lasso-season-4-07.jpg",
-"kind": "article",
-"link": "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
-"outlet": "Collider",
-"people": [
-"Hannah Waddingham"
-],
-"published": "2026-12-13T12:46:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted Lasso"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Hannah Waddingham teases the return of two fan-favorite Ted Lasso stars for Season 5. Read on for more.",
-"tags": [],
-"title": "The Star of Apple TV’s Biggest Series Officially Teases Season 5 Return"
-},
 "3f4e84059f30": {
 "first_seen": "2026-12-15T06:43:42+00:00",
 "id": "3f4e84059f30",
@@ -23171,8 +23109,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25586,8 +25524,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31695,6 +31633,30 @@
 "tags": [],
 "title": "The A.V. Club's best films of 2026"
 },
+"584a7ca04301": {
+"first_seen": "2026-12-20T13:01:30+00:00",
+"id": "584a7ca04301",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTXFMQlQwbjlTdkFHODgwREF6UUVINWU3MWVKbzRuSmQ4RUVPbEg0Ml9xM2lGcEFXck9tcW5mbFFqd2JleUdiN1hrVHBFUHN3MW16S0E1NVJUdUZzQ1Q3UUlkMkVaWWdhS0xyaXZyNVJzdjVHd3pYajRTTzE4ejRDQks1d3dwS3pya0stZW83ckRDRk9PS0xhWVUxMFRlMWZDRDhkdmRrY3ZaMG1JQkZiTA?oc=5",
+"outlet": "TVLine",
+"people": [
+"Caroline Rhea"
+],
+"published": "2026-12-20T12:52:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Sabrina the Teenage Witch"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Sabrina The Teenage Witch Star Caroline Rhea Hated One Of The Sitcom's Romantic Storylines"
+},
 "586e12e51d79": {
 "first_seen": "2026-12-13T23:38:58+00:00",
 "id": "586e12e51d79",
@@ -35030,31 +34992,6 @@
 "summary": "The stars were shining on Golden Eve.",
 "tags": [],
 "title": "Golden Eve red carpet: Heidi Klum, Melissa McCarthy, Sylvester Stallone and more"
-},
-"62cee330dad5": {
-"first_seen": "2026-12-13T13:00:14+00:00",
-"id": "62cee330dad5",
-"image": "https://i0.wp.com/media.hollywoodlife.com/uploads/2025/05/GettyImages-1147867726-1-e1797166549226.jpeg?fit=3520%2C1990&quality=89&ssl=1",
-"kind": "article",
-"link": "https://hollywoodlife.com/feature/cheers-cast-then-and-now-photos-4211048/",
-"outlet": "Hollywood Life",
-"people": [
-"Ted Danson",
-"Shelley Long",
-"Kirstie Alley"
-],
-"published": "2026-12-13T12:55:38+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "'Cheers' premiered way back in 1982, and the beloved show remains one of the best TV comedies ever. See Ted Danson, Shelley Long, Kirstie Alley, and more then and now.",
-"tags": [],
-"title": "‘Cheers’ Cast Then & Now: See Photos of Ted Danson & More"
 },
 "62d5a2c28e0a": {
 "first_seen": "2026-12-18T21:19:29+00:00",
@@ -54647,8 +54584,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T15:58:55+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Everybody Loves Raymond\" OR \"The King of Queens\" OR \"Everybody Hates Chris\" OR \"Everybody Still Hates Chris\" OR \"Black-ish\" OR \"Grown-ish\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -55051,8 +54988,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -61443,6 +61380,27 @@
 "summary": "",
 "tags": [],
 "title": "From Hilary Duff to Charlie Puth: Relive the IHeartRadio Jingle Ball Magic!"
+},
+"b442abc648a7": {
+"first_seen": "2026-12-20T13:01:30+00:00",
+"id": "b442abc648a7",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/copy-of-collider-template-2026-05-14t172328-381.jpg",
+"kind": "article",
+"link": "https://collider.com/ghosts-streaming-hit-600-days-paramount-plus-december-2026/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-20T13:00:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Ghosts"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The U.S. remake of Ghosts has spent more than 600 days on the Paramount+ top ten in America. Read on for more.",
+"tags": [],
+"title": "5 Years Later, CBS’ ‘Ghosts’ Remains a Supernatural Streaming Sensation"
 },
 "b44fcdcd6513": {
 "channel_kind": "talk",
@@ -71238,8 +71196,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84787,8 +84745,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -85868,7 +85826,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T13:31:40+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
