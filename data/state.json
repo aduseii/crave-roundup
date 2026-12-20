@@ -1098,7 +1098,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 90,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10860,7 +10860,7 @@
 "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBBbUhMYmY4NGxTZkl5ZWVfbFh6S1BsQmt1OEVJUmh1LWUyWDZ4Z2ExeHVOSlNZMGgxNFN4YzdVdlBNMjBnWDM1Tm9CUTRRbkxmV3ZETw?oc=5",
 "outlet": "Vulture",
 "people": [],
-"published": "1970-01-01T00:00:00+00:00",
+"published": "2026-12-20T18:59:30+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -31746,8 +31746,8 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38302,8 +38302,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T06:44:12+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45604,6 +45604,30 @@
 "Cancel/End"
 ],
 "title": "‘Leanne’ Canceled at Netflix After 2 Seasons, May Move to CBS"
+},
+"83b9078b3e07": {
+"first_seen": "2026-12-20T20:53:02+00:00",
+"id": "83b9078b3e07",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0xfZHJaYWV3YUI3MDRJUGdKLW1jQWt4aVUwNU5Jd05oSWt6MEFHcTV6R1o4alI3b0VoR19kNEItbmhmS3llZlU1anZnU2E2NGNobEhidlp4SWtlOWRSVXYtWG5MWkt2bzhDOXhkbnFUeERHREl0NnltY05IR0ltVWdOVQ?oc=5",
+"outlet": "Just Jared",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-20T20:09:05+00:00",
+"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Alyssa Scott Reveals How She Keeps the Memory of Her & Nick Cannon’s Late Son Zen Alive"
 },
 "83bdc05dfea6": {
 "first_seen": "2026-12-14T15:05:31+00:00",
@@ -78018,6 +78042,28 @@
 ],
 "title": "‘Little House’ Star Patrick Labyorteaux Recalls Working with Lee Majors on Sitcom ‘See Dad Run’"
 },
+"e38414f08a09": {
+"first_seen": "2026-12-20T20:53:02+00:00",
+"id": "e38414f08a09",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RZ0VualhNNWFHY3IzS1ZyLXYteDVRdHVNWXhrRlpDY3Jacll5LTdRSFM2SkVRRHFLRVJhYkZPN1RWWnVCQW90c1JuT0pGamk3TUlIcDlSMUZlWHBpX1E?oc=5",
+"outlet": "Vulture",
+"people": [],
+"published": "2018-11-10T19:51:58+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Last Man on Earth"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Last Man on Earth"
+},
 "e3b16080ac8f": {
 "first_seen": "2026-12-19T12:50:54+00:00",
 "id": "e3b16080ac8f",
@@ -78683,7 +78729,7 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T13:05:31+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
