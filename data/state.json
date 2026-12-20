@@ -1099,7 +1099,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10754,8 +10754,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T20:12:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19006,8 +19006,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T03:24:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22472,8 +22472,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T14:30:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22663,8 +22663,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -27209,6 +27209,29 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya’s ‘Dune: Part Three’ Press Tour Boots Defy Gravity Again"
+},
+"4b04c2ce1ec9": {
+"first_seen": "2026-12-20T22:08:51+00:00",
+"id": "4b04c2ce1ec9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTRRaWxvNDJpU3A5N0FBMEZQZzZ4enZiMmV2OXVEc2FCQkNKOHhHOTlMemlYODVBYV9yb1E1bTktYVVuRGtZQVhxSkV5OGNHVWhqd3dIUFhpTmlIYW81RTBHNGI5WHotZ3NhYlNiWmpPWXFXblExb0lMVnZNRzduOHJUZ2Q2ZEVxQWYwaUM0UmYyd3FKeEw2VG81WTlWZElsME4wWEhR?oc=5",
+"outlet": "E! News",
+"people": [
+"Danny DeVito",
+"Rhea Perlman"
+],
+"published": "2026-12-20T19:31:00+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids"
 },
 "4b3f110af6da": {
 "first_seen": "2026-12-14T23:20:34+00:00",
@@ -35961,6 +35984,30 @@
 "summary": "",
 "tags": [],
 "title": "Charlie Day Directs, Stars In 'It's Only A Love Story' (EXCLUSIVE)"
+},
+"64eed96238a7": {
+"first_seen": "2026-12-20T22:08:51+00:00",
+"id": "64eed96238a7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjR0dTJ6M3hSTFE3SjdtQ3dJaFVUV19tTk43MG1RUTBjSlN3WkV0VnBvTWc3RlNCd05lalFzeTVxTHRNWmhCVjc5dDJQUDVPUzdsQ3huc3l2dE5FWFI3UEd1a2tLREVBc2Z2NFhIaXpBb1RHZkNwSzRXRHBfY0xkMlQ0dVlMbUF4X1I1YWlyaUNpSnNrSGNWVFMzOGV0UXpuQk41YW9n?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Tina Fey"
+],
+"published": "2026-12-20T15:52:03+00:00",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tina Fey Has Brutal Response to Timothee Chalamet’s Knicks Apology on SNL"
 },
 "64f2929a7a41": {
 "first_seen": "2026-12-19T02:03:18+00:00",
@@ -59705,7 +59752,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T06:21:07+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68613,7 +68660,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-20T04:37:00+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72310,8 +72357,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T14:01:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -77826,7 +77873,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T18:20:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -82043,7 +82090,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T04:57:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -83634,6 +83681,30 @@
 "summary": "",
 "tags": [],
 "title": "They made millions laugh – but playing these beloved sitcom characters came at a price"
+},
+"f3b8c2a5a88b": {
+"first_seen": "2026-12-20T22:08:51+00:00",
+"id": "f3b8c2a5a88b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM0ctQjJyYUllcHd2SHNlTUwwcVdoZEJkNk5sY1lYdnJoS1FYOHpPNGZzR2Z4SnA5SmJab0lCOFM3MEkySjNWMmEtMDREZi0xNVV6MGxld2xBOFJLYm0yRTNNN3l1QXUwXy0wLTBURzlVMWNKekVFcVBxYVY4eDlXYTNScHRqYjZhc21QSGZhejFLQlFQakgwZ2NiNlFqZUFGSmQzUQ?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Tina Fey"
+],
+"published": "2026-12-20T19:58:44+00:00",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Had Some Explaining to Do to Tina Fey on ‘Saturday Night Live’"
 },
 "f3c4203d66c2": {
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -85893,7 +85964,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T05:12:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -85940,8 +86011,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -87146,6 +87217,31 @@
 "summary": "",
 "tags": [],
 "title": "Kelsey Grammer, 71, Makes Rare Red Carpet Appearance With Nearly All 8 of His Children"
+},
+"fde33b0e83dd": {
+"first_seen": "2026-12-20T22:08:51+00:00",
+"id": "fde33b0e83dd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS0RLVEVzSWZHZU1sQUJiTUpwLVpZN2plbXBMOEo1Q2FRR2VfNGMyTHFDRE1PTzFacnlvZm1TdkNDdjNfYkFiS3l0a3Zzb2lKVHZwNVRuNmd2YkZsa2QxZzhselhWQ1E5LTZaTzUtSXpwclZvSEQxbWFkdXdTRTQ1QllwUjBuaFpEbWljSWhKUTc3UFFJTUFYWQ?oc=5",
+"outlet": "Just Jared",
+"people": [
+"Danny DeVito",
+"Rhea Perlman"
+],
+"published": "2026-12-20T21:19:08+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Meet Danny DeVito & Rhea Perlman’s 3 Children as He Reveals What It’s Like Working With His Kids"
 },
 "fdefe4534f5e": {
 "first_seen": "2026-12-17T10:03:20+00:00",
