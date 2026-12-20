@@ -1098,7 +1098,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 36,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1891,6 +1891,10 @@
 "tmdbtv:abbott elementary": {
 "at": "2026-12-15T19:41:29+00:00",
 "u": "https://image.tmdb.org/t/p/w780/s3owzvmihtDrunVxB2DyGjn9iJt.jpg"
+},
+"tmdbtv:absolutely fabulous": {
+"at": "2026-12-20T22:04:14+00:00",
+"u": "https://image.tmdb.org/t/p/w780/Ahc9QBI1oTHkQMDza2Rr4JQWiup.jpg"
 },
 "tmdbtv:all at sea": {
 "at": "2026-12-17T06:37:20+00:00",
@@ -18912,8 +18916,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T07:29:52+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38329,8 +38333,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:58:54+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38551,8 +38555,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T06:44:12+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38801,8 +38805,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58289,6 +58293,28 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet & Charli xcx on 'SNL': How to Watch 'Saturday Night Live's' Christmas Episode Online Free"
+},
+"a763750036a6": {
+"first_seen": "2026-12-20T22:03:43+00:00",
+"id": "a763750036a6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmMDd0S0ZhRHNDNUc5dGctQUdWcjl3c2poRGxMR2RCQVVPUjh2UVNudGpJaU1Sb0lNbDJGd0pOcWNHTWN4VjZORlVuM2ZvOXV6Vy14cS1DNTRaNjBHTlVPT0tR?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T12:10:50+00:00",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Absolutely Fabulous"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Absolutely Fabulous (1992)"
 },
 "a782921a067b": {
 "first_seen": "2026-12-16T14:49:02+00:00",
@@ -79741,8 +79767,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T09:29:22+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -81117,8 +81143,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:43:32+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -83660,6 +83686,28 @@
 "Trailer"
 ],
 "title": "Timothée Chalamet storms off stage during 'SNL' promo"
+},
+"f3e30b29dfa2": {
+"first_seen": "2026-12-20T22:03:43+00:00",
+"id": "f3e30b29dfa2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LQ0RDLVkyOFoxZWJLZUIyMTU4MFAtZDUyc3ZtRjlOXzRCMm1manpkUGltdHpRSmtJUWh3aS1lOGR6ME5iLWdiWE9RYzZyZFRKRnR4MVhfVmJrN1FIRGxCMFR3?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T12:13:24+00:00",
+"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Absolutely Fabulous"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Absolutely Fabulous (1992)"
 },
 "f3e7c835a993": {
 "first_seen": "2026-12-16T21:10:42+00:00",
