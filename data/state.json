@@ -1157,7 +1157,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 54,
+"gn_cursor": 60,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -9972,8 +9972,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T16:00:44+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11401,6 +11401,31 @@
 "summary": "",
 "tags": [],
 "title": "‘South Park’ Returns to Its Original Name for Season 30, in ‘Bid to Help Skydance With Latest Round of Cuts’"
+},
+"1a19b87ba2b5": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "1a19b87ba2b5",
+"image": "",
+"kind": "article",
+"link": "https://uproxx.com/music/sabrina-carpenter-sex-and-the-city-snl-teaser/",
+"outlet": "Uproxx",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2025-10-15T18:41:49+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Carpenter is set to pull double-duty as host and musical guest on 'SNL' this weekend.",
+"tags": [
+"Trailer"
+],
+"title": "Sabrina Carpenter Goes Full ‘Sex And The City’ For A New ‘SNL’ Teaser"
 },
 "1a27a8fa1efe": {
 "first_seen": "2026-12-16T09:05:55+00:00",
@@ -15109,8 +15134,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -15939,6 +15964,27 @@
 "summary": "",
 "tags": [],
 "title": "Kelsey Grammer Is Defended by Ex-Wife Camille Amid ‘Avengers: Doomsday’ Rumors"
+},
+"28c95f73e6ba": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "28c95f73e6ba",
+"image": "https://uproxx.com/wp-content/uploads/2025/10/Deli-Boys-top.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/filmtv/deli-boys-season-2-release-info-trailer/",
+"outlet": "Uproxx",
+"people": [
+"Fred Armisen"
+],
+"published": "2025-10-17T18:13:42+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Hulu Fred Armisen is joining the Hulu show for its second season.",
+"tags": [],
+"title": "‘Deli Boys’ Season 2: Everything To Know About The Beloved Hulu Comedy’s Return"
 },
 "28cb9d1e2bc0": {
 "first_seen": "2026-12-14T00:15:52+00:00",
@@ -18472,8 +18518,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T06:37:56+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -18539,8 +18585,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T03:24:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23077,8 +23123,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23477,6 +23523,30 @@
 "Interview"
 ],
 "title": "Robert De Niro Declares “Trump Is Destroying This Country” In Deadpan ‘SNL’ Talk Show Sketch"
+},
+"41346b920102": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "41346b920102",
+"image": "https://uproxx.com/wp-content/uploads/2025/08/sabrina-carpenter.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/music/sabrina-carpenter-bad-bunny-host-snl/",
+"outlet": "Uproxx",
+"people": [
+"Amy Poehler",
+"Sabrina Carpenter"
+],
+"published": "2025-09-18T18:22:31+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Getty Image Doja Cat, Role Model, and Amy Poehler will also appear in October episodes.",
+"tags": [],
+"title": "Sabrina Carpenter And Bad Bunny Are Hosting Two Of The New ‘SNL’ Season’s First Episodes"
 },
 "41368e96e1a1": {
 "channel_kind": "outlet",
@@ -25468,8 +25538,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32487,6 +32557,28 @@
 "tags": [],
 "title": "Jimmy Kimmel’s Contract Extended For Another Year"
 },
+"5b16e19d53a3": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "5b16e19d53a3",
+"image": "https://uproxx.com/wp-content/uploads/2025/07/Platonic-Season-2-top.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/tv/platonic-season-2-release-info-trailer/",
+"outlet": "Uproxx",
+"people": [],
+"published": "2025-07-04T13:00:33+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Platonic",
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "YouTube A few 'Saturday Night Live' alums will pop up in the new season.",
+"tags": [],
+"title": "‘Platonic’ Season 2: Everything To Know About The Seth Rogen And Rose Byrne Comedy’s Return"
+},
 "5b1a34c923f8": {
 "first_seen": "2026-12-17T11:02:26+00:00",
 "id": "5b1a34c923f8",
@@ -32914,8 +33006,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T05:19:13+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33287,8 +33379,8 @@
 "John Ritter"
 ],
 "published": "2026-12-19T13:00:00+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34316,6 +34408,28 @@
 "summary": "Rob and Michele Reiner were stabbed to death in their bed, allegedly by their son Nick who has pleaded not guilty to murder.",
 "tags": [],
 "title": "Jake Reiner denies brother fought with parents at Conan O’Brien’s party before double murder: ‘They knew better’"
+},
+"614c17c198b5": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "614c17c198b5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5nMUZuTkNXcjhzMm9wNS1TaEZIUTNTcVNIdkVxVFRuNXRkVk1HYmhmd01QLTJsZkpCMWlaUngzeFkxVHhpMS1n?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2024-03-05T01:38:33+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL Archives"
 },
 "614dca34378c": {
 "first_seen": "2026-12-14T09:02:34+00:00",
@@ -36021,8 +36135,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T06:00:50+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38825,6 +38939,33 @@
 "Renewal"
 ],
 "title": "What ABC Isn’t Saying About Jimmy Kimmel’s Renewal"
+},
+"6f25f4b6f2f7": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "6f25f4b6f2f7",
+"image": "",
+"kind": "article",
+"link": "https://uproxx.com/music/sabrina-carpenter-snl-promo-video-arrest/",
+"outlet": "Uproxx",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2025-10-17T16:58:26+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live",
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Carpenter is making her debut as host on 'Saturday Night Live' this weekend.",
+"tags": [
+"Trailer",
+"Interview"
+],
+"title": "Sabrina Carpenter Makes A Fake Arrest And Reveals Her Strange Biggest Fear In A New ‘SNL’ Promo"
 },
 "6f328a7da5cf": {
 "first_seen": "2026-12-14T14:00:13+00:00",
@@ -43280,6 +43421,27 @@
 "tags": [],
 "title": "Jennifer Aniston, 57, Dakota Johnson, 37, and I, 34, Wear This Iconic Denim Brand,  Shop 10 Comfy Pairs on Sale"
 },
+"7de75d01a7af": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "7de75d01a7af",
+"image": "https://uproxx.com/wp-content/uploads/2025/08/The-Beauty-top.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/filmtv/the-beauty-release-info-trailer/",
+"outlet": "Uproxx",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-01-20T14:58:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "YouTube Murphy says the show dives into 'Ozempic culture.'",
+"tags": [],
+"title": "‘The Beauty’: Everything To Know About Ryan Murphy’s New FX Series With Evan Peters And Ashton Kutcher"
+},
 "7e148e5c5c09": {
 "first_seen": "2026-12-16T21:40:54+00:00",
 "id": "7e148e5c5c09",
@@ -45249,8 +45411,8 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T15:51:05+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45735,6 +45897,27 @@
 "summary": "",
 "tags": [],
 "title": "Ricky Gervais Alley Cats"
+},
+"84a78bee8a15": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "84a78bee8a15",
+"image": "https://uproxx.com/wp-content/uploads/2025/09/The-Lowdown-top.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/filmtv/the-lowdown-release-info-trailer/",
+"outlet": "Uproxx",
+"people": [],
+"published": "2025-09-15T17:01:48+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Reservation Dogs"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "YouTube The 'Reservation Dogs' creator is returning to FX with a new series.",
+"tags": [],
+"title": "‘The Lowdown’: Everything To Know About ‘Reservation Dogs’ Creator Sterlin Harjo’s New Series With Ethan Hawke"
 },
 "84d364f9dc33": {
 "first_seen": "2026-12-15T14:42:21+00:00",
@@ -48960,6 +49143,27 @@
 "summary": "Awkwafina's reviving the family restaurant. Now she just needs to learn how to cook. Awkwafina: The Unlikely Cook is now streaming on Apple TV.",
 "tags": [],
 "title": "Awkwafina’s guest of honor has arrived. The season finale of #AwkwafinaTheUnlikelyCook now streaming"
+},
+"8f3c78b3d95e": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "8f3c78b3d95e",
+"image": "https://uproxx.com/wp-content/uploads/2025/06/Jonas-Brothers-South-Park-top.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/pop/joe-jonas-south-park-mickey-mouse/",
+"outlet": "Uproxx",
+"people": [],
+"published": "2025-06-02T17:01:25+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "YouTube 'Our skin was not as thick back then.'",
+"tags": [],
+"title": "Joe Jonas Thinks He’s The ‘Only Brother’ Who ‘Loved’ When ‘South Park’ Had Mickey Mouse Assault Them"
 },
 "8f3fff5d96a6": {
 "channel_kind": "talk",
@@ -52900,8 +53104,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-19T11:21:04+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -54795,8 +54999,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62902,8 +63106,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:46:55+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65924,6 +66128,27 @@
 ],
 "title": "Rob Lowe & Crispin Glover in 'The Third Parent' Freaky Horror Trailer"
 },
+"c1aecf01c78e": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "c1aecf01c78e",
+"image": "https://uproxx.com/wp-content/uploads/2025/05/the-bear-carmy-lg.jpg?w=1024&h=450&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/tv/the-bear-season-4-updates-june-2025-hulu-fx/",
+"outlet": "Uproxx",
+"people": [],
+"published": "2025-06-01T13:00:27+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Bear"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "FX With Sydney on the brink and Carmy unable to see the big picture, could this be the final 'The Bear' season?",
+"tags": [],
+"title": "‘The Bear’ Season 4: Everything To Know About What Could Be Carmy And The Chefs’ Goodbye Tour (June 2025 Update)"
+},
 "c1b86204e95d": {
 "first_seen": "2026-12-19T17:53:32+00:00",
 "id": "c1b86204e95d",
@@ -67769,8 +67994,8 @@
 "Jane Leeves"
 ],
 "published": "2026-12-19T11:30:00+00:00",
-"query": "\"Kirstie Alley\" OR \"Bebe Neuwirth\" OR \"Jane Leeves\" OR \"David Hyde Pierce\" OR \"Peri Gilpin\" OR \"Jane Krakowski\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -67806,6 +68031,29 @@
 "summary": "",
 "tags": [],
 "title": "We Watched Ariana Grande’s ‘The Eternal Sunshine Diaries: The Making of the Tour’ Doc So You Don’t Have to"
+},
+"c7e6f07b542f": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "c7e6f07b542f",
+"image": "",
+"kind": "article",
+"link": "https://uproxx.com/music/domingo-sabrina-carpenter-snl-video/",
+"outlet": "Uproxx",
+"people": [
+"Sabrina Carpenter"
+],
+"published": "2025-10-20T13:43:31+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Domingo has been inescapable since the character debuted last year.",
+"tags": [],
+"title": "Domingo Crashed The Party Once Again For Sabrina Carpenter’s Return To ‘SNL’"
 },
 "c7ea64ca1af8": {
 "first_seen": "2026-12-13T17:30:13+00:00",
@@ -69843,6 +70091,29 @@
 "tags": [],
 "title": "Rob Lowe on Support for Brother Chad Lowe’s Family After Niece Fiona’s Death (Exclusive)"
 },
+"cdb5cc6a13b0": {
+"first_seen": "2026-12-20T08:25:16+00:00",
+"id": "cdb5cc6a13b0",
+"image": "https://uproxx.com/wp-content/uploads/2024/05/billie-eilish-2-TOP.jpg?w=1024&h=436&crop=1",
+"kind": "article",
+"link": "https://uproxx.com/music/billie-eilish-cry-jake-johnson-starstruck/",
+"outlet": "Uproxx",
+"people": [
+"Jake Johnson"
+],
+"published": "2025-07-10T17:08:52+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"New Girl"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Getty Image 'It's Jake Johnson, the best actor in the world.'",
+"tags": [],
+"title": "Billie Eilish Was So Starstruck By Jake Johnson From ‘New Girl’ That She ‘Started To Tear Up And Cry’"
+},
 "cde9fa196ebc": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -70872,8 +71143,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84355,8 +84626,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
