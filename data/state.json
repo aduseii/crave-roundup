@@ -1159,7 +1159,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 72,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -15269,8 +15269,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -17970,6 +17970,28 @@
 "Interview"
 ],
 "title": "De Niro Says Trump Is Destroying the Country on SNL"
+},
+"2fca7cd1cc15": {
+"first_seen": "2026-12-20T14:45:23+00:00",
+"id": "2fca7cd1cc15",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2SWdlcW9fQy1WV2tlQlFEQjU3MllqYTd1Nl9JcVpWWDZ1dm5odmNtNUNNYmJxNllwdTZuRkthS0FhM184RW9kcl9qaEhxOGNSQWdVd1ZrLVI0LVVFbHJjSkx0SlQwazZIc05qSEJORHdmUV9FVzRqVzZn?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-20T00:16:00+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Chevy Chase, 83, forced to pull out of National Lampoon's Christmas Vacation event"
 },
 "2ff3916303ac": {
 "channel_kind": "streamer",
@@ -23418,8 +23440,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -60623,6 +60645,30 @@
 ],
 "title": "Jean Smart Says Her The Families Stone Costars ‘Couldn’t Be Sweeter to Me’ After Joining Sequel as an ‘Outsider’"
 },
+"afaa94aecef5": {
+"first_seen": "2026-12-20T14:45:23+00:00",
+"id": "afaa94aecef5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOXR2bTdNZHo1akg5THZ4S3hjRFhfRllWWjF1X0xQQkNXV0hYbnBiUDhhc2lnZTJvd2IzM3IwS0tsVjkydWRPT0JfQ1lJd1dNSjlhOUpBcXJPRUNqOGMzQlN1U21BS1cyZDhzd3R3UklGWUkxZXlyNE03czlZWVFNQWY0TTZsZ1hxVExISU9mNi01VHVFaTNVdG1LRVFYTzVvQUtv?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-20T03:49:00+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Chevy Chase, 83, Abruptly Cancels Christmas Vacation Appearance After Health Scare,  What We Know"
+},
 "afb49eb91817": {
 "first_seen": "2026-12-16T22:15:27+00:00",
 "id": "afb49eb91817",
@@ -73297,6 +73343,30 @@
 "Interview"
 ],
 "title": "Will Smith, 58, Says Marriage to Jada Pinkett Smith, 55, “Hasn’t Been Easy” in Rare Relationship Comments"
+},
+"d3c3e08bdbec": {
+"first_seen": "2026-12-20T14:45:23+00:00",
+"id": "d3c3e08bdbec",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRXBHbkl1SnhzVlAwU1Z1ckFmY1RQOTNTLURSTzZLMnBOZVYxc1pvNmJsTngtOWZPaDAydFQ3SGZJZGh3cVlBcU90dnNhQU5uVTRlT1M3dnI4dl9HU3ZRSEh4dUxiVGtXN1B3cTgtZzIxVUx0cWYzcHh4QmZGNHUxcnd2WTJWYzEyc0ZlS0pxSFNCVlVRLUE5VEVyU1FZbUZ0?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-20T13:30:22+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Chevy Chase’s Rep Shares Health Update After He Misses ‘Christmas Vacation’ Q&A"
 },
 "d3c79265c38a": {
 "first_seen": "2026-12-14T17:30:16+00:00",
