@@ -1215,7 +1215,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 48,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1840,6 +1840,10 @@
 "tmdbperson:napiera groves": {
 "at": "2026-12-17T06:37:20+00:00",
 "u": "https://image.tmdb.org/t/p/w300/nHaHISfr49xuEWv8OsXTdD06z0c.jpg"
+},
+"tmdbperson:neil patrick harris": {
+"at": "2026-12-20T02:42:27+00:00",
+"u": "https://image.tmdb.org/t/p/w300/rpdnM30mpwVapsQhwV2dLNEmFEL.jpg"
 },
 "tmdbperson:nichole sakura": {
 "at": "2026-12-15T06:36:30+00:00",
@@ -18908,8 +18912,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:52:46+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -19953,6 +19957,28 @@
 "Interview"
 ],
 "title": "Charlie Sheen Addresses New Two And A Half Men Replacement Series' Potential Jon Cryer Reunion Role"
+},
+"354467e81f5a": {
+"first_seen": "2026-12-20T02:41:57+00:00",
+"id": "354467e81f5a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVkJ2TjhFY0lmYlNlUHNPbERYRlVRZEFaT19OVnlfQjVyMV9DV2J3XzFxTW5DNlNvcDVnWDVjcmhJczFIT1d2alNXNzJmX1NGNEl1MHFFWVU0SVkxNWRRMkJFOEF0Q0swMDFKY2o3YjVOc0VnRHZWdmxxTGI3aWRYSkZMb2lQcjl3bzhlS1VuaDBNYjAxZm4xR1J1ZVNGQy13R2VGVjdMbE8?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zooey Deschanel"
+],
+"published": "2026-12-19T20:52:01+00:00",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jonathan Scott and Zooey Deschanel's Cat-Themed Christmas Tree Sparks Mixed Reactions Online"
 },
 "355613791d1d": {
 "first_seen": "2026-12-16T20:48:53+00:00",
@@ -25668,8 +25694,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -55285,8 +55311,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -57940,7 +57966,7 @@
 "Danny DeVito"
 ],
 "published": "2026-12-19T06:50:01+00:00",
-"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -68098,8 +68124,8 @@
 "Jane Leeves"
 ],
 "published": "2026-12-19T11:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -83117,6 +83143,28 @@
 "summary": "",
 "tags": [],
 "title": "Apple TV Seals Fate of Owen Wilson's Near-Perfect Ted Lasso Replacement 2 Weeks Before Finale"
+},
+"f51237d00911": {
+"first_seen": "2026-12-20T02:41:57+00:00",
+"id": "f51237d00911",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8weVNqNUlGbE5yaTgwMzFSUVhYMkhhUnFaaGpnUUpjekdrWmNWb2k3TWUwMVpBcUhwaFo4bnpoVS1fZmhpamNvNWx2OXY5WkxRYUs2WU0yLXFWbkRXdlZuQWNERFJrbHNObUhvQnBrRXd2U2JK?oc=5",
+"outlet": "IMDb",
+"people": [
+"Neil Patrick Harris"
+],
+"published": "2026-12-19T19:57:43+00:00",
+"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Favorite Neil Patrick Harris TV Character"
 },
 "f51bf04bc35f": {
 "first_seen": "2026-12-18T13:25:49+00:00",
