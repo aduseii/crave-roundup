@@ -1157,7 +1157,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2430,6 +2430,10 @@
 "tmdbtv:the simpsons": {
 "at": "2026-12-16T18:11:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ncQ8D4j8GSuL9CzncLEXnhHDxHy.jpg"
+},
+"tmdbtv:the studio": {
+"at": "2026-12-20T13:04:42+00:00",
+"u": "https://image.tmdb.org/t/p/w780/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg"
 },
 "tmdbtv:the suite life on deck": {
 "at": "2026-12-19T08:02:20+00:00",
@@ -9501,6 +9505,29 @@
 "Interview"
 ],
 "title": "Daisy May Cooper says ‘tyrannical’ drama school teacher left her ‘shaking with fear’"
+},
+"14f1a34bbbd8": {
+"first_seen": "2026-12-20T13:04:10+00:00",
+"id": "14f1a34bbbd8",
+"image": "https://www.tvline.com/img/gallery/sabrina-the-teenage-witch-star-caroline-rhea-hated-one-of-the-sitcoms-romantic-storylines/l-intro-1797369415.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2347315/sabrina-the-teenage-witch-caroline-rhea-hated-romantic-storyline-josh-blackhart/",
+"outlet": "TVLine",
+"people": [
+"Caroline Rhea"
+],
+"published": "2026-12-20T12:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Sabrina the Teenage Witch"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Unsurprisingly, young love was a key component of the TGIF sitcom \"Sabrina the Teenage Witch,\" but star Caroline Rhea objected to one relationship.",
+"tags": [],
+"title": "Sabrina The Teenage Witch Star Caroline Rhea Hated One Of The Sitcom's Romantic Storylines"
 },
 "14f41b1c097c": {
 "channel_kind": "streamer",
@@ -18572,8 +18599,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T03:24:44+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31643,8 +31670,8 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54988,8 +55015,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62339,6 +62366,28 @@
 "tags": [],
 "title": "‘The Families Stone’ Wraps Filming, Dermot Mulroney Shares Photos with Cast & Jean Smart Calls Co-Stars ‘Extraordinary’"
 },
+"b7339bd7687f": {
+"first_seen": "2026-12-20T13:04:10+00:00",
+"id": "b7339bd7687f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zell6SDd6WFktNHg4Zi1rNWFGaWxfZDZ6Wk5LYUJUaE9EaENueWRTUk5wMFRlUkU5a0N3MjVxR18tVVBReXRkcXBlaXZKUTYwVjZhUUZvRmQ0WlVtUEtzZA?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T11:47:06+00:00",
+"query": "\"The Four Seasons\" OR \"Running Point\" OR \"The Studio\" OR \"Girls5eva\" OR \"Unbreakable Kimmy Schmidt\" OR \"The Ranch\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Studio"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘The Studio’ Season 2 Enlists Paul Rudd, Emma Stone, A$AP Rocky, Channing Tatum as Guest Stars"
+},
 "b739631998ee": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "b739631998ee",
@@ -65985,6 +66034,26 @@
 "summary": "",
 "tags": [],
 "title": "Hannah Waddingham Proves “Sugar Plum Eyeliner” Is the Party Look of the Season"
+},
+"c178aa83905f": {
+"first_seen": "2026-12-20T13:04:10+00:00",
+"id": "c178aa83905f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RY2tVZTZMSDdVNXZRYmlCUGlqRW4tbmNmc0ZmOHd2LTdGbkxYNjdFLTlVaW4tYnBOR3RTU1FkajRjLVl2WE42clJoVFBkbHI3c3h0cFhmZGNQbFJ4LTR1SWtKZXRLSzZaM0lFdnlhdF9UMmta?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T08:16:01+00:00",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Poll: Golden Globes 2027,  Best Performance by a Male Actor in a Television Series, Musical or Comedy"
 },
 "c17b107a864e": {
 "first_seen": "2026-12-16T05:28:17+00:00",
