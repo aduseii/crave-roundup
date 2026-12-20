@@ -1159,7 +1159,7 @@
 "time": "2026-12-20T08:19:32+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -23440,8 +23440,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41305,6 +41305,28 @@
 "tags": [],
 "title": "‘Boy Meets World’ Star Ben Savage Shares Sweet Holiday Family Photos With Wife and 1-Year-Old Daughter: ‘Tis the Season’"
 },
+"7437886e23d1": {
+"first_seen": "2026-12-20T14:47:57+00:00",
+"id": "7437886e23d1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ITTRLbjBNNldjdzE0anRJdFFISWxZSmF6aEs2WFAyVmVRVVJZTlljOUJvN00tcUpSajRGbzJsTXFtRENoUTJKY0RDUDVVVTE4V1BJN2l6anBuSVl3UGlDaG8td3pFbGs?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-20T11:35:07+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya Gives Winter Dressing a Western Twist in Khaite’s Clive Ankle Boots in SoHo"
+},
 "744fc6255cab": {
 "first_seen": "2026-12-19T21:01:19+00:00",
 "id": "744fc6255cab",
@@ -51754,7 +51776,7 @@
 "people": [
 "Zendaya"
 ],
-"published": "2026-12-20T04:52:43+00:00",
+"published": "2026-12-20T08:00:43+00:00",
 "query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
 "query_relevant": false,
 "rehash": false,
@@ -71345,6 +71367,30 @@
 "summary": "",
 "tags": [],
 "title": "Is SNL New Tonight, December 19? Here's the Christmas Episode Host & Musical Guest"
+},
+"cecd8512a19a": {
+"first_seen": "2026-12-20T14:47:57+00:00",
+"id": "cecd8512a19a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaVozM1Y5aEFnMl92cGpyQW04bVcwT2JhbDhqQUI4cHV1QUtiWWhfUXh3NkRvRC1yTUdBM2h3alljQmtBNkdTRjlKQVB6VWZTVWtHek81YjJhaW81UUM0N01VS0hiU1QzM2NMaFdhdG12czVTTzVmYzc2eTdYbjg3UWRNUDEySHFRQkVvaUJDemhVc1ZraXBIZGMtZk5BeER2cFp6WWY0Yzk2MzRqWXc?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-19T23:05:12+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Anya Taylor-Joy Says Zendaya Knows an ‘Insane Amount’ of ‘Really Scary Facts’ That Keep Her Costars Safe"
 },
 "cedd0f4e9d41": {
 "first_seen": "2026-12-15T22:55:28+00:00",
