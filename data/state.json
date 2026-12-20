@@ -1099,7 +1099,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1460,10 +1460,6 @@
 "tmdbperson:hasan minhaj": {
 "at": "2026-12-19T21:13:22+00:00",
 "u": "https://image.tmdb.org/t/p/w300/6vHHhLnbKBCPmYc90qAV2Cde95F.jpg"
-},
-"tmdbperson:hilary duff": {
-"at": "2026-12-13T22:21:08+00:00",
-"u": "https://image.tmdb.org/t/p/w300/48Pwyp6ASq8MjW2g4JERj47TeO4.jpg"
 },
 "tmdbperson:jack douglas": {
 "at": "2026-12-18T08:32:34+00:00",
@@ -14521,28 +14517,6 @@
 "tags": [],
 "title": "Jimmy Kimmel Finally Strikes New Deal With Disney"
 },
-"231b364ac28c": {
-"first_seen": "2026-12-13T22:20:35+00:00",
-"id": "231b364ac28c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpLYlpPbmFrNWtQWlN0d1gtOWxPSnJmN3ZYbTNwTExDbWhPT1ZKcVpWVGExWDBTRVVSYUFfa0dRZFJwaDNwYXNxa3pxTmFldmdtYnhTS0pxeEZNajFvcW1xNXF6VUdnVkx4czZWTDRRRW11SjlGNWF2aEkzbHhFSkRfa0tuSmpFN3VFZ01DbXVsR2ZELUNPelBrM3h2WjZOU2laSG13?oc=5",
-"outlet": "Variety",
-"people": [
-"Hilary Duff"
-],
-"published": "2026-12-13T20:59:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "A-Caroling They Go: A Guide to 2026’s New Holiday Pop, Including Olivia Rodrigo, Alanis Morissette, Hilary Duff, EJAE and Lana Del Rey"
-},
 "23446cc3ccde": {
 "first_seen": "2026-12-20T18:49:51+00:00",
 "id": "23446cc3ccde",
@@ -23454,8 +23428,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38651,8 +38625,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T06:44:12+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45448,7 +45422,7 @@
 "Miley Cyrus"
 ],
 "published": "2026-12-20T08:44:59+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -51204,6 +51178,28 @@
 "tags": [],
 "title": "Netflix’s 19-Episode Period Sitcom Captures The ’90s Better Than Any Other Show On Streaming"
 },
+"920038b885d7": {
+"first_seen": "2026-12-20T22:21:37+00:00",
+"id": "920038b885d7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeEdYcTJ5MGh1Y3o5OFZMNFltY1FicWE4amhDYTVWQTczQ2JqTjJnTHlBbnM0X3lYNmdqUFFvbjdzQlotTW02U2s5UWNKS1ZrU0tyRzJFdDQyTDZ0b1VGQm5sMU9wLUlwV3dsaElWc1NlNFlVTFEzX1FHeUZPcXV1c2Vlb1I?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Zendaya"
+],
+"published": "2026-12-20T21:57:39+00:00",
+"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zendaya shops small this holiday season at Oakland pop-up market"
+},
 "920b527f7d28": {
 "first_seen": "2026-12-16T19:28:54+00:00",
 "id": "920b527f7d28",
@@ -52214,7 +52210,7 @@
 "94cdacdc630f": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "94cdacdc630f",
-"image": "https://ew.com/thmb/5zW9XOPlqV1OgI719U5I1m280oY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/timothee-chalamet-SNL-promo-121726-b511c132f4ca4b71a10f8a84aba259b7.jpg",
+"image": "https://ew.com/thmb/1SZQ4YIQsu0uVN4GqRp1Gwr1oMo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/timothee-chamalet-snl-monologue-122026-19f480568acb406d980dd340e0a22573.jpg",
 "kind": "article",
 "link": "https://ew.com/snl-recap-season-52-timothee-chalamet-charli-xcx-12388923",
 "outlet": "Entertainment Weekly",
