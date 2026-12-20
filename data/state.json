@@ -1215,7 +1215,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -15474,8 +15474,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22136,6 +22136,28 @@
 "summary": "Jim Gaffigan talks about going on a family trip to Florida while on his Everything is Wonderful! tour, working with Christine Baranski, Cynthia Nixon and Carrie Coon in The Gilded Age and his character in the show.",
 "tags": [],
 "title": "Jim Gaffigan Didn't Realize How Crazy The Gilded Age Fans Are"
+},
+"3bcb396e1213": {
+"first_seen": "2026-12-20T02:34:23+00:00",
+"id": "3bcb396e1213",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LaG9RZEE3MU1HQU92dWdDMHBvLWpUc2tyWVFjLXI4dWN0V3l1a3BuVjdDSUZZbjlHVGZoTkMxQ3Rsenh1b0hWaFRYcktZVl9BQjdGSHlqTjVLX204eUJYak5EMXNqR3BERXJ4Y2Y0bndraE0?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-19T13:39:40+00:00",
+"query": "\"The Last Man on Earth\" OR \"The New Adventures of Old Christine\" OR \"According to Jim\" OR \"Rules of Engagement\" OR \"The Bernie Mac Show\" OR \"The Jamie Foxx Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Last Man on Earth"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "\"The Last Man on Earth\" Screw the Moon (TV Episode 2015) - Videos"
 },
 "3be03a60ba36": {
 "first_seen": "2026-12-14T20:18:43+00:00",
@@ -63210,8 +63232,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:42:45+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
