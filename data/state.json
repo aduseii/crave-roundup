@@ -1215,7 +1215,7 @@
 "time": "2026-12-19T17:53:32+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -10354,8 +10354,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T16:00:44+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -15474,7 +15474,7 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-19T16:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -17186,7 +17186,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T22:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -22554,8 +22554,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:15:09+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25646,8 +25646,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T14:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -32007,8 +32007,8 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-19T04:30:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33574,7 +33574,7 @@
 "John Ritter"
 ],
 "published": "2026-12-19T13:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -45497,7 +45497,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-19T15:51:05+00:00",
-"query": "sitcom",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -48903,8 +48903,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-19T03:27:22+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52245,6 +52245,31 @@
 ],
 "title": "‘SNL UK’ stars Ayoade Bamgboye and George Fouracres meet Apple CEO John Ternus to talk creativity and star signs"
 },
+"969e10581051": {
+"first_seen": "2026-12-20T02:24:19+00:00",
+"id": "969e10581051",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Wc0xrazY4dVhya1V0d2tnOUV2Y1FGbEhQZkg2aFgzSmFyZTFpU1IxcXBFQXptdHZoT1JiNWliWEtyamFDRGtXajA5eEpTUEtHN2dUdjRtT041dlhlTjZxaVBkZDNJRldDM1Q1NkJCQi1rdmthbGNVZ2p5M1REdw?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-19T17:34:40+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Leanne"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End",
+"Streaming"
+],
+"title": "‘Leanne’ May Move to CBS Following Cancellation at Netflix After 2 Seasons"
+},
 "96a41de2c435": {
 "first_seen": "2026-12-14T17:30:16+00:00",
 "id": "96a41de2c435",
@@ -53226,7 +53251,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-19T11:21:04+00:00",
-"query": "late-night show guests",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -55060,7 +55085,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-19T20:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -60363,7 +60388,7 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-19T14:03:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -61095,6 +61120,28 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel’s Late-Night Show Gets a Major Renewal Update After Months of Uncertainty"
+},
+"b2cf14130aae": {
+"first_seen": "2026-12-20T02:24:19+00:00",
+"id": "b2cf14130aae",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMDhqZ2xGRnVDMmZobGMwMnJpWVBLS2ltVjlOSzlFWFBKZWRnOC1KdHJkaUhvMmh0OWl2Ty1NTm56N2NEYmpIZFM2MU1iTlI3aThlaDNCZDVhemp4Q2l2YlBvbmIzSGpNbUNnRUlUZlo4TjFiYlJIaUZKbUg3RWZuTVVzTUY0SUY4aUFROUJxV1JUdw?oc=5",
+"outlet": "Comic Book Resources",
+"people": [
+"Amy Poehler"
+],
+"published": "2026-12-20T01:00:00+00:00",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Amy Poehler's Parks & Rec Follow-Up Is Already 1 of Streaming's Biggest Shows"
 },
 "b2d7cede22f5": {
 "first_seen": "2026-12-14T23:18:01+00:00",
@@ -63029,7 +63076,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-19T23:42:45+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -63342,7 +63389,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-19T05:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -67829,8 +67876,8 @@
 "Jane Leeves"
 ],
 "published": "2026-12-19T11:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -71092,8 +71139,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-19T16:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -84490,8 +84537,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -85549,7 +85596,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-19T13:31:40+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
