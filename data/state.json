@@ -12,6 +12,7 @@
 "1d8b6c167d19": "2026-12-18T19:49:31+00:00",
 "2155c4446096": "2026-12-18T19:49:31+00:00",
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
+"29095b197438": "2026-12-21T17:00:38+00:00",
 "2995e9b6c947": "2026-12-21T16:20:15+00:00",
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
 "2c649c29de4b": "2026-12-19T23:33:06+00:00",
@@ -74,6 +75,7 @@
 "ccb319cddb11": "2026-12-19T23:38:11+00:00",
 "cfb6321a34d4": "2026-12-18T19:49:32+00:00",
 "d19ddab17711": "2026-12-16T20:14:22+00:00",
+"d23856001d2d": "2026-12-21T17:00:38+00:00",
 "d41c15acaf7d": "2026-12-18T21:20:02+00:00",
 "d925e335d346": "2026-12-16T18:18:40+00:00",
 "da5ecc42b02a": "2026-12-19T23:33:06+00:00",
@@ -1042,7 +1044,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -8289,7 +8291,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T16:12:22+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -16119,6 +16121,30 @@
 "tags": [],
 "title": "Melissa McCarthy's unconventional rule at home with famous husband and 2 daughters"
 },
+"29095b197438": {
+"first_seen": "2026-12-21T17:00:06+00:00",
+"id": "29095b197438",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObWNKNFBMN2o2LW9yY2gwZlpBYXA0S213Xy05ZFlweFhtenJvRHN6OUNRazhwVWVyZ0xuNkRjcm0tWGtsQjJKanlEX3dfQThTZ1dUaDFISW96VDQ0TkNPM2dvTVNBeGV6WjktZXc5bDNLMWlCaEJzdGVXbS1oWHh5a2x3M1VjV1pET1p1c3c3SWtLM281OEJrb2Ryb1JKeWttQ2JJNDBHeGt5YkpCN3dadWpBNjRDNmhkU19jQ0VJUnJIbDJw?oc=5",
+"outlet": "USA Today",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-21T13:18:08+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Chevy Chase cancels public appearance after health issue"
+},
 "29197e8e7eb7": {
 "first_seen": "2026-12-20T18:49:51+00:00",
 "id": "29197e8e7eb7",
@@ -18421,7 +18447,7 @@
 "Rhea Perlman"
 ],
 "published": "2026-12-21T00:11:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27148,7 +27174,7 @@
 "Rhea Perlman"
 ],
 "published": "2026-12-20T19:31:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -34967,7 +34993,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T19:25:29+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39909,8 +39935,8 @@
 "Retta"
 ],
 "published": "2026-12-21T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47881,8 +47907,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:03:21+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -50174,7 +50200,7 @@
 "Rhea Perlman"
 ],
 "published": "2026-12-20T22:49:34+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -53637,28 +53663,6 @@
 "summary": "Matthew Gray Gubler and Melissa Fumero star in Einstein, CBS’s new procedural blending High Potential’s unlikely duo with Brooklyn Nine-Nine’s comedy.",
 "tags": [],
 "title": "‘High Potential’ Meets ‘Brooklyn Nine-Nine’ in CBS’ New Procedural"
-},
-"999357b865c2": {
-"first_seen": "2026-12-14T16:55:43+00:00",
-"id": "999357b865c2",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaTRyT2x5YzZjYk0yaG1pMEFvaE04R3h4cHAzSXFlU29FQjdWR2JjbmNsTWM2RnAxekRHcHYyd1JwSzAya09NN01uaWhLU25tSTdKYTliaVI4cm1HbWc2NmpfOWx0SFF3XzVYcUVVNGZpZjBKYTVuV0wtb3lYaDBPOXpBcnZ1Q09INnc?oc=5",
-"outlet": "HELLO!",
-"people": [
-"Hannah Waddingham"
-],
-"published": "2026-12-19T12:01:49+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Hannah Waddingham is show-stopping in sequins – plus more celebrity photos"
 },
 "999732341f3d": {
 "first_seen": "2026-12-18T15:27:18+00:00",
@@ -72380,6 +72384,30 @@
 "tags": [],
 "title": "Air hockey just got way too serious. #BeastGames #MrBeast #PrimeVideo"
 },
+"d23856001d2d": {
+"first_seen": "2026-12-21T17:00:06+00:00",
+"id": "d23856001d2d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclVvVzltTng4UDNjZzZhc3lFeFJMTmVCZnhMRGFzWEROOGRHcHU1RkhZaTVmUjZYRllhb3VKazRmSnB4RDlOTEsyZ3JtaDVxUHhuRVJuQjZBT01uYmVjUWJVZmxqZ1RLZndFWm1EVXNaaEZjclVySjhGYzJTREtERXRpSnFHVTNsejJBNWR2SzU?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Chevy Chase"
+],
+"published": "2026-12-21T13:16:35+00:00",
+"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "Chevy Chase's rep gives health update after canceled public appearance"
+},
 "d238597f130e": {
 "first_seen": "2026-12-16T09:59:01+00:00",
 "id": "d238597f130e",
@@ -86501,7 +86529,7 @@
 "Rhea Perlman"
 ],
 "published": "2026-12-20T21:19:08+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Aubrey Anderson-Emmons\" OR \"Benjamin Bratt\" OR \"Shelley Long\" OR \"Rhea Perlman\" OR \"George Wendt\" OR \"John Ratzenberger\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
