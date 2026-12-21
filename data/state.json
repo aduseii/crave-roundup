@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2155,6 +2155,10 @@
 "tmdbtv:rick and morty": {
 "at": "2026-12-15T17:00:52+00:00",
 "u": "https://image.tmdb.org/t/p/w780/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg"
+},
+"tmdbtv:roseanne": {
+"at": "2026-12-21T16:26:31+00:00",
+"u": "https://image.tmdb.org/t/p/w780/hwCKVqEAoPQK91I3ewx64N1zLhS.jpg"
 },
 "tmdbtv:sabrina the teenage witch": {
 "at": "2026-12-16T20:46:51+00:00",
@@ -8016,8 +8020,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T01:00:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10299,7 +10303,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T20:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11108,7 +11112,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:50:10+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -11668,6 +11672,28 @@
 "summary": "",
 "tags": [],
 "title": "Mindy Kaling's Dream Cast for 'Inside Out' of Her Own Emotions!"
+},
+"1bd15a0568c2": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "1bd15a0568c2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01UmtiTkYtbkhSdzhqaWdCb0JzYmVaZ1NjT0I0bTR5dnNPZVpkOVB3a2loX3hDeTRmZjEwYTcySEphNXJUclk0QUI4RlhzT1pwZHBkV0RoRm1XbkJl?oc=5",
+"outlet": "Netflix",
+"people": [],
+"published": "2026-12-20T22:52:08+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Fuller House"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Fuller House"
 },
 "1bd721e41f22": {
 "first_seen": "2026-12-17T11:55:53+00:00",
@@ -13145,8 +13171,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-21T01:32:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -15185,6 +15211,26 @@
 "summary": "Netflix has canceled Leanne, the multi-cam sitcom starring comedian Leanne Morgan, after the show returned for a reduced second season last summer.",
 "tags": [],
 "title": "Netflix dumps Leanne in Friday Night TV Murder Pile"
+},
+"2779ddfbf993": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "2779ddfbf993",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkZjVHgwY0Fyc0ppLWtXZGpOZm9JVnZKREl2bnpQb0JmNE1aRjJld09wLUV5TEhXSm9CaGQzTDFhTHhBai1UY2ptVDRPekthUFlUYmx5Mmtpdi13X3pudTZnTXVmbzZRY0p4ZnJYNjNmbWZxX3E4UHlTRUZKclBZSkpWZTdRM01SX3FzN0JjaWoxREk2eEVaTmNUVUpqZw?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-20T23:00:11+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "CBS' 279-Episode Sitcom Masterpiece Has Dominated Streaming for 4 Months"
 },
 "2781a1234b8c": {
 "first_seen": "2026-12-16T19:52:35+00:00",
@@ -17587,30 +17633,6 @@
 "tags": [],
 "title": "How I Met Your Mother (2005)"
 },
-"301b584ec4e1": {
-"first_seen": "2026-12-14T16:23:41+00:00",
-"id": "301b584ec4e1",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd181LVJmZm1iVWFMLTZTWnBXU2hhNVNzR25PbVBwNnB1TEpnc1ZWeFBtVGFpMjk4SklDbzE2UDRBVC1SMi1FVHVXSmlpY2JQdXU2ZjhJT2Q0THdsRnAzbDJvd001S3JiT21wNUtzM2JZMFpCSGVJVy0tT0dNUzE5aFFfWHM5TUk2bllqYkhXSFhvVVJpOUk4Y1Y3VWJoYmRQOFhpNk5VaDg?oc=5",
-"outlet": "Parade Magazine",
-"people": [],
-"published": "2026-12-14T16:14:23+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Happy Days"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "‘Happy Days’ Star Recalls ‘Dying’ in Lee Majors’ Arms in First-Ever TV Role 55 Years Ago"
-},
 "301caed9281b": {
 "first_seen": "2026-12-16T20:17:04+00:00",
 "id": "301caed9281b",
@@ -19276,28 +19298,6 @@
 "Interview"
 ],
 "title": "Nick Cannon Addresses Claim Other Kids Hinder Mariah Carey Reconciliation, Chances of Season 2 Cameo"
-},
-"35164b4d83d8": {
-"first_seen": "2026-12-14T16:23:41+00:00",
-"id": "35164b4d83d8",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSlJCUnNCRGZQOGtMQ1dQWmpQWWVnNjA1cnNTM2x2SjE5T3NrLUFFNFJNWDNkYzFUdlVIcVVjZEZiS3N6Rk1zdnZMS3BIdnE5VFFFMXgtN1VkOExJaVV3YkQ0RWxTd2Y5NEFtVzkwTGFuMFRrbFJRSkdJT2ZnTllhZ3FxNl9UOGJfY3R0Z3ZuUTZYSUZHU3NTZ1g4WnB6QmJfdlNWQTl3?oc=5",
-"outlet": "Mashable India",
-"people": [],
-"published": "2026-12-13T16:39:35+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Mick Jagger Crashes 'SNL' To Play Jesus's Disappointed Grandmother"
 },
 "352e1f0b7375": {
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -22033,7 +22033,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -24418,6 +24418,30 @@
 "summary": "",
 "tags": [],
 "title": "Jennifer Aniston’s L.A. Cool-Girl Style Isn’t Complete Without Comfy Suede Clogs,  Get Her Exact Pair"
+},
+"44d3983b9151": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "44d3983b9151",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPV0FCMG94b3N5bjYtTFJ3Q3I5cFZma3NBSG9udy13YldXVXRFQ2JPNlJ5OGtWaW1FY2ZMNUhwcDBmSTVCVTRNV2IwTy1YZUtEeDFXUDVIUGpoeVRXbElFZ3lrYmJwZTVMQ0JZN3V5a3UzcnI4WWlTN2dkbTE4WGNBUWZWaXFOYW14OXF4Tnl6a2dxTXdfSUgtV0k1czVHbjU5bkN1NE9mUVR4MXlhXy0wVG9HVGplS2NGMHAtVHNnbkJSRHVSRE5fcjdnbWRNRjZzakhFRDczLVM?oc=5",
+"outlet": "Netflix Junkie",
+"people": [],
+"published": "2026-12-21T14:56:00+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "“They’re Driving Ubers and Tending Bar” – Annie Potts Says ‘Young Sheldon’ Crew Members Can’t Find Work"
 },
 "44d730e0c1f1": {
 "channel_kind": "streamer",
@@ -27792,6 +27816,26 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Exposes Trump’s ‘Demented’ Failure to Escape Epstein"
+},
+"4eb7d8372d38": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "4eb7d8372d38",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ybU9BZ01md2YxWmdWREp4VUpEM3p5c29aODg4aWhfQnBnc3l1a0RlbGRGWGRPaUk5X0V1V2YtN2RYQ2NwOHdkd2lJY2JGVjVDVWhXOHVKWnRvMHdFZk9GcVVnZEZaU05HWUxYVnBSejZDcXpI?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T01:44:23+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "All-Time Favorite TV Sitcom Couples"
 },
 "4eb8bfba134c": {
 "first_seen": "2026-12-21T16:22:18+00:00",
@@ -37989,7 +38033,7 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -38876,8 +38920,8 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-21T13:47:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38889,28 +38933,6 @@
 "summary": "",
 "tags": [],
 "title": "\"Propaganda garbage for totalitarian control\": Former WH press secretary Katie Zacharia reacts after Sen. Warren echoes Timothée Chalamet's SNL call for AI guardrails"
-},
-"709536663622": {
-"first_seen": "2026-12-14T16:23:41+00:00",
-"id": "709536663622",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNb3R0MC12NFBncHRYeVJiS04yVGNELUhsMlFTS1pTUExzWjd3ZFRDS3BYeEFUSm5PTlNaSElpYU0zalVkY2l4T25aUFlPcnBIbkJxa0w1VTIyUkU0aTRuUVdXellYaXJkaC1tQXFTZ0xoTlVJLWVGUFRqdFNOdDh6OFN1SUlsOTR0SjFvTEIxOGJoMENG?oc=5",
-"outlet": "Esquire",
-"people": [],
-"published": "2026-12-14T16:12:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "I Can’t Believe Robert De Niro Let ‘SNL’ Smother Him in Peanut Butter"
 },
 "709cb972f6f1": {
 "first_seen": "2026-12-17T23:12:17+00:00",
@@ -39167,7 +39189,7 @@
 "Retta"
 ],
 "published": "2026-12-21T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -44058,6 +44080,26 @@
 "tags": [],
 "title": "Jimmy Kimmel Extends ABC Deal for One Year,  With Budget Cuts"
 },
+"80a5c2cf828f": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "80a5c2cf828f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWxrLXpVMDN4NVR4UG1OLU9HajVXUHBDaFQwTEJUMnZIWnQwazUyZ0pET0EtMXRjQXVYSDkzR29acmUtZm9FTl9GM1lmZjJ6bnpRX3U2YzV2ZndKSnpyRkFWdDc2MEROdG1BSjBnT25FNUluUHRwZG9FakpMUmVnYS15ZzM?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-21T07:00:00+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Bill Nighy is heavenly in Richard Curtis’s new sitcom: best podcasts of the week"
+},
 "80b574dfdeff": {
 "first_seen": "2026-12-17T08:32:50+00:00",
 "id": "80b574dfdeff",
@@ -46999,6 +47041,26 @@
 "tags": [],
 "title": "Steve Martin guilty; Battery safety; Mild forecast"
 },
+"890799590fc3": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "890799590fc3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHFacWVWS3RwXzZTS1YxYzBjM1VIV1VCVmJrN0RIcS1tVUpQZG5OVXRwNHdBRWMtMWI3czNJa1FtejVTdmx6Z3FQX1dpUG9Gd3R1cERxbnM0SFpFVVZaTHpJaDZUak8xNDg3Ti1JWkE0bUI0bUtvX2p6eE9Lcy01UTliSTg?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T21:03:21+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Memorable supporting characters-TV sitcoms"
+},
 "89088fc4519e": {
 "first_seen": "2026-12-18T13:46:55+00:00",
 "id": "89088fc4519e",
@@ -47225,6 +47287,28 @@
 "Upcoming"
 ],
 "title": "Jason Sudeikis Makes Rare Red Carpet Appearance with Son Otis Alexander, 12, at Avengers: Doomsday Premiere"
+},
+"8a23704bd7b6": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "8a23704bd7b6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oTHo0V2lONUtHNjhnekhRaHBhcGxBWmtkLTUtSnM0Ny1HNXFsTFU3anNWdkhVZWROd3BRbGhGNVZVOVNLcUNpUmtfRXp0dw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T12:44:34+00:00",
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Roseanne"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Roseanne Barr Documentary in the Works at Netflix"
 },
 "8a35605fa79c": {
 "first_seen": "2026-12-14T21:50:24+00:00",
@@ -48485,8 +48569,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-21T10:01:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -53929,6 +54013,28 @@
 "tags": [],
 "title": "$mokechedda’s an actor now"
 },
+"9d2ac4c8b105": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "9d2ac4c8b105",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVBvTkdxM1UxdjZnRDJUVGNQRHprX3RUcEFYTVJEYzAxajBlSmpfQ3lsdWNxeDFpUXJJOTNZQk9zMERzSWJxUHZUZ0xrWFpHc1BUbk1WS2d6ZWhFQjJxclhGRlJLempqWThyMWxnSEplbzhLa0kwdVE4MzVjYU5pUG1lQXFoNWtuT1E?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-21T14:19:53+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "In 1995, Frankie Valli Made a Rare Sitcom Cameo on ‘Full House’"
+},
 "9d306e852ae3": {
 "first_seen": "2026-12-18T08:29:09+00:00",
 "id": "9d306e852ae3",
@@ -54025,8 +54131,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
-"query_relevant": false,
+"query": "sitcom trailer OR \"comedy series\" trailer",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57023,8 +57129,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-21T01:21:50+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -57176,8 +57282,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T01:07:53+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57649,7 +57755,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -58445,8 +58551,8 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-20T18:15:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -59035,8 +59141,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:21:47+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -62064,8 +62170,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T20:22:42+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62106,7 +62212,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -65705,8 +65811,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-21T14:00:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69792,6 +69898,28 @@
 "Upcoming"
 ],
 "title": "Kelsey Grammer Has Rare Family Night Out at ‘Avengers: Doomsday’ Premiere"
+},
+"ce6e098d7b24": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "ce6e098d7b24",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVF2cHE2SVdjVTdSUzRVbjVudDRMYUkzLVkxcUcxLUlBX0x4LW5ldUp4SU1rOVBFTWdOYWRVd0RZMGt0Qmhib3ptX2dxM0Zla3R5ZU9IbGNPdDY5YU1XTm8wQmNqQlA1X3lmLUxEU0R2b1BRdnRTUXBtMmVBTGQyVzlSTFA?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-21T10:45:26+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Charli XCX’s Strapless Mugler Fringe Dress Is All Hair for SNL"
 },
 "ce8d6e029b75": {
 "first_seen": "2026-12-16T17:10:11+00:00",
@@ -79194,28 +79322,6 @@
 "tags": [],
 "title": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression of Him"
 },
-"ecafd2f0770a": {
-"first_seen": "2026-12-14T16:23:41+00:00",
-"id": "ecafd2f0770a",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbE0yMWNacGVkLUFILVl6M3VrQXRoUmNmUWpyd1I4N3VuNHk3Q3JaR2tBdGxHc19TbUlvSDZUZnIyU0NueldfMlBJa0lLR09nNDQ0N29BT1R5cnhaS2hYRnU5VEo4RkhGbzdjOXpFUDYxWGtSdG1DMFRERXdPdFhWZExBTXVxMF9JekpmQWhUQ1BoTnpQVVVhTVMxX00yazBHVWQ1WkhOQTlVY3JnT3dtQzlHczJZNHRUZ0tJRHFNa0pKWUhjVzZmVXlha0pQTlJ2bGFHbTh3c3ZlbEY2OGFjcTRPMDBGLUl2cVdxMDBn?oc=5",
-"outlet": "primetimer.com",
-"people": [],
-"published": "2026-12-13T22:59:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "“America: where our president hibernates”: SNL’s Weekend Update jokes about Jensen Huang’s repeated congressional testimonies"
-},
 "ecb99af07018": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -82744,6 +82850,26 @@
 "summary": "",
 "tags": [],
 "title": "Favorite \"The Studio\" Lead Character"
+},
+"f6156e6cc25f": {
+"first_seen": "2026-12-21T16:25:14+00:00",
+"id": "f6156e6cc25f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmtXVkgxQXNZcjE1WlpfRkRnYVo1UWRtanRJSmQ5UW5LVThzYjNONFB3YlBSQWV3RnR5a3JTOHhuNkx4Sy1WSFg5dGFCaF9fOUNKbWtVX0NjSjJIMk1vdnFOQ0VWOWZKZDl0RnJadktRUWc4TkY1R2ZrYXNkZHhSQTJFSHE?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T20:42:41+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Memorable supporting characters-TV sitcoms"
 },
 "f61dad3709f7": {
 "first_seen": "2026-12-17T19:52:40+00:00",
