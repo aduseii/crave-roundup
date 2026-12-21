@@ -1092,7 +1092,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1825,6 +1825,10 @@
 "tmdbperson:tiffani thiessen": {
 "at": "2026-12-20T18:52:37+00:00",
 "u": "https://image.tmdb.org/t/p/w300/2L2lENLehoG1OPgxtugS9gG1bdy.jpg"
+},
+"tmdbperson:tim allen": {
+"at": "2026-12-21T01:08:10+00:00",
+"u": "https://image.tmdb.org/t/p/w300/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
 },
 "tmdbperson:tina fey": {
 "at": "2026-12-16T09:35:43+00:00",
@@ -8203,7 +8207,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T05:13:50+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8337,8 +8341,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T01:00:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10798,8 +10802,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T20:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13294,7 +13298,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T19:56:12+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18879,7 +18883,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T07:22:37+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -20187,7 +20191,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T15:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -21468,6 +21472,28 @@
 ],
 "title": "Kelsey Grammer Sparks Outrage Online After He Tells Americans To 'Get A Second Job' Or 'Move' If They're Struggling Financially"
 },
+"39c286baedef": {
+"first_seen": "2026-12-21T01:07:32+00:00",
+"id": "39c286baedef",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5FZUpYYmpoQ1JDclhXYy1NYjZYMUZ5bHpuMklRNTdoQy1BSFFjV0plZ0N3al9mZ25rOEx0UGJwNHlCWGl1N2txVHpkRU9QTFkzWld1MDJKOG9fVTdHRkc5TmZJM2E?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T13:40:09+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Brooklyn Nine-Nine"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Brooklyn Nine-Nine - Brooklyn Nine-Nine: Season 7"
+},
 "39c5e028bdb2": {
 "first_seen": "2026-12-17T14:26:02+00:00",
 "id": "39c5e028bdb2",
@@ -22390,8 +22416,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T14:30:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22581,8 +22607,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23394,8 +23420,8 @@
 "Retta"
 ],
 "published": "2026-12-20T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -27444,7 +27470,7 @@
 "outlet": "Gold Derby",
 "people": [],
 "published": "2026-12-20T14:00:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31749,6 +31775,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Extends His ABC Deal,  But There’s One Caveat Fans Will Notice"
 },
+"5799c0ecafff": {
+"first_seen": "2026-12-21T01:07:32+00:00",
+"id": "5799c0ecafff",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTBuMWlnN0ZjT3ktazRzcXl0X0Nid1VtMzk2U05TZTJGSVhqSFFzNWNjRGhRc0dpc3p3cUNubFloUUxoVFVoMkZ0MmY0MUtlbklySnZOTG1iR0NoYWRTVm5RUl9pam1IeTBFWTBYTUZYMG03UTRyWHM0eVJsSWlVMDZCMnU?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T20:42:47+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"St. Denis Medical"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "St. Denis Medical (2024)"
+},
 "57d48a048634": {
 "first_seen": "2026-12-15T09:31:50+00:00",
 "id": "57d48a048634",
@@ -31934,7 +31982,7 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -33329,7 +33377,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T04:53:07+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -36582,7 +36630,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T06:03:43+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -38887,7 +38935,7 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -40790,7 +40838,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T18:00:41+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45191,7 +45239,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T15:43:56+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46237,8 +46285,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-21T00:19:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55314,7 +55362,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -63440,8 +63488,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T20:22:42+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -63482,7 +63530,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -64920,6 +64968,28 @@
 "Upcoming"
 ],
 "title": "Viola Davis on Avengers: Doomsday Premiere with Daughter, Going on Safari & Children Of Blood & Bone"
+},
+"bb689b5c1a15": {
+"first_seen": "2026-12-21T01:07:32+00:00",
+"id": "bb689b5c1a15",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5McmdtSDN5MGx4QVJtV2dPSDVjaW5EME0xMGthR1dFbEkwLWtTYTlKU0JHTlFCNl96UUZJaWNidE9adlpCa21fckRnV2prVkJzOFRoZ2pjMXpiVlRaWTB0dQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T15:03:11+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘A Benihana Christmas’ at 20: ‘The Office’ writer re-opens the comedy’s Season 3 holiday episode"
 },
 "bb719116abaf": {
 "first_seen": "2026-12-16T21:23:46+00:00",
@@ -68657,7 +68727,7 @@
 "outlet": "primetimer.com",
 "people": [],
 "published": "2026-12-20T04:37:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72331,8 +72401,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T14:01:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -73644,8 +73714,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-20T23:12:45+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -79229,8 +79299,8 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T13:05:31+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -79723,6 +79793,28 @@
 "tags": [],
 "title": "Watch Dolly Parton's 'Mountain Magic Christmas' Tonight at 9 PM ET: Special Guests Include Miley Cyrus and Willie Nelson"
 },
+"e7588f19ec87": {
+"first_seen": "2026-12-21T01:07:32+00:00",
+"id": "e7588f19ec87",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEdwVEJ5ZzZGRmlCaDJtamM2dDJLUWpTdXpLSHNQUGVPcVhuenJIU2JJX1VXWDJiUDhuUTZNTUVQLUJEX3Bvb0pvLVR2NzE4VFJWclJQbmtzWlJJZl9kM0pqbmV0dW9ySk1TUUZnLTFqQWFleElWX1JZR0drYV93TC1TaDBuVlBUbEdvc0VhS0xfSThNeG9ld3pQYU1DQQ?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Tim Allen"
+],
+"published": "2026-12-20T23:21:00+00:00",
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tim Allen Has A Surprising Idea For A Shifting Gears Marvel Cameo I'm Obsessed With"
+},
 "e77cb77d028f": {
 "first_seen": "2026-12-15T07:07:59+00:00",
 "id": "e77cb77d028f",
@@ -79917,7 +80009,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T09:28:56+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -86045,8 +86137,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T02:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
