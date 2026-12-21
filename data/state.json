@@ -1092,7 +1092,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -5983,8 +5983,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-20T06:11:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -16019,6 +16019,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Eviscerates Trump With Brutal Monologue Takedown"
 },
+"284d58fdbe9c": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "284d58fdbe9c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9td0tXMnAwR1NZMmdYWHBwTzZiU3hYbENwdU5YUXpGVDZQVUtwb3FpYVpabUhuZEQtOHh1aUtPOVQyZjNpeXpURXFGSDBhZGJwUU9SZTJqczF2bVprWlFnV1RIbmhPeTE1NEpHU2pSVDRvLUdBOWJhTUFfNnJBQQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-20T15:35:04+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Happy Days"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Happy Days’ Star Cathy Silvers, 65, Is a Blonde Beauty in Rare Appearance Alongside TV Royalty"
+},
 "2863e9a1e955": {
 "first_seen": "2026-12-15T19:10:34+00:00",
 "id": "2863e9a1e955",
@@ -18657,7 +18679,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-20T17:57:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18909,8 +18931,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T07:22:37+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -20217,8 +20239,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T15:12:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25360,7 +25382,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T14:01:25+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28969,7 +28991,7 @@
 "strong": true,
 "summary": "",
 "tags": [],
-"title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’"
+"title": "Timothée Chalamet's 'SNL' AI Speech Praised by Politicans"
 },
 "50633d9d6fa2": {
 "first_seen": "2026-12-15T08:09:28+00:00",
@@ -32008,8 +32030,8 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -34214,8 +34236,8 @@
 "outlet": "Deadline",
 "people": [],
 "published": "2026-12-20T04:56:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -35241,8 +35263,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-20T06:07:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38445,7 +38467,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T22:53:50+00:00",
-"query": "\"Hank Azaria\" OR \"Dan Castellaneta\" OR \"Nancy Cartwright\" OR \"Yeardley Smith\" OR \"Julie Kavner\" OR \"Harry Shearer\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38489,8 +38511,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:58:54+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38961,8 +38983,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -43776,8 +43798,8 @@
 "outlet": "USA Today",
 "people": [],
 "published": "2026-12-20T18:08:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48751,6 +48773,28 @@
 "tags": [],
 "title": "Johnny Galecki (tie) - 2015-08-15 - The Highest-Paid TV Actors Of 2014"
 },
+"8b834623cac9": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "8b834623cac9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TG9lOVVQNFFBSjQySmpJZjRRTTBOa2o1VnhsRFNLV2pUTV9UTFZaX1llVllNUDBTWjZnb3pRcm51MjBIcmljTU12TkJqNGpaUl9iNUdSUW41dmZPWnN2RmVEVTZjQm8?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T00:18:20+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "South Park Creators’ Movie Faces Another Major Setback Amid Uncertain Future"
+},
 "8bb2a125702d": {
 "first_seen": "2026-12-14T19:55:33+00:00",
 "id": "8bb2a125702d",
@@ -51504,7 +51548,7 @@
 "outlet": "The New York Times",
 "people": [],
 "published": "2026-12-20T17:48:18+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -52457,6 +52501,25 @@
 "summary": "",
 "tags": [],
 "title": "Jenna Johnson Wants To Add An SNL Star To DWTS, And Sign Me Up For All The Acronyms"
+},
+"95498325ca36": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "95498325ca36",
+"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/landman-season-3-ali-larter-billy-bob-thornton.jpg",
+"kind": "article",
+"link": "https://collider.com/bad-santa-billy-bob-thornton-streaming-success-paramount-plus-december-2026/",
+"outlet": "Collider",
+"people": [],
+"published": "2026-12-21T01:15:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Billy Bob Thornton's holiday dark crime comedy Bad Santa is climbing the streaming charts ahead of his Season 3 return to Landman.",
+"tags": [],
+"title": "‘Landman’ Star’s Very R-Rated Christmas Classic Is a Major Streaming Hit"
 },
 "958190c69133": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -55389,8 +55452,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57924,7 +57987,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-20T22:49:37+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58754,8 +58817,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T04:27:11+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -59870,8 +59933,8 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-20T18:15:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -59894,7 +59957,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T06:21:07+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60482,8 +60545,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:21:47+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -60662,8 +60725,8 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-20T14:54:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -61365,6 +61428,28 @@
 "Casting"
 ],
 "title": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)"
+},
+"b108bdab57b9": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "b108bdab57b9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVEVmdjVNM3BGVFJsc2R6cVNrM2c2T0xOMF9vS3Z2OGRzTkkycDhGNTRHV2FRNk4zY1N1TjJ2c0RFdm5Ub08tMWdvLVhJVW1FaUJLQWRTU1pmMmlZalU1YWcwaF9yZENuZ25QbGlLaEdJQjB5bzRnbkozaGhGSHFtUjF5cDVBWURJVExlNHJJUFBhaDczSzRYWmtEV1lXbk5Fa3NybFpPQzc?oc=5",
+"outlet": "ELLE",
+"people": [],
+"published": "2026-12-20T22:37:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Delivered a Blunt Warning About AI on SNL"
 },
 "b112d86683b7": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -63557,8 +63642,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -64099,7 +64184,7 @@
 "outlet": "Billboard",
 "people": [],
 "published": "2026-12-20T17:15:11+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65894,6 +65979,28 @@
 "tags": [],
 "title": "‘Bad Day’ Writer Laura Solon on Taking Her Cameron Diaz Comedy From Spec Script to Netflix"
 },
+"bdcff8441f3c": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "bdcff8441f3c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVkt4YnRxTTYyczJEczcyeHdUdE4wZm5DWkg0RzcyR01RaEpkaW9rdUdRLThnQ1NfR09KMktpb0JiaWZfeDlVcjRxd2NYejFQaHFYTWhFRjJNVWN0M2dXZWhnQUNxZEJTblZLeVZxa2dQR1FwcHo3cF9YSGxVN3dLWkVlUmo4ZllJbEwyYjFsekpZQVhtX2J1dEwxUHpMcnV1dGlOc2lUa2xNRHUyV1hFSU01RUEtNGM?oc=5",
+"outlet": "NBC News",
+"people": [],
+"published": "2026-12-21T00:01:50+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet calls for A.I. guardrails while hosting ‘SNL’"
+},
 "bdfc87af2051": {
 "first_seen": "2026-12-16T15:05:36+00:00",
 "id": "bdfc87af2051",
@@ -66341,8 +66448,8 @@
 "outlet": "TMZ",
 "people": [],
 "published": "2026-12-20T13:47:30+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -71057,7 +71164,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-20T19:48:20+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72450,8 +72557,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T14:01:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -78330,6 +78437,30 @@
 "tags": [],
 "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’"
 },
+"e2bb951acc65": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "e2bb951acc65",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZXhGUDZ0d2FIZEo0VHpQME9ZZ2dQRXhQLU9XbHlxYXFYWTJqVXRld0VxOVZabkFUOHAtbWlYb2RCMWtaR3V1X090V3U3WmR1dUphcWt3X1dSNEExbmFYcTRyQTM4MVVoSGxkSlQxYUFiN2tNUEo3ZFdJdlVpX0xPLTlLYWo?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Kenan Thompson"
+],
+"published": "2026-12-20T23:17:12+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression of Him"
+},
 "e2ca50c0739e": {
 "first_seen": "2026-12-19T17:53:32+00:00",
 "id": "e2ca50c0739e",
@@ -78825,7 +78956,7 @@
 "outlet": "TheWrap",
 "people": [],
 "published": "2026-12-20T04:44:22+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -80058,8 +80189,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T09:28:56+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -80249,6 +80380,28 @@
 "summary": "",
 "tags": [],
 "title": "Famous birthdays for Dec. 19: Annie Murphy, Robert MacNaughton"
+},
+"e8ea631b4185": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "e8ea631b4185",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRU9SdE96bDBKSS1xODlTMG9nbUNiU2FUNmg3Ym5NNmpwZjJyblljLV80S1FsZ1hpbGVoVjM1X09OcS0xS1JLZWlzN20zVUpBV1NRVC1WZnJNcmk0SDZOT1ZXb2stVTdpWUowa3F2ZUpYdlNPdW51ZjJYX3hKMW55MjlMVVg3NVFQWmZQc2tySFJRS1pjYjZn?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-20T23:20:34+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Former ‘SNL’ Star Makes Surprise Cold Open Return, but Fans Are Divided"
 },
 "e8fff796d4a1": {
 "first_seen": "2026-12-15T16:40:19+00:00",
@@ -81435,8 +81588,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:43:32+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -81637,8 +81790,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-20T14:51:49+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -82246,8 +82399,8 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T04:57:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -84245,6 +84398,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Live! & All Late-Night Shows Going on a Break After This Week"
 },
+"f4632408bb84": {
+"first_seen": "2026-12-21T01:15:26+00:00",
+"id": "f4632408bb84",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXNHeFplRjh1WW9rZXZSOVVrenR2SndMaXZ5VHRodm9SNmVRdnpiUGJxUk5heEM5cjRXQlpnM0xxZzRPTC1ucXRkNWxzOXpXdV9oZDlMbTRkeHpQXzRwR1RNU2EyeWx5UFA0NFZQX2V5OGhNaFdIbVpIemY4OWZfcWVZN0k0MGVCNkxzeUljY0tlZHdEbTRxbzdSR1dwenhJV3FoYVpRa0hnOGZlOGZaNldkSmRrME0?oc=5",
+"outlet": "Los Angeles Times",
+"people": [],
+"published": "2026-12-20T22:16:23+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet’s ‘SNL’ AI warning highlights Hollywood’s growing rift over the tech"
+},
 "f463b42ab3d1": {
 "first_seen": "2026-12-16T05:01:35+00:00",
 "id": "f463b42ab3d1",
@@ -86139,7 +86314,7 @@
 "Tina Fey"
 ],
 "published": "2026-12-20T05:12:00+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
