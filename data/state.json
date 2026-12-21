@@ -1,5 +1,6 @@
 {
 "alerted": {
+"003b2931a017": "2026-12-21T16:20:16+00:00",
 "05f51887f972": "2026-12-15T23:03:23+00:00",
 "06917ad45c97": "2026-12-18T19:49:31+00:00",
 "095496efed60": "2026-12-20T02:17:12+00:00",
@@ -11,6 +12,7 @@
 "1d8b6c167d19": "2026-12-18T19:49:31+00:00",
 "2155c4446096": "2026-12-18T19:49:31+00:00",
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
+"2995e9b6c947": "2026-12-21T16:20:15+00:00",
 "2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
 "2c649c29de4b": "2026-12-19T23:33:06+00:00",
 "2ca4bbe31648": "2026-12-19T02:03:48+00:00",
@@ -1040,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1489,6 +1491,10 @@
 "tmdbperson:kaitlin olson": {
 "at": "2026-12-15T18:16:58+00:00",
 "u": "https://image.tmdb.org/t/p/w300/z84SKRCVl9zPhP9AINVS8Bx8dRO.jpg"
+},
+"tmdbperson:katherine parkinson": {
+"at": "2026-12-21T16:20:16+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8broF5f3gZsySdtdbpbyiVtCn6n.jpg"
 },
 "tmdbperson:kelsey grammer": {
 "at": "2026-12-15T20:06:06+00:00",
@@ -2018,6 +2024,10 @@
 "at": "2026-12-19T07:48:46+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qrtSdP09nLG6YVVrnVEQ170cGZ5.jpg"
 },
+"tmdbtv:jimmy kimmel live": {
+"at": "2026-12-21T16:20:16+00:00",
+"u": "https://image.tmdb.org/t/p/w780/taqVKvEmMlI2hs2g364fXWzv0ia.jpg"
+},
 "tmdbtv:joe's life": {
 "at": "2026-12-15T06:36:30+00:00",
 "u": "https://image.tmdb.org/t/p/w780/eyXlReNkIrqfqDKBWcW4sPGFveb.jpg"
@@ -2387,6 +2397,32 @@
 "Interview"
 ],
 "title": "Kevin Hart Says Druski's Netflix Megachurch Parody Is All in Good Fun"
+},
+"003b2931a017": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "003b2931a017",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qMW1XVDBBNVNZVXR3SDdUNnh2bUVMS2RVc1dOcmJURGlkemhlRGNSY0phY3JVaF9tVzljaHdEM0QycG1vU2pFTWdaVEFsbXZjRlkyS1pWbXdWb3I1ZU96UjIydS1jWm8?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-21T11:39:53+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Thanks Trump After ABC Renews ‘Jimmy Kimmel Live!’ After President’s Repeated Attacks"
 },
 "003fd829b533": {
 "first_seen": "2026-12-15T17:15:44+00:00",
@@ -6237,6 +6273,28 @@
 "summary": "",
 "tags": [],
 "title": "Nick Cannon asks his twins if there’s ‘a chance’ that Mariah Carey would take him back on new reality show"
+},
+"0c4baaa28ee7": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "0c4baaa28ee7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XNFQyVUxSWGNRWGxuQk1hUVJRSXlyUFlxc1U3RlI0Umo2THVCZjdfbFJOOEdCdXBjV1JJR3ZaeXlRcFJlaS01NTVyTllOVlNWZzh5eXhpS0ZHemlVZHdGdG53?oc=5",
+"outlet": "Rolling Stone",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-20T23:36:28+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel (Comedian)"
 },
 "0c79b292d204": {
 "first_seen": "2026-12-14T22:43:36+00:00",
@@ -11068,8 +11126,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:50:10+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -15792,6 +15850,31 @@
 "tags": [],
 "title": "Timothée Chalamet Makes ‘SNL’ Plea for AI Safety as US Fears Surge"
 },
+"2995e9b6c947": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "2995e9b6c947",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xTWRRM0xZU2VldFc4TURkRndTT3dCQ1VUUkpJXzVUVDJ4WnVhUjZfRjloaHA5c3RQa3FqSW81c2I4TTludUpQOFdJMEhmUTJfdUxTakFVOWlhREZfOVVXSlpIRjdPd0FqcmxPV1FDWU5GWlpFbWtEUDhIU2JJQQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Seth Meyers"
+],
+"published": "2026-12-21T14:55:33+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death",
+"Interview"
+],
+"title": "Seth Meyers Reveals His Kids Want Him to Win Another Emmy So They Can Each Have One When He Dies"
+},
 "29c094a27829": {
 "first_seen": "2026-12-19T07:45:24+00:00",
 "id": "29c094a27829",
@@ -17184,6 +17267,28 @@
 ],
 "title": "Nick Cannon Reflects on His Marriage to Mariah Carey, Explains Why He Filed for Divorce"
 },
+"2f1ec5711ca7": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "2f1ec5711ca7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBc1o0d0lpbmt5SDZEaDV2MllCZUUySGZCZncza2lPTGVHakdmRXBqMVEzbzdwUjd3OXR0c2xENUNQSEJ4Y3padjFvOFNHYy13TzIxSHFsR1FVZldyaG5JUEh3?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2025-04-10T08:49:27+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Saturday Night Live UK Archives"
+},
 "2f27fbcb0755": {
 "first_seen": "2026-12-20T13:06:45+00:00",
 "id": "2f27fbcb0755",
@@ -17431,6 +17536,30 @@
 "summary": "Backed into a corner. #TheGildedAge About HBO Max: HBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies,...",
 "tags": [],
 "title": "The Gilded Age Season 4 | Episode 8 Preview | HBO Max"
+},
+"2ffc1e65213c": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "2ffc1e65213c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaXhTS2tYSTlGQkFfVW8xS05qWEg2cjFmWnI3VS1xZ2oxc1Z3RThtR1JmNGhEYW1kbDRaaTZ3SUdUclhsMk9Ja1czTUJ5S3ZsUDFoM3B2Mmh6YTNrbVc5dFlSTXNSX3djdndIQUxkM0JiMU9Oc21pVzlkMWxwQWVPRQ?oc=5",
+"outlet": "AOL.com",
+"people": [
+"Stephen Colbert"
+],
+"published": "2026-12-21T14:56:46+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Stephen Colbert Just Landed A New Gig For 2027,  And No, It’s Not Another Talk Show"
 },
 "2ffe50e32e63": {
 "first_seen": "2026-12-18T13:33:50+00:00",
@@ -26488,6 +26617,28 @@
 "Interview"
 ],
 "title": "Jack Black’s Interview Gets Crashed By Dwayne Johnson & Kevin Hart!"
+},
+"4af6cba3f82b": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "4af6cba3f82b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQTNFU2RFUHNfUVBhTnowUUk3UnBsNHVObjNwektSOVlEV0lLbDk2aWRXV29hYnZZa25WUURVSFlsR2pnS1d4ZC1nbGcwMHBWX3dmbnBfcExYenN3RzZpa0FmUzgtYy1VVHk5c0RVckhIYmFJczRzZUtRbzEwSUFWcDdudVhTbUhoMmJJWkJVaXFULTg?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T11:39:44+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'SNL' sees Pete Davidson as Howard Lutnick in Senate hearing over Nvidia scandal"
 },
 "4af70e9c5107": {
 "first_seen": "2026-12-14T18:55:33+00:00",
@@ -35658,6 +35809,28 @@
 "tags": [],
 "title": "Why Alyssa Scott Wanted to Share Grief of Losing Son Zen on 'Raising the Cannons' (Exclusive)"
 },
+"66ea5ea73b85": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "66ea5ea73b85",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUh4UF9FUlVGeFNHOERWYlYwbmFSakFyV0plUFhhak1tcDBKUEE5aDJWaG1MNTczeEhZREFwS1dwMEI5QktscFRoSmJkT3dHLTZqcVpsR2huX1RnNlVuZ1V0S2V2S0JkWHRubVZOZm1ZZ0VZOGIwYUsxNzRVQlBrSk5SSHM?oc=5",
+"outlet": "IMDb",
+"people": [
+"Katherine Parkinson"
+],
+"published": "2026-12-21T06:55:52+00:00",
+"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet/Paul Rudd/Pedro Pascal/ Katherine Parkinson/Paloma Faith (2026)"
+},
 "66eecb4d41bc": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "66eecb4d41bc",
@@ -38647,6 +38820,28 @@
 "tags": [],
 "title": "Jada Pinkett Smith Gets Judge to Order Will Smith's Ex-Friend to Take Mental Exam"
 },
+"7075f74b33b5": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "7075f74b33b5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdHgySER6b1dxUVR1OWFsWDhyZ3E5VHlNV0NlUUNSZjl6cVMyWGR2RjJ5LXBTYllHWndNdXQ0YzhGdGFRblZOZUV2VnM5OWN1Y1l2bXd1aGVYSTNJci1qMm9JZENHZnhJRHhLUEc5ZmpjOWNuR0JNeHI5M2d2M2dydFhiZmNEaWhKMkwzMFVfZl91dUp2WUpncnJZdVJnT1FZdzdvNE5OdUp5bVVIVzAxVXBUQ1ZpUmJIQUtTV2Izcm1vQVlDWGdBdzZ4UGx2TlludnFOMF9SUzNObVZrYUV5czdLeDFkcmxVUDdIQmNFYmcyU2NjYzk0S0lQWG5lZGYwOG14VGRERDJkeVlEQUtkRXh6TmZBdXptQl9BdFdR?oc=5",
+"outlet": "primetimer.com",
+"people": [],
+"published": "2026-12-21T13:47:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "\"Propaganda garbage for totalitarian control\": Former WH press secretary Katie Zacharia reacts after Sen. Warren echoes Timothée Chalamet's SNL call for AI guardrails"
+},
 "709536663622": {
 "first_seen": "2026-12-14T16:23:41+00:00",
 "id": "709536663622",
@@ -39575,27 +39770,6 @@
 "summary": "",
 "tags": [],
 "title": "TV Holiday Traditions From ‘Seinfeld,’ ‘The O.C.,’ ‘30 Rock’ & More"
-},
-"73550d829520": {
-"first_seen": "2026-12-14T16:18:26+00:00",
-"id": "73550d829520",
-"image": "https://www.tvline.com/img/gallery/tim-allen-wants-this-legendary-marvel-actor-to-guest-star-on-shifting-gears/l-intro-1796924944.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2342397/tim-allen-wants-marvel-guest-star-shifting-gears-robert-downey-jr/",
-"outlet": "TVLine",
-"people": [
-"Tim Allen"
-],
-"published": "2026-12-14T16:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Shifting Gears may already feature a minor Marvel actor, but star Tim Allen wants an even bigger star from the superhero franchise to appear on the show.",
-"tags": [],
-"title": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears"
 },
 "73701ca4dbf1": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -40894,6 +41068,28 @@
 "summary": "See Ethan Hawke tackle the Wings of Death, and if you’re able, please consider donating to @rescueorg to support their impactful work around the globe. Happy holidays, Spice Lords!",
 "tags": [],
 "title": "❄️ The Hot Ones Holiday Extravaganza is LIVE!"
+},
+"76e7b1d7d5b9": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "76e7b1d7d5b9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3BkcnQyd0RmU0xqa0tCYVdNaGRWbzZiaFVLQ2sxeURCRFRUM2RwRU00NEFvdEhKLWlzLUVhcjBCelhXeDNycHNjQ0xXT3ZZSUREdTF3R3l4c2N4MUxVeVROaXBvUGpfUkRybDd0MTNlU1BWRkdTUUtBLXRoSllZdkxWSXE?oc=5",
+"outlet": "IMDb",
+"people": [
+"Katherine Parkinson"
+],
+"published": "2026-12-21T07:03:15+00:00",
+"query": "\"Ruth Jones\" OR \"Matt Berry\" OR \"Richard Ayoade\" OR \"Chris O'Dowd\" OR \"Katherine Parkinson\" OR \"Graham Linehan\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet/Paul Rudd/Pedro Pascal/ Katherine Parkinson/Paloma Faith (2026)"
 },
 "7701d92f3fb0": {
 "first_seen": "2026-12-16T21:23:46+00:00",
@@ -48231,6 +48427,32 @@
 "tags": [],
 "title": "‘F,  It’: Jamie Lee Curtis’ Bold Advice During Her Sex Scene With Oliver Hudson Revealed"
 },
+"8e63fe4604a4": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "8e63fe4604a4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRVRWTlVIS01OR25fWDYwejllUFVaLWNaOE9iWWJWY1lyWWNKQkRianE5TlpiYll6dFB1ODVNQXcwQ25XR2JCZXNjakhLWS15WWxLdXFYaVdyQUUwdV9Oc0c2Q3JuYk1uSEt5bEJodF9FbFNqdDcwT3NxZzItc1dWQm9TdGl3ZXoxUEVmLVhNWFl4ajdmNHpMVTRab0kzSl8zOEd2c3d4bng0VXdlTzdhTW0xOWl3NTVvNUltSWNXTWdmWXpNMUM2U291eHVlVFNtRENMdzNBN0VEaV9JZE5pQkFOVm4xaWR5amRRZ1NOUTJPWmZZOW1BdDhOb3Jlajh4T013?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Jimmy Fallon"
+],
+"published": "2026-12-21T10:01:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Jimmy Fallon Once Named This 4-Time 'SNL' Host as the Most Awkward Interview He Ever Had in 17 Years of Late-Night TV: 'He Doesn't Even Talk Much'"
+},
 "8ea837455f29": {
 "first_seen": "2026-12-16T21:05:29+00:00",
 "id": "8ea837455f29",
@@ -53482,6 +53704,30 @@
 "summary": "",
 "tags": [],
 "title": "Disney's ABC extends Jimmy Kimmel's late-night run through May 2028"
+},
+"9cc66561ea1a": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "9cc66561ea1a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUGhnVW8tNjF1RGFEN19hZ0RaRXVBVmR3eTdNdmNIeFRKZDZEOXUxQmVvNi02S0J2dmFwTFBycnA1eU1HS0dEZE9JTElKU1d3ZVZfdnJjQWxnVk5yLWRodWNuV3NkQjRxMml1SjJxUTQtcWF1ZEpjUFVJaHBLbVFEVjJoVnlwWEU?oc=5",
+"outlet": "Parade Magazine",
+"people": [
+"Ana Gasteyer"
+],
+"published": "2026-12-21T12:39:00+00:00",
+"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘SNL’ Alum Ana Gasteyer Gets Candid About the Holidays, Christmas Stress and Her Unexpected Santa Tradition (Exclusive)"
 },
 "9cc798fceef3": {
 "first_seen": "2026-12-21T00:57:07+00:00",
@@ -65400,6 +65646,28 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’"
+},
+"c1de65e3b4be": {
+"first_seen": "2026-12-21T16:19:44+00:00",
+"id": "c1de65e3b4be",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORnBvQ1lfbVNqSkw0YXJKV0xvZTI0d0FFWUhnY1NaS2FjUVctSFJpYmo4SGRUdm1TeC1SMks2SGkyNEFVMEpVTjRyY2d1bWxhUUM5V1ZRSzIxUUlXQW1CRVZzbkthYy1uTDdKeU9mOV9lN2ppRDJ0bFhfWWxFcnFzN0d1aDRraU1UVWdiMlBHRDQwRnZwS1Y2WFh3NlJ0N3pkTGhNYV9oeFNiZXJKVFhtQWFn?oc=5",
+"outlet": "Rolling Stone",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-21T14:00:00+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel Is Still Fighting the Good Fight on TV"
 },
 "c1e6ae06233b": {
 "first_seen": "2026-12-17T19:52:40+00:00",
