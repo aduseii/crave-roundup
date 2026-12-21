@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2087,6 +2087,10 @@
 "tmdbtv:mic and mack": {
 "at": "2026-12-15T06:36:30+00:00",
 "u": ""
+},
+"tmdbtv:modern family": {
+"at": "2026-12-21T16:29:04+00:00",
+"u": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg"
 },
 "tmdbtv:mongrels": {
 "at": "2026-12-19T07:48:47+00:00",
@@ -3558,6 +3562,28 @@
 "summary": "",
 "tags": [],
 "title": "'SNL' cold open gets a Pete Davidson return for NVIDIA sketch"
+},
+"03ab468f74a9": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "03ab468f74a9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nMmNPWDNhUVVOZmRIYUp0NWZUVW4yUjNWaUdUUU56NldrWE5wbXVydnRMZ0dNa3FidjRGR1B6aml5cE9FUEdoY0h4RV82elFJaTBJYVlEVkdicVJqZTd4X2NhcnFyLTQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T16:11:10+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Annie Potts Speaks Out on L.A. Production Exodus, Claims Ex-‘Young Sheldon’ Colleagues Are “Driving Ubers,” Losing Insurance: “It’s Just Got to Change”"
 },
 "03aff8714460": {
 "first_seen": "2026-12-18T15:27:18+00:00",
@@ -5883,6 +5909,28 @@
 "tags": [],
 "title": "Chevy Chase Pulls Out of ‘National Lampoon’s Christmas Vacation’ Screening Due to Health Woes"
 },
+"0af7f89b27e8": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "0af7f89b27e8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0pRZTZ2MTBoeWxLeUJjcXNWWWtvNWVkU2tCaXpCeFZlS1lXV3hwVkZoRDZpQkVYc0xPWmpDTDFQX1RFMUQzYkszd1k5Q3Ewb2xjaEl5YzllbnlRdkNjM01leFhaVmRzdUplZ2hmc3lRWnRQWDFkU0EyNFgyWi1KeA?oc=5",
+"outlet": "Yahoo News New Zealand",
+"people": [],
+"published": "2026-12-21T16:00:12+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Young Sheldon star pleads for industry change after costars are ‘driving Ubers’"
+},
 "0afda852aa8e": {
 "first_seen": "2026-12-17T07:08:20+00:00",
 "id": "0afda852aa8e",
@@ -8020,8 +8068,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T01:00:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8101,6 +8149,33 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet Revisits First Script Read With Zendaya, Ahead Of Dune: Part Three’s Release (Video)"
+},
+"119b898afeec": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "119b898afeec",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTEtWldqdnhCOUthdWV4VFVySWxWZVlvYjhGYzZaZ3RGeHpPT1g0bzhJcWdtbkZaRTFINm1VTmhOMkpuZUtGdW1pTkV2ZTBYUVo0RkRDYUI0bG9PeV9XZ0VEMkp5aE1sd0pqSzQ5VWkycTJ4QXlZNHUtYml6U0ZpQk55aDNUcXE5SE1yRjE1cXJ4WS1NVVNHY3NxdlZRNDJ5T0FzVw?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Jon Cryer",
+"Charlie Sheen"
+],
+"published": "2026-12-21T16:12:22+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Two and a Half Men"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Charlie Sheen Claims He Can’t Get ‘Two and a Half Men’ Costar Jon Cryer on His Podcast"
 },
 "119caaf85760": {
 "first_seen": "2026-12-16T05:52:28+00:00",
@@ -10303,8 +10378,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T20:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -11112,7 +11187,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:50:10+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -12840,7 +12915,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T19:56:12+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -13163,6 +13238,28 @@
 "tags": [],
 "title": "Tiffani Thiessen Has ‘Saved By the Bell’ Fans Going Wild Over Video of Her Licking a Martini Off the Counter"
 },
+"1ffdb7a515d5": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "1ffdb7a515d5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCRGdFeTZtME5iVmUtNDZKZXppdFQwT3JjUFpKUmdvUVRpZWF5ekg0eU1IWTlwcjM2TnNnWklJTmpNZExibTBHY0xnVHdHUjhNclR2bU1zZ2pLWXNOSWlsMA?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T12:32:46+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"St. Denis Medical"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Monday: St. Denis Medical Christmas Episode, Holiday Baking Championship Finale, And More"
+},
 "200b1eb9ff38": {
 "first_seen": "2026-12-21T06:54:27+00:00",
 "id": "200b1eb9ff38",
@@ -13171,8 +13268,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-21T01:32:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -22033,8 +22130,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22481,7 +22578,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T04:45:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22520,6 +22617,27 @@
 "Interview"
 ],
 "title": "NHL Star Will Smith Gives Rylee Arnold Something Her Ex Didn’t, Source Says"
+},
+"3f0dc05e7c49": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "3f0dc05e7c49",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/nick-cannon-abby-de-la-rosa-raising-the-cannons-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/swooon/1344894/abby-de-la-rosa-relationship-status-nick-cannon-raising-the-cannons-finale/",
+"outlet": "TV Insider",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-21T16:15:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "During the 'Raising the Cannons' finale, De La Rosa & Cannon got in a major argument. During the Season 1 finale of Raising the Cannons, viewers were left on a major cliffhanger as Abby De La Rosa told Nick Cannon she was done with their romantic relationship during a major Valentine's Day argument.",
+"tags": [],
+"title": "Abby De La Rosa Confirms Relationship Status After ‘Raising the Cannons’ Fight"
 },
 "3f0dcfd754be": {
 "first_seen": "2026-12-14T19:30:14+00:00",
@@ -24427,8 +24545,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-21T14:56:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -30912,6 +31030,28 @@
 "tags": [],
 "title": "Nick Cannon has shared 12 children with 6 women. Meet the mothers of his kids."
 },
+"571c86fbce88": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "571c86fbce88",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PNEVlM2pqcGo4QnJKc2ZRQ19oOGJtOHhKSzhZYkZfZWdjakFvdmlDaTRGazlvZ0ljTlprNTY0WVF0bTRhdk1zUGhsYUtxSGRPV0RqbHJTMWYxYmRZZjdVTllZV0U1eUpmUXl6b0NLUXJQWERU?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T04:49:33+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Two and a Half Men"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Best Photos from Two and a Half Men"
+},
 "572ec9570352": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "572ec9570352",
@@ -31152,6 +31292,28 @@
 "summary": "",
 "tags": [],
 "title": "Nicola Coughlan Defends 13-Year Age Gap with Younger Boyfriend Jake Dunn"
+},
+"581611df37be": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "581611df37be",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbXBWT2k2dWhlM1lCOHowUTdFYWN6dkFZRFp1UkEzaWZoNWRtNFZwNE42VVJmckk5YkFIQXpOOGpTdHpRT0hialVWNC1oX2k1dC1PNDBGS2J5WHhTalhSUTRmNUwzczFURGNGRzBPN3VyaUF5QmxlaEV4SXpWczUzX2VndnJXRWZpa2VvdXV0ZXJVQQ?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-21T08:00:00+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"St. Denis Medical"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Monday: St. Denis Medical Christmas Episode, Holiday Baking Championship Finale, And More"
 },
 "581c2939534b": {
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -34357,7 +34519,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-20T19:25:29+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37313,6 +37475,30 @@
 "tags": [],
 "title": "Is ‘SNL’ New Tonight (Dec. 19, 2026)? Host, Musical Guest Details"
 },
+"6b62721b78cd": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "6b62721b78cd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTWE3R0RTbUx4ei1MRFotcEVuS2YxUHFFQjdhMUtMbUtTWHpwNmtHai1EMS1zVlZQcG1vYmhqeF9Ta1FVOXJsWDdKNnJKM0hQdF93MWs0MDRSTUVwV2RJQ1dzZHdlSW5YWC1ISGZrYWE0czBnNWdjX0lnLVo1bHpSWmFFTXpoT3c1dk1Ub2ppV3V1bC1CWEF1MDRhc2cwZE5JZUJKUXhVWDNTMG1zeV9Uc1ZzSUo?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-21T15:07:51+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Frasier"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "’80s Legend, 66, Says He Now Relates to One Classic ‘Frasier’ Character’s Obsession with His 'Paw-Paw' Chair"
+},
 "6b6377dbab9c": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -38033,7 +38219,7 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -39189,8 +39375,8 @@
 "Retta"
 ],
 "published": "2026-12-21T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -39826,7 +40012,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T18:00:41+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40256,6 +40442,30 @@
 "summary": "",
 "tags": [],
 "title": "Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue"
+},
+"7455cecb0c30": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "7455cecb0c30",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEc0OEJwdXRiT3dLcnFUWmxhdlFwWlotTVNvS0hGWkhLS000aXBHSHVtc2k5Qzd2OC1nNjMtTXBtWGY0c1NIUUhxaHdnS3c4OWRWMnRKdlRHelRzb0ZRY1RrWG5YYWUtWXVQNmNxNHI2eGY3c0JfME8zZGF2dnprdVROUy1JOGctT1BYM1VGT1hJSzV0Y2NRMFlLSQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-21T01:24:33+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Annie Potts Reveals Former ‘Young Sheldon’ Workers Are Now Driving Ubers"
 },
 "74596b94f91f": {
 "first_seen": "2026-12-20T15:03:27+00:00",
@@ -41445,7 +41655,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T23:21:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41865,6 +42075,28 @@
 "summary": "",
 "tags": [],
 "title": "‘Sunset P.I.’ Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson | Exclusive"
+},
+"79ed6e45697e": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "79ed6e45697e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1NcUhKMGdUb3dhMEpOQXU5bk9RYWQ0Tm1wVno1aW0xT2IxX3YzMUc1M25UUFhVQzlldmpvN09DX0FqNGtPaDFFZlliM2NLZkFyVzV3?oc=5",
+"outlet": "LateNighter",
+"people": [
+"Martin Short"
+],
+"published": "2024-04-08T14:59:28+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Martin Short Archives"
 },
 "7a106bf594fc": {
 "first_seen": "2026-12-16T16:43:10+00:00",
@@ -45273,8 +45505,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-21T00:19:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47296,8 +47528,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T12:44:34+00:00",
-"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -48558,6 +48790,28 @@
 "summary": "",
 "tags": [],
 "title": "‘F,  It’: Jamie Lee Curtis’ Bold Advice During Her Sex Scene With Oliver Hudson Revealed"
+},
+"8e4deec5e52b": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "8e4deec5e52b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVWtiVjloVkNwQzJQMmVkSHdGSVdsZ2VqQzNMTTFoSDgtYXdFRThJdDYwcDVmRHlKU2ZqYlRacldHOTV2RDFDYVZWeFFhUWlzT3Z3ZU1IaGxCUE94MlNoLVVSNmtJZVpabVhmZ2xkRWRnTDR5MnprVC1GWUZ1NzI5UTJCOHA5ZFdUWWllcjdXTUNlQzZJdnUzRDVkU1VOZw?oc=5",
+"outlet": "HELLO!",
+"people": [],
+"published": "2026-12-21T15:20:19+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Young Sheldon star gets dubbed next Leonardo DiCaprio over grown-up new photos"
 },
 "8e63fe4604a4": {
 "first_seen": "2026-12-21T16:19:44+00:00",
@@ -54131,7 +54385,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "sitcom trailer OR \"comedy series\" trailer",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -57129,8 +57383,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-21T01:21:50+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -57282,8 +57536,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T01:07:53+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57755,7 +58009,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -58234,6 +58488,30 @@
 "summary": "",
 "tags": [],
 "title": "Seth Meyers Roasts Trump Over G20 Summit Behavior: ‘An Obvious Grift’"
+},
+"ab2194919a1c": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "ab2194919a1c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkxhRUZZSmF0Smc1a1pjaDZUZnBtOE45R0c1QWFTMVJkWUdhRnYzR3Yzbnk4dksyT1ZzQ3ZlOTBWSFFrYXRGUmdvM0xXWkEtTkpHekcxUWdDSmFaNk5OOG4xMlZJV0d1X3B2ZFNWVE9GSHNDNnFkMjdmM2tVakJua3pYZlNQeXItSi1Zam5VNDNrYXlDa3JMWFB4QXdiVTVmVGd6OTNLMHBDQmlBRHZJNTBFNXhmVVdTLU52QnBmMUItdw?oc=5",
+"outlet": "Parade Magazine",
+"people": [],
+"published": "2026-12-21T15:21:24+00:00",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Modern Family"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Longtime Marvel Star Admits He Was ‘Terrified’ of 2-Time Emmy-Winning ‘Modern Family’ Actor During First Acting Gig: ‘I Was Scared’"
 },
 "ab25cc7cb1d8": {
 "first_seen": "2026-12-17T21:39:53+00:00",
@@ -59358,6 +59636,28 @@
 "Interview"
 ],
 "title": "Zendaya Reveals in Two Words How She and Tom Holland Plan to Spend Their First Christmas as a Married Couple"
+},
+"aed5420a4ff6": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "aed5420a4ff6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY00wb0NNNndyZlp0ZGZIQTFYWHc1SmlqaW1JcGhTVDdqRHNzSnBQelRvMllldGtOTHdxXzQ2a3EyS2lTRXJldlY3MWpqTVlUMHZMeUE0M0YzT3VRVFh5dXdQNzZBaDJVcE9CRWlpWHBVai1pVXlKNUxSSnRETXE1QnM0Z01MeG9DazV6RTNTS3cyMTFyM1MyUVlYQmFxRVpQWFpwc1F1RnNHRVJfMDNQem5yTW1FeTRBTmNJ?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-21T16:00:20+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Annie Potts on LA Production Exodus: Young Sheldon Coworkers Driving Ubers"
 },
 "aeddfde734f2": {
 "first_seen": "2026-12-15T01:37:52+00:00",
@@ -62170,8 +62470,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T20:22:42+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -62212,7 +62512,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -68200,6 +68500,28 @@
 ],
 "title": "'The Bear' Season 4: Read all the texts Carmy has sent Mikey since he died"
 },
+"c9759138dac4": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "c9759138dac4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX2tpbmM4ZXc0aHRiNnJVRENEcGRya0syRXVkYjRXTThORk5ZVUstOVM0ZVdqMXp0b0JzLXRGa1NOWUdORm5GOEhZU0ROWDlTSlNDVGt5VGZveTI1dFZJc292NW5YMldGRUdJZHRPWFQ1RjN2NUhuWUp6WW51S1dIeUFZMVJQV2J0S0FhQlp1UmV6dEhUS0ow?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-21T08:00:00+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"St. Denis Medical"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "What To Watch Monday: St. Denis Medical Christmas Episode, Holiday Baking Championship Finale, And More"
+},
 "c98930777aca": {
 "first_seen": "2026-12-19T17:53:32+00:00",
 "id": "c98930777aca",
@@ -72892,6 +73214,30 @@
 "tags": [],
 "title": "New TV sitcom set to take place at Milwaukee airport"
 },
+"d67b58b579f8": {
+"first_seen": "2026-12-21T16:28:34+00:00",
+"id": "d67b58b579f8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFJ5YnB6QkNEMW9ycUVRejJhNEpZeVFscjJBcDNyZHZMcHNvWnZZN25Pc2tId19aSkFiUFRqYUtNal9zU0JyR2F1RTNkdnFuT2dCZVU3dVk1MFlqbEk4TGtKZmNLT0kzcElLQUdIT05WV2VqN2VfaFdkc1ZSRk1TZG5Jbk1ublhqaWhWRExCNEt0MGtpQzBXUTVTV1pvby1o?oc=5",
+"outlet": "Decider",
+"people": [],
+"published": "2026-12-21T14:30:00+00:00",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Office"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "'The Office' alum Brian Baumgartner reveals favorite holiday episode,  that saved show from 'struggling' ratings"
+},
 "d67daf197acb": {
 "first_seen": "2026-12-17T11:02:26+00:00",
 "id": "d67daf197acb",
@@ -76008,7 +76354,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-21T01:28:00+00:00",
-"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
