@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1796,6 +1796,10 @@
 "at": "2026-12-19T13:38:15+00:00",
 "u": "https://image.tmdb.org/t/p/w780/cK5AbLFBY2JDoqEdVXk0697e2SV.jpg"
 },
+"tmdbtv:3rd rock from the sun": {
+"at": "2026-12-21T16:37:15+00:00",
+"u": "https://image.tmdb.org/t/p/w780/adsc78pBssCRr3iTgzxgdCPI1v2.jpg"
+},
 "tmdbtv:a different world": {
 "at": "2026-12-16T16:24:07+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ebTL1Lyvr0LVBrMlhgQp6lqijC6.jpg"
@@ -2420,7 +2424,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-21T11:39:53+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -4703,28 +4707,6 @@
 ],
 "title": "Jimmy Kimmel Thanks President Trump After Scoring ABC Renewal: “Without You, I Would Be At Home Enjoying My Life Right Now”"
 },
-"074e7b7002df": {
-"first_seen": "2026-12-14T16:35:21+00:00",
-"id": "074e7b7002df",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGZXd2MyWWJXcm1uMlBwcnA0bkRpVmRQTF80TVlYVmc3SlY5SnFWTENBMnZ3RG9PUDZkSkc0b3J5bGg4bURqODd4MWNZSGJINnVteU52VjRWQTFac2dMdTllcnhzSk43UkVNNmtiMXJHVlBBZ2NUZmY4TUJxc0RTbGl5SlNKekgyenkxQkNIVFRJNkh2VzJjQTlRWGhsTnFna0RHYmZtUkUwdw?oc=5",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Lisa Kudrow"
-],
-"published": "2026-12-16T05:22:34+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Paul Rudd Shares His Close Collabs With Will Ferrell, Lisa Kudrow, Judd Apatow & More | THR Video"
-},
 "077d1f72927b": {
 "first_seen": "2026-12-18T21:19:29+00:00",
 "id": "077d1f72927b",
@@ -5274,6 +5256,28 @@
 "summary": "",
 "tags": [],
 "title": "Emily Blunt breaks down in tears sharing how John Krasinski stopped her panic attacks"
+},
+"08fdb8b999b9": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "08fdb8b999b9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlJvVWVCZDRYMWt2b3ptcjgxZEctMXRaZFRhdHRoRk80WmRFbTdTS3JUNWstRTlnQ2ZYLTA0RmMxODNvbnpUaG9ZV3Q5anc3S2tnS29MWXplZFZKWVRLdDBUNXZlNzVCQmExbU9sTHFTV0k3dDlSaE14S1VuSkxlSHJzR0NUT1NadXBhcUQ1eERtNjN6?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T10:49:06+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet gets Oscar-roasted by Michael B. Jordan in 'SNL' monologue"
 },
 "0902afa0d3ad": {
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -6307,6 +6311,28 @@
 "summary": "",
 "tags": [],
 "title": "Nick Cannon asks his twins if there’s ‘a chance’ that Mariah Carey would take him back on new reality show"
+},
+"0c485572d510": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "0c485572d510",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2FZQVROand5WmNLc1B4NDg5SmFQS1FJbklKZkxKbHlydUtEU0lzWnFOR1hGcjZnNDhQNk9BN3BXSk9DSjMzdmtpX0RnYUViTXNhLUczTTVqMlktLW1xcldVUF85QXRMTHItd1ZUZHlLRVpwTUVTNkZqbEgxYllaNm9SclJaLWNzU2xjUWdVYV9UOUZYOEd6a0FEc0kwOWNCbG56c2JLazJyMVU?oc=5",
+"outlet": "The Guardian",
+"people": [],
+"published": "2026-12-21T11:24:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode"
 },
 "0c4baaa28ee7": {
 "first_seen": "2026-12-21T16:19:44+00:00",
@@ -8060,6 +8086,30 @@
 ],
 "title": "Nick Cannon’s 15-year-old son worries he’ll get ‘canceled’ for saying the N-word on Netflix reality show"
 },
+"11435670fded": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "11435670fded",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNVRsRmhNVkY4ZmpDNmVZNTFqMHFpQkZ3VkJZNFc4dXExMnpIcXpWOHRlX3g3WUhwOHRoZVRlbjBJU0Ezd0h0LXFJODJWV3dYTVI3OVNDX2xPZjdOYzdrWkFWY29XSWVPZDRJX0tGYlpIWC1tZzEwLXYxbU9fQzY0dGk4MkhnZG90NEk1MjJlMU9iZGxWY3JDVFRhcEw0Uzg?oc=5",
+"outlet": "People.com",
+"people": [
+"Jason Sudeikis"
+],
+"published": "2026-12-21T11:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Anya Taylor-Joy Makes a Surprise ‘SNL’ Appearance, Plus RAYE, Jason Sudeikis and More"
+},
 "11543c5554b0": {
 "first_seen": "2026-12-14T18:02:50+00:00",
 "id": "11543c5554b0",
@@ -9092,6 +9142,28 @@
 "Interview"
 ],
 "title": "Timothee Chalamet Addresses Opera & Ballet Controversy, Gets Roasted by Michael B Jordan & Apologizes to Tina Fey for Manspreading at Knicks Game in ‘SNL’ Monologue (Video)"
+},
+"143799e845dc": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "143799e845dc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU1NVQm5Rb2xfb1hoWVZKOHZYSlYteVc4bUtROFJlYXJfOGlJV2FkV093NU0tcnlaNWJMZWp3cmJDUjJvdnA2dzk4dnd6eUpsS3FUbzRIdTJvSHkyLUxKSFQzcHRIMG9tYTh0WUFCSEFTem83TlZwMlhWQkNjMTBJV0tta1FwM1NGSkFkTW1PTHRwd2F2RXF3eWFyQXd2RGttNUE?oc=5",
+"outlet": "Cinemablend",
+"people": [],
+"published": "2026-12-21T15:15:46+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "I Can’t Get Enough Of One SNL Cast Member’s Reaction To Timothée Chalamet’s F-Bomb"
 },
 "144cd5c81dcd": {
 "first_seen": "2026-12-15T20:19:02+00:00",
@@ -10570,6 +10642,28 @@
 "tags": [],
 "title": "Rick and Morty"
 },
+"1889a0af175b": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "1889a0af175b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEV2YzJEVzNNQUNEczhGa2NYQzYybmxBNFB2NVh5cEFqVnhTNjhoQ1FTQ1piWjZaRXktcFVtMGpXNy1Db1U3WGFlNFJSMUNfdThFSzVBVmhNQUtiaHV6eG95NVJjVnhuUkpGenNGSmxKSHZlT1BVMWlZVV9aZ0paX2RtMEZLZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T23:28:01+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"3rd Rock from the Sun"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "3rd Rock from the Sun (1996)"
+},
 "1898ab4b2d04": {
 "first_seen": "2026-12-19T13:53:02+00:00",
 "id": "1898ab4b2d04",
@@ -11209,8 +11303,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:50:10+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12746,6 +12840,28 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel Mockingly Thanks Donald Trump for His Show's Renewal Through 2028"
+},
+"1e917ff8946e": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "1e917ff8946e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSEsycVplSG40eHRPOVcwaGlTdWZubFM1X2hqV21LaS1DaEVKUHVjanR1MUQ1N0NacEpBN3BDYzc5NlU1NkpBeUozbF9jNE81Nkc5WTJ5ZERHYVlqNDNKVmJIWTU0QXlZUnRwUTdHZDZzM3VOQ1FRWG9WUzUxUm5aTWh2ZDVWTGE1OVdVRVRENWNBSVhDMGd6OGMyVEtuRXZwWERNRURvZC14UEU?oc=5",
+"outlet": "The Independent",
+"people": [],
+"published": "2026-12-21T04:06:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet drops f-bomb on SNL as he makes urgent warning about AI"
 },
 "1ea1f6ce9a54": {
 "first_seen": "2026-12-20T13:06:45+00:00",
@@ -15730,6 +15846,28 @@
 "tags": [],
 "title": "Mariah Carey Makes Cameo on Ex-Husband Nick Cannon’s Reality Show as He Calls Her His ‘Life Partner’"
 },
+"28a7a098321e": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "28a7a098321e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVkdkb25TekkzWEExY0c1LUVRc1BBWTVkcnJmTmNGVnM3cC1sQ0lhR3htX0NJSmxra1FKLTc4QVVERnUySTdQbnpaYjJ2UnVyOVZwdDg3UWRFamVfOHhRbVRZa1FHcEVKX3ZReW1Xc2FvSXZfdjZKMWNLRzJheWc3S2ZVOEdfbC10ZVVTVmFVRHk0eEtPVUE?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-21T15:27:05+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Closes SNL With Plea for AI Safeguards"
+},
 "28b2f807a4c5": {
 "first_seen": "2026-12-19T23:37:41+00:00",
 "id": "28b2f807a4c5",
@@ -16395,6 +16533,28 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon's Riotous Last Show Before Xmas Break: Rockettes, Darlene Love, and Raunchy Anderson Cooper Thrusting and Cursing"
+},
+"2b11816e629f": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "2b11816e629f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlNFY3U2UHB3UFpYRmRPdThvNzRHRF9MU0REaXBEajBnV21GankydDloMWFLV1lwaUNqaVBlTVFzYkhFaVExMk1FZW9DTE9kUWhNYjBUazhtbW9aS2pGV1hXQi1TWmphZUU0dkwyRlBOSEtMWW1LZGg2SGwwWlBOd0ZLVTJkR2EyNGJDWGptLWQzYWNESUxGc081UG5nemNsVS0tSnVuSm1jc3o1Znh3TnpmWVJZMHBRazBlZWxuSQ?oc=5",
+"outlet": "Mashable India",
+"people": [],
+"published": "2026-12-21T09:10:35+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Raises AI Safety Concerns In Surprise Message To Tech Leaders On SNL"
 },
 "2b2a79903f55": {
 "first_seen": "2026-12-20T13:06:45+00:00",
@@ -18229,7 +18389,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-20T17:57:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18676,6 +18836,28 @@
 "summary": "With 4 shows left before The Tonight Show's Christmas break, Jimmy gives away a holiday sweater to a lucky audience member. The Tonight Show Starring Jimmy Fallon.",
 "tags": [],
 "title": "8 Days of Christmas Sweaters 2026: Day 5 | The Tonight Show Starring Jimmy Fallon"
+},
+"32a2ebc8577d": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "32a2ebc8577d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDExUXFPM29GSnk0Vm9VVGQzM1NiTThHRzZzU2VubVVMaU1Nd09PZkJYZ1RnU0wyS3JlMk9qc2t0ZnZ4MGh3cWd3enhzMm5RRTU3NWczZ0E3VzloRkJpT0JtQkdPV3dURk9pWmF4XzA5R0o2OFhoYXp6Q3BlMENhel82dklfQQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T03:38:12+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Family Guy (1999)"
 },
 "32a3369c12cc": {
 "first_seen": "2026-12-17T12:15:49+00:00",
@@ -20268,7 +20450,7 @@
 "outlet": "Rolling Stone Australia",
 "people": [],
 "published": "2026-12-20T20:13:13+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -26773,7 +26955,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-21T11:39:44+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -28182,6 +28364,30 @@
 "tags": [],
 "title": "Apple TV Seals Fate of Owen Wilson's Near-Perfect Ted Lasso Replacement 2 Weeks Before Finale"
 },
+"4f1472c64c1c": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "4f1472c64c1c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFdnNGV3pmUklzQm1Kd0xWZEREb3VIX3ZwbkswMEtZVk1tRl9CSjRoRHBmZjZhSHFkcExJcDN4b3ZKcTZ3UnFUUy1TVTJxb243WFlmRWNSNzBXVzRwZHA3RWln?oc=5",
+"outlet": "IMDb",
+"people": [
+"Kenan Thompson"
+],
+"published": "2026-12-21T09:20:19+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Colman Domingo Loves Kenan Thompson’s ‘SNL’ Impression"
+},
 "4f228e2887bb": {
 "first_seen": "2026-12-15T13:13:05+00:00",
 "id": "4f228e2887bb",
@@ -28380,6 +28586,28 @@
 "Cancel/End"
 ],
 "title": "Big Bang Theory Creator’s Netflix Sitcom Canceled After 2 Seasons, But There’s A Catch"
+},
+"4fb6d5e7c2d9": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "4fb6d5e7c2d9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQendvbFB1d0dscUZSM19kNjFjejNvT05OX3ozSnBVSk5TTDBPeTN1SXhwZ1I4dThNd0RDVjk3eDlZMTJHOXdpVHAzYTdyMU5jZW5HN2phYmtqb3MwMDNOUE92eHd5QUp3QTZCODlsNVphT2RvdjBwYzhUanlWZkdXaFZwTGZMZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T20:43:45+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "M*A*S*H (1972)"
 },
 "4fb79af3a04e": {
 "first_seen": "2026-12-20T13:06:45+00:00",
@@ -30035,6 +30263,28 @@
 "summary": "",
 "tags": [],
 "title": "Tom Holland's real-life drama with Sabrina Carpenter gets disappointing filming update"
+},
+"54725db65656": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "54725db65656",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE90YlBHR3JHX0dnRm5uUTQ1NUxvbHota1d4bVBoSE5Pc2hndmM3ZGZqM0tERkM4MUhPNWQ0dTNFOTNyeEJxek5teWtuQW5CcWdUOG1ENHhPeklpVHpmRE9aOHZ0eXZUbGZOeHFWaFhZSGRxdHF5?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T03:01:21+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Favorite \"South Park\" Character"
 },
 "547cf734e54c": {
 "first_seen": "2026-12-14T18:20:36+00:00",
@@ -32735,6 +32985,28 @@
 "tags": [],
 "title": "SNL’s Trump Drought Hits Four Episodes as Pete Davidson Returns"
 },
+"5c5f78dbafdb": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "5c5f78dbafdb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYzJTUFRHTGdRVjVGMnBjQ1JXSFpKRkZVQnFJVzloeWNiSmhraTN4Nl82RzhqQ2VaOXcwMGM3RU9VX3otS2pralVoQlVFMUg4S2E5bjBvOXJ4WVo3aDQ3enJ6SXVyTy02ZzdZTTBsdEJwN2tITXZwTXpfNkp5VGNGYW9KWVpEWV9Zc0c5RGVqVXhoRWgzdkxYSlZ6Vkd2QWJMblk3V3ZjVUQ0STdjV0dySEZtQUFqMThpNVhHM1FkQXE2aTdi0gHKAUFVX3lxTE1RY3BGcG9LZjQxOFJXSzhob0RJOFBKNXYzamVsbzd6WlpiSHViTnBsYk92cTVNWUhTTzVaWU9Nc1FuaVFEQ1F5Y1BvOXdRNlk5ZmxLRGxpVWhCeW5VODM0cndXb0JfdmNJalJFT3I3SC12UFBYYk9kVmc3YnBrbThlcmVSenN5M054Y1FRX0NIRzhQV1pvRVN4cTVfU3g1emt2N1YwRVlFM2ZuWFdvVlp3bXdrYjNrcmxDSjVzbm9VTENSZ2doUHpIclE?oc=5",
+"outlet": "Rolling Stone India",
+"people": [],
+"published": "2026-12-21T07:20:36+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kendrick Lamar and Dave Free Will No Longer Produce Long-Awaited Movie With ‘South Park’ Creators"
+},
 "5c74c60a5a1d": {
 "first_seen": "2026-12-18T21:45:12+00:00",
 "id": "5c74c60a5a1d",
@@ -33187,8 +33459,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-20T19:49:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33746,6 +34018,28 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel and Sons Kevin & Billy Make Rare Red Carpet Appearance"
+},
+"5f77e1460b0f": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "5f77e1460b0f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QcHdlanBLSl9ySDc2bF9vX1lqV1FHdjVxRnNudWdBR1ZlS1JhNkczQVE2NWhwUlEzQjF1YTJMcFdlZjUwal90bEtlUU5DSExfMXBLbThrT3hQRnZQLVdRbw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T11:32:49+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "SNL’s cold open turned Splash Mountain into a punchline"
 },
 "5fbdbb62f971": {
 "first_seen": "2026-12-15T15:52:24+00:00",
@@ -36923,6 +37217,28 @@
 "tags": [],
 "title": "Jimmy Kimmel Extends Disney Deal, Will Host ‘Jimmy Kimmel Live’ Through 2028 With 1 Big Change"
 },
+"697769057525": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "697769057525",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUdQZTZVMTlSdVNZQy1TVk9lMWZMLVY5VnJmVzBrZHNzTlJSeDVnWUdaOXBPeUpkbm1rZURqVUdDV0Qxa2Fkd2NadHlVdUdQekExNERzWkZCRjhnSjc1clRoaTUyNjN3Qkd4WXg5ZS03dUwxNHBWdXg1amxhcTgxVll1X1Y?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-21T12:26:34+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Trump's AI advisor dismisses Timothée Chalamet's SNL warning"
+},
 "699251776ea7": {
 "first_seen": "2026-12-20T22:11:25+00:00",
 "id": "699251776ea7",
@@ -37101,6 +37417,28 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 8 Years Later: ‘Time Flies’"
+},
+"69f71ef60ece": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "69f71ef60ece",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NbTBFLXVXQjZUWmZfSlFOaUh2eXdQWjlJVjBkT3k3X3c2MG5qSXY0bGJHSkhibDlXVG42bmZYWF95ZnZGcjhBbXJ0V0J2ckVnZzVQb0JSQkVsZ2ZSQ0NOTlBWNEMxSW9nODBsaHdDUlBDQ3M?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T10:39:28+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet is a furious nepo reindeer in Christmas 'SNL' sketch"
 },
 "69fe69cc9719": {
 "first_seen": "2026-12-15T17:15:44+00:00",
@@ -37704,7 +38042,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T22:53:50+00:00",
-"query": "\"Hank Azaria\" OR \"Dan Castellaneta\" OR \"Nancy Cartwright\" OR \"Yeardley Smith\" OR \"Julie Kavner\" OR \"Harry Shearer\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38220,8 +38558,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -41440,6 +41778,28 @@
 ],
 "title": "Ariana Grande reunites with cast at 'Focker-In-Law' premiere"
 },
+"77662100aeac": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "77662100aeac",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQWVuRjJvcXZNem1mVElaaUh3WHctSWVRRlUzRkIwUktBVGtSQTlZZU5XUGhPOWFia0VQVk9HeUU0ckplZGV0ZFlPWHBmdDVId1NCU1pYT0dyTHQ4R1hYRGh6TFF0ckRlRDFmR2NfZjkzRWRrUFVCWWJ6QWl6WlBLSlRISFljSGJXbGlCbUgtU0JfWC1vTkNPQVA0eXY2cEk?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-21T11:24:52+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet looks back on his ‘crazy year’ in ‘SNL’ monologue"
+},
 "7773028dda3c": {
 "first_seen": "2026-12-19T13:37:43+00:00",
 "id": "7773028dda3c",
@@ -42648,6 +43008,28 @@
 "summary": "",
 "tags": [],
 "title": "#JasonMomoa adds a little bit of *spice* to Jimmy’s warm-up routine. #FallonTonight"
+},
+"7bfba254901b": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "7bfba254901b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ud19EbWNtYUdjLUNJbXFFM0RaeTdzMUlZcktmcDI4UElxSWRyeWZMMVA4STh1N1BSdkFJVlpvbkVTa3dyU3RKR2xOeDhsdw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T21:39:57+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "One Hogan's Heroes Star Hilariously Reprised Their Role On The Simpsons"
 },
 "7c1726207c83": {
 "first_seen": "2026-12-14T19:13:34+00:00",
@@ -44092,6 +44474,28 @@
 "Interview"
 ],
 "title": "Why Martin Freeman says his ‘Only Murders in the Building’ role is ‘stupid’"
+},
+"7fee2e790cd8": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "7fee2e790cd8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVEc0N05IUWRjQVFsdTQ4VkZfaFRyM2tQU2tpSGtJR1BuVE5DYl9zMlBBeHRMaS1ITkJFOTliaERxWkZWdzhHM21yNXhQcjF3d2FLSzhPVEVvUk5wSWNTMVpBUExTeURPYUIwNlZtRWd3VDlmcEJyTzZjYXl4bzZVN1BIYk1lNkJZaFhXTUtXeGxPS1FYb2VnTWlIN3J6dEgzMUhvbmxMS2ZTUzd5MFJiQmRrUEVQZ2RjRkl4RHhXbmc2VXFGOUk4V1dUUkptamxmVVNTcTY5b0Q?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-21T15:45:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Senate Democrats back Timothée Chalamet's call for stricter AI regulation on 'SNL'"
 },
 "8006e7f4f4d0": {
 "channel_kind": "streamer",
@@ -46036,6 +46440,28 @@
 "tags": [],
 "title": "Emily Blunt breaks down in tears sharing how John Krasinski stopped her panic attacks"
 },
+"8565226426b7": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "8565226426b7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUGRJaUJ2bURsN2dMa21OMjFWXzVObzV5T25WRUlpZzVka2VBQlpPUTdCcXFjdmVCUzY4RnBvRGZoazNONHFZR3daakNyQWxocFM3VmRoX0pLcGpxaEVpYnFGU05tcmdZVnFoRkZlUFZMZm5SbjdBLXRhWGFzNHdBNkZhUGJqR0Fm?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-21T15:19:42+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Pokes Fun at His Controversial Opera and Ballet Comments During SNL Monologue"
+},
 "85749e89d5aa": {
 "first_seen": "2026-12-15T20:43:13+00:00",
 "id": "85749e89d5aa",
@@ -46806,6 +47232,28 @@
 ],
 "title": "‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos"
 },
+"877f9dc394a4": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "877f9dc394a4",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQm05czRLaVFjRHNtRVlFVFk5a2J2Vnp1VFNTeFhnS21jU3hBMG94d2ctVnl1MHVpTHR5RG96RndYeVJVMUxmejNHT1dydzJjb3B6VmpoUDlVS0R4N2tXeUJOSktNRHF0MFAtZEktWlBJRDZ5aUtLc1g5bWNqZEluOFJ1dExFMnJHM2c?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T12:07:45+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'SNL's Colin Jost and Michael Che try to keep it together on 'Weekend Update'"
+},
 "8781d5ba80e9": {
 "first_seen": "2026-12-20T21:58:15+00:00",
 "id": "8781d5ba80e9",
@@ -47385,6 +47833,28 @@
 "summary": "Jennette McCurdy is married! The former 'iCarly' star secretly tied the knot with her longtime partner, Ari Katcher, according to 'People.' The 34-year-old actress-turned-author keeps her private life under wraps, but praised her man...",
 "tags": [],
 "title": "Jennette McCurdy Is MARRIED! Secretly Ties Knot With Longtime Love Ari Katcher"
+},
+"89d4df8a4765": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "89d4df8a4765",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUp5X0ctWXZNcUpyTUg2aE5nSkdLVlN2VG1hQThTSHk1WFk4VDdJVUtDOGQ5NkVhdjdwUXZoM0xGRFRmQUw1MVBNcjc0bEJLOXlfN0JjYVh1cUJSdDlpamtWck5LU21YZEx2V3Z2QmRNc3ZSZWQyYk5taHVvSEJmLVJZQ1A0QQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T19:42:53+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"3rd Rock from the Sun"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "3rd Rock from the Sun (1996)"
 },
 "89d74345766d": {
 "first_seen": "2026-12-15T11:43:05+00:00",
@@ -48824,8 +49294,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-21T10:01:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49103,6 +49573,28 @@
 "summary": "",
 "tags": [],
 "title": "Nicola Coughlan finds a 'safe person' in Selena Gomez on Only Murders in London"
+},
+"8f7abea6e109": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "8f7abea6e109",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2tDRDdWaUFQa2ZiOU1JRVZTZFcxWVhVSXNQTkVCNXR3dzdWV3lwMG9LMWNLRUdqQlpVeUtoOVFycjlZRWU3MW1kME9jN2g0bWdoQlhvb2NTS3F0bTBMLV9GdWxjQ1lFeGt3bDVuTGJvTkdLU2xUYzZBZm5mNnpRenh1RjVRV3ZBeTN0R3JMdV81aUVvamJz?oc=5",
+"outlet": "Newsweek",
+"people": [],
+"published": "2026-12-21T11:47:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Trump’s AI Adviser Dismisses Timothée Chalamet’s SNL Warning"
 },
 "8f87d07c5650": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -51686,7 +52178,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T00:33:20+00:00",
-"query": "\"Hank Azaria\" OR \"Dan Castellaneta\" OR \"Nancy Cartwright\" OR \"Yeardley Smith\" OR \"Julie Kavner\" OR \"Harry Shearer\"",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -54070,6 +54562,28 @@
 "tags": [],
 "title": "What To Watch Thursday: Ted Animated Series, I Love Lucy Special, And More"
 },
+"9ca5fb96fc62": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "9ca5fb96fc62",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZmg0ZUp3T0VIVU15aWhzZTdIdVRpdFZHT0tOaHlIdXF0TF9FdkhNcVJrVnFJbWo2TnhjSTJnRU11QlNVQWVrUWlFdm9pZW5BVDhfU3ZrN3JMLWJ4ZnlvUVU0bXAyS3JIaHFMNWcxRGhIRkc1M2d6MHI0ZGRlbTFKWk9HV3NpUXdEajVj?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T11:49:39+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'SNL' sees Jeremy Culhane's Tucker Carlson return to 'Weekend Update' with holiday misery"
+},
 "9cc3ebb0a98c": {
 "first_seen": "2026-12-16T22:17:59+00:00",
 "id": "9cc3ebb0a98c",
@@ -54248,6 +54762,28 @@
 "tags": [],
 "title": "'Reacher' Meets 'The Grinch' in Alan Ritchson's Prime Video Masterclass"
 },
+"9cfae65aaabe": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "9cfae65aaabe",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOU09sX05SRmsyaWxtdE9lZ0xXTF9QREQ1bWpxNVFscnBNa1c2Y1c2aW1FODNTNkR4LXM0S3VzazVHazRpQndiNmtqdUhlLWo5akJ5SUFhUzlLckRMTW5JR0JYVGJRT3RTdC01b2c5NmhtdHByU1VtWWYxaEw3ajRuYkZvTQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T02:06:29+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "M*A*S*H (1972)"
+},
 "9d062b06999f": {
 "channel_kind": "talk",
 "first_seen": "2026-12-20T08:19:32+00:00",
@@ -54386,8 +54922,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54545,6 +55081,28 @@
 "summary": "",
 "tags": [],
 "title": "Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial"
+},
+"9e172ca7145b": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "9e172ca7145b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYjVaX3RUeTB4clZlNlgzQ21ldUQwd0ZJWHo2UXVsS2t0dXZYekFIQUZVeUtRcVNyR04za0pMVlpwZ0VkMGFNeXdWSEFUTXFFSEp3NkxNaTFBc2F2b2xwTThtb1A2SDNLUm9Bb0tBR3kxX0dvSmMza25CdzBPMWt0QjF4MGZBdGZjU3J5YlVJX0p1d1JETGFsYg?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T11:05:06+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet and Pete Davidson's rap duo returns to 'SNL'"
 },
 "9e528f115d77": {
 "channel_kind": "talk",
@@ -55795,7 +56353,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-20T23:17:12+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56816,7 +57374,7 @@
 "outlet": "ScreenRant",
 "people": [],
 "published": "2026-12-20T22:49:37+00:00",
-"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58010,8 +58568,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -58298,8 +58856,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:04:41+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58830,8 +59388,8 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-20T18:15:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -62513,8 +63071,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -63033,7 +63591,7 @@
 "outlet": "Billboard",
 "people": [],
 "published": "2026-12-20T17:15:11+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63247,6 +63805,28 @@
 "Interview"
 ],
 "title": "'Family Guy' Creator Admits He Struggles to Voice 2 Characters After Nearly 28 Years: 'It's a Little Bit Tougher… I'll Crap Out'"
+},
+"b9b804dee3be": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "b9b804dee3be",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1odlZ1ZnNUQ0cxSXVkVTN2akZGLUxTalVEMGVBbFdJSkRtRGo4M3dtR0V5ck9NUFNOM09KdlFfN19aR3gzOC10bXJOMExkZEZWckVUZ2s1dTk5blVEcGdOSEpGRlRqdmM?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T11:39:36+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Drops F-Bomb In Plea For AI ‘Guardrails’ During SNL Goodnights: ‘We Don’t All Want To F, ing Die’"
 },
 "b9c4c416dae9": {
 "channel_kind": "streamer",
@@ -69697,7 +70277,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-20T19:48:20+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -70705,6 +71285,28 @@
 "summary": "",
 "tags": [],
 "title": "Everyone From Zendaya to Pamela Anderson Is Rocking Baby Bangs Right Now"
+},
+"cf68f757f53a": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "cf68f757f53a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VdFlXY0RqT3JnV2Q3WjB6ZDdVMnVNWmlPN1NKWDJoZ0tMczVNUW51WUhiWTU0MnptOVhKTi0zSFd1MEs3YmVyZk1PbEJ2UllEcUVTMU1aSnJPNks2VzVIaGpnbjg2dGFNV3lKdll3ZWRmM0p5SkE?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T10:21:35+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet is the ultimate plane seat buddy in 'SNL' sketch"
 },
 "cf69bd45d2ae": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -72017,6 +72619,28 @@
 "tags": [],
 "title": "Best SNL impression by Bill Hader?"
 },
+"d36238b0fc00": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "d36238b0fc00",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTDdYcURrMWZCOWk2QTE3Wi05YnpqRWRMNm43c3FZYThldU02MTBhcGpuYlBnR2pRRVFOYi02TUhzYmx1TDZQRTNHMFc1dnczNWNiNmhOY3dsUlNWYW9Xd0FlVGtucHFDWHB2UW0waHVUb0hXRTQweDMzZk5NalYxSUZuR18?oc=5",
+"outlet": "Variety Australia",
+"people": [],
+"published": "2026-12-20T18:35:54+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F, ing Die’"
+},
 "d36beefd3371": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "d36beefd3371",
@@ -73236,6 +73860,28 @@
 "summary": "",
 "tags": [],
 "title": "New TV sitcom set to take place at Milwaukee airport"
+},
+"d66c4aef51fe": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "d66c4aef51fe",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16WFBQX0VIZzNucWU2bUppZWgtd2R5STdUZjZKSWs4LTdsTGM4OFl4VjY0Q011YnF0TXdDMFlPNDQ3UEZ6cmZzcDl2SUJrbWp5ZlRHcTNveURkNmZ3enRzVGJnbWw2d2dPNERUWG9B?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T11:54:57+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jason Momoa is a boozy, chaotic Santa Claus in 'SNL' Christmas song"
 },
 "d67b58b579f8": {
 "first_seen": "2026-12-21T16:28:34+00:00",
@@ -75044,6 +75690,28 @@
 "tags": [],
 "title": "Dune: Part Three: 13 thoughts I had while watching Timothée Chalamet, Zendaya & Robert Pattinsons's sci-fi spectacle"
 },
+"dc263ed0c850": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "dc263ed0c850",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rRXlTcjdNaGJTWjNCelR1SlotOTNyVjdyV1lQMXlqRGpYY2FtWHdaT29JcEpxa2syOHZ2d2VGYTE1MTl5eFVDTVlMdlpKSmx3NDcxZG5WWmVZR0x2RjdmaDJzUVRkejJXUGdYWG9zUU83Zw?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T10:39:28+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet's 'SNL' home shopping creation is ballsy work"
+},
 "dc2a1198825d": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "dc2a1198825d",
@@ -75464,6 +76132,28 @@
 "Upcoming"
 ],
 "title": "‘Dune: Part Three’ Premiere Red Carpet Photos: Zendaya, Timothée Chalamet, Anya Taylor-Joy, Florence Pugh & More"
+},
+"ddddd7753b60": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "ddddd7753b60",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2pOVmhxOFRqSGowQzVkdTF4ZHd2X1VoTzlWWkU1OS1nSlY3dElmZ1Nja2J5YmNNM2ZOR1Zmem5wcFpmb3Vkc1AwRWlwZThGTlg0MnQwa1lXUlpWMElzM014b1AtZUc4bHpETnlrcXJVUnU3ZTRmREZ0NFlFSGE1bjRHc2E0NTFOenRYeGlfNDN4bllnNmhKcllZNFk?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-20T17:42:16+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kendrick Lamar’s Movie with the South Park Guys Is No More"
 },
 "dde3279876ed": {
 "first_seen": "2026-12-16T23:12:06+00:00",
@@ -79488,6 +80178,28 @@
 ],
 "title": "Nick Cannon Reflects on Heartbreaking First Christmas After Mariah Carey Divorce"
 },
+"eba078beb090": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "eba078beb090",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GbElDcDJka2NXUnphMjhKZXNTc1B0cU9jcXRQOGN0cE53RUpLZkFwemdEVVBUdGY4UUJiZDFDX2tLODQtb3N5TXZ6LVNUb3Q5ZktGVkdQRnZpQVM3czdhRGtZM2h6dU1tczJIaXZkSQ?oc=5",
+"outlet": "Mashable",
+"people": [],
+"published": "2026-12-21T10:04:49+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet tries to keep it together in 'SNL' hand-bell sketch"
+},
 "ebb707c0b274": {
 "first_seen": "2026-12-17T05:05:38+00:00",
 "id": "ebb707c0b274",
@@ -79553,6 +80265,28 @@
 "Trailer"
 ],
 "title": "Raising The Cannons | Sneak Peek | Netflix"
+},
+"ec0b538268eb": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "ec0b538268eb",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hTnhIanBnUHZmbTExR29kZXFycnltb3l0bEQ5Z2huc3U3M1BDUC1sdzYyajdsZWdoMm5XMVVsZGNZNC1adlZkOHEwQnVFY1FkU05aNDM1MHEyYWgxZ0JxaEwwejNpMmo3UDlicS02VGhHRjJ6TFVoRzg0N0JfS1k?oc=5",
+"outlet": "Yahoo Life UK",
+"people": [],
+"published": "2026-12-21T13:22:12+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Charli XCX guests on Saturday Night Live wearing a Cartier Tank Américaine in white gold"
 },
 "ec145f31e09b": {
 "first_seen": "2026-12-17T21:32:05+00:00",
@@ -79782,8 +80516,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:43:32+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -83152,6 +83886,28 @@
 "summary": "",
 "tags": [],
 "title": "Nick Frost"
+},
+"f5b7800460f7": {
+"first_seen": "2026-12-21T16:36:42+00:00",
+"id": "f5b7800460f7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSEtGVmtEWXpxR001TmhleXJjSGkydmY1QVpSb2E0YXQ2WldDRkRieE9JbzI5Sms5a2YtRERoaU5DcmdNVTQ4M250R1BLUTNMU2lEQ2NCci1yQ0xla1VkcDFpaW5lR0xNUUdkRG9GVV8wazljbFdIZWlmZ3piRXRxMm9OdzlZMFFEMXE4VXZfWmQ?oc=5",
+"outlet": "Rolling Stone",
+"people": [],
+"published": "2026-12-21T14:00:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ashley Padilla Is the Glue that Holds ‘SNL’ Together"
 },
 "f5c4b582c0f3": {
 "channel_kind": "outlet",
