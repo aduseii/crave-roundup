@@ -1092,7 +1092,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 42,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -8345,7 +8345,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T01:00:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -14102,28 +14102,6 @@
 ],
 "title": "‘Leanne’ Canceled After Two Seasons at Netflix, Series Eyes Move to CBS"
 },
-"2157e9733112": {
-"first_seen": "2026-12-14T01:16:36+00:00",
-"id": "2157e9733112",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MUlhNZUNra0tUcFdYdzcwdDdmTk92SkdNTDhUSWx1ck1lU1dmWW1QYVlVeUFubFZwNEk3ZFc3MjJOb0sxTGZGU3VkbWZSZjQ2VGNDOGR2bWdZYU5PWFd1eWtIQV9BVDg?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-14T00:02:50+00:00",
-"query": "sitcom",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Young Sheldon"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’"
-},
 "21700495363d": {
 "first_seen": "2026-12-17T21:32:05+00:00",
 "id": "21700495363d",
@@ -18931,8 +18909,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T07:22:37+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -33223,7 +33201,7 @@
 "Quinta Brunson"
 ],
 "published": "2026-12-20T10:14:37+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"F Is for Family\" OR \"Quinta Brunson\" OR \"Janelle James\" OR \"Tyler James Williams\" OR \"Sheryl Lee Ralph\" OR \"Lisa Ann Walter\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -38511,8 +38489,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:58:54+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38733,8 +38711,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T06:44:12+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -38983,8 +38961,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -55452,8 +55430,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57206,6 +57184,28 @@
 "summary": "",
 "tags": [],
 "title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
+},
+"a2e054c52623": {
+"first_seen": "2026-12-21T01:20:36+00:00",
+"id": "a2e054c52623",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yYVNsNFpLWmN1dkxCdGxaNF9Ya2h0MGROeEcydWFNSUVTWW1LT21hakhWU19ORDhCcVI3MXlQU3AxTDVzcFg1OWp5OWtPbU1vMFNsMmp4MmVpLXd1QlZHRlAtN3VKRjRsSXN3TXhVaDhzbWF5?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T06:45:52+00:00",
+"query": "\"The Inbetweeners\" OR \"Friday Night Dinner\" OR \"The Vicar of Dibley\" OR \"The Thick of It\" OR \"Not Going Out\" OR \"Two Doors Down\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Inbetweeners"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Inbetweeners: Which Lad Was Your Favorite Part of the Group Dynamic?"
 },
 "a2e578fe6a28": {
 "channel_kind": "talk",
@@ -63642,8 +63642,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72318,7 +72318,7 @@
 "Chris Rock"
 ],
 "published": "2026-12-20T06:56:27+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
+"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -76884,6 +76884,28 @@
 "tags": [],
 "title": "Is someone gonna come get this **** off my face???"
 },
+"dd22db568cd5": {
+"first_seen": "2026-12-21T01:20:36+00:00",
+"id": "dd22db568cd5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMWxCNkZnNnNyazF6NE8xZVVEeW54cjltck9jZGF1UE1CbHZEOGllSXMyR1F0dnpHU1RNOXJnV2JxSXBkYkVtMzE4UEwwZld5RVRHQ0ZEZG1FNlAxSWR0WFM1VmlOVlF2WFN6LXhZaGJNOUcyUG85MDJlc3JMTEF3OVpVMA?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T23:51:21+00:00",
+"query": "\"The Royle Family\" OR \"Keeping Up Appearances\" OR \"The Cleveland Show\" OR \"Rick and Morty\" OR \"BoJack Horseman\" OR \"Solar Opposites\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Rick and Morty"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rick and Morty (2013)"
+},
 "dd2587e2ff5f": {
 "first_seen": "2026-12-15T14:13:55+00:00",
 "id": "dd2587e2ff5f",
@@ -80189,8 +80211,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-20T09:28:56+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -81588,8 +81610,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:43:32+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
