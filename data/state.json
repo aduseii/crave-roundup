@@ -983,7 +983,7 @@
 "time": "2026-12-21T23:11:50+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 102,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -21482,8 +21482,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25806,8 +25806,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -37052,8 +37052,8 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39408,8 +39408,8 @@
 "Retta"
 ],
 "published": "2026-12-21T03:00:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45807,8 +45807,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-21T00:19:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54004,6 +54004,25 @@
 "tags": [],
 "title": "Nick Cannon Shares Regret Over How He Handled Death of His Son Zen"
 },
+"9b4c0c610179": {
+"first_seen": "2026-12-21T23:17:06+00:00",
+"id": "9b4c0c610179",
+"image": "https://ew.com/thmb/h8KhJGu_Apc5W1A-w6C66px1JJQ=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/elf-muppet-christmas-carol-the-family-stone-120726-7e7a1dbe4bcb434eb6051275b5715a32.jpg",
+"kind": "article",
+"link": "https://ew.com/best-christmas-comedy-movies-streaming-12174882",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-21T23:15:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Ho, ho, ho, indeed!",
+"tags": [],
+"title": "The 25 best Christmas comedies to make you laugh this holiday season"
+},
 "9b6161de521d": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "9b6161de521d",
@@ -58552,8 +58571,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -58886,8 +58905,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:07:46+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -81516,28 +81535,6 @@
 "tags": [],
 "title": "Hilary Duff forced to withdraw from Nashville Jingle Ball show on doctor's orders"
 },
-"efd979d5c09a": {
-"first_seen": "2026-12-14T23:15:28+00:00",
-"id": "efd979d5c09a",
-"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/10_3d300d.jpg?w=1024",
-"kind": "article",
-"link": "https://www.comingsoon.net/movies/news/2245080-emma-stone-chris-pine-the-catch-release-date-change-druski",
-"outlet": "ComingSoon",
-"people": [],
-"published": "2026-12-14T23:15:16+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Universal has removed an upcoming baseball romantic comedy starring Emma Stone and Chris Pine from its theatrical release calendar. The studio has not announced a new date for The Catch, which also features controversial actor Druski.",
-"tags": [
-"Cancel/End",
-"Upcoming"
-],
-"title": "Emma Stone & Chris Pine Movie With Controversial Actor Cancels Release Date Plans"
-},
 "efdcef3d4fdb": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -86818,6 +86815,30 @@
 "summary": "",
 "tags": [],
 "title": "Grammy-winning artist Tom Morello on creating “a world of unity” when he performs each night"
+},
+"ffd6172e7415": {
+"first_seen": "2026-12-21T23:17:06+00:00",
+"id": "ffd6172e7415",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BTzB5UERGMEs2d2trem00dVJtaUM1ZDlidFZ2bWx4Ny1zTllCdDdrZ2ZNLS1jdnlEN2h5b3pPU0ctLThqT0pyWEtmeTZvWEV3WmhnQ2VyRkxjWXgtZlhSUWttc0IzS0NDUnY3VHdZOVhJR3JOWFlhWUxUWXA?oc=5",
+"outlet": "Yahoo News Singapore",
+"people": [
+"Stephen Colbert"
+],
+"published": "2026-12-21T14:33:32+00:00",
+"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Stephen Colbert Just Landed A New Gig For 2027,  And No, It’s Not Another Talk Show"
 },
 "ffe33b0fd754": {
 "first_seen": "2026-12-16T14:08:22+00:00",
