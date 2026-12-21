@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 0,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2195,6 +2195,10 @@
 "tmdbtv:snl": {
 "at": "2026-12-20T08:22:30+00:00",
 "u": "https://image.tmdb.org/t/p/w780/k82HByudvbDHPmu2gMRJ2E3oAJ5.jpg"
+},
+"tmdbtv:south park": {
+"at": "2026-12-21T16:23:12+00:00",
+"u": "https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg"
 },
 "tmdbtv:speechless": {
 "at": "2026-12-17T11:06:29+00:00",
@@ -6117,28 +6121,6 @@
 "Interview"
 ],
 "title": "‘I Need to Stick Around’: Mindy Kaling Reveals Heartbreaking Reason She Started Taking GLP-1"
-},
-"0bdb10dc666d": {
-"first_seen": "2026-12-14T16:21:00+00:00",
-"id": "0bdb10dc666d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMC1jMUdUTDlEQS15d0J0clQ2ZENscWdZTlByUGFuZ0Q5YkVvWlRRQzE1MmNUYkoxSEpERUppQWFNLWR5SmRZeWNoVS1kZktHanA5dndPTFQtWElZcmVBR3pYSHBhVG85NXRGazNkR09jVTBnN3pFWjFScTFxY290bnZkSmNfa1M4bGl1RHFVSndJdl8wckRHd3NPbUZ0UQ?oc=5",
-"outlet": "TVLine",
-"people": [
-"Tim Allen"
-],
-"published": "2026-12-14T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Tim Allen Wants This Legendary Marvel Actor To Guest Star On Shifting Gears"
 },
 "0bf0b729bef3": {
 "first_seen": "2026-12-16T22:17:59+00:00",
@@ -11126,8 +11108,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:50:10+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -12572,6 +12554,28 @@
 "Interview"
 ],
 "title": "De Niro Says Trump Is Destroying the Country in SNL Sketch"
+},
+"1e79001bffc5": {
+"first_seen": "2026-12-21T16:22:18+00:00",
+"id": "1e79001bffc5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT3hLOEtHODlzM1VSMjhaZEdWbGljdy1MczZQX1BjQ1RXWU9ZY0NXanA1Z3BBRmZLSzBKNmRtNWVIMlpqQXBRNF9hbkZfdkJoc01uaGNubUtNLVoyYkctZWJoNWt4aDFMeEpIb1BzakVPSTdMZmRmMERaUHpva1JNRUg4c0M1c3ZjZkYyUk83a2c2X285MXBMRXRzZmY5UQ?oc=5",
+"outlet": "Deadline",
+"people": [
+"Hank Azaria"
+],
+"published": "2026-12-21T16:05:00+00:00",
+"query": "\"Hank Azaria\" OR \"Dan Castellaneta\" OR \"Nancy Cartwright\" OR \"Yeardley Smith\" OR \"Julie Kavner\" OR \"Harry Shearer\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "David Krumholtz & James Frain Wrap Horror ‘The Gloaming’; Hank Azaria Exec-Producing"
 },
 "1e8aa95131dc": {
 "first_seen": "2026-12-20T08:19:32+00:00",
@@ -20145,7 +20149,7 @@
 "outlet": "Rolling Stone Australia",
 "people": [],
 "published": "2026-12-20T20:13:13+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -27789,6 +27793,28 @@
 "tags": [],
 "title": "Seth Meyers Exposes Trump’s ‘Demented’ Failure to Escape Epstein"
 },
+"4eb8bfba134c": {
+"first_seen": "2026-12-21T16:22:18+00:00",
+"id": "4eb8bfba134c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lMW9vWUxjUmcxMS0yNjAzcUlpdVdiVTFxdnpVTnNWenNoU2RfS3dYVXV0V0M0SEZNdUZmb2lGWERaN3dDbEZic242SFhGeXRTMXY2VWExU1MyQ2lxUC15d0tSTWl3RGozUDhaUlVUWXU2b3dSaFRVbFF3?oc=5",
+"outlet": "Yahoo News Canada",
+"people": [],
+"published": "2026-12-20T17:42:16+00:00",
+"query": "\"Trey Parker\" OR \"Matt Stone\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"South Park"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kendrick Lamar’s Movie with the South Park Guys Is No More"
+},
 "4ebfdf2c4663": {
 "first_seen": "2026-12-14T22:13:10+00:00",
 "id": "4ebfdf2c4663",
@@ -34413,6 +34439,28 @@
 "summary": "The HBO Original Series Harry Potter and the Philosopher’s Stone premieres this Christmas on HBO Max. About HBO Max: HBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories,...",
 "tags": [],
 "title": "Feeling devious & mischievous. #HarryPotterHBO"
+},
+"62b4f5d97703": {
+"first_seen": "2026-12-21T16:22:18+00:00",
+"id": "62b4f5d97703",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQazBQRVFIOHl2NHRMQzM0Q2YweV9EVlE0SnRtVVFnZ3NlenFDTWI0QmFtLXhvLVp3VnNsR2tESHJudGxfbjVCNWtqY25CUkVKTG9UZ3BCQmttbzhtUnZaTTFJNE0yMlpERHB0d3RIQXJNQk9pX0l3SHdRaTJhMExic3MxaUJhR0EzanE4X2MwOA?oc=5",
+"outlet": "ScreenRant",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-21T15:18:25+00:00",
+"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane's Dungeon Crawler Carl TV Series Gets Disappointing New Production Update From Star"
 },
 "62bfd6f7453a": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -53977,8 +54025,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
+"query": "\"John Roberts\" OR \"Dan Mintz\" OR \"Eugene Mirman\" OR \"Mike Judge\" OR \"Greg Daniels\" OR \"Matt Groening\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
