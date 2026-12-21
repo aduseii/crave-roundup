@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -7136,6 +7136,28 @@
 "tags": [],
 "title": "Elizabeth Hurley Reportedly Saved Miley Cyrus’ Relationship With Dad,  Source"
 },
+"0eaa91f8c95d": {
+"first_seen": "2026-12-21T16:31:07+00:00",
+"id": "0eaa91f8c95d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lcm5Nb2xrYkdnMERxX0Q1RFJBSWtmcUpGWDBzc3UtN1F0SEpJLTVjeUVJNVFRMTBHUlhFQ3JmNHQ4WGpNM012RnRWR2tnVjhRalBXMV9sVEh1OURLRmd5RUdKVDFrM1hlRkVYX2FxZG5FdFZfdUxpTFFB?oc=5",
+"outlet": "Yahoo News UK",
+"people": [],
+"published": "2026-12-21T01:32:00+00:00",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The 'Full House' Home Triples in Value: From $441K to $6 Million in 35 Years"
+},
 "0eb58182cdf0": {
 "channel_kind": "talk",
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -10378,8 +10400,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T20:12:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22130,7 +22152,7 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -25488,27 +25510,6 @@
 "Interview"
 ],
 "title": "“The Only Reason I Do” – Jason Momoa Reveals His Obsession With 'SNL' and How He Uses Hollywood to Achieve His Dream"
-},
-"472274c6cad3": {
-"first_seen": "2026-12-14T16:30:15+00:00",
-"id": "472274c6cad3",
-"image": "https://www.thewrap.com/wp-content/uploads/2026/11/ArianaGrandeEternalSunshine.jpg?width=1024&height=576&fit=bounds",
-"kind": "article",
-"link": "https://www.thewrap.com/media-platforms/tv/how-ariana-grandes-eternal-sunshine-tour-became-a-corrective-experience/",
-"outlet": "TheWrap",
-"people": [
-"Ariana Grande"
-],
-"published": "2026-12-14T16:25:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Christian Breslauer says the “Supernatural” singer trusted him to direct his first arena tour because he saw “past the limitations” of a typical concert",
-"tags": [],
-"title": "How Ariana Grande’s ‘Eternal Sunshine’ Tour Became a ‘Corrective’ Experience"
 },
 "472e06b793bf": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -37415,7 +37416,7 @@
 "Will Smith"
 ],
 "published": "2026-12-20T18:04:14+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -39375,8 +39376,8 @@
 "Retta"
 ],
 "published": "2026-12-21T03:00:00+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -40012,7 +40013,7 @@
 "outlet": "TV Insider",
 "people": [],
 "published": "2026-12-20T18:00:41+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -41237,28 +41238,6 @@
 "summary": "Jimmy kicks off The Tonight Show's holiday gift giveaway with JBL Tour One M3 Headphones for the Tonight Show audience. The Tonight Show Starring Jimmy Fallon.",
 "tags": [],
 "title": "Tonight Show Stocking Stuffers 2026: JBL Tour One M3 Headphones | The Tonight Show"
-},
-"76c0574e5b11": {
-"first_seen": "2026-12-14T16:30:15+00:00",
-"id": "76c0574e5b11",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUkRja1NsSDI2bDlNYjlwRGloMXpWdHpOQlBTSnVwWTlodGRWYjdXVVZSM0ZvVEVzR1NmWG9CSEdBMUstMDZsVGFiZGVqRkE0U3U3aEZ2R0FoMEtaVGcxcU9kVkhPXy1lWTM0OVgza0RhX1AyajJsVDl4TmMtTkVVMC1CTms5NElDdmNnYkg1bUZjWUhiRzVtcTVmdw?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-14T16:25:22+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Mick Jagger Makes Surprise Appearance in Saturday Night Live Nativity Sketch as Mary’s Mother with Robert De Niro"
 },
 "76c06f7afef7": {
 "first_seen": "2026-12-14T19:50:29+00:00",
@@ -45505,8 +45484,8 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-21T00:19:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54275,8 +54254,8 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-21T14:19:53+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -62313,8 +62292,8 @@
 "people": [
 "Candace Cameron Bure"
 ],
-"published": "2026-12-21T03:33:04+00:00",
-"query": "\"Peyton List\" OR \"Debby Ryan\" OR \"Bridgit Mendler\" OR \"Jason Dolley\" OR \"Bradley Steven Perry\" OR \"Mia Talerico\"",
+"published": "2026-12-21T03:34:11+00:00",
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
