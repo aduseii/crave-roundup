@@ -983,7 +983,7 @@
 "time": "2026-12-21T23:11:50+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1116,6 +1116,10 @@
 "og:https://www.thewrap.com/media-platforms/politics/seth-meyers-trump-vetoes-epstein-bill-g20-summit-ceiling-falls/": {
 "at": "2026-12-18T15:14:56+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/seth-trump-epstein.jpg"
+},
+"og:https://www.thewrap.com/media-platforms/tv/richard-portnow-dead-the-sopranos-boston-legal-actor/": {
+"at": "2026-12-21T23:22:41+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-21T145435.410.jpg"
 },
 "tmdbperson:adam scott": {
 "at": "2026-12-16T20:21:46+00:00",
@@ -6989,8 +6993,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T16:49:17+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8116,8 +8120,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T01:00:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11234,8 +11238,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:51:26+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -13327,8 +13331,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-21T01:32:00+00:00",
-"query": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -21482,7 +21486,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -24675,8 +24679,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-21T14:56:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25806,7 +25810,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -26479,8 +26483,8 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-21T16:50:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26890,32 +26894,6 @@
 "summary": "",
 "tags": [],
 "title": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids"
-},
-"4b3f110af6da": {
-"first_seen": "2026-12-14T23:20:34+00:00",
-"id": "4b3f110af6da",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNalhnNHNCT2JSUGliMnBHMUNjUFZ3T09SMFZ3bU1RYndQMEdoWU52ajBjSm1nZjA1bW0tQjJ4R3FoelU5ZjJlVEhlZ3JyUXFrVmpueHlJYTBVck5UMEY3LVZ6cVZaa29IZGVDeGZTWUpzZi1PNGFlZXJWV29hTTFLOTZCODloQXNQTkZuZzEtcw?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Seth MacFarlane"
-],
-"published": "2026-12-14T18:04:14+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Family Guy"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Seth MacFarlane Reveals Challenges Voicing Quagmire and Carter After 28 Years on Family Guy"
 },
 "4b5b50b47a5a": {
 "channel_kind": "outlet",
@@ -31424,6 +31402,31 @@
 "summary": "",
 "tags": [],
 "title": "Best Red Carpet Looks of 2026: From Aishwarya Rai Bachchan to Zendaya, Fashion Moments That Stole the Show"
+},
+"58cede92f0f1": {
+"first_seen": "2026-12-21T23:22:11+00:00",
+"id": "58cede92f0f1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2czbUhpVzV2U24zT3RDYmRTVnJKODMzYnVsUTAtRnBFOW9jNFlxX3U0bjR6QlRZTXUtY21rYTMtT3VublNsLWtycmk1VGlVcFV4MGVhV1g4b05Uc0xod1RTNmgtTElXWm1ydS1LTDJrWTl2S2dJUjZMQTdMSDRPR1hvbS1jOG1ySTZRSXJHdHV0cm55aU5WUzZ5dDB2V1lucWFLZnV5NzlxOFJfMnVCakRDaw?oc=5",
+"outlet": "E! News",
+"people": [
+"Jon Cryer",
+"Charlie Sheen"
+],
+"published": "2026-12-21T18:21:00+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Two and a Half Men"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Where Charlie Sheen Stands With Two and a Half Men’s Jon Cryer Stand After Netflix Doc"
 },
 "58db4957cf70": {
 "first_seen": "2026-12-15T11:00:14+00:00",
@@ -37052,7 +37055,7 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -39408,7 +39411,7 @@
 "Retta"
 ],
 "published": "2026-12-21T03:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -43182,7 +43185,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-21T19:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -47881,8 +47884,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T12:44:34+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49178,8 +49181,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-21T10:01:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -51222,30 +51225,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon Pokes Fun at Trump for Saying America's On an Incline: 'Well, Something Is in Decline'"
-},
-"9335469bfa50": {
-"first_seen": "2026-12-14T23:18:01+00:00",
-"id": "9335469bfa50",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6c1NRNHdJNlM1MFlidmI5VVloVTl5OHB6R3dqZDRGQlR2d29WT2ZLcVdDLUthS2ZtaTEwLTVWR2tKNFBfaEhRTDAxTldta3FLdTNjNHRhUk1BUjZmS2pIdVFIdjNuQQ?oc=5",
-"outlet": "IMDb",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-14T23:16:20+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Jimmy Fallon Admits Justin Timberlake’s Documentary Revealed Things Even He Didn’t Know About His Best Friend"
 },
 "933c5bbd0183": {
 "first_seen": "2026-12-21T23:11:50+00:00",
@@ -55929,6 +55908,29 @@
 "tags": [],
 "title": "Jimmy Fallon Crafts Christmas Cards From Donald Trump, JD Vance, Mitch McConnell and Elon Musk"
 },
+"a0c18905532e": {
+"first_seen": "2026-12-21T23:22:11+00:00",
+"id": "a0c18905532e",
+"image": "https://www.justjared.com/wp-content/uploads/2026/12/lanisha-cole-bre-tiesi-feud.jpg",
+"kind": "article",
+"link": "https://www.justjared.com/2026/12/21/bre-tiesi-lanisha-cole-nick-cannon-parenting-fued/",
+"outlet": "Just Jared",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-21T23:20:37+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Bre Tiesi and LaNisha Cole are feuding over Nick Cannon‘s co-parenting arrangements. The dispute kicked off over the weekend following...",
+"tags": [
+"Upcoming"
+],
+"title": "Bre Tiesi & LaNisha Cole Feud Over Nick Cannon’s Parenting After ‘Raising the Cannons’ Premiere"
+},
 "a0d5ed6fbbea": {
 "first_seen": "2026-12-17T04:09:00+00:00",
 "id": "a0d5ed6fbbea",
@@ -57737,6 +57739,29 @@
 "tags": [],
 "title": "\"I've been writing Charlie Brown Christmas sketches for OVER a decade\" 🎄"
 },
+"a62a034b35a3": {
+"first_seen": "2026-12-21T23:22:11+00:00",
+"id": "a62a034b35a3",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/media-platforms/tv/richard-portnow-dead-the-sopranos-boston-legal-actor/",
+"outlet": "TheWrap",
+"people": [],
+"published": "2026-12-21T23:20:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Parks and Recreation"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The performer, who also appeared on “Matlock,” “Parks and Recreation” and “Shameless,” reportedly died by suicide",
+"tags": [
+"Death"
+],
+"title": "Richard Portnow, ‘The Sopranos’ and ‘Boston Legal’ Actor, Dies at 79"
+},
 "a62bac33dcb0": {
 "channel_kind": "talk",
 "first_seen": "2026-12-15T06:30:25+00:00",
@@ -58012,8 +58037,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-21T01:21:50+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -58165,8 +58190,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T01:07:53+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58571,7 +58596,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -61541,28 +61566,6 @@
 "tags": [],
 "title": "Amy Poehler's Parks & Rec Follow-Up Is Already 1 of Streaming's Biggest Shows"
 },
-"b2d7cede22f5": {
-"first_seen": "2026-12-14T23:18:01+00:00",
-"id": "b2d7cede22f5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mbkR4NmFqMUxlemh6eTZRVlU2OG1jNzA3bnJuWkpONlpGd2RVUHp0MTd1bDJ6Z3FVbkktSkdaeXU2ejg0ZzRaSFRGQndSbXNRU0MwZUdGYXA2cnNCSHMzWlNoVUk4UQ?oc=5",
-"outlet": "IMDb",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-14T20:14:31+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Nicola Coughlan Defends 13-Year Age Gap with Younger Boyfriend Jake Dunn"
-},
 "b2fd588f91ed": {
 "first_seen": "2026-12-16T16:31:30+00:00",
 "id": "b2fd588f91ed",
@@ -62934,30 +62937,6 @@
 "Interview"
 ],
 "title": "Zendaya Says Wearing Pregnancy Suit While Filming Dune: Part 3 Gave Her a Peek at What She’ll Look Like When She’s Expecting"
-},
-"b746e491e79a": {
-"first_seen": "2026-12-14T23:18:01+00:00",
-"id": "b746e491e79a",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMF92T01UbmRWZklGU3BXZmRITjd2MjBGd2QzaEVhZkRWNWNGUWZwMjdldHY2dWNMcl9PX1piTHdpTWE2WFdnZXkyNmJUNDRoSmdfN21RQ3U0WGhjbHFna09ialhqZFNoOVJ2WUtzai0zcDN6bnY5MDg5ZnJNUVhJM0x3MGRia3I4NXcteElQV0I?oc=5",
-"outlet": "Just Jared",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-14T22:48:46+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Jimmy Fallon Admits Justin Timberlake’s Documentary Revealed Things Even He Didn’t Know About His Best Friend"
 },
 "b74dc8eaaac0": {
 "channel_kind": "outlet",
@@ -66617,8 +66596,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-21T14:00:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -67673,6 +67652,28 @@
 ],
 "title": "Curb Your Enthusiasm Season 13: Larry David Reveals if HBO Show Will Ever Continue"
 },
+"c53779d971ad": {
+"first_seen": "2026-12-21T23:22:11+00:00",
+"id": "c53779d971ad",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oVExJTUpfYzA3YXZWZ29tTklRVjlNUUR3V043YmlrNlVFWkFzM3Jway04eXZQLTBTdld3cFE5OFp3RG56OEhMby1aMl8zbDFCV3dTNHM0RmUtNmtBdWpjSGNB?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T23:13:23+00:00",
+"query": "\"comedy series\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Streaming"
+],
+"title": "HBO's Greatest Sports Comedy Series Is Now Streaming On Netflix"
+},
 "c53e22e544e1": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -68013,8 +68014,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-21T17:03:23+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -69181,8 +69182,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:46:20+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -72944,8 +72945,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-21T04:00:11+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
