@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -22152,8 +22152,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -47990,6 +47990,28 @@
 "tags": [],
 "title": "Jake Reiner Denies Dad Rob Reiner, Brother Nick Reiner Fought at Conan O'Brien's Party Before Murders"
 },
+"8bb32b032994": {
+"first_seen": "2026-12-21T16:33:53+00:00",
+"id": "8bb32b032994",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJVjRpWEFSd19EMGswd0g4YUFqYWtmRWRGZ3Q3OTVZcVhJb1I3SUIxSzJYTWNwX2tSWVVlRzNLY19zeW45a3Y0OTE3ZzNZdF9jazFQQWU2TkZzWlByempUeEduOFg3dw?oc=5",
+"outlet": "IMDb",
+"people": [
+"Mario Lopez"
+],
+"published": "2026-12-21T14:11:38+00:00",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mario Lopez Proudly Cheers on His Two Sons at Wrestling Tournament"
+},
 "8bb53612fffa": {
 "first_seen": "2026-12-15T17:30:16+00:00",
 "id": "8bb53612fffa",
@@ -57988,8 +58010,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -59624,7 +59646,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-21T16:00:20+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66079,6 +66101,28 @@
 "summary": "",
 "tags": [],
 "title": "Timothée Chalamet Calls for ‘Guardrails’ on AI During Fiery ‘SNL’ Speech: ‘We All Don’t Want to F***ing Die’"
+},
+"c1d9dc404f1a": {
+"first_seen": "2026-12-21T16:33:53+00:00",
+"id": "c1d9dc404f1a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTdfN1UtY1pBYVpmWjdJcUtmcGIwN3MwVllua1VNLWpWUVI4bTl4T0RRaUJrcHBCQUhVdnpmQ18tWVQtMDhGaG5ERTZzTHVueVlOUGJNTm5BX0dYd3pmZ1dpbk9rZnZieXlEOUxpa2JBOXRtZGxkeFNpWjZEUkotYXBJM3diYjNXZ0ZJdTBZX21rb3o5eDhxd25YeWIwRWhvMjdQT2xZV2NZR1JUVWYzbQ?oc=5",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-21T14:24:12+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Bewitched"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Bewitched’ Star Erin Murphy Reunites With ’70s & ’80s Child Stars,  Can You Name Them?"
 },
 "c1de65e3b4be": {
 "first_seen": "2026-12-21T16:19:44+00:00",
@@ -73469,6 +73513,28 @@
 ],
 "title": "Watch The Reader’s Digest Escalator Interview with Author and Actress Jennette McCurdy"
 },
+"d7418807853d": {
+"first_seen": "2026-12-21T16:33:53+00:00",
+"id": "d7418807853d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFdFNHlMbjRnOWRYb0lFNkdsRFRtZDhEWk5wNHl6LWVtUnJKTFlQSUZUVU1hSnhaNlo2dDdBUC1jZVVLWFQxeWJuSkhseDd4cTZSSTRmUlpCWU1ZRUdLU1ZLVzA3SGtPWk1mLUdyU0lLS25DZzViOW5ZbE5qdmFjUUQ2Z0s?oc=5",
+"outlet": "TV Insider",
+"people": [
+"Mario Lopez"
+],
+"published": "2026-12-21T13:47:53+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mario Lopez Proudly Cheers on His Two Sons at Wrestling Tournament"
+},
 "d748783a3722": {
 "first_seen": "2026-12-15T00:03:40+00:00",
 "id": "d748783a3722",
@@ -77192,6 +77258,28 @@
 "summary": "",
 "tags": [],
 "title": "Ricky Gervais Alley Cats"
+},
+"e3d819e8238f": {
+"first_seen": "2026-12-21T16:33:53+00:00",
+"id": "e3d819e8238f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84dmdTcUZWVkk5WkJYSWRlQ0h3dGx5Njg2TG9VN0ZieTdfdFZzdV9uNFlVcno1UkpGMlFFU1FVbjE3dDBZSVIwd1pvR2JOZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T08:54:02+00:00",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Bear"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘The Bear’ Star’s ‘Social Network’ Successor Is Officially a Streaming Hit"
 },
 "e3d92979d07a": {
 "first_seen": "2026-12-18T19:46:37+00:00",
