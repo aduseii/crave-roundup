@@ -1092,7 +1092,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 18,
+"gn_cursor": 24,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2117,6 +2117,10 @@
 "tmdbtv:joe's life": {
 "at": "2026-12-15T06:36:30+00:00",
 "u": "https://image.tmdb.org/t/p/w780/eyXlReNkIrqfqDKBWcW4sPGFveb.jpg"
+},
+"tmdbtv:kim's convenience": {
+"at": "2026-12-21T01:13:23+00:00",
+"u": "https://image.tmdb.org/t/p/w780/oh5ZkLhrrt1EmGfRZ4qqm743X6b.jpg"
 },
 "tmdbtv:king of the hill": {
 "at": "2026-12-18T19:49:35+00:00",
@@ -15126,6 +15130,28 @@
 "tags": [],
 "title": "Dario Amodei Weighs In On THAT Brutal 'SNL' Impression"
 },
+"251b4de935e9": {
+"first_seen": "2026-12-21T01:12:50+00:00",
+"id": "251b4de935e9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUVlEaXFWb3Y2Y25jdGMtX2NHSzVtUTJmUjc2S0hidFZtYjA3NUJSRkM1MkdleXJ6SExiNEpOeFhLQXg5eGo0aXZhNGhINnFibGtpR1ZUbWppS0FaLTNxSnlsZXotU3N3WnFyWFgxalpzS0c4SXo5T1NOUEZDa3BMMGZqSjc2SXM?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T04:36:17+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Kim's Convenience"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kim's Convenience (2016)"
+},
 "2539c12cb598": {
 "first_seen": "2026-12-17T10:10:47+00:00",
 "id": "2539c12cb598",
@@ -15206,7 +15232,7 @@
 "outlet": "Collider",
 "people": [],
 "published": "2026-12-20T13:20:12+00:00",
-"query": "\"Sharon Horgan\" OR \"Aisling Bea\" OR \"Dylan Moran\" OR \"Simon Pegg\" OR \"Nick Frost\" OR \"Phoebe Waller-Bridge\"",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18950,8 +18976,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T03:24:44+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -20191,8 +20217,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T15:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -22607,8 +22633,8 @@
 "Tim Allen"
 ],
 "published": "2026-12-20T19:12:00+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -31982,8 +32008,8 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -65815,7 +65841,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T15:19:53+00:00",
-"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66042,6 +66068,28 @@
 "summary": "",
 "tags": [],
 "title": "#BillieEilish shares how she knew Jimmy as a child! 🤣 #FallonFlashback"
+},
+"be4a353ca78f": {
+"first_seen": "2026-12-21T01:12:50+00:00",
+"id": "be4a353ca78f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM3BwVDhuVzIzNEl5Y1c5SmhmcjZ3V2JVVXNyUEFsdnFnYjVjaTBleUpXNnE0LThzLU9aVVVHWmFYay16alhaRnM1R1lTQlUxM3l0aEdSWmUtQm9FeG5PcmNWenE0UWljOXF5NlFBX3ZrcWt3VC1fSDAtVDFDbjc5Ym5Nc0hkZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T15:13:12+00:00",
+"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Mindy Project"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Mindy Project (2012)"
 },
 "be686df8b501": {
 "first_seen": "2026-12-15T15:33:47+00:00",
@@ -67035,7 +67083,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T08:16:01+00:00",
-"query": "\"Ayo Edebiri\" OR \"Jeremy Allen White\" OR \"Sean Hayes\" OR \"Debra Messing\" OR \"Eric McCormack\" OR \"Megan Mullally\"",
+"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -72402,8 +72450,8 @@
 "outlet": "Entertainment Weekly",
 "people": [],
 "published": "2026-12-20T14:01:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -79300,7 +79348,7 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T13:05:31+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query": "\"Girl Meets World\" OR \"Sabrina the Teenage Witch\" OR \"Step by Step\" OR \"Perfect Strangers\" OR \"Diff'rent Strokes\" OR \"The Jeffersons\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
