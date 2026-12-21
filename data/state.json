@@ -1042,7 +1042,7 @@
 "time": "2026-12-21T06:54:27+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 36,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2159,6 +2159,10 @@
 "tmdbtv:rab c. nesbitt": {
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/6s9dY6tDrXvJc7AY3qUpq3ZeLQl.jpg"
+},
+"tmdbtv:raising hope": {
+"at": "2026-12-21T16:40:32+00:00",
+"u": "https://image.tmdb.org/t/p/w780/45hDcAQdlNxHLPX07ZMC33ISfXq.jpg"
 },
 "tmdbtv:rick and morty": {
 "at": "2026-12-15T17:00:52+00:00",
@@ -10976,6 +10980,28 @@
 "tags": [],
 "title": "Jake Reiner Slams Rumor Rob Reiner, Nick Reiner Fought at Conan O’Brien Party Before Murders"
 },
+"1993b4c43bfd": {
+"first_seen": "2026-12-21T16:39:17+00:00",
+"id": "1993b4c43bfd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYjFOYUdVM1BucDZDMEZaazBRUUpLbS1fazE4RXU5UG10akp3ZUJiYjFpdXprQUtDMW1mdXFxZDhvaTNjVUhaR1EtMFJmb0pOUzY2dkJLMHlBUnhlN2N1THgyMkVDTXRrWFJmc2RRQ0ZTS2ZTY05QcmpMcnhoZnU2S3RrR2tRUQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T18:05:25+00:00",
+"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Raising Hope"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Raising Hope (2010)"
+},
 "19a625fec758": {
 "first_seen": "2026-12-17T13:25:44+00:00",
 "id": "19a625fec758",
@@ -11303,8 +11329,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:50:10+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -17187,7 +17213,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": true,
-"summary": "EXCLUSIVE: Since announcing a break from acting last summer, Oppenheimer and Supergirl actor David Krumholtz has seemingly never been busier. Horror The Gloaming is one of a handful of projects the actor has in production, alongside high-profile pics like Martha & Muhammad, Lizard Music, and series...",
+"summary": "EXCLUSIVE: Since announcing a break from acting over the summer, Oppenheimer and Supergirl actor David Krumholtz has seemingly never been busier. Horror The Gloaming is one of a handful of projects the actor has in production, alongside high-profile pics like Martha & Muhammad, Lizard Music, and...",
 "tags": [],
 "title": "David Krumholtz & James Frain Wrap Horror ‘The Gloaming’; Hank Azaria Exec-Producing"
 },
@@ -27607,28 +27633,6 @@
 "Interview"
 ],
 "title": "Why Sylvester Stallone Says His Career Is Just Now Peaking at 80 (Exclusive)"
-},
-"4caac281bf60": {
-"first_seen": "2026-12-14T16:37:54+00:00",
-"id": "4caac281bf60",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnBHYVNEbnQzYWZHa2JXOU44d0dBX0JhaVUyZExUOUtVdzlxRnYzNGNLblROYWpGakZURVB6eW1EVFZXVHZsczd3bnV4WkQxTzVlZUdFX05qZC1rMEhVa3NTRGZEMk05LTFaRGVxZGtYWXpNbFpmSEN6b3d5VmVRVHhCRldMT0ZTemlMdzd3dlRoN2drTWxibnVPbGozaVV1dHRJVERWUFpySERW?oc=5",
-"outlet": "E! News",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-14T23:42:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Camille Grammer Defends Ex Kelsey Grammer From Rumors He Caused Tension on Avengers: Doomsday Set"
 },
 "4cac358ea710": {
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -38558,8 +38562,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T21:00:40+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -42058,7 +42062,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T17:17:21+00:00",
-"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query": "\"Happy Endings\" OR \"Cougar Town\" OR \"My Name Is Earl\" OR \"Raising Hope\" OR \"The Mick\" OR \"AP Bio\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -47019,28 +47023,6 @@
 "tags": [],
 "title": "Jimmy Kimmel reacts to Trump and the new Epstein bill deadline"
 },
-"86b067e1c756": {
-"first_seen": "2026-12-14T16:37:54+00:00",
-"id": "86b067e1c756",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LTjkyeXhENHlyT2Vwa2RQeXpoS2oweTNrV05KX0RiWjdkMmE2MjhOUmVCSWh1aEx2YzYxUS1zRGJfMHF1OUx0aXhzLVRnd3g1YzVwamg0d2xpaFBEXy1CWnBKMzZyWTYwamFDTVEtOUFOWkdLTHNGMGtCWHdMVE0?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-14T15:03:26+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kelsey Grammer’s Ex-Wife’s Defense Comes With Several Personal Digs"
-},
 "86b87b8751e7": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-14T17:30:16+00:00",
@@ -48013,28 +47995,6 @@
 "tags": [],
 "title": "Jean Smart Shares Sweet Memories Working with ‘Angel’ Dolly Parton on Designing Women"
 },
-"8a430b201589": {
-"first_seen": "2026-12-14T16:37:54+00:00",
-"id": "8a430b201589",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMG9rZXhQQ09TUkRNZzlUNjkweW5yMG1IY2NrU0J4R2tXUjI4VVpwdGVubnM5YXRoMldUYWpPaGJhdDdwMlpGY2FEUFBiOW10dUk2QWdEamx0YzhjSElCRzBET3cxNUdXU3RzOE9oZFc2NVhRU2NoRVZfaldaU09LaHBNT3JEdmFnWnh3RFVuVk5KVzBtSGsxWEQ0c24wQnl6c0NrX05nMERFbVU?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-13T20:24:02+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor"
-},
 "8a43f57725c3": {
 "first_seen": "2026-12-16T23:04:15+00:00",
 "id": "8a43f57725c3",
@@ -48683,28 +48643,6 @@
 "summary": "",
 "tags": [],
 "title": "Sabrina Carpenter Embraces a Retro Louboutin Silhouette for Taylor Swift’s Birthday"
-},
-"8c28cc07f852": {
-"first_seen": "2026-12-14T16:37:54+00:00",
-"id": "8c28cc07f852",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZTBEbHZSdXRaQk1sR04wWTBoRmFZN0NDTGF4NU9yRWVBMW5wbGwzb1dLVTEtNlNSUmlMNDU2emZOWmNZeTlBcWI4a0pjdUVPSTRzVWFZTXd3T3dpYXBBTF9ld3htbHZZZTlCNHpvVl92WVJXZ0t3Ulg0djBUOHIxQg?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Sofia Vergara"
-],
-"published": "2026-12-14T12:08:31+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Sofia Vergara’s Plunging Lace Top Literally Hangs by Just 2 Strings"
 },
 "8c315fd0ab73": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -54922,8 +54860,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-20T21:34:57+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58856,8 +58794,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:04:41+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -63071,8 +63009,8 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-20T21:12:00+00:00",
-"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -68358,28 +68296,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel Spots New Signs of Marital Strain Between Trump & Melania"
-},
-"c6ed795dfae1": {
-"first_seen": "2026-12-14T16:37:54+00:00",
-"id": "c6ed795dfae1",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TS3I3MHBjVUs2YmMzOWtUekc4VDRudS1pNHVGNDlYQV8tLTdNVkt1WlFLbTNCY3RtS0F5OTREWEhNZEJGcDZ6UnhOaVBUeHNBT0VzNWhfMDR0Z1VZSkdCVW1Ka1JuUQ?oc=5",
-"outlet": "IMDb",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-14T15:45:48+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kelsey Grammer’s Ex-Wife Defends Him Against ‘Avengers: Doomsday’ Co-Stars’ Shade: ‘Is He Tone-Deaf? Absolutely’"
 },
 "c714a8669f8e": {
 "first_seen": "2026-12-18T02:24:22+00:00",
@@ -80516,8 +80432,8 @@
 "outlet": "Vulture",
 "people": [],
 "published": "2026-12-20T18:43:32+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
