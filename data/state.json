@@ -66,7 +66,6 @@
 "c558642549c5": "2026-12-18T21:20:02+00:00",
 "c569e6fc3a50": "2026-12-18T19:49:32+00:00",
 "c9741282e107": "2026-12-16T10:09:59+00:00",
-"caf5fe6ca977": "2026-12-14T00:01:56+00:00",
 "ccb319cddb11": "2026-12-19T23:38:11+00:00",
 "cfb6321a34d4": "2026-12-18T19:49:32+00:00",
 "d19ddab17711": "2026-12-16T20:14:22+00:00",
@@ -517,12 +516,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "All the texts Carmy has sent Mikey since he passed away in 'The Bear' have been revealed. (via Mashable)"
-},
-"caf5fe6ca977": {
-"at": "2026-12-14T00:02:42+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "Dick Van Dyke's classic 1960s sitcom received an animated spin-off nearly 40 years later. (via TVLine)"
 },
 "cf19d54a03aa": {
 "at": "2026-12-16T17:39:11+00:00",
@@ -1099,7 +1092,7 @@
 "time": "2026-12-20T18:49:51+00:00"
 }
 ],
-"gn_cursor": 90,
+"gn_cursor": 96,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1352,10 +1345,6 @@
 "tmdbperson:christina applegate": {
 "at": "2026-12-14T11:46:08+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ncWS3iguCMCQ53ewacGpMGA6MHv.jpg"
-},
-"tmdbperson:conan o'brien": {
-"at": "2026-12-14T00:21:24+00:00",
-"u": "https://image.tmdb.org/t/p/w300/deRbViPut0t80miscBpP2DhBJU5.jpg"
 },
 "tmdbperson:courteney cox": {
 "at": "2026-12-14T11:36:05+00:00",
@@ -1864,6 +1853,10 @@
 "tmdbperson:william jackson harper": {
 "at": "2026-12-18T15:25:15+00:00",
 "u": "https://image.tmdb.org/t/p/w300/5Oy037YttIweiqNGaErkalNmH0G.jpg"
+},
+"tmdbperson:zach braff": {
+"at": "2026-12-21T00:57:41+00:00",
+"u": "https://image.tmdb.org/t/p/w300/koIHwqE6hWIXuOIDHNADwSuGq6N.jpg"
 },
 "tmdbperson:zendaya": {
 "at": "2026-12-17T08:06:12+00:00",
@@ -6209,28 +6202,6 @@
 "tags": [],
 "title": "Chris Pratt’s Very Fun New Action Movie Is Officially Global Streaming Hit"
 },
-"0b5a0c2f135c": {
-"first_seen": "2026-12-13T23:44:09+00:00",
-"id": "0b5a0c2f135c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNGk4cGRvdmVDMUFUUkZpLVhWNkw5dklBVUFORTJPTFIzSjU1RVVuV0tYYzR3Q3hiN28xWlhUbktZUlA3dnVNbm9WSzNoLWRhRFJHWm5WYl9KcFJIS2UxcjFQQW1ZWG45NnBlTS1lWVE1R0UtUF9SbVZqQ3BnT2pHdGR0M2hHdTAyTEttWmVOWmp0RWJka1pFQ2JMbmdnQktyb0pWN1lxcHRZa2xGY2c?oc=5",
-"outlet": "Forbes",
-"people": [],
-"published": "2026-12-13T23:00:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "When Do New Episodes Of ‘Only Murders In The Building’ Season 6 Come Out On Hulu?"
-},
 "0b5a857afa35": {
 "first_seen": "2026-12-15T20:08:09+00:00",
 "id": "0b5a857afa35",
@@ -7012,6 +6983,28 @@
 "Interview"
 ],
 "title": "Mindy Kaling Says She’s ‘Really Excited’ to Return to Acting After a ‘Long Time’ for Running Point (Exclusive)"
+},
+"0d87eaa2a051": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "0d87eaa2a051",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LbW1RNGpueDE2UzY3RlBHbTZscktJUWc2MzNvU3NIdi1MVHZ6TE9nWF9RbVA3TEhhMmJRcGw3OS1YOS1JWklQOW14NUNXT2xrZUR5MG1jOHdSRzlsQlNMUklSSGZteXAxcndDeDBkU3NROUhv?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zach Braff"
+],
+"published": "2026-12-20T14:24:51+00:00",
+"query": "\"Maggie Lawson\" OR \"James Roday Rodriguez\" OR \"Dulé Hill\" OR \"Zach Braff\" OR \"Donald Faison\" OR \"Sarah Chalke\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Zach Braff"
 },
 "0d94f9807544": {
 "first_seen": "2026-12-17T01:35:29+00:00",
@@ -11168,27 +11161,6 @@
 ],
 "title": "Zendaya, 30, Says Playing a Mom to Teenagers in ‘Dune’ Wasn’t Awkward Because She ‘Definitely’ Felt a ‘Decade Older Than Them’"
 },
-"1949b66a6f85": {
-"first_seen": "2026-12-13T22:34:35+00:00",
-"id": "1949b66a6f85",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2307860080.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/hilary-duff-supergoop-tinted-sunscreen/",
-"outlet": "Us Weekly",
-"people": [
-"Hilary Duff"
-],
-"published": "2026-12-13T16:30:49+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "We may be approaching the dead of winter, but it’s as important as ever to wear sunscreen. The sun doesn’t fully disappear this time of year! The key to remembering to slather it on every day is finding a formula that’s actually enjoyable to use, like Hilary Duff’s favorite: Supergoop!",
-"tags": [],
-"title": "Hilary Duff and 11,000+ Amazon Shoppers Swear by This Tinted Moisturizer"
-},
 "194ea597a15c": {
 "first_seen": "2026-12-14T22:51:30+00:00",
 "id": "194ea597a15c",
@@ -12628,27 +12600,6 @@
 "tags": [],
 "title": "Timothée Chalamet drops F-bomb on ‘SNL’ with ominous AI warning: ‘We don’t all want to f–king die’"
 },
-"1d4c34cb8d45": {
-"first_seen": "2026-12-14T00:04:49+00:00",
-"id": "1d4c34cb8d45",
-"image": "https://www.tvline.com/img/gallery/dick-van-dykes-classic-60s-sitcom-got-an-animated-spin-off-nearly-40-years-later/l-intro-1797006903.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2343560/dick-van-dyke-60s-sitcom-animated-spin-off-the-alan-brady-show/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-13T23:52:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "How do you follow up a classic sitcom like The Dick Van Dyke Show? Apparently, with a CGI fever dream sourced straight from the depths of hell.",
-"tags": [
-"Revival"
-],
-"title": "Dick Van Dyke's Classic '60s Sitcom Got An Animated Spin-Off Nearly 40 Years Later"
-},
 "1d54ab3ad53f": {
 "first_seen": "2026-12-15T18:03:02+00:00",
 "id": "1d54ab3ad53f",
@@ -12983,28 +12934,6 @@
 "summary": "",
 "tags": [],
 "title": "The ‘Fresh Prince of Bel-Air’ Mansion Isn’t Actually in Bel-Air, and Will Smith Once Rented It Out for Just $30 a Night"
-},
-"1e440bbe7075": {
-"first_seen": "2026-12-13T22:58:50+00:00",
-"id": "1e440bbe7075",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNS1GOGVnaGtKY1lZckQ3OUcwR09Ta0RPbkdyc3M2akF1d0E0bktrdEVXVEVLRTlZOXJiZmRGSE1tZ3ZxdlNCbkE3U0F5Y2o1cHRRdW45MkJsZGh1ME5JeTlwMUI3NDZFRlZ1b0NfNFRHbmtvb0VVZ3ozNnZvZEExOEZQdi1sTVJYVkNGNGZONXVlVVhWRnNlZlk1cG05X0dmbC1B?oc=5",
-"outlet": "Yahoo",
-"people": [],
-"published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Robert De Niro Critiques Trump on SNL: 'Trump is Destroying This Country!'"
 },
 "1e4a69b0a010": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -14017,28 +13946,6 @@
 "summary": "The Oscar winner explained on Emma Grede's podcast how she's forever changed by the 26-year-old's tragic death.",
 "tags": [],
 "title": "Regina King shares rare insight into grief over son Ian’s death by suicide 5 years later: ‘I’m not who I was’"
-},
-"209849dc8254": {
-"first_seen": "2026-12-13T22:47:37+00:00",
-"id": "209849dc8254",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkcjh6Q0FwV3RiMkt2aW5PRGZWS1d4bko2RnY0dWlidWN1Y2ZsenpZaDg3N1l1ZklMaWpxcExnUUJzMTN4YmxNbG14emN1bzBjQVhnTnE5aEtXcGxhaFRlOC1rME00UQ?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-13T21:55:13+00:00",
-"query": "sitcom",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Young Sheldon"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘Young Sheldon’ Star Annie Potts Clarifies Her Criticism of the Show’s Finale: ‘If I Was In the Writers’ Room, I Wouldn’t Have Gone With That’"
 },
 "20a81dd27e7d": {
 "channel_kind": "talk",
@@ -16229,27 +16136,6 @@
 "summary": "Hulu Fred Armisen is joining the Hulu show for its second season.",
 "tags": [],
 "title": "‘Deli Boys’ Season 2: Everything To Know About The Beloved Hulu Comedy’s Return"
-},
-"28cb9d1e2bc0": {
-"first_seen": "2026-12-14T00:15:52+00:00",
-"id": "28cb9d1e2bc0",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jimmy-Fallon-and-Justin-Timberlake-GettyImages-177696959.jpg?crop=0px%2C152px%2C1331px%2C753px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/entertainment/news/jimmy-fallon-reacts-to-bff-justin-timberlakes-docuseries/",
-"outlet": "Us Weekly",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-13T18:09:38+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jimmy Fallon and Justin Timberlake have been close friends for years, so it’s no surprise that the talk show host has already watched the musician’s eponymous docuseries. “It’s unbelievable.",
-"tags": [],
-"title": "Jimmy Fallon Shares His Candid Reaction to Justin Timberlake's 'Raw' Doc"
 },
 "28d928480ebc": {
 "channel_kind": "outlet",
@@ -18518,28 +18404,6 @@
 "summary": "Despite its massive place in TV history, The Andy Griffith Show only exists because the iconic sitcom's star didn't want to bomb on Broadway.",
 "tags": [],
 "title": "The Andy Griffith Show Was Created Because Of A Failing Western Musical"
-},
-"311924d8c9c0": {
-"first_seen": "2026-12-13T22:58:50+00:00",
-"id": "311924d8c9c0",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdkt6QVI2MTZMYXJnVF8wM185aWt0Y0tEVVVWYkl3cUJlU1VpNGY5LU03QW1ZZVBrTUZyWnEyanozblVtYWhlaTVvQmk1aDVIRGtidTM0LWdSV242MDBRVUZWbG9qVV9fNEU1ZEF1SDNub1dacEpmZURlSmFFNDhSTXp2bVBtZw?oc=5",
-"outlet": "AOL.com",
-"people": [],
-"published": "2026-12-13T22:00:39+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Mick Jagger Plays Jesus' Grandmother Alongside Robert De Niro in Surprise 'SNL' Appearance"
 },
 "312cc22dc227": {
 "first_seen": "2026-12-14T15:48:56+00:00",
@@ -31996,8 +31860,8 @@
 "Caroline Rhea"
 ],
 "published": "2026-12-20T12:52:00+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -32009,30 +31873,6 @@
 "summary": "",
 "tags": [],
 "title": "Sabrina The Teenage Witch Star Caroline Rhea Hated One Of The Sitcom's Romantic Storylines"
-},
-"586e12e51d79": {
-"first_seen": "2026-12-13T23:38:58+00:00",
-"id": "586e12e51d79",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMEJpQllGY0ZhOFAtUkxPMnBBdTFFejRsMXk3U1o0dnI0Y3JNWXQ4aV9uaUtlV1NFb2Q5Z1MtMkgzWi1pV3drMVdSZ0VoSFJZR0dsYkZGaWktZGZmRUZJYTROM3FhREtPMURJRzhDaS1WaFQxOWg5NGFYeGc3WDFCMXhCMFNvZGJTM0FmWDlHSzY3Slk?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-13T22:55:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Kelsey Grammer’s ex-wife addresses those ‘Doomsday’ rumors: ‘Is he tone-deaf? Absolutely’"
 },
 "587cbb3ddfc6": {
 "first_seen": "2026-12-14T04:13:17+00:00",
@@ -36482,26 +36322,6 @@
 "summary": "Guaplord and $mokecheddathatassgetta are back for another memorable Xan Mob track. Timothée Chalamet and Pete Davidson reunited on Saturday Night Live to perform another unforgettable rap number.",
 "tags": [],
 "title": "‘SNL’: Timothée Chalamet Reunites With Pete Davidson for New Rap Number"
-},
-"65ca5ac6008f": {
-"first_seen": "2026-12-13T23:36:22+00:00",
-"id": "65ca5ac6008f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMzFGckhid0otUTVtcldfYlp0cUtCaWhIcUxjOHRZODY5eHFjMGlLbTExZU8yZnoxb3dBNERxbm1vWV9lc2E4ZVJXLTFmbFVTVjZmSnZfWUJORWVyaG51ekFmVjJDZVBqRUNRRVBGVmZBeUZyMmw0TlR3alVpWlJaTkl0aGlzMEhXWlMxR0J3Q3NoUUJYYzJqNTdOa2FvM2RhS3BhS0lYNnpIV3FyVU1KMkJWWGgybGJQajhSbXlpbnZQdlFXWVkzWmptWUo?oc=5",
-"outlet": "Parade Magazine",
-"people": [],
-"published": "2026-12-13T23:08:24+00:00",
-"query": "sitcom",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "'Adults’ Showrunners Tease Return to Older-Sitcom Style in Longer Third Season: More Holiday Episodes, More Filler"
 },
 "65cfc39e8ed0": {
 "first_seen": "2026-12-15T17:15:44+00:00",
@@ -42232,28 +42052,6 @@
 "tags": [],
 "title": "Jimmy Kimmel’s future at ABC decided months after Trump-linked suspension put show in doubt"
 },
-"771bc6463b9e": {
-"first_seen": "2026-12-13T22:30:53+00:00",
-"id": "771bc6463b9e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbkpiSnh1YURUWWxzdGhoUjE4MU95bS1NUTlnY1dUQ0JqdUx5UURhTjFST1dIMEpqV04xZXExdjQzZHdpMVZ2aEUycjdDXzJtbkNYajB5R0gxZDhWSnFTNC12bGoyYkdBMG93VlFYY3pNZkx5cUtrWnZxSFZaWEc2MVptZTBna1hPTG5JRVpFVmhLUFlnLXFMNVZ3LVl4ajRKcmc?oc=5",
-"outlet": "Deadline",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-13T22:25:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More"
-},
 "7747f2ea667a": {
 "first_seen": "2026-12-15T14:53:31+00:00",
 "id": "7747f2ea667a",
@@ -42548,6 +42346,28 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon Skewers Trump With Perfectly Timed Joke After Epstein Files Veto"
+},
+"78627bafcb8d": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "78627bafcb8d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKM0E0NllZdEZwNFdNTUpCT1UzdnhYTWd4UmVJX2djbXpsZGJzbGFlNF9FZWRLSEdvRWluZmFPUHlWb2hhUC1yNUxjRFg4bFhiQ0dwcEZxUzBieFNmOG5XX3pMRHBaNElqOUhiNjhzM3JHV1E?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T17:17:21+00:00",
+"query": "\"John C. McGinley\" OR \"Judy Reyes\" OR \"Neil Flynn\" OR \"Christa Miller\" OR \"Bill Lawrence\" OR \"Jason Mantzoukas\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Cougar Town"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Cougar Town (2009)"
 },
 "786b5e6ef8fe": {
 "first_seen": "2026-12-20T18:49:51+00:00",
@@ -46313,6 +46133,30 @@
 "tags": [],
 "title": "Aura farming before it was a thing. #NotAnotherTeenMovie #ChrisEvans #PrimeVideo"
 },
+"842920eb358b": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "842920eb358b",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWxybzNNa2xZbGt1YnViR2VRQi1EczZOOTNuTWlpOUdPV09JREFseVJGS2hXOXNrUHc1SHpGSkdrV1BNbFJ1UjB2Ujh0VTFFeFd4NVNybzdrTmI4YkZTNkdyYzBad0lxNHliWTFfVGNxRk1nc2FDQmxwREpyenBnTmkxV0IwaGFNNzRxWVdDYnA1QlpHTVNSeHVXSEhDM1JNQm4tUVRVQQ?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-21T00:19:00+00:00",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’"
+},
 "8430eb61004f": {
 "first_seen": "2026-12-14T15:43:39+00:00",
 "id": "8430eb61004f",
@@ -47383,28 +47227,6 @@
 "tags": [],
 "title": "Which TV Shows Had the Most Shocking Recastings in 2026?"
 },
-"8687f0deeaed": {
-"first_seen": "2026-12-13T23:57:48+00:00",
-"id": "8687f0deeaed",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkpoekJ6MW9BaUprTS04NWU3ZHVhN3RncllQOWVZRG5YWTlnMDJfSWNNSy11YnAxczk5RGdITmYyN1JHa2NOcnJFTnp2czc2YUhpc0pJSnlscHVHOEpCNThzRFF0dFJuWnBFTmR3UkdSdGJFS2NmWm1jd1ZxWUQxMmVmWHpYV2dsbDFhVHlkS1h2V1NyX3pVdA?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Hilary Duff"
-],
-"published": "2026-12-13T16:30:49+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Hilary Duff and 11,000+ Amazon Shoppers Swear by This Tinted Moisturizer That Gives a ‘Healthy, Radiant Glow’"
-},
 "868e0ef9c7d7": {
 "first_seen": "2026-12-16T17:10:11+00:00",
 "id": "868e0ef9c7d7",
@@ -47556,28 +47378,6 @@
 "summary": "",
 "tags": [],
 "title": "guaranteed to melt in your mouth"
-},
-"86fd00efc77d": {
-"first_seen": "2026-12-13T22:50:15+00:00",
-"id": "86fd00efc77d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPX3VCV3ZxcEttNTFKT1VfQlQxcFNrTmN4WFk2OEs4M3dpLXc2R1Bkdzd3ck1wUG10dXFsZXI3QkNBMTFmLW8zR2Zzc0lJeHFGUE1TMDlhT1NTVG9zZTBkcw?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-13T13:04:04+00:00",
-"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"How I Met Your Mother"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "How I Met Your Mother (2005)"
 },
 "871b1d12c186": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -48801,26 +48601,6 @@
 "summary": "",
 "tags": [],
 "title": "Johnny Galecki (tie) - 2015-08-15 - The Highest-Paid TV Actors Of 2014"
-},
-"8ba360cf4d66": {
-"first_seen": "2026-12-14T00:25:55+00:00",
-"id": "8ba360cf4d66",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2lpQU9pZlZwNlY1SC14YjFYWFBiajU5c292R1N0OFg4ak1hS1VBa2FQOGFjcEdhMHliU21aM2pDa2dqWVZRU3EteWQ1S2VUbEVfT1g5OTNJSmY5SUF2UzA3WW5mMlgtVHVYNHEtVDgtWEJnOXRPTFllejNmenp2SlVCVG5OUQ?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-13T16:35:23+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Emmys 2026,  Outstanding Lead Actress in a Comedy Series"
 },
 "8bb2a125702d": {
 "first_seen": "2026-12-14T19:55:33+00:00",
@@ -50858,27 +50638,6 @@
 "Interview"
 ],
 "title": "Mindy Kaling Reveals the Biggest Reason She Started Taking GLP-1 Medication"
-},
-"915d51ac2ca6": {
-"first_seen": "2026-12-13T22:25:43+00:00",
-"id": "915d51ac2ca6",
-"image": "https://deadline.com/wp-content/uploads/2026/12/TSDSIMI_EC034.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/lee-majors-tributes-william-shatner-rob-lowe-bruce-campbell-1237249235/",
-"outlet": "Deadline TV",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-13T22:25:45+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Following news of Lee Majors death, Hollywood is mourning the death of the Six Million Dollar Man star. On Sunday, after Majors died at age 87, William Shatner, Rob Lowe, Bruce Campbell and more were among those who paid tribute to the “good man and true professional” on social media.",
-"tags": [],
-"title": "Lee Majors Tributes: William Shatner, Rob Lowe, Bruce Campbell & More Remember The “Legend” As “A Good Man And A True Professional”"
 },
 "915dbca988d2": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -55165,6 +54924,29 @@
 "tags": [],
 "title": "Disney's ABC extends Jimmy Kimmel's late-night run through May 2028"
 },
+"9cc798fceef3": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "9cc798fceef3",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/julieexclusiveleahremini.png?crop=0px%2C18px%2C2000px%2C1130px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/celebrity-news/news/what-julie-chen-moonves-told-leah-remini-about-joining-rhobh/",
+"outlet": "Us Weekly",
+"people": [],
+"published": "2026-12-20T17:54:05+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The King of Queens"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Julie Chen Moonves is pulling back the curtain and revealing the honest conversation she had with Leah Remini before The King of Queens actress decided to join the Bravo universe.",
+"tags": [
+"Interview"
+],
+"title": "Julie Chen Moonves Reveals What She Told Leah Remini About Joining 'RHOBH'"
+},
 "9ccd60341f96": {
 "first_seen": "2026-12-19T02:23:38+00:00",
 "id": "9ccd60341f96",
@@ -55428,6 +55210,31 @@
 "tags": [],
 "title": "Memorable supporting characters-TV sitcoms"
 },
+"9d8cff54e0df": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "9d8cff54e0df",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85bXJQR0NXSENDYXUtaVIybGVyRzJUbjRZRi1KY05pLUdHMFNhNmI3bi1PZmlySHBLLXdOMTU4VEhESWpuYUFVeXkxU3BXYXdpZW9pZjh6TlN1M0o0UzhUdUp2ZzJvams?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-20T21:34:57+00:00",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Simpsons"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer",
+"Interview"
+],
+"title": "‘The Simpsons Movie 2’ Trailer Parodies ‘Avengers: Doomsday’ With Homer as Captain America, Reveals Title ‘The Simpsons vs. The Future’"
+},
 "9dc1df4b8619": {
 "first_seen": "2026-12-14T11:01:37+00:00",
 "id": "9dc1df4b8619",
@@ -55526,28 +55333,6 @@
 "Interview"
 ],
 "title": "Queen Latifah talks ‘You Can Go Home Again’ and hip-hop’s impact"
-},
-"9de24def6728": {
-"first_seen": "2026-12-13T22:30:53+00:00",
-"id": "9de24def6728",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbmtOaFo4Q2NVaTZIb3N4XzFQb1NqSnplNkhHbm9vNWRNVFloNENIcjY3bWNUTndsSDFpOU9yNFlBTjFxQlpYY1liZEtnTEZ0VkxoYXgyb00tOWctSkNOLXh5T3V5R2hjWGRsODFEOVFMX3pVaHJoWUVqWlJrelNMZGNRUmlUV0kwRG12NjhBdV9CV1lwZ3dNaW5DMDlPRjZaT3NTc0VXTFJFc2hfS0FPNmM3NWppOE44aXc?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Chris Pratt"
-],
-"published": "2026-12-13T22:15:31+00:00",
-"query": "\"Chris Pratt\" OR \"Ben Schwartz\" OR \"Jim O'Heir\" OR \"Melissa Fumero\" OR \"Andre Braugher\" OR \"Joe Lo Truglio\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Katherine Schwarzenegger Wears Mom Maria Shriver's 27-Year-Old Dress to NBC Event With Chris Pratt"
 },
 "9de37bb7431d": {
 "channel_kind": "streamer",
@@ -63904,30 +63689,6 @@
 "tags": [],
 "title": "‘Avengers: Doomsday’ Cast Takes Over ‘Jimmy Kimmel Live’ This Week: Full Celebrity Guest Schedule Revealed"
 },
-"b7fc91fe86bb": {
-"first_seen": "2026-12-14T00:36:14+00:00",
-"id": "b7fc91fe86bb",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbjVDWTVJVEw1UkU2d3NQTUVNclBlc0VsZzBzMnZVMnZHUFZtbmdkWnpqd2lkdUUtekdtUHdHUnhZTFUtakRab3hSc050dVUwdExDOVBwdHVCZ3gzS3o0c0dSbS1GV1dnajhVUDg1UEdOd0hhSmZpQldXMTNPZkp6eHpOdVh1aFpUU0Fab2RBN2NLWFRJSnZLZjJyQUhzUQ?oc=5",
-"outlet": "Billboard",
-"people": [],
-"published": "2026-12-13T20:44:40+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Upcoming"
-],
-"title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’"
-},
 "b8063d90a758": {
 "first_seen": "2026-12-16T03:00:18+00:00",
 "id": "b8063d90a758",
@@ -64490,28 +64251,6 @@
 "summary": "",
 "tags": [],
 "title": "Michael Che's SNL Joke About Netanyahu Earns Cheers from Live Audience"
-},
-"ba0a57e1ef08": {
-"first_seen": "2026-12-13T23:19:48+00:00",
-"id": "ba0a57e1ef08",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5raEtEZjFQTmRfamx6RkdMUGVqeC1NMHVVaC1YUExKV1VCeTYyMXY0NTR4WHFNZDRnZ3A4UU1PbExnaFpYLVVDanNJLW9kZw?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-13T07:14:53+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘SNL’ Weekend Update Rips Into Former Israel Pm Benjamin Netanyahu"
 },
 "ba22f6408c69": {
 "first_seen": "2026-12-18T13:33:50+00:00",
@@ -69209,6 +68948,29 @@
 "tags": [],
 "title": "Jimmy Kimmel Shares FCC Chair’s ‘Biggest Mistake’ In Battle Over Charlie Kirk Comments"
 },
+"c76a34fb3e8e": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "c76a34fb3e8e",
+"image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1386337945.jpg",
+"kind": "article",
+"link": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-21T00:19:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "Annie Potts, who starred as Connie “Meemaw” Tucker on “Young Sheldon,” recently spoke with Entertainment Weekly about Hollywood’s production exodus and how it’s been affecting not only her but also her colleagues from the sitcom since its finale aired in 2024.",
+"tags": [
+"Interview"
+],
+"title": "‘Young Sheldon’ Workers Are ‘Driving Ubers’ and ‘Losing Their Insurance’ Because of Hollywood’s Production Exodus, Says Annie Potts: ‘It’s Just Got to Change’"
+},
 "c793e1ce8a43": {
 "first_seen": "2026-12-20T14:40:14+00:00",
 "id": "c793e1ce8a43",
@@ -70355,28 +70117,6 @@
 "tags": [],
 "title": "Chris Pratt’s Very Fun New Action Movie Is Officially Global Streaming Hit"
 },
-"caf5fe6ca977": {
-"first_seen": "2026-12-14T00:00:19+00:00",
-"id": "caf5fe6ca977",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSV9KN3NJZkxCYm5ITWc5WEVhN09IWWxVTzFFX2thVzIwQjJfTUlTOEozOHl5VEM5RUZaV3NNcV9TNms5NThIWEpjVjRWYy1xcmkzQWVlcVJ6QnNlOU00VU1iQ1Z2ZWdZWUpLZHBkOXdiUkxJM2ktdy1lUmVmT2lDYzhMbGZ5TE1DamM3UGp2WFM5RHdXbEQtbXJn?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-13T23:52:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Revival"
-],
-"title": "Dick Van Dyke's Classic '60s Sitcom Got An Animated Spin-Off Nearly 40 Years Later"
-},
 "cb24308d33ae": {
 "first_seen": "2026-12-14T10:40:23+00:00",
 "id": "cb24308d33ae",
@@ -70711,6 +70451,28 @@
 "Upcoming"
 ],
 "title": "The BBC’s New ‘Shrinking’ Replacement Officially Sets 2027 Release Date"
+},
+"cbf4fa6e2f2a": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "cbf4fa6e2f2a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VVWRhRWNQZGppcERxbnBTbHVhRFdCaEdwSW83aTBfTi1EY3lqbHNhdDlKakE1elljSWhvZ09LUlhScnZBOUJFVC1sUDZ1WkpjRkVTM212Vkg5MlU5aGlmX2k4U2JoQ2M?oc=5",
+"outlet": "IMDb",
+"people": [
+"Zach Braff"
+],
+"published": "2026-12-20T21:17:20+00:00",
+"query": "\"Maggie Lawson\" OR \"James Roday Rodriguez\" OR \"Dulé Hill\" OR \"Zach Braff\" OR \"Donald Faison\" OR \"Sarah Chalke\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "David Oyelowo, Sandra Bullock, Mike Myers, Zach Braff & More Remember Michael Caine: “We’ve Lost A True Legend”"
 },
 "cc13dd8adfd2": {
 "first_seen": "2026-12-17T11:43:15+00:00",
@@ -72152,52 +71914,6 @@
 "summary": "",
 "tags": [],
 "title": "‘The Studio,’ ‘The Simpsons’ First Events Announced for PaleyFest LA 2027"
-},
-"cfa407357e7c": {
-"first_seen": "2026-12-14T00:20:55+00:00",
-"id": "cfa407357e7c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY3BjeEpiNS1Pb1FfeEFwanhlVXpOb0pGTlJTT1dpdExjcE5qaThXY2ZaVC1BSnpNSFNSd2NHYmtHcy0yRl9BdnU1TV9FaFA0OWlUOHhhOXY3M0p6VDFYTFg3dXFadUExVWZVSDU0T2Z4X0xxZDNxcnMzdWhtVXRrRXNUR192ZnFPLTdhWFpDV0tzc0JLSEE?oc=5",
-"outlet": "TMZ",
-"people": [
-"Conan O'Brien"
-],
-"published": "2026-12-13T23:55:49+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Rob & Michele Reiner's Son Jake Says Nick Didn't Fight With Dad at Conan O'Brien Party"
-},
-"cfae0f7c5abc": {
-"first_seen": "2026-12-14T00:36:14+00:00",
-"id": "cfae0f7c5abc",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjRqdHF2SmRTZU41TnYyX2FCMFBqbkk5U3E3RG9mUXotNHdCQ0JZZWYzcU9EUzEtTEpTMkc2QWN4UTMwY0RUazQ0d1FueWlEVjhlZDNUUFd0R0g4ZHlLWDhZcjRTbV95ZnBHOWpiUWYzdlRGZzVidWdvRDVlVUFjMHROQ0cwR2Rhc05CUFh6akpkMF9K?oc=5",
-"outlet": "TheWrap",
-"people": [],
-"published": "2026-12-13T20:42:21+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Robert De Niro Trashes Donald Trump During 'SNL' Appearance: 'He’s Destroying This Country'"
 },
 "cfb3b54760d5": {
 "channel_kind": "talk",
@@ -79919,28 +79635,6 @@
 "tags": [],
 "title": "Jimmy Fallon Faces MrBeast's $5 Million Challenge on The Tonight Show"
 },
-"e7dc3c658d86": {
-"first_seen": "2026-12-14T00:12:19+00:00",
-"id": "e7dc3c658d86",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlg4VFpweEEyMVNLSTlCRkpjUEtIMXg1b1RyTExlZkYxMklzcGF0X25pOUZ2RDIxeDFiZXJSV3VGUXBTZDB2Y3FocTFFTENiVE5QejBIY2padTl5eEhSdHRZTndZQmVUeC1TcWIxXzN3dlptMEVwVS12M3oxUnhPc0ItNXloQWt3SS1oOWVZREFCc0tjRkVBcGJBRzF2V2FJWWlpcTln?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Billy Ray Cyrus"
-],
-"published": "2026-12-13T20:32:54+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Billy Ray Cyrus Praises Elizabeth Hurley's Stunning Bikini Photos on Instagram"
-},
 "e7f17dea0607": {
 "first_seen": "2026-12-19T17:53:32+00:00",
 "id": "e7f17dea0607",
@@ -80064,7 +79758,7 @@
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWpGNlAwaDhGeWJ5YmlMek0zeXZqenoya2NoSWVNM3k4YlhuX3hrYmx0TkZnV2tIdmszdGFtNmhLX3hhN1hCVEltS3g0R1J3WlAwRTE5ZF94TnA2VU1MVXBMd0VSVWhfNnNMRnFQaXp3dkRmMl9aZ3FqTjhNUUVXU0hqbVFFSURHQV9JXzh3UUFTNmJwT3VWZA?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-20T09:29:22+00:00",
+"published": "2026-12-20T09:28:56+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
@@ -80900,28 +80594,6 @@
 "tags": [],
 "title": "Charlie Day Wraps On New Directorial Feature ‘It’s Only A Love Story’; Jillian Bell, Keegan-Michael Key, Jason Sudeikis & Alison Brie Among His Co-Stars"
 },
-"eb12b8f9f9ef": {
-"first_seen": "2026-12-13T22:34:35+00:00",
-"id": "eb12b8f9f9ef",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xOGthZ21XTDVIaFFlR1JRbDN2TXR3X0tOQWdPN1JvQVg4Q2FncU5tOVRxWjdyR2hwWFc3Nlk4V3NZOHN1bGx6QUd6RmZkSXhRaDZnd1FkX2RxbGE0bjFVb2JWUzdUSEsxcTBEMDBCbnJ2NkFWX3I2M2JUVFE?oc=5",
-"outlet": "Yahoo Life UK",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-13T20:30:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya Just Taught Me to Always Add a Sprinkle of This to Popcorn"
-},
 "eb1fcabeb052": {
 "first_seen": "2026-12-15T20:13:34+00:00",
 "id": "eb1fcabeb052",
@@ -81371,6 +81043,29 @@
 "Upcoming"
 ],
 "title": "Viola Davis, Jason Sudeikis and Jimmy Kimmel Bring Their Rarely-Seen Children To the Avengers: Doomsday Premiere"
+},
+"eca844d22cca": {
+"first_seen": "2026-12-21T00:57:07+00:00",
+"id": "eca844d22cca",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/tv-shows/colman-domingo-reacts-kenan-thompson-snl-impression-actors-on-actors/",
+"outlet": "TheWrap",
+"people": [
+"Kenan Thompson"
+],
+"published": "2026-12-20T23:17:12+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The actor takes to X to give kudos to Thompson in Timothée Chalamet's latest \"SNL\" appearance",
+"tags": [],
+"title": "Colman Domingo Praises Kenan Thompson’s ‘SNL’ Impression of Him"
 },
 "ecafd2f0770a": {
 "first_seen": "2026-12-14T16:23:41+00:00",
@@ -82993,28 +82688,6 @@
 "summary": "",
 "tags": [],
 "title": "Kendrick Lamar, Dave Free Drop Out as Producers of New Movie From ‘South Park’ Creators Trey Parker and Matt Stone"
-},
-"f0b4c9bce550": {
-"first_seen": "2026-12-14T00:36:14+00:00",
-"id": "f0b4c9bce550",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTDFua0NhSExxVG9WVC1xVmxzMjg0TmtFVC12V0VBSnJvbThocXVQX1YxMVFibzJHZ1BnbEtsU1N3cDgwZnFlTkZBX0lKVFhuaVFzS2xqS0dHRzRVSEZRYWtRNmp2RHdSYmdBZXdla2dNS2xPTldhbFE5cXA0T2VBNg?oc=5",
-"outlet": "AOL.com",
-"people": [],
-"published": "2026-12-13T19:33:33+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Robert De Niro Critiques Trump on SNL: 'Trump is Destroying This Country!'"
 },
 "f0b8ed806c5b": {
 "first_seen": "2026-12-17T04:28:08+00:00",
