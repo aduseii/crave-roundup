@@ -908,7 +908,7 @@
 "time": "2026-12-22T10:57:34+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -6604,8 +6604,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T16:49:17+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8723,8 +8723,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T10:07:15+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -14282,7 +14282,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-21T19:02:04+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -14816,7 +14816,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T00:16:50+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17555,7 +17555,7 @@
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNT09YWlgweWRrREdYTWlwWmVyVUlPNm0wNWRuV2l2OXNqdUVtY1hNeXBQMExXcTA0RW1LVjlUMHFqVzVHYW9WNlR3YndIMWp5SjZMUW1ILU9GcUtrZ0RvbkNnNWltOTJoUU1QSUlJME5talJKRWd1UEtjMUhpZUJRSjN6QjZiandSMHNmYUhaVzdBTGN4?oc=5",
 "outlet": "Parade Magazine",
 "people": [],
-"published": "2026-12-21T20:00:40+00:00",
+"published": "2026-12-21T23:52:23+00:00",
 "query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
 "query_relevant": false,
 "rehash": false,
@@ -20806,8 +20806,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24324,6 +24324,28 @@
 "summary": "",
 "tags": [],
 "title": "Tom Holland, Sabrina Carpenter, and Margaret Qualley’s Fred Astaire Biopic Pushes Production to 2027"
+},
+"461d2bd5ce42": {
+"first_seen": "2026-12-22T14:49:48+00:00",
+"id": "461d2bd5ce42",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5obm1GT2J6Y29ZNGZYa21RdGtQZm9zUnRGYlo3akVRNkRuMjVkNDJHME83TGZxUEwtZ0JXT25OQ1FITHQ5QTNtMjFadDdwSFJGcXFUZXYwc1FuLTJlRy1HSHMxOHV4WDJzOU9HR0hrLVFILUl3MlBJ?oc=5",
+"outlet": "Yahoo News UK",
+"people": [],
+"published": "2026-12-21T15:19:42+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Timothée Chalamet Pokes Fun at His Controversial Opera and Ballet Comments During “SNL” Monologue"
 },
 "4620ffafd913": {
 "first_seen": "2026-12-16T23:12:06+00:00",
@@ -30245,6 +30267,28 @@
 "summary": "",
 "tags": [],
 "title": "Sabrina The Teenage Witch Star Caroline Rhea Hated One Of The Sitcom's Romantic Storylines"
+},
+"58769ed51422": {
+"first_seen": "2026-12-22T14:49:48+00:00",
+"id": "58769ed51422",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2RLY0VEczhlVXNSSU1ISG91OUVuTExmSVQxSzlzclFDdlE5azNQWkVTS1pyYkhTWjNPdjVoX1NtZURCQWZPd19JU01hY284TWZic2ZYVjk0VS1LUEpPZjZPLWVQZVZYSG5FSUJDTG05US10V1g1SmNXYkl1SHhsWHJScFFRQjZkeHhYbnNPRFh5QQ?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-22T12:31:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Marcello Hernández, From Miami Pitch to SNL Punchline"
 },
 "588c9e62c54a": {
 "first_seen": "2026-12-18T15:14:25+00:00",
@@ -39120,7 +39164,7 @@
 "Olivia Colman"
 ],
 "published": "2026-12-22T01:34:05+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45465,8 +45509,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T01:56:33+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57361,8 +57405,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:07:46+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -58916,6 +58960,28 @@
 "summary": "",
 "tags": [],
 "title": "Which Will Smith Character Had the Biggest Gap Between His Public Image and His True Self?"
+},
+"b00a275dfb65": {
+"first_seen": "2026-12-22T14:49:48+00:00",
+"id": "b00a275dfb65",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXVfeFBfbG5JMlBwYVVZeG5YNmI3WEFhc3R4LUotSDgtSGh3T0JXSlRXa0lwVFRQc1ZzaUhZSTNaaldDaEp4U3IwQlA2eXNaYjlRMmt2aWRQWHJZQjI2V0xsOFhKbThjeGVVQWFTcFQ3QkdXa2R0dEd1bV9aeU80d0JR?oc=5",
+"outlet": "Variety",
+"people": [],
+"published": "2026-12-22T05:28:43+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Saturday Night Live (TV Show)"
 },
 "b03332a9130a": {
 "channel_kind": "talk",
@@ -68029,6 +68095,28 @@
 "summary": "",
 "tags": [],
 "title": "Pete Davidson Returns to ‘SNL’ for Second Time This Year, Plays Howard Lutnick in Cold Open"
+},
+"cc90f5b4047e": {
+"first_seen": "2026-12-22T14:49:48+00:00",
+"id": "cc90f5b4047e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMGQzdGhQbGZUNmplbUltcU9uLXZvSXFMUFdKWlVqb01lYWdiSHR2WWlLOGdsbEdabmRGdG5qNjZhUnQwVmlMSklkTWc5VW1aZDFYSHMzWkdycG93SGEzTHBDOFFORTJGcXN1ZjhJT3UtWmtMM2FZbVo5LWFEb1ZJZlUwSDY0N1EwOHJGMHhkdG8yXzZzMEE?oc=5",
+"outlet": "Yahoo",
+"people": [],
+"published": "2026-12-22T10:55:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Who Introduced “The Chanukah Song” on SNL in December 1994?"
 },
 "cc978791d07f": {
 "channel_kind": "talk",
