@@ -1,99 +1,19 @@
 [
  {
   "type": "feed",
-  "name": "Deadline",
-  "ok": true,
-  "count": 12,
-  "resolved": "Deadline",
-  "fetch_seconds": 0.17
- },
- {
-  "type": "feed",
-  "name": "Variety",
+  "name": "Page Six",
   "ok": true,
   "count": 10,
-  "resolved": "TV",
-  "fetch_seconds": 0.16
+  "resolved": "Page Six",
+  "fetch_seconds": 0.06
  },
  {
   "type": "feed",
-  "name": "The Hollywood Reporter",
-  "ok": true,
-  "count": 10,
-  "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.21
- },
- {
-  "type": "feed",
-  "name": "TVLine",
+  "name": "TMZ",
   "ok": true,
   "count": 20,
-  "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.29
- },
- {
-  "type": "feed",
-  "name": "TV Insider",
-  "ok": true,
-  "count": 30,
-  "resolved": "TV Insider",
-  "fetch_seconds": 0.2
- },
- {
-  "type": "feed",
-  "name": "TheWrap",
-  "ok": true,
-  "count": 10,
-  "resolved": "TheWrap",
-  "fetch_seconds": 0.12
- },
- {
-  "type": "feed",
-  "name": "Decider",
-  "ok": true,
-  "count": 10,
-  "resolved": "Decider",
-  "fetch_seconds": 0.19
- },
- {
-  "type": "feed",
-  "name": "Collider",
-  "ok": true,
-  "count": 10,
-  "resolved": "Collider",
-  "fetch_seconds": 0.4
- },
- {
-  "type": "feed",
-  "name": "IndieWire",
-  "ok": true,
-  "count": 12,
-  "resolved": "IndieWire",
-  "fetch_seconds": 0.25
- },
- {
-  "type": "feed",
-  "name": "E! News",
-  "ok": true,
-  "count": 30,
-  "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.32
- },
- {
-  "type": "feed",
-  "name": "Just Jared",
-  "ok": true,
-  "count": 25,
-  "resolved": "Just Jared \u2013 Celebrity News, Entertainment News & Photos",
-  "fetch_seconds": 0.2
- },
- {
-  "type": "feed",
-  "name": "AV Club",
-  "ok": true,
-  "count": 31,
-  "resolved": "AV Club",
-  "fetch_seconds": 0.89
+  "resolved": "TMZ.com",
+  "fetch_seconds": 0.06
  },
  {
   "type": "feed",
@@ -101,71 +21,15 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.39
+  "fetch_seconds": 0.13
  },
  {
   "type": "feed",
-  "name": "Page Six",
+  "name": "E! News",
   "ok": true,
-  "count": 10,
-  "resolved": "Page Six",
-  "fetch_seconds": 0.31
- },
- {
-  "type": "feed",
-  "name": "Uproxx",
-  "ok": true,
-  "count": 50,
-  "resolved": "TV \u2013 UPROXX",
-  "fetch_seconds": 0.55
- },
- {
-  "type": "feed",
-  "name": "Screen Rant",
-  "ok": true,
-  "count": 10,
-  "resolved": "ScreenRant - TV",
-  "fetch_seconds": 0.41
- },
- {
-  "type": "feed",
-  "name": "Den of Geek",
-  "ok": true,
-  "count": 10,
-  "resolved": "The Latest TV Reviews & News | Den of Geek",
-  "fetch_seconds": 0.37
- },
- {
-  "type": "feed",
-  "name": "ComingSoon",
-  "ok": true,
-  "count": 20,
-  "resolved": "ComingSoon.net \u2013 Movie Trailers, TV & Streaming News, and More",
-  "fetch_seconds": 0.34
- },
- {
-  "type": "feed",
-  "name": "Hollywood Life",
-  "ok": true,
-  "count": 10,
-  "resolved": "Hollywood Life",
-  "fetch_seconds": 0.27
- },
- {
-  "type": "feed",
-  "name": "ET Online",
-  "ok": true,
-  "count": 3,
-  "resolved": "News",
-  "fetch_seconds": 0.25
- },
- {
-  "type": "feed",
-  "name": "Deadline TV",
-  "ok": true,
-  "count": 12,
-  "resolved": "TV",
-  "fetch_seconds": 0.26
+  "count": 30,
+  "resolved": "E! Online (US) - Top Stories",
+  "fetch_seconds": 0.45
  },
  {
   "type": "feed",
@@ -173,126 +37,145 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.51
+  "fetch_seconds": 0.94
  },
  {
   "type": "feed",
-  "name": "CBS News Entertainment",
+  "name": "Deadline",
   "ok": true,
-  "count": 30,
-  "resolved": "Entertainment - CBSNews.com",
-  "fetch_seconds": 0.18
+  "count": 12,
+  "resolved": "Deadline",
+  "fetch_seconds": 0.47
  },
  {
-  "type": "search",
-  "name": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-  "ok": true,
-  "count": 26,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
-  "ok": true,
-  "count": 8,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "(\"sitcom star\" OR \"sitcom actor\" OR \"comedy actor\" OR \"comedy actress\") (engaged OR married OR casting OR \"joins cast\")",
-  "ok": true,
-  "count": 0,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-  "ok": true,
-  "count": 27,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "(sitcom OR \"comedy series\" OR \"comedy special\") (site:paramountpressexpress.com OR site:detpress.com OR site:foxflash.com)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: no stories in feed"
- },
- {
-  "type": "search",
-  "name": "(sitcom OR \"comedy series\") (site:nbcuniversal.com OR site:nbcumv.com OR site:about.netflix.com OR site:netflix.com/tudum)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: no stories in feed"
- },
- {
-  "type": "search",
-  "name": "(sitcom OR \"comedy series\") (site:apple.com/tv-pr OR site:press.amazonmgmstudios.com OR site:press.wbd.com)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: no stories in feed"
- },
- {
-  "type": "search",
-  "name": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-  "ok": true,
-  "count": 53,
-  "resolved": ""
- },
- {
-  "type": "search",
-  "name": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+  "type": "feed",
+  "name": "Variety",
   "ok": true,
   "count": 10,
-  "resolved": ""
+  "resolved": "TV",
+  "fetch_seconds": 0.08
  },
  {
-  "type": "search",
-  "name": "(\"comedy series\" OR sitcom OR \"animated comedy\") (site:bbc.co.uk/mediacentre OR site:channel4.com/press OR site:itv.com/presscentre)",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: no stories in feed"
- },
- {
-  "type": "search",
-  "name": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+  "type": "feed",
+  "name": "The Hollywood Reporter",
   "ok": true,
-  "count": 11,
+  "count": 10,
+  "resolved": "TV | Hollywood Reporter",
+  "fetch_seconds": 0.1
+ },
+ {
+  "type": "feed",
+  "name": "TVLine",
+  "ok": true,
+  "count": 20,
+  "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
+  "fetch_seconds": 0.16
+ },
+ {
+  "type": "search",
+  "name": "site:people.com when:1h",
+  "ok": true,
+  "count": 22,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"The Kominsky Method\" OR \"Bob Hearts Abishola\" OR \"The Neighborhood\" OR \"Poppa's House\" OR \"Happy's Place\" OR \"Shifting Gears\"",
+  "name": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
   "ok": true,
-  "count": 2,
+  "count": 32,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+  "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 3,
+  "count": 25,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+  "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 5,
+  "count": 42,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+  "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 3,
+  "count": 33,
   "resolved": ""
  },
  {
   "type": "search",
-  "name": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
+  "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 0,
+  "count": 15,
   "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "site:ew.com when:6h",
+  "ok": true,
+  "count": 28,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "site:deadline.com when:6h",
+  "ok": true,
+  "count": 16,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "site:variety.com when:6h",
+  "ok": true,
+  "count": 24,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "site:hollywoodreporter.com when:6h",
+  "ok": true,
+  "count": 21,
+  "resolved": ""
+ },
+ {
+  "type": "search",
+  "name": "site:tvline.com when:6h",
+  "ok": true,
+  "count": 19,
+  "resolved": ""
+ },
+ {
+  "type": "wikidata",
+  "name": "birthdays",
+  "ok": true,
+  "count": 11
+ },
+ {
+  "type": "wikidata",
+  "name": "deaths",
+  "ok": true,
+  "count": 6
+ },
+ {
+  "type": "wikidata",
+  "name": "premieres",
+  "ok": true,
+  "count": 0
+ },
+ {
+  "type": "wikidata",
+  "name": "finales",
+  "ok": true,
+  "count": 6
+ },
+ {
+  "type": "tmdb",
+  "name": "upcoming premieres",
+  "ok": true,
+  "count": 22
  }
 ]
