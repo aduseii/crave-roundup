@@ -978,7 +978,7 @@
 "time": "2026-12-21T23:11:50+00:00"
 }
 ],
-"gn_cursor": 24,
+"gn_cursor": 30,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1895,6 +1895,10 @@
 "tmdbtv:everybody still hates chris": {
 "at": "2026-12-20T15:06:32+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sQW1zQChtQcGt33gNTytcBMfcKm.jpg"
+},
+"tmdbtv:family guy": {
+"at": "2026-12-22T04:07:17+00:00",
+"u": "https://image.tmdb.org/t/p/w780/jbTqU6BJMufoMnPSlO4ThrcXs3Y.jpg"
 },
 "tmdbtv:first time out": {
 "at": "2026-12-17T06:37:20+00:00",
@@ -6843,8 +6847,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T16:49:17+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11066,8 +11070,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:51:26+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -14614,7 +14618,7 @@
 "Kenan Thompson"
 ],
 "published": "2026-12-21T19:02:04+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -15159,6 +15163,32 @@
 "summary": "Netflix has canceled Leanne, the multi-cam sitcom starring comedian Leanne Morgan, after the show returned for a reduced second season last summer.",
 "tags": [],
 "title": "Netflix dumps Leanne in Friday Night TV Murder Pile"
+},
+"2777d032e9a5": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "2777d032e9a5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmcElHckxRM0NiNWJWcktuaUFFLTV6VmRTbVViM3A2ekVXcnhrazdWcWhpLTRFdVZUYm52ci1XQVUtN05wajNEQTFZRl84LWlqcDZ6b2JPTk1PekNYOHR6Q2J3?oc=5",
+"outlet": "IMDb",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-22T00:16:50+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "Jimmy Kimmel Thanks Trump After ABC Renews ‘Jimmy Kimmel Live!’ After President’s Repeated Attacks"
 },
 "2779ddfbf993": {
 "first_seen": "2026-12-21T16:25:14+00:00",
@@ -21088,8 +21118,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25243,6 +25273,30 @@
 ],
 "title": "Debbie Allen Recalls Recruiting Aretha Franklin For ‘A Different World’"
 },
+"473fd4c17680": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "473fd4c17680",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2ppU2lwaDlHTGktYXphNXhSTlE2QzdlRmliaTIySDlqZjFqYm9PbTZocjdsS0plUm9TU0ZsUlBlSDBfNVRQM2JvclJaY2NoYzdfOF9xbnRkX3B2bGxuMnRwVWJKM2FDNnRUU2dpeGFTekRuN0thNTQ0RTR1eTBLZ09LRElMSXNmZTVMdVVzZ2RkTlROblBHa1ljcHlaV3RadEE?oc=5",
+"outlet": "Variety Australia",
+"people": [],
+"published": "2026-12-21T15:11:40+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "‘SNL’ Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity"
+},
 "4776bd8d923e": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -26481,7 +26535,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-21T11:39:44+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -31364,6 +31418,31 @@
 "summary": "Like he leapt off the page. #HarryPotterHBO #NickFrost #Hagrid About HBO Max: HBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in...",
 "tags": [],
 "title": "Nick Frost shares his favorite on-set memory from filming Harry Potter. #HarryPotterHBO #Hagrid"
+},
+"59bb3fa49fe5": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "59bb3fa49fe5",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdDRiRWVLTG9HMzJUZl9ZU05ZRE9LRmVCUm1ubWxXT0NQdkxNZHFtSjIwaTRybC01a01mV0VnRmNXRlViMXFwclNzNXRLX2hTUXBvcFZtTGd5RmFZVVlKR2VHNnRzVXVkX2czdGxNdmpYYVhIU3Q4S29EVVNEMFBIODRlYXdxMHYxcmVZSnVOakktS2c4VkQ3TDNXSUk0eUYwUWlSNWduWlRTR2ZpR1ZVakVLSHZ2d9IBuwFBVV95cUxPb19YeFllRmdWMFN2OUZzT2RvMUxlWUpuV0FqVmZXekxhS3RNZUxscTNHMVFHOGFKQTZqb1NvRUdBeXBXV3kyLU1pMTY3b1hVMEo2ZGtlUEZteFZIVG9zV0pzVVg4c0w4cVIxWDZnSWxkLWIyMm1OOGJYVi1aSnlzQnhzWGh6TEVsMS1aeEk3RHN6VWZVdHVySEFydmx1V0RXZDRNZi1Cd1Vqb0VqUGgtNml0eUQ4VnU5UHlr?oc=5",
+"outlet": "ComingSoon.net",
+"people": [],
+"published": "2026-12-21T23:09:30+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy",
+"Bob's Burgers"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "Family Guy, Bob’s Burgers, & American Dad’s New Seasons Set Release Date After Long Delay"
 },
 "59c46c10cc85": {
 "first_seen": "2026-12-16T20:23:49+00:00",
@@ -39855,8 +39934,8 @@
 "people": [
 "Olivia Colman"
 ],
-"published": "2026-12-19T07:02:04+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
+"published": "2026-12-22T01:34:05+00:00",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -42366,7 +42445,7 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-21T19:00:20+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -46242,8 +46321,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T01:57:39+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -46934,6 +47013,28 @@
 "summary": "",
 "tags": [],
 "title": "76th Primetime Emmys Cheat Sheet: Outstanding Drama, Comedy & Limited Series"
+},
+"88b74ca545a6": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "88b74ca545a6",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NMm4xcEVNQU9UXzJnT2g5U3JLVm81VXBSX1Z4Z0EzWlhVaVB5MnZSWmdaSm9DUzcxdTdzcDBJU0pTM1pFYkRubzA2MmV6VUNpeU9RU0xDdHNoSTZvWER0WnZCa29SUmtJWnNKR3dwNENWczZxb1pqV3g1ZlR3VjQ?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-22T00:06:00+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kylie Jenner supports Timothée Chalamet at “Saturday Night Live” in behind-the-scenes photos"
 },
 "88bb28680501": {
 "first_seen": "2026-12-16T23:04:15+00:00",
@@ -48689,8 +48790,8 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-21T10:01:00+00:00",
-"query": "late-night show guests",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50962,8 +51063,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-21T23:55:05+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -54527,7 +54628,7 @@
 "outlet": "Mashable",
 "people": [],
 "published": "2026-12-21T11:05:06+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57966,8 +58067,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -58300,8 +58401,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:07:46+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -66287,6 +66388,28 @@
 "tags": [],
 "title": "Australia’s Miranda Otto Leads New BINGE Comedy Series ‘Tough Love’"
 },
+"c39d097c667d": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "c39d097c667d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sbUwyTU5ZVlh3Qk1rVFhtRXB3SlM3NEVjNjFvLXJHS1pLNktsbm0tNGNrYl9zR0JVU0RHRHVMbmVlejBhcy1jd0U4OUN0LXNSQW9seFRWOGVid2JPeDFqc0RrNXVOWVVUVFFZMW5BNFhISXRG?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T21:32:17+00:00",
+"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Derry Girls"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Favorite 'Derry Girls' Main Character"
+},
 "c39e1e319100": {
 "first_seen": "2026-12-17T21:34:43+00:00",
 "id": "c39e1e319100",
@@ -69214,6 +69337,28 @@
 "Casting"
 ],
 "title": "Miranda Cosgrove Joins Charlie & Martin Sheen In AMC Sitcom ‘Happy Jack’"
+},
+"cc42f080328d": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "cc42f080328d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSEpxMGxfei16MDB4NUJkenpuN2VtYzAycndUcmg5b1ZjWDc3UlFOaEhPWWE0UF9OMGgxUDNQZ2FLbWZTRmdJeHFMTGpGWUFMOU0wdDhSVlFIS0tWR3RsVDVzMl9OTjlxUkR5dUJ3Z3otUXNVaThtSWJHR2hDdmwwRDNyYnptellScEFJT2FOZ1RCaWZaaXo1UUpVZlJkMDVrWmlOMVp5LVpKSVNEelNPMmdRS28wbm1RRzJEOEV2NF96YVVublpfUFdzbjRSVmNLczNnMUdvR2F6X2JvVXF2aTFVNEJubjZ3VTdzTTJIUmJnRXREcW85ZkNmMDBmcDRmaVU3VHFCLTlYTXNwZWZaOXVzSmxFZkI4akZENzVzSVQ0RmdpMnRUN3I4cDhiVU42ZWdyQnBldVFfSy01R0tQSzYtYXd6blUxdTN5OTdSSXNrYmFGb2NoVEpmOTkzOHZ6QTM1TQ?oc=5",
+"outlet": "Billboard",
+"people": [],
+"published": "2026-12-21T22:49:45+00:00",
+"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Lizzo Throws Shade at Trump’s Tariffs With ‘Tariffied’ Shirt on ‘SNL’: Watch"
 },
 "cc5bee2710a0": {
 "first_seen": "2026-12-20T02:16:43+00:00",
@@ -80731,8 +80876,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-21T17:12:09+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -80809,6 +80954,31 @@
 "summary": "NBC's The Fall and Rise of Reggie Dinkins reinvents the mockumentary format, proving there's still untapped potential in The Office's formula.",
 "tags": [],
 "title": "NBC’s Best Comedy Of 2026 Reinvents The Office’s Winning Format"
+},
+"f0401c427546": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "f0401c427546",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWHhSMlEzdU9HRHhWZGswcFkxbWJhU1AyTS1yeHp4em40WFRsMzB4cm9QMVpzMmd5VjRWVDdocGZ2NkJad2JmNlprbVdtaDE1TXdlbXR4N3N5T0RDM2pLVktmamt3dHNHbjY4aGRCVVBJaWhtYXlmZ3ZWc2lVUG5jQlQ1bVZEcU1rbzZBdmpSUFBLdTM5SWwtSW9OQTFYT1B4ZnpqTWFR?oc=5",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-22T01:57:45+00:00",
+"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Family Guy"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Trailer",
+"Upcoming"
+],
+"title": "'Family Guy' Season 25: Cast, Plot, Premiere Date, Episodes, Trailer, and More Details"
 },
 "f049c8e317e4": {
 "channel_kind": "talk",
@@ -84284,6 +84454,28 @@
 "summary": "EXCLUSIVE: The Resurrection Club, a fantasy adventure series for free streamer The Network, is rounding out its cast with more stars. Patti LuPone (Palme Royale), Brad Garrett (Everybody Loves Raymond), Jo Koy (Easter Sunday), Kelli O’Hara (The Gilded Age) and Dagmara Dominczyk (Tony) have joined...",
 "tags": [],
 "title": "Patti LuPone, Brad Garrett & Jo Koy Join The Network’s ‘The Resurrection Club’"
+},
+"fae0323ae31c": {
+"first_seen": "2026-12-22T04:06:36+00:00",
+"id": "fae0323ae31c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01ZTdFZzVjc2xRX0hmYlVYd3kySnA1Q2twQ1dXYUJCU19xWW54aDJGMGdCV1VNUGhLMFN2cWRncDZRWUxybEtUT0ZoTkR4Z3h5ZUVYSGNyVVp5VV83WjF3QTVTYjM1SmdUemkxVkwwZk12Vnda?oc=5",
+"outlet": "AOL.com",
+"people": [],
+"published": "2026-12-21T23:35:21+00:00",
+"query": "\"3rd Rock from the Sun\" OR \"NewsRadio\" OR \"M*A*S*H\" OR \"Happy Days\" OR \"Laverne & Shirley\" OR \"The Simpsons\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"M*A*S*H"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘M*A*S*H’ Stars Loretta Swit and Jamie Farr Shared a Christmas Tradition That Lasted Beyond the Show"
 },
 "fae2182e2b72": {
 "first_seen": "2026-12-20T14:50:31+00:00",
