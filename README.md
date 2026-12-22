@@ -67,6 +67,7 @@ Posted marks and the header line are saved in your browser, so they're per devic
 
 - `config/watchlist_shows.txt`: shows. Add `*` after titles that are also everyday words or phrases (`Ghosts*`, `Full House*`, `Jury Duty*`) so they only count when the headline puts them in quotes.
 - `config/watchlist_people.txt`: actors, comedians, creators.
+- **10-outlet test:** `config/sources.json` → `only_majors`. While `on` is `true`, the site reads only those 10 outlets. Set it to `false` to bring back every other feed, search and YouTube channel.
 - `config/sources.json`: news feeds, Google News searches, YouTube channels, and `allowed_outlets`, the outlets Google News results are kept from (add one there if a good site is missing).
 
 Edit them right on GitHub (pencil icon). The next run uses the changes. The **Sources** box at the bottom of each roundup shows which sources worked.

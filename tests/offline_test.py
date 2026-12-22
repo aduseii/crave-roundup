@@ -20,6 +20,10 @@ if OUT.exists():
     shutil.rmtree(OUT)
 (OUT / "config").mkdir(parents=True)
 shutil.copy(REPO / "config" / "sources.json", OUT / "config" / "sources.json")
+import json as _json
+_c = _json.loads((OUT / "config" / "sources.json").read_text())
+_c["only_majors"]["on"] = False   # the fixtures below use the full source list
+(OUT / "config" / "sources.json").write_text(_json.dumps(_c))
 (OUT / "config" / "watchlist_shows.txt").write_text("Maple Street\nGhosts*\nHarbor Lights\n")
 (OUT / "config" / "watchlist_people.txt").write_text("Dana Fictional\n")
 os.environ["ROUNDUP_ROOT"] = str(OUT)

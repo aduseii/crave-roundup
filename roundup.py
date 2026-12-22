@@ -342,13 +342,20 @@ TAG_RULES: list[tuple[str, re.Pattern]] = [
 ]
 
 
-def tag_title(title: str) -> list[str]:
+SHELVED_RE = re.compile(r"\b(?:shelved|scrapped|scraps|not moving forward|no longer happening|dead)\b", re.I)
+
+
+def tag_title(title: str, shows: list[str] | None = None) -> list[str]:
     t = fold(title)
+    for name in shows or []:  # 'Arrested Development' is a show, not an arrest
+        t = re.sub(r"(?<!\w)" + re.escape(fold(name)) + r"(?!\w)", " ", t, flags=re.I)
     tags = []
     streaming = bool(STREAM_RE.search(t))
     exit_text = STREAM_LEAVING_RE.sub(" ", t)
     for name, pat in TAG_RULES:
         if name == "Cancel/End" and re.search(r"\b(?:recalls?|reflects?|looks? back|opens up|says|discusses|explains?)\b", t, re.I) and not re.search(r"\b(?:cancel(?:s|ed|led)|axed|not renewed|to end with)\b", t, re.I):
+            continue
+        if name == "Revival" and SHELVED_RE.search(t):
             continue
         if name == "Exit":
             if pat.search(exit_text):
@@ -380,7 +387,7 @@ def annotate(item: dict, wl: Watchlist) -> dict:
     if t_people and not t_shows and not SITCOM_RE.search(t) and not COMEDY_RE.search(t):
         if re.search(r"\b(?:final season|season finale|drama series)\b", t, re.I):
             item["strong"] = False
-    item["tags"] = tag_title(item["title"])
+    item["tags"] = tag_title(item["title"], t_shows)
     item["rehash"] = item["kind"] == "article" and any(p.search(fold(item["title"])) for p in NOT_NEWS)
     if item["rehash"]:
         item["relevant"] = False
@@ -473,13 +480,13 @@ def fetch_rss(name: str, url: str, params: dict | None = None) -> tuple[list[dic
     return items, feed.feed.get("title", "")
 
 
-def outlet_allowed(outlet: str, allowed: list[str]) -> bool:
+def outlet_allowed(outlet: str, allowed: list[str], exact: bool = False) -> bool:
     if not allowed:
         return True
     o = fold(outlet or "").lower().strip()
     for a in allowed:
         a = fold(a).lower().strip()
-        if o == a or o.startswith(a + " ") or o == "www." + a:
+        if o == a or (not exact and o.startswith(a + " ")) or o == "www." + a:
             return True
     return False
 
@@ -499,7 +506,7 @@ def fetch_gnews(cfg: dict, query: str, topical: bool = False) -> list[dict]:
         outlet = src.get("title") if hasattr(src, "get") else None
         if outlet and title.endswith(" - " + outlet):
             title = title[: -(len(outlet) + 3)].strip()
-        if not outlet_allowed(outlet or "", cfg.get("allowed_outlets", [])):
+        if not outlet_allowed(outlet or "", cfg.get("allowed_outlets", []), cfg.get("exact", False)):
             continue
         items.append({
             "id": sha(link),
@@ -541,6 +548,16 @@ def fetch_youtube(ch: dict) -> tuple[list[dict], str]:
             "image": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg" if vid else entry_image(e),
         })
     return items, channel_title
+
+
+def only_majors(cfg: dict) -> dict:
+    """config/sources.json -> only_majors: while it is on, read just those outlets and nothing else."""
+    m = cfg.get("only_majors") or {}
+    if not m.get("on"):
+        return cfg
+    gn = {**cfg.get("google_news", {}), "queries": [], "breaking_queries": m["queries"], "window": "",
+          "watchlist_searches": False, "pause_seconds": 0.3, "exact": True, "allowed_outlets": m["outlets"] + ["People.com"]}
+    return {**cfg, "feeds": m["feeds"], "google_news": gn, "youtube": []}
 
 
 def watch_queries(wl: Watchlist, batch: int) -> list[str]:
@@ -592,7 +609,8 @@ def collect(mode: str, cfg: dict, wl: Watchlist, cursor: int = 0) -> tuple[list[
     # (query, topical): topical searches are comedy-specific, so every result counts
     queries = [(q, True) for q in gn.get("breaking_queries", [])]
     rest = ([(q, True) for q in gn.get("queries", [])]
-            + [(q, False) for q in watch_queries(wl, int(gn.get("watchlist_batch", 6)))])
+            + [(q, False) for q in (watch_queries(wl, int(gn.get("watchlist_batch", 6)))
+                               if gn.get("watchlist_searches", True) else [])])
     if mode != "breaking":
         queries = rest[:len(gn.get("queries", []))] + queries + rest[len(gn.get("queries", [])):]
     elif rest:
@@ -655,6 +673,8 @@ def refilter(state: dict, wl: Watchlist, cfg: dict) -> None:
     kept = {}
     for k, it in state["items"].items():
         if it.get("source_type") == "gnews" and not outlet_allowed(it.get("outlet", ""), allowed):
+            continue
+        if (cfg.get("only_majors") or {}).get("on") and not outlet_allowed(it.get("outlet", ""), allowed, True):
             continue
         annotate(it, wl)
         if it["kind"] == "article" and not it["relevant"]:
@@ -812,6 +832,9 @@ def already_shown(c: dict, shown: list[dict]) -> bool:
     return False
 
 
+MOVIE_RE = re.compile(r"\b(?:movies?|films?|box office|avengers|marvel|mcu|dceu?|jumanji|sequel|theaters?)\b", re.I)
+
+
 def score(c: dict, now: dt.datetime) -> float:
     s = 2.0 * len(c["sources"])
     s += 5 if c["breaking"] else 0
@@ -821,6 +844,8 @@ def score(c: dict, now: dt.datetime) -> float:
     hours = (now - c["time"]).total_seconds() / 3600
     s += 2 if hours < 6 else 1 if hours < 12 else 0
     s -= 2 if c["kind"] == "video" else 0
+    if not c["shows"] and not c["sitcom"] and MOVIE_RE.search(fold(c["members"][0]["title"])):
+        s -= 6  # a sitcom actor's film news stays in News but out of the top ten
     return s
 
 
@@ -2097,19 +2122,19 @@ def anniv_html(ann: dict, today: dt.date) -> str:
         mutable=False, caption=caption_html(birthday_caption(b), "Caption in your birthday format")))
     block("Death anniversaries", ann.get("deaths", []), lambda d: item_html(
         f"death-{d['qid']}-{today.year}", death_packet(d),
-        f"{d['name']}, passed away {d['years']} years ago today", label="Remembering",
+        f"{d['name']}, passed away {plural_years(d['years'])} ago today", label="Remembering",
         when=str(d["date"].year), meta=links(d), image=d.get("image", ""), ph=d["name"], face=True, mutable=False,
         summary=(f"{short_date(d['born'])} - " if d.get("born") else "") + short_date(d["date"])
         + ". " + ", ".join(d["shows"]),
         caption=caption_html(death_caption(d), "Caption in your remembrance format")))
     block("Premieres", ann.get("premieres", []), lambda s: item_html(
         f"prem-{s['qid']}-{today.year}", show_anniv_packet(s, "premiered"),
-        f"'{s['name']}' premiered {s['years']} years ago today", label="Anniversary",
+        f"'{s['name']}' premiered {plural_years(s['years'])} ago today", label="Anniversary",
         when=str(s["date"].year), meta=links(s), summary=s["networks"], image=s.get("image", ""), ph=s["name"],
         mutable=False, caption=caption_html(show_anniv_caption(s, "premiered"), "Caption in your anniversary format")))
     block("Finales", ann.get("finales", []), lambda s: item_html(
         f"fin-{s['qid']}-{today.year}", show_anniv_packet(s, "ended"),
-        f"'{s['name']}' ended {s['years']} years ago today", label="Finale",
+        f"'{s['name']}' ended {plural_years(s['years'])} ago today", label="Finale",
         when=str(s["date"].year), meta=links(s), summary=s["networks"], image=s.get("image", ""), ph=s["name"],
         mutable=False, caption=caption_html(show_anniv_caption(s, "ended"), "Caption in your anniversary format")))
     return "\n".join(parts)
@@ -2434,7 +2459,7 @@ def run(mode: str) -> int:
         os.environ[name] = parts[0] if parts else ""  # pasted secrets often carry stray spaces or extra lines
         _SECRETS.extend(parts)
     _SECRETS.extend([os.environ.get("TMDB_API_KEY", ""), os.environ.get("TELEGRAM_BOT_TOKEN", "")])
-    cfg = json.loads((CONFIG_DIR / "sources.json").read_text(encoding="utf-8"))
+    cfg = only_majors(json.loads((CONFIG_DIR / "sources.json").read_text(encoding="utf-8")))
     USER_AGENT = cfg.get("user_agent", USER_AGENT)
     wl = Watchlist(load_lines(CONFIG_DIR / "watchlist_shows.txt"),
                    load_lines(CONFIG_DIR / "watchlist_people.txt"))

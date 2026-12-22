@@ -1,4 +1,71 @@
 {
+  "only_majors": {
+    "on": true,
+    "note": "The 10-outlet test. Set on to false to go back to every feed, search and YouTube channel listed below.",
+    "outlets": [
+      "People",
+      "Page Six",
+      "TMZ",
+      "Us Weekly",
+      "E! News",
+      "Entertainment Weekly",
+      "Deadline",
+      "Variety",
+      "The Hollywood Reporter",
+      "TVLine"
+    ],
+    "feeds": [
+      {
+        "name": "Page Six",
+        "url": "https://pagesix.com/feed/"
+      },
+      {
+        "name": "TMZ",
+        "url": "https://www.tmz.com/rss.xml"
+      },
+      {
+        "name": "Us Weekly",
+        "url": "https://www.usmagazine.com/feed/"
+      },
+      {
+        "name": "E! News",
+        "url": "https://www.eonline.com/syndication/feeds/rssfeeds/topstories.xml"
+      },
+      {
+        "name": "Entertainment Weekly",
+        "url": "https://feeds-api.dotdashmeredith.com/v1/rss/google/06e092d0-4dff-468a-93db-8d6a995730b4"
+      },
+      {
+        "name": "Deadline",
+        "url": "https://deadline.com/feed/"
+      },
+      {
+        "name": "Variety",
+        "url": "https://variety.com/v/tv/feed/"
+      },
+      {
+        "name": "The Hollywood Reporter",
+        "url": "https://www.hollywoodreporter.com/c/tv/feed/"
+      },
+      {
+        "name": "TVLine",
+        "url": "https://tvline.com/feed/"
+      }
+    ],
+    "queries": [
+      "site:people.com when:1h",
+      "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+      "site:pagesix.com when:6h",
+      "site:tmz.com when:6h",
+      "site:usmagazine.com when:6h",
+      "site:eonline.com when:6h",
+      "site:ew.com when:6h",
+      "site:deadline.com when:6h",
+      "site:variety.com when:6h",
+      "site:hollywoodreporter.com when:6h",
+      "site:tvline.com when:6h"
+    ]
+  },
   "user_agent": "SitcomCraveRoundup/1.0 (+https://github.com/aduseii/crave-roundup)",
   "feeds": [
     {

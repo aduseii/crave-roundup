@@ -21,13 +21,14 @@ permissions:
   contents: write
 
 concurrency:
-  group: roundup
+  # a roundup you start by hand never waits behind the long-running auto check
+  group: roundup-${{ inputs.mode || 'auto' }}
   cancel-in-progress: false
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
 
@@ -72,13 +73,12 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINI }}
           MODE: ${{ steps.mode.outputs.mode }}
         run: |
-          # cron-job.org starts this every 30 minutes. Instead of one check and done, an "auto" run
-          # keeps checking every 2 minutes until just before the next one starts, so a story is
-          # picked up (and alerted on Telegram) within minutes of being published.
+          # An "auto" run keeps checking every 2 minutes for 5 hours. GitHub often starts scheduled runs
+          # hours late; the next one to arrive waits in line and takes over the moment this one ends.
           git config user.name "roundup-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           INTERVAL=120
-          STOP_AT=$(( $(date +%s) + 26 * 60 ))
+          STOP_AT=$(( $(date +%s) + 300 * 60 ))
           LAST_PUSH=0
 
           save() {
