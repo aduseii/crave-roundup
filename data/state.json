@@ -908,7 +908,7 @@
 "time": "2026-12-22T10:57:34+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -24952,8 +24952,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35832,8 +35832,8 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -39453,7 +39453,7 @@
 "Ray Romano"
 ],
 "published": "2026-12-22T00:00:00+00:00",
-"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
+"query": "\"Everybody Loves Raymond\" OR \"The King of Queens\" OR \"Everybody Hates Chris\" OR \"Everybody Still Hates Chris\" OR \"Black-ish\" OR \"Grown-ish\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44784,28 +44784,6 @@
 "summary": "YouTube The 'Reservation Dogs' creator is returning to FX with a new series.",
 "tags": [],
 "title": "‘The Lowdown’: Everything To Know About ‘Reservation Dogs’ Creator Sterlin Harjo’s New Series With Ethan Hawke"
-},
-"84d364f9dc33": {
-"first_seen": "2026-12-15T14:42:21+00:00",
-"id": "84d364f9dc33",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc0JzUlVRY0RFdmh2Z3daa1M5VW9MYUR5V081eS1pX01ldzljRVFGMTAxYjVZUVBLWHRtaUVKNjV4QklXY0c5c1B2V3ktVVVBNmlBdERJVkVVTzl0aERUZVVTczd3YUFIdEhQZHRkTmc2Y3Y1RUJ4ajh3dDNqamNuaGVyTmxkVHpMTmFRYjFrRHRSZ1YtV0M0MW1JUjhXeUxIeDl6QzhhQzVMcU14dEE?oc=5",
-"outlet": "Den of Geek",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-15T14:00:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men"
 },
 "84dc0598769d": {
 "first_seen": "2026-12-16T20:20:29+00:00",
@@ -75737,6 +75715,28 @@
 ],
 "title": "‘The Price Is Right’ Host Drew Carey Says He ‘Pinches Himself Sometimes’ That He Gets To Host The Show"
 },
+"e4e4fbf0f801": {
+"first_seen": "2026-12-22T14:44:42+00:00",
+"id": "e4e4fbf0f801",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EUE9hNDZsc2I1SnFSMlRqZjhyVDdVQlFIbWJzSHRYTUxHeURuVkJ4TERLSVFLbzF6MEd1eFhjZDJDTkhGcHBEV196RllLYjZLREh1dm84Yy1FTVVkbzQ4YQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-22T09:45:00+00:00",
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Silicon Valley"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'Silicon Valley' Co-Creator John Altschuler to Produce Nishanth R.'s Horror-Comedy Short"
+},
 "e4f945495978": {
 "first_seen": "2026-12-21T23:11:50+00:00",
 "id": "e4f945495978",
@@ -79235,8 +79235,8 @@
 "outlet": "The Hollywood Reporter India",
 "people": [],
 "published": "2026-12-22T08:50:17+00:00",
-"query": "\"comedy series\"",
-"query_relevant": true,
+"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
