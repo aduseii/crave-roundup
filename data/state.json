@@ -861,7 +861,7 @@
 "time": "2026-12-22T17:51:38+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -938,10 +938,6 @@
 "og:https://www.thewrap.com/creative-content/movies/jumanji-open-world-review-dwayne-johnson-jack-black/": {
 "at": "2026-12-22T14:40:05+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/07/jumanji-open-world-cast.jpg"
-},
-"og:https://www.thewrap.com/creative-content/movies/timothee-chalamet-shares-dune-zendaya-casting-tape/": {
-"at": "2026-12-15T17:52:49+00:00",
-"u": "https://www.thewrap.com/wp-content/uploads/2026/12/Timothee-Chalamet-Zendaya-Dune-casting-tape.jpg"
 },
 "og:https://www.thewrap.com/creative-content/theater/titanique-original-broadway-cast-london-pro-shot-theatrical-release/": {
 "at": "2026-12-21T17:03:11+00:00",
@@ -8492,8 +8488,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T10:08:36+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -20471,8 +20467,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -24344,8 +24340,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -34389,8 +34385,8 @@
 "outlet": "What's on Netflix",
 "people": [],
 "published": "2026-12-22T14:06:40+00:00",
-"query": "\"Fran Drescher\" OR \"Ellen DeGeneres\" OR \"Patricia Heaton\" OR \"Tony Danza\" OR \"Dan Levy\" OR \"Eugene Levy\"",
-"query_relevant": false,
+"query": "\"comedy series\" (canceled OR renewed OR revival OR reboot OR \"final season\")",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -35029,8 +35025,8 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -44238,8 +44234,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T01:56:34+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -50672,27 +50668,6 @@
 ],
 "title": "Lamorne Morris Reveals How He’s Earned Cool Dad Points"
 },
-"997289107722": {
-"first_seen": "2026-12-15T18:00:26+00:00",
-"id": "997289107722",
-"image": "https://ew.com/thmb/Ja2vq-V6V99qPI6IQFXzLlfVnEk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Lisa-Kudrow-Mira-Sorvino-Romy-Michele-121426-5db71d37f3814e96831dd131a60b5a6a.jpg",
-"kind": "article",
-"link": "https://ew.com/romy-and-michele-stars-lisa-kudrow-mira-sorvino-share-wildest-fan-encounters-12380183",
-"outlet": "Entertainment Weekly",
-"people": [
-"Lisa Kudrow"
-],
-"published": "2026-12-15T18:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Sorvino tells EW that it was “very flattering” to be presented with a freshly inked “Romy and Michele” tattoo on a fan’s arm still “dripping with blood.”",
-"tags": [],
-"title": "“Romy and Michele” stars Lisa Kudrow and Mira Sorvino share their most unhinged fan encounters (exclusive)"
-},
 "99890bb3722a": {
 "first_seen": "2026-12-17T14:41:42+00:00",
 "id": "99890bb3722a",
@@ -57095,8 +57070,8 @@
 "Catherine O'Hara"
 ],
 "published": "2026-12-22T15:00:00+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -59390,27 +59365,6 @@
 "summary": "Ethan Hawke is in the hot seat for the Sixth Annual Hot Ones Holiday Extravaganza! This end-of-year special is our little way of saying thank you to the fans and helping to raise money for our charity partner, the International Rescue...",
 "tags": [],
 "title": "Ethan Hawke Decks the Halls For the Hot Ones Holiday Extravaganza | Hot Ones"
-},
-"b6490fa523d9": {
-"first_seen": "2026-12-15T17:52:18+00:00",
-"id": "b6490fa523d9",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/movies/timothee-chalamet-shares-dune-zendaya-casting-tape/",
-"outlet": "TheWrap",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T17:50:59+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The Oscar nominee was cast in Denis Villeneuve's epic sci-fi adaptation at age 22",
-"tags": [],
-"title": "Timothée Chalamet Shares Original ‘Dune’ Casting Tape With Zendaya Ahead of Part 3, 7 Years Later: ‘Time Flies’"
 },
 "b649b7303c35": {
 "first_seen": "2026-12-16T02:22:58+00:00",
@@ -75505,6 +75459,29 @@
 "tags": [],
 "title": "Nick Cannon and Bre Tiesi’s Relationship Timeline Through the Years"
 },
+"eabeb369f360": {
+"first_seen": "2026-12-22T18:01:49+00:00",
+"id": "eabeb369f360",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/coh.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/tv/news/2250379-seth-rogen-the-studio-season-2-catherine-ohara-death",
+"outlet": "ComingSoon",
+"people": [
+"Catherine O'Hara"
+],
+"published": "2026-12-22T18:00:47+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Seth Rogen gets candid about The Studio Season 2 after Catherine O'Hara's passing.",
+"tags": [
+"Interview"
+],
+"title": "Seth Rogen Explains How The Studio Season 2 “Acknowledges” Catherine O’Hara’s Death"
+},
 "eaf271bed3e0": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -78420,8 +78397,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T01:30:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
