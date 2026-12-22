@@ -59,12 +59,10 @@
 "a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a2b9b714d483": "2026-12-20T14:40:45+00:00",
 "a34479bc7ecc": "2026-12-16T22:44:57+00:00",
-"a3ae4230dae6": "2026-12-15T14:25:19+00:00",
 "a63e918d7f88": "2026-12-18T19:49:31+00:00",
 "b103f8151389": "2026-12-17T21:32:39+00:00",
 "b45c661904ac": "2026-12-18T19:49:31+00:00",
 "b7825010444f": "2026-12-18T19:49:31+00:00",
-"b842d9959a10": "2026-12-15T13:33:07+00:00",
 "ba6b5ffa6477": "2026-12-18T19:49:31+00:00",
 "c2d69980e78b": "2026-12-16T16:46:27+00:00",
 "c49157fc210f": "2026-12-19T02:24:08+00:00",
@@ -338,12 +336,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'Curb Your Enthusiasm' star Larry David reveals he considered leaving before the Knicks’ 29-point NBA Finals Game 4 comeback. (via Yahoo Sports)"
 },
-"a3ae4230dae6": {
-"at": "2026-12-15T14:27:35+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'Will & Grace' star Eric McCormack is set to star in a new mystery series for Acorn TV. (via Yahoo News Canada)"
-},
 "a6d8d60cbf95": {
 "at": "2026-12-15T17:43:06+00:00",
 "from_article": true,
@@ -355,12 +347,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "\"I’m screaming in pain every single day,\" 'Dead to Me' star Christina Applegate says. She revealed she was misdiagnosed with multiple sclerosis in October. (via Entertainment Weekly)"
-},
-"b842d9959a10": {
-"at": "2026-12-15T13:35:47+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'Seinfeld' was reportedly saved from cancellation before the series even aired. (via Yahoo)"
 },
 "bb7e8128f6e8": {
 "at": "2026-12-16T06:39:10+00:00",
@@ -922,7 +908,7 @@
 "time": "2026-12-22T10:57:34+00:00"
 }
 ],
-"gn_cursor": 0,
+"gn_cursor": 6,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -992,9 +978,17 @@
 "at": "2026-12-17T19:55:36+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FriscoKing_101_SS_0406_0403_RT-H-2026.jpg?w=1296&h=730&crop=1"
 },
+"og:https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/": {
+"at": "2026-12-22T14:40:05+00:00",
+"u": "https://www.indiewire.com/wp-content/uploads/2026/12/jumanji-jack-black-1.avif?w=650"
+},
 "og:https://www.justjared.com/2026/12/19/is-saturday-night-live-new-tonight-december-19-host-musical-guest-how-to-watch/": {
 "at": "2026-12-20T08:22:30+00:00",
 "u": ""
+},
+"og:https://www.thewrap.com/creative-content/movies/jumanji-open-world-review-dwayne-johnson-jack-black/": {
+"at": "2026-12-22T14:40:05+00:00",
+"u": "https://www.thewrap.com/wp-content/uploads/2026/07/jumanji-open-world-cast.jpg"
 },
 "og:https://www.thewrap.com/creative-content/movies/timothee-chalamet-shares-dune-zendaya-casting-tape/": {
 "at": "2026-12-15T17:52:49+00:00",
@@ -1376,10 +1370,6 @@
 "at": "2026-12-19T02:08:59+00:00",
 "u": "https://image.tmdb.org/t/p/w300/5hFEsxkqI6uGa9ltX2soVqt8r1M.jpg"
 },
-"tmdbperson:johnny galecki": {
-"at": "2026-12-15T13:51:01+00:00",
-"u": "https://image.tmdb.org/t/p/w300/5zTHvvKpR9VUkzHxGnbrdB51Kyc.jpg"
-},
 "tmdbperson:jon cryer": {
 "at": "2026-12-22T11:00:30+00:00",
 "u": "https://image.tmdb.org/t/p/w300/7PB7dDNHP9l5LlCCw6GP8GjaCAE.jpg"
@@ -1692,10 +1682,6 @@
 "at": "2026-12-17T19:55:36+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ec0OJVbs6NZKMbS1yiCAJKjeoJf.jpg"
 },
-"tmdbperson:trevor noah": {
-"at": "2026-12-15T12:05:57+00:00",
-"u": "https://image.tmdb.org/t/p/w300/aieKi9QnuEjBV2j46UR4NIIqa0K.jpg"
-},
 "tmdbperson:ty burrell": {
 "at": "2026-12-21T23:14:44+00:00",
 "u": "https://image.tmdb.org/t/p/w300/4dwlnG1dcEPAf2cjNsYbYJn5E8Y.jpg"
@@ -1791,10 +1777,6 @@
 "tmdbtv:blackadder": {
 "at": "2026-12-21T16:43:16+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ArLn4fRjLqqMtyPTB22qaTK4Cxt.jpg"
-},
-"tmdbtv:cheers": {
-"at": "2026-12-15T13:03:25+00:00",
-"u": "https://image.tmdb.org/t/p/w780/5U7NIuRK836GutAlo7TLPfmVtGW.jpg"
 },
 "tmdbtv:cleghorne!": {
 "at": "2026-12-17T06:37:20+00:00",
@@ -1964,10 +1946,6 @@
 "at": "2026-12-18T19:49:35+00:00",
 "u": "https://image.tmdb.org/t/p/w780/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg"
 },
-"tmdbtv:late night with seth meyers": {
-"at": "2026-12-15T14:32:45+00:00",
-"u": "https://image.tmdb.org/t/p/w780/dfX2UaHVE5c7kLBFbgmEZJuy4Ev.jpg"
-},
 "tmdbtv:leanne": {
 "at": "2026-12-18T19:49:33+00:00",
 "u": "https://image.tmdb.org/t/p/w780/2HuHGBzavbM7YTizGabBGpP0Spv.jpg"
@@ -1979,10 +1957,6 @@
 "tmdbtv:m*a*s*h": {
 "at": "2026-12-19T13:48:28+00:00",
 "u": "https://image.tmdb.org/t/p/w780/8nkOWsMtWZvp7IGuYdVbJeoWzQx.jpg"
-},
-"tmdbtv:malcolm in the middle": {
-"at": "2026-12-15T13:35:53+00:00",
-"u": "https://image.tmdb.org/t/p/w780/si3OheCrSpEyK2JUtZOThsZPUR4.jpg"
 },
 "tmdbtv:man like mobeen": {
 "at": "2026-12-17T06:37:19+00:00",
@@ -2157,7 +2131,7 @@
 "u": "https://image.tmdb.org/t/p/w780/2CmVYL5aOebxlE4cUl5xU4kcgdc.jpg"
 },
 "tmdbtv:the daily show": {
-"at": "2026-12-15T13:43:24+00:00",
+"at": "2026-12-22T14:40:05+00:00",
 "u": "https://image.tmdb.org/t/p/w780/qLMfcvdCcCGD2BNLH8b6ZCBuO7D.jpg"
 },
 "tmdbtv:the four seasons": {
@@ -2263,10 +2237,6 @@
 "tmdbtv:what we do in the shadows": {
 "at": "2026-12-16T06:40:13+00:00",
 "u": "https://image.tmdb.org/t/p/w780/mKikck71CvVISUSTLk29fwRbH4y.jpg"
-},
-"tmdbtv:will & grace": {
-"at": "2026-12-15T14:27:40+00:00",
-"u": "https://image.tmdb.org/t/p/w780/pIPMPMEZErCxTvQG9HDt4AsnAfn.jpg"
 },
 "tmdbtv:wizards of waverly place": {
 "at": "2026-12-19T02:19:03+00:00",
@@ -2393,28 +2363,6 @@
 "summary": "",
 "tags": [],
 "title": "Tiffani Thiessen Posts Sultry Video, and Fans Are Having a '90s Flashback"
-},
-"006fe9d2fc94": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "006fe9d2fc94",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDUzRFlXSzFZQ1FXT1FUY2FiaXZzTHFUMkpzbnkwZGkzdExYQThkbTg5dmg3MllfMUxMYWZ6b2FpdTFaTGU1VHVobjhsSUwyNm95Uk4zZTRlaU92R0pRMnJtLW5MRkJodWI2MWRTWTFXck1XRGdlWE5Vb1pnMkloaVRyc0pNR0xVdldtMHVrNXdLZDVI?oc=5",
-"outlet": "Mashable",
-"people": [
-"Seth Meyers"
-],
-"published": "2026-12-15T11:31:36+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Seth Meyers mocks Trump for 'difficult woman' comments about Melania"
 },
 "0074f912a509": {
 "first_seen": "2026-12-17T02:40:29+00:00",
@@ -2701,6 +2649,27 @@
 "summary": "A curated checklist of notable Friday TV. Samuel L. Jackson shines as a hustler in the Texas suburbs in the Tulsa King spinoff Frisco King. Oscar-winning animator Brad Bird fuses sci-fi and film noir in Netflix's genre-bending comedy Ray Gunn, featuring the voices of Sam Rockwell and Scarlett...",
 "tags": [],
 "title": "Samuel L. Jackson Is the Frisco King, Get Animated With ‘Ray Gunn’ & ‘Coyote vs. Acme,’ CBS Cliffhangers"
+},
+"01468b83042d": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "01468b83042d",
+"image": "https://ew.com/thmb/DvO-pcLXq3XpFofyIx_txhLQVuQ=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/deniro-fockers-1-257ad033dd374729b8032acedec2cf1e.jpg",
+"kind": "article",
+"link": "https://ew.com/robert-de-niro-does-bike-stunt-focker-in-law-behind-scenes-clip-bob-hauling-ass-12393233",
+"outlet": "Entertainment Weekly",
+"people": [
+"Ariana Grande"
+],
+"published": "2026-12-22T14:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "De Niro, Ariana Grande, and Ben Stiller talk about the memorable scene in an EW exclusive.",
+"tags": [],
+"title": "Robert De Niro does his own bike stunt in “Focker In-Law” behind-the-scenes clip: ‘Bob was hauling ass’"
 },
 "0168c8d6d1e7": {
 "first_seen": "2026-12-21T23:11:50+00:00",
@@ -3700,30 +3669,6 @@
 "tags": [],
 "title": "Martin Sheen Makes Emotional Admission About Charlie Sheen's Recovery From Addiction"
 },
-"04b6d9f0d4fb": {
-"first_seen": "2026-12-15T11:35:22+00:00",
-"id": "04b6d9f0d4fb",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaUZ4SnpxYkhQOFZiTGdLQ29WMUJBcGxodjBFbUh0TXNuY1BIcjd6R3VDZVNKVktNUnN5TU1YNDJSNUptYkw2MC1CTjZZLTNINlhYOXM1MHlhUENubDNfbE5TbUhOTHJrLV84V3VJLWtVcnJpQTZQbjlKMlBFYXdSTEhvd05MZmlnczdkZ01RNWJvUWVSYzBuZWNCM3lvMHZiU3ZBUGYxbGxvc3Vm?oc=5",
-"outlet": "The Independent",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T11:24:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Zendaya says she and Tom Holland ‘battle’ over who has the worst costume"
-},
 "04c6c4854a72": {
 "channel_kind": "talk",
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -4104,29 +4049,6 @@
 "Interview"
 ],
 "title": "‘The Simpsons’ Joe Mantegna Reveals the Real-Life Inspiration Behind Fat Tony (Exclusive)"
-},
-"06464c2f5aca": {
-"first_seen": "2026-12-15T13:18:15+00:00",
-"id": "06464c2f5aca",
-"image": "https://www.tvline.com/img/gallery/what-to-watch-on-tv-and-streaming-tuesday-december-15-2026/l-intro-1797340056.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2341747/what-to-watch-december-15-2026-tv-shows-movies-streaming/",
-"outlet": "TVLine",
-"people": [
-"Drew Carey"
-],
-"published": "2026-12-15T08:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "On TV this Tuesday: Matt Damon chats with David Letterman on streaming, The Price Is Right celebrates Drew Carey, and Only Murders ﻿continues its London jaunt.",
-"tags": [
-"Interview"
-],
-"title": "What To Watch Tuesday: Matt Damon Talks To Letterman, The Price Is Right Special, And More"
 },
 "067c61b83894": {
 "first_seen": "2026-12-19T20:40:58+00:00",
@@ -5523,28 +5445,6 @@
 "tags": [],
 "title": "Melissa McCarthy's rarely seen teenage daughters steal the spotlight at Golden Globes event"
 },
-"0ab7ffaba427": {
-"first_seen": "2026-12-15T13:23:33+00:00",
-"id": "0ab7ffaba427",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcUtJWWdNYXZ0UjBsVG01bGpUS1hYeHF6cjY5QUgxUldiaVhWRkxFMmNWLWdXZWUtbXBUNDZkbnlHckdyenJ1U0Z3NnNnUkhOVmpHWGlJbXlYWW5RT0JmVXdDYzR6QUZraEFCaG9zVG1CVlgxTXpDSGxaZV8tanpPQU5UZV9MU0JLYXZZWEdCUnl5dV9rME1XdEUzRDZCdw?oc=5",
-"outlet": "Parade Magazine",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T13:03:27+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Blasts Donald Trump Over G20 Summit and His ‘Shady Money Grab’"
-},
 "0abcbe755b4e": {
 "first_seen": "2026-12-18T15:32:27+00:00",
 "id": "0abcbe755b4e",
@@ -5691,28 +5591,6 @@
 "summary": "",
 "tags": [],
 "title": "Nick Cannon's Narcissistic Personality Disorder Comments May Change How You See His New Series"
-},
-"0b1a16260e6d": {
-"first_seen": "2026-12-15T13:02:50+00:00",
-"id": "0b1a16260e6d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1kTDBRX0dtbHNKdFJtWWctcldsNDBpT2N1Yno2alY5MjYxRXc4ZTJsXzR4OGs2eGtzQ2hsZ2dQa1pub01pU1g0Ymt0bXlHV0VPTjdZQk5rRFFoT1o4WTNCaDdTTjhyR19yM2xPLXdXS3o3c1U1OHhROW1B?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Sofia Vergara"
-],
-"published": "2026-12-15T11:53:25+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Sofia Vergara’s Low-Cut Body-Hugging Dress Literally Hangs by 2 Thin Strings"
 },
 "0b388be36e15": {
 "first_seen": "2026-12-15T23:46:22+00:00",
@@ -6519,6 +6397,27 @@
 "tags": [],
 "title": "\"The girth to hold up my dreams\": Will Smith draws parallels between Jada Pinkett Smith & Michael Mann, calls her \"the greatest partner\""
 },
+"0e0336107df6": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "0e0336107df6",
+"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2278291256.jpg?crop=0px%2C283px%2C5568px%2C3148px&resize=1000%2C563&quality=86&strip=all",
+"kind": "article",
+"link": "https://www.usmagazine.com/shopping/news/hilary-duff-lancome-teint-idole-concealer/",
+"outlet": "Us Weekly",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-22T08:15:05+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "If you grew up watching Hilary Duff, you’ve probably wondered how the actress still looks so youthful all these years later. While our beauty routines have certainly evolved since the days of glittery eyeshadow and frosted lip gloss, we’re still taking makeup tips from the Lizzie McGuire alum.",
+"tags": [],
+"title": "Hilary Duff's $22 Concealer Makes Shoppers 'Look 30 Years Younger'"
+},
 "0e17a5492f0c": {
 "first_seen": "2026-12-15T19:32:54+00:00",
 "id": "0e17a5492f0c",
@@ -6705,8 +6604,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T16:49:17+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -8006,26 +7905,6 @@
 "tags": [],
 "title": "Timothée Chalamet shares unseen footage of his first ‘Dune’ audition with Zendaya seven years ago"
 },
-"120b7c9e0982": {
-"first_seen": "2026-12-15T14:18:53+00:00",
-"id": "120b7c9e0982",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OeGhLOXhPVlRldFJKMGRoQnY5bVB0UXJjd05OWjdGQWZ0d3E0ODA5alJ6QlJaTGdUZVNtSm53OTgtVk9OYWxQbVIydndfYVZ2eXdLMm13NWRhYjNGNEhseGNZcDczZE5lZWZPTDF1MXota0tS?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-15T07:03:50+00:00",
-"query": "sitcom",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Memorable supporting characters-TV sitcoms"
-},
 "121291fc8baf": {
 "first_seen": "2026-12-16T20:20:29+00:00",
 "id": "121291fc8baf",
@@ -8844,7 +8723,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T10:07:15+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -9738,6 +9617,27 @@
 "summary": "",
 "tags": [],
 "title": "Chevy Chase Pulls Out of ‘National Lampoon’s Christmas Vacation’ Screening Due to Health Woes"
+},
+"1710b582533b": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "1710b582533b",
+"image": "https://decider.com/wp-content%2Fuploads%2F2026%2F12%2FHolidayEverAfter_LaceyChabert_Cookie.jpg?quality%3D90%26strip%3Dall",
+"kind": "article",
+"link": "https://decider.com/2026/12/22/holiday-ever-after-lacey-chabert-decorates-christmas-cookies-video/",
+"outlet": "Decider",
+"people": [
+"Lacey Chabert"
+],
+"published": "2026-12-22T13:30:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "It’s a very merry Christmas for Hallmark Queen Lacey Chabert!",
+"tags": [],
+"title": "‘Holiday Ever After’s Lacey Chabert decorates Christmas cookies: Video"
 },
 "174053261c76": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -11299,28 +11199,6 @@
 "tags": [],
 "title": "This is how Wall Street works. #BeavisandButtHead"
 },
-"1b814fcfc2db": {
-"first_seen": "2026-12-15T13:05:27+00:00",
-"id": "1b814fcfc2db",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWhLOFJRWmJwZVJWTGZRc0hzWWlBWnhqMlZZenYwR29MWHRvSVlGSG9xaWFBNi1NVEQ2Y0JzaFZfUml6M05Hb2lVcDBGZUFLb1VSbkQ4c3VSQ0NpOXRxRjJaazVvMHBmbWNvbURvazlFc1U3V00tb08yWnlkQzF5V1cwZUpWdGlXZ0FCT0FZYzZtM0Q1OW5KZkYwMkRBSlBJdzJzRC13?oc=5",
-"outlet": "Netflix Junkie",
-"people": [],
-"published": "2026-12-15T08:04:47+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Only Murders in the Building"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘Only Murders in the Building’ Season 6 Episode 3 Recap: What Secrets Lie in the House of Haxton? Is the Designer the Reason Behind the Deaths?"
-},
 "1b82ceb17e47": {
 "channel_kind": "talk",
 "first_seen": "2026-12-16T06:30:25+00:00",
@@ -11513,30 +11391,6 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya and Tom Holland’s First Christmas as Newlyweds Might Surprise You!"
-},
-"1be653e739bc": {
-"first_seen": "2026-12-15T12:05:27+00:00",
-"id": "1be653e739bc",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdTFoanZmd0tsM3J1VXBvYU9rM3NYa3VRcjJubUlHdzdsMmtNNVJsRFI0c3JYSF90M0lRRHFleXpyYWlOazFTSHdtZmlLMHBQaUZiVDhTb1pLYTk5aElJRnUwV3ZzMjRXZWh1MlVwSUpTdjhzTC1kVnBSR1B6dE9aS0VVbVI5OFNHWDVPTFVQUUhTdw?oc=5",
-"outlet": "LateNighter",
-"people": [
-"Trevor Noah"
-],
-"published": "2026-12-15T12:02:50+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Trevor Noah's First U.S. Late-Night Interview Was on 'Totally Biased'"
 },
 "1bf1450d2a1f": {
 "first_seen": "2026-12-17T09:24:26+00:00",
@@ -12591,30 +12445,6 @@
 "summary": "“Dunesday” will draw a lot of foot traffic to movie theaters this weekend, and the cast of Dune: Part Three is celebrating the theater staff. Anya Taylor-Joy, Timothée Chalamet, and Zendaya appeared in a social media video giving a shout-out to everyone keeping movie theaters nice and tidy ahead of...",
 "tags": [],
 "title": "‘Dune: Part Three’ Stars Anya Taylor-Joy, Timothée Chalamet & Zendaya Celebrate Theater Staff Ahead Of ‘Dunesday’"
-},
-"1f46ec2591e5": {
-"first_seen": "2026-12-15T14:24:42+00:00",
-"id": "1f46ec2591e5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVBjRVJMaEpJbXlKNHRaaWpPS25zbjM3V0Y3b0pzSnRoU1RZSFZmQ0t5a3NNWkJkS3c1ZG9jY0hfbXBBdEYyTFBxWndtRmRkUEEySldoMzNwc3ZueUYwc282bzN5ZjNnY2FId3hqcXE2MmpNVUUxS0tnenEtcmRVT0pNb09xTnZ5eXdxVlQ5bmlFNVE3?oc=5",
-"outlet": "Yahoo",
-"people": [],
-"published": "2026-12-14T18:11:02+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Exit"
-],
-"title": "Robert De Niro Quit in the Middle of SNL’s Cut-for-Time “The Dopest Guys in School”"
 },
 "1f49a3452417": {
 "channel_kind": "outlet",
@@ -14625,28 +14455,6 @@
 "Interview"
 ],
 "title": "‘Happy Days’ star Henry Winkler reveals why he became a children’s author"
-},
-"26561f8381ae": {
-"first_seen": "2026-12-15T13:23:33+00:00",
-"id": "26561f8381ae",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jUUlyekhhcmJqRE5wVTA1S2tza2tZSVppc3RoRzNRVVRaSlk3V0tSSXRXMVdZUGFEQndhUGZBMVMyQ1NXWFJHSUpUTTV3cTh3YTdSWGdEUmVyT1JiYlhIMWJJNnYyS3BaR19UUi1FVkJjMThFSHNUZzJER0xYQQ?oc=5",
-"outlet": "Yahoo News Canada",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T10:33:53+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Trolls Donald Trump With Theory For His Weird Coin-Tossing"
 },
 "265ec4a0ca2d": {
 "first_seen": "2026-12-20T18:49:51+00:00",
@@ -18720,8 +18528,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-22T00:01:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -20543,28 +20351,6 @@
 "tags": [],
 "title": "What Nick Cannon's Partners Have Said About His Parenting With 12 Kids"
 },
-"399ebdc3420f": {
-"first_seen": "2026-12-15T13:10:32+00:00",
-"id": "399ebdc3420f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JWXl2Qk9LNlpBTk5uX0cyLWVMaXNxQjFGT0R0VXJycUl2NEt2cWhid05Tcm1jcU0tQThVQi1tc1FBNFVIV3VrQWl2Y2ZjOG13WVNtRGhXRzhfeHh1TkRXZm0zQWk3Zw?oc=5",
-"outlet": "IMDb",
-"people": [
-"Drew Carey"
-],
-"published": "2026-12-15T12:25:28+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Drew Carey’s 20 Years on ‘Price Is Right,’ Letterman’s Next Guests, New ‘Murders’ Suspects"
-},
 "39a1f6ffa543": {
 "first_seen": "2026-12-21T23:11:50+00:00",
 "id": "39a1f6ffa543",
@@ -20998,7 +20784,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -22950,28 +22736,6 @@
 "tags": [],
 "title": "Zach Braff hits new NYC jazz club, Samuel L. Jackson and Sylvester Stallone celebrate their Hollywood bromance and more sightings"
 },
-"4126861e5b7f": {
-"first_seen": "2026-12-15T12:18:04+00:00",
-"id": "4126861e5b7f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT3gxSkM2TXluajhIQUc2VHBMMWltOERxMEs0RnlOaHJLSVpJc1dQcjVYaEpteGRSYzFBRkpfdDB2UlNybUhaeE85aldSQmEwTWRKNi1ZZ0IyMmVkTTlOYnRVYkx0TDZpd1BSOXJmSTR5X0IwdF9qT2hmUWV4eWNwVlEtdGJqd28tQnQtQU5oSlJyWEVzOGxVU1gtejh3MmVPcWlLb0tkN3U1Vi1EUnZqT05kZU52VDNXRjFOU012WDZzSTRYT0I4bVJzZUVxbmNtQkdTRVM0bFllMGR4cW9WLXhOOVBhVXc?oc=5",
-"outlet": "TV Insider",
-"people": [
-"Drew Carey"
-],
-"published": "2026-12-15T12:00:14+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Drew Carey’s 20 Years on ‘Price Is Right,’ Letterman’s Next Guests, New ‘Murders’ Suspects"
-},
 "41346b920102": {
 "first_seen": "2026-12-20T08:25:16+00:00",
 "id": "41346b920102",
@@ -23154,28 +22918,6 @@
 "Renewal"
 ],
 "title": "Jimmy Kimmel Renewed on ABC Through 2028"
-},
-"41ef945bfbe1": {
-"first_seen": "2026-12-15T11:37:58+00:00",
-"id": "41ef945bfbe1",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclUtQjQzdHAwV1ZCVXZrdkdtWl9DNUduNllzTW1pbVBLckJCOXk0TEhYbVpEY20yYkUxQVZSVUxMMlNuWUM4cEY5Z0FBbUtfejhOclhxZTNibzg4NHl5NEViUWZWZUxiNWxxS3NMLTFYT1plbWJMMVZOWFhjNmM0UV9aWkdYeDVkWHBYb2swOFloaTNmQjk1UVVlTGtKc25NQno5RUNzd0lBZkViTUZj?oc=5",
-"outlet": "Los Angeles Times",
-"people": [
-"Chris Rock"
-],
-"published": "2026-12-15T11:00:00+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Chris Rock’s ‘Misty Green’ Oscar chances, by the numbers"
 },
 "41fab554ee22": {
 "first_seen": "2026-12-20T08:19:32+00:00",
@@ -23481,28 +23223,6 @@
 "summary": "",
 "tags": [],
 "title": "Danny DeVito makes rare red carpet appearance with 2 of his kids"
-},
-"432b43b6f9cc": {
-"first_seen": "2026-12-15T12:43:19+00:00",
-"id": "432b43b6f9cc",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/The-Price-Is-Right-20-Seasons-of-Drew-Carey-special-CBS-December-15-2026-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1326266/the-price-is-right-20-seasons-of-drew-carey-my-next-guest-needs-no-introduction-only-murders-in-london-sunshine-girls/",
-"outlet": "TV Insider",
-"people": [
-"Drew Carey",
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T12:00:14+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "A curated critical checklist of notable Tuesday TV. The Price Is Right celebrates the first 20 years of host Drew Carey's reign on the long-running game show. David Letterman's talk show My Next Guest Needs No Introduction returns with guests including Julia Roberts, Matt Damon, and Jimmy Kimmel.",
-"tags": [],
-"title": "Drew Carey’s 20 Years on ‘Price Is Right,’ Letterman’s Next Guests, New ‘Murders’ Suspects"
 },
 "432f8781b4ab": {
 "first_seen": "2026-12-18T15:35:00+00:00",
@@ -23911,28 +23631,6 @@
 "tags": [],
 "title": "One Of Farrah Fawcett's First Roles Was In This Classic '60s Sitcom"
 },
-"4448659a7f17": {
-"first_seen": "2026-12-15T13:15:41+00:00",
-"id": "4448659a7f17",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZURfMWpPTmcxOHdmeTdzYnNhbFZSUHBONzgyci01ZUFVWURSLTJrQ3ZKTU0xNDFqU2Y0T3ZpVHJWNWtkWnp0N21wVWdIREtzN3NHLWNkYzFHRHdTRU5XekVFWWMyNWN2NzUtOWt2YzNqbWxuTWlnWUZXNHZIWHJld0tiT0hOcnVoVHd0Y09kTEdpS3FfbTRKR1hmZXBINXlRUnpWeXdKV2xXRWNjUkNwbVJCUEFLTGVTak5mV2dkaVA?oc=5",
-"outlet": "The Independent",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T10:58:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya and Tom Holland’s costume war and three-week relationship rule revealed"
-},
 "4466ed7fcb3d": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "4466ed7fcb3d",
@@ -23979,6 +23677,28 @@
 "summary": "Nick Cannon and LaNisha Cole surprised fans in September 2022 when the pair welcomed their first child together,  daughter Onyx Ice Cole Cannon,  despite never publicly confirming they were expecting.",
 "tags": [],
 "title": "Nick Cannon and LaNisha Cole's Relationship Timeline: Coparenting and More"
+},
+"446d2f9cb7be": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "446d2f9cb7be",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUzZGSV9YNEJJQ3g1bUhsQ2QzLTkzVHNwLWxOWW9IdFhFbzdDVnpqc0dlSkgyUkdSUFZBeW9aUk9tbXRTMDB2Uy1CS0YzZjNjVlFQaWFKSi1UN2dfRWtPUDBGUGhKUi1rYzhncTN4Vy1DSTlHcDlxLWNuMV9aRzdsVkV2WVdCZVh0S2pzS2tVZVRCdFRCWW5lYkI3eDQxRlBFT0xBek4yQ3HSAa4BQVVfeXFMTXczQy1mRjVkWkZ6SkExVGdaRnJEc2cxRnh2ekpOMGgzN3Y1RGFsdzNxSTdpSXo4aGw2VnpBZ1FMUWs3UGxqVUQtUDZMeDBVQVM4dDNMekk1ZkowVkFMcmhSMWJSSlVmMU5XSktYUTZSVlVkU1JpZjg2OWhIZER2M0VMLXQyWERMM2ozcFhyMHNoemd2VFktakpQd3FodUtOcUhWTWcyWVJOQjdiOFNR?oc=5",
+"outlet": "Fox News",
+"people": [
+"Ashton Kutcher"
+],
+"published": "2026-12-22T13:00:40+00:00",
+"query": "sitcom",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ashton Kutcher pivots from Hollywood scandal, sitcom to $7.5B AI power player"
 },
 "4472c6474d45": {
 "first_seen": "2026-12-17T21:32:05+00:00",
@@ -24119,8 +23839,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-21T14:56:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25232,7 +24952,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -25889,8 +25609,8 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-21T16:50:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -25944,28 +25664,6 @@
 "summary": "",
 "tags": [],
 "title": "Martin Sheen Applauds Son Charlie Sheen’s Transformation into His ‘True Self’ Since Embracing Sobriety in 2017"
-},
-"4a4f2eeeda64": {
-"first_seen": "2026-12-15T12:35:28+00:00",
-"id": "4a4f2eeeda64",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVnJSTjhlVVBwN2FBNVJud05fVHZHSG1MZWNLajR2a1MwNDBfaEFNVlZFQ1FKNmVEMGNta3FGUzNaRno1NzhSZl9TTXBfWkEyY3VQNnAtRDMzYW9BYWhXbm5mdy1MWEJnbDRwSlFYdjZVU3dJU2JUQ0FfOUFzRUo2UVJScFVWVVJmVGluRjVR?oc=5",
-"outlet": "LateNighter",
-"people": [],
-"published": "2026-12-15T12:33:04+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Fox News Links SNL’s Mick Jagger Nativity Sketch to ‘Crisis of Masculinity’"
 },
 "4a607593d967": {
 "channel_kind": "streamer",
@@ -26038,6 +25736,29 @@
 "Interview"
 ],
 "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos"
+},
+"4a8da004f6bf": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "4a8da004f6bf",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/kevin-kimmel-guillermo-rodriguez-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1345278/jimmy-kimmel-son-kevin-guillermo-rodriguez-salsa-ad/",
+"outlet": "TV Insider",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-22T13:13:14+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Jimmy Kimmel Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The late-night sidekick parodies 'Love, Actually' in funny ad spot with Kevin Kimmel. Guillermo Rodriguez is used to playing the sidekick, but he took center stage in the latest ad for his salsa brand, which featured an appearance from an unexpected yet familiar face. The Jimmy Kimmel Live!",
+"tags": [],
+"title": "Jimmy Kimmel’s Son Kevin Makes Surprise Appearance in Guillermo Rodriguez’s Salsa Ad"
 },
 "4a95a82756ec": {
 "first_seen": "2026-12-15T18:19:00+00:00",
@@ -27518,29 +27239,6 @@
 "summary": "",
 "tags": [],
 "title": "Colman Domingo Loves Kenan Thompson’s ‘SNL’ Impression"
-},
-"4f228e2887bb": {
-"first_seen": "2026-12-15T13:13:05+00:00",
-"id": "4f228e2887bb",
-"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/jimmy-kimmel-6-1014x570.jpg",
-"kind": "article",
-"link": "https://www.tvinsider.com/1326365/jimmy-kimmel-trump-melania-marital-strain-video/",
-"outlet": "TV Insider",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T12:59:10+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Jimmy Kimmel Live"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "'That woman has had enough.'. Jimmy Kimmel said Melania Trump has \"officially had enough\" of Donald Trump, pointing to signs of \"marital tension\" between the president and the first lady over the weekend. The late-night host made the comments on Monday's (December 14) Jimmy Kimmel Live!",
-"tags": [],
-"title": "Jimmy Kimmel Spots New Signs of Marital Strain Between Trump & Melania"
 },
 "4f23436200b6": {
 "first_seen": "2026-12-19T02:03:18+00:00",
@@ -29824,28 +29522,6 @@
 "tags": [],
 "title": "The Westminster Thrust Ensemble Performs \"Jingle Bells\" with Jason Momoa | The Tonight Show"
 },
-"55cc520a8ca6": {
-"first_seen": "2026-12-15T11:24:07+00:00",
-"id": "55cc520a8ca6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb19RN2JwVDU0YUMzWkpyYUZRX3hFYkxaOUR5NFBvRHhaaW1vOW5hOE5hTDJVeTd0ZWFXcTBUak9wSGNoS3U0dFY1S0dBaGNjcllfaGR4U1hIWmozQWItRjk4S0kzMEVHMjlNN1NES0x3QlZuVmZ6Rk1BWE55cGkzLTFKQkl3c0RNaWlwc0t3?oc=5",
-"outlet": "Collider",
-"people": [
-"Jenna Ortega"
-],
-"published": "2026-12-15T11:01:12+00:00",
-"query": "\"Catherine O'Hara\" OR \"Annie Murphy\" OR \"Kumail Nanjiani\" OR \"Jenna Ortega\" OR \"Bowen Yang\" OR \"Sarah Sherman\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jenna Ortega’s New Movie Officially Removed From 490 Theaters in Just 1 Week"
-},
 "55f554291d99": {
 "first_seen": "2026-12-16T20:00:33+00:00",
 "id": "55f554291d99",
@@ -31222,28 +30898,6 @@
 ],
 "title": "Christina Applegate Says She's Screaming in Pain Daily After MS Misdiagnosis"
 },
-"5a70b96e799b": {
-"first_seen": "2026-12-15T11:35:22+00:00",
-"id": "5a70b96e799b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHA4YjhncXBUdnBzTktGWndJbFJiSGVXLXMzM2xoQ3k1U0hXcXdrMmlsa0pYSkI4YVZzWWtfa0YtQldmY1IycE5kU2JPS0RJa0xMOTRSazlJNWhHRUhaa0Rra0FfdFZrVUk2aWQzOWNVQXpYLXBvYUJoYVBTaFphSjdMS1RMcnFmM01kVE0zQXhUazJrYXFHelRaOS12WFBaRDhNbkdOT0JJZGRORHdlSnNOYU9mN0t5SHdfbHBB?oc=5",
-"outlet": "The Independent",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T10:58:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya and Tom Holland’s costume war and three-week relationship rule revealed"
-},
 "5a8838d37f67": {
 "first_seen": "2026-12-17T09:12:57+00:00",
 "id": "5a8838d37f67",
@@ -31863,28 +31517,6 @@
 "summary": "",
 "tags": [],
 "title": "Favorite 'Derry Girls' Main Character"
-},
-"5c1e6c46ea61": {
-"first_seen": "2026-12-15T13:05:27+00:00",
-"id": "5c1e6c46ea61",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS1VIZ1VRUFRlQUdCd0h3Y2RGZVk0NGFRa1lwa3FMM25rWXZaZUdzYzhEQTVCb1Vvblo5VTdvUjR1VVNUOGIxNThfV2J6bkc5OXp3cXJaNDZXMnY5MUozMUpDdkc4X0pKUFZMRm00NG9wdXVYVDhmT0JYSEZ0MVlhUTlVY1dVTm8?oc=5",
-"outlet": "Yahoo Sports",
-"people": [
-"Will Smith"
-],
-"published": "2026-12-15T06:24:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Will Smith scores twice for Sharks in 5-2 win over Canucks"
 },
 "5c237df114eb": {
 "channel_kind": "talk",
@@ -32799,28 +32431,6 @@
 ],
 "title": "Hollywood star Mindy Kaling reveals why she turned to GLP-1"
 },
-"5f1486b1b464": {
-"first_seen": "2026-12-15T12:25:43+00:00",
-"id": "5f1486b1b464",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmX0s4Y3lkMndjYno3TzhaQWNheXpPYzBXV3FOcHBWREF3dU8tWVhnTFRHQkJZMTZuclpqMmxMR3gzYUpSaUMxRV82SldSRUE4emI2bzJqcUJQNEZuWnFhWA?oc=5",
-"outlet": "IMDb",
-"people": [
-"Tiffani Thiessen"
-],
-"published": "2026-12-15T10:03:32+00:00",
-"query": "\"Beth Broderick\" OR \"Nate Richert\" OR \"Soleil Moon Frye\" OR \"Mark-Paul Gosselaar\" OR \"Tiffani Thiessen\" OR \"Mario Lopez\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Tiffani Thiessen Has ‘Saved By the Bell’ Fans Going Wild Over Video of Her Licking a Martini Off the Counter"
-},
 "5f17aa096da0": {
 "first_seen": "2026-12-16T00:00:13+00:00",
 "id": "5f17aa096da0",
@@ -33123,28 +32733,6 @@
 "summary": "Tom Cruise surprises moviegoers at a Los Angeles screening of ‘Mr. Irrelevant’ to show support for director Jonathan Levine. David Corenswet stars as real-life football player John Tuggle, who continued playing despite a cancer diagnosis.",
 "tags": [],
 "title": "Tom Cruise SURPRISES Screening of 'Mr. Irrelevant' in LA"
-},
-"60256ee56c7c": {
-"first_seen": "2026-12-15T13:13:05+00:00",
-"id": "60256ee56c7c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXdOR2x4aTJEVHVvdFF5YTcxV2xJSE1zRHV6ay1rcHVsTmsxelNaazBJeWNBcGxFTDZUX3QweVFsMUxXZlZ6Z2Y0QjJSM2twY0o0bF9rUnY1V1lkcVRQVVdqbTBIY3ZKeVVkMGdYU3QtOG1sUGJISHhxbTBmLTVxRnNCcGlOblNqcDlLbXFPM0JTWDZaZzBWa2FDMmhrZw?oc=5",
-"outlet": "People.com",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-15T13:00:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Lessons from the Lowes! Rob Lowe and Sons Matthew and John Owen Open Up About Their Tight Bond, a ‘Hardcore Rule’ and Rob as a ‘Regular Dad’ (Exclusive)"
 },
 "605b9cb47b6c": {
 "first_seen": "2026-12-20T22:24:11+00:00",
@@ -35574,6 +35162,26 @@
 "tags": [],
 "title": "Hilary Duff Forced to Cancel Nashville Show on Doctor’s Orders to Rest"
 },
+"67e40eabdafc": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "67e40eabdafc",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakhpUmlIRk52ZzFFeS1vQUhlbi1LU1BPLTB3WkRiUzQzanAtN2YtY0EyNV85bnRLU2dtNkxjVWVmTFpKY3Vsa0pGN2xOT09HZVdydGVETy11UVdRZXdyWjNjNU9GRFdnN0hlNk1Zd1pIMjducm9WS1VqUDIyMm9tNy0wWlZlUlVYV2dvRUFlN0hZMWtFdkt3?oc=5",
+"outlet": "What's on Netflix",
+"people": [],
+"published": "2026-12-22T14:06:40+00:00",
+"query": "\"comedy series\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The 7 Best New Netflix Comedy Series of 2026"
+},
 "67f4bbccf47b": {
 "first_seen": "2026-12-20T21:58:15+00:00",
 "id": "67f4bbccf47b",
@@ -35751,28 +35359,6 @@
 "tags": [],
 "title": "Chevy Chase, 83, backs out of National Lampoon’s Christmas Vacation event due to health issue"
 },
-"684f32162ca0": {
-"first_seen": "2026-12-15T13:50:32+00:00",
-"id": "684f32162ca0",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NYnk3ZlY4NFZSbVRSZmtlUUh3VU5HNzBIMDZmWEwwd2lwSklaLTh0UUlqWTMySXcwREVjODAtaWotOVhKZ3Uyb1ZvZ3hYcE5GdFo0UTVqeUJiQ2h2Tm5NUWEwYXdzakpGbml3R2JnX0NjdkU4SHlWTTNsMA?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Johnny Galecki"
-],
-"published": "2026-12-15T09:45:00+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Why The Big Bang Theory's Johnny Galecki Had His Lines Removed From A 2008 Superhero Movie"
-},
 "686838d9cf19": {
 "first_seen": "2026-12-18T13:46:55+00:00",
 "id": "686838d9cf19",
@@ -35856,28 +35442,6 @@
 "summary": "",
 "tags": [],
 "title": "#LinusSebastian showcases some tech to Jimmy & #BadBunny! #BadBunnyOnFallon #FallonFlashback"
-},
-"689b65cdf80e": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "689b65cdf80e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNGZ1XzRRaV9vMExxbElHUGdweHZJWldWaURfT3FFLUxkczMtN3p4RDJheHkyTlBDal85ZmQ4c1NPY185U2J3QnFmb1lwREh5SlBYYjJuWE51Umg4ZWVnUmxuT2FybEVnWkxORlphby1GRTVrZGJYR3JFRmFDa0wyaE1odnY?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T10:56:14+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Jokes About ‘Marital Tension’ Between Donald & Melania Trump"
 },
 "689f22cfe55d": {
 "first_seen": "2026-12-16T11:01:00+00:00",
@@ -36268,7 +35832,7 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -36695,6 +36259,28 @@
 "tags": [],
 "title": "‘Scrubs’ Producer Eric Weinberg Found Guilty in Rape and Sexual Assault Trial"
 },
+"6b14d5e99fe2": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "6b14d5e99fe2",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDRmTlBFYkFmSGJjRmFjZUlGU3RNb3VsVkFCT0QxYjdkVm9oYVhiN2ozcFNMa0NNTkdhU05rUTJDYW5XdVJyT2JZbk5yMTZZQ3hXajdxamVma0tNUTNNbGJLQnBxWl9LT3RZbGUxOFUzQmF6RnNTSnhaU2hJck1GTEZWT1pKdG9KVU1yMXhDYw?oc=5",
+"outlet": "TV Insider",
+"people": [
+"Jimmy Kimmel"
+],
+"published": "2026-12-22T13:13:14+00:00",
+"query": "late-night show guests",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Jimmy Kimmel’s Son Kevin Makes Surprise Appearance in Guillermo Rodriguez’s Salsa Ad"
+},
 "6b207bdaa796": {
 "first_seen": "2026-12-16T21:23:46+00:00",
 "id": "6b207bdaa796",
@@ -37073,28 +36659,6 @@
 ],
 "title": "Richard Portnow, From The Sopranos And Seinfeld, Dead At 79"
 },
-"6be54e01de31": {
-"first_seen": "2026-12-15T13:42:54+00:00",
-"id": "6be54e01de31",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SN2l5bHk1NUJIeHYwTGdjX0NsNVVVNUJfbmE5MXpfc3dINHN4dURQRWFYSkJQbnI1YmNRXzhwZnpScmJKb1RhVjFselg4WEd1aWtxemdTR2ZrNWlqRkdTVHVRR1V1QjZEOVBONGkzYw?oc=5",
-"outlet": "Mashable",
-"people": [],
-"published": "2026-12-15T12:58:12+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"The Daily Show"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Watch 'The Daily Show' hosts recap 2026 in 46 amusing minutes"
-},
 "6c0009f7333f": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "6c0009f7333f",
@@ -37160,28 +36724,6 @@
 "summary": "",
 "tags": [],
 "title": "Ivar Stenberg glad to play alongside Sharks stars Macklin Celebrini, Will Smith"
-},
-"6c4e0960baa2": {
-"first_seen": "2026-12-15T12:32:52+00:00",
-"id": "6c4e0960baa2",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OcDB2RTJqSGU2SDRlX0xxVFhUOUhOLVZ5SGltN2FHT2xqckdNM1dTR3NhWWYzcFQxRkY0Zm83V2lSazNEZi1SWE1DUTRKYkNTcWM4YU1HOFBPWFpXV28zanhDSXF2V0k?oc=5",
-"outlet": "IMDb",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T10:03:22+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Mocks Trump’s Marital Strife, Suggests Melania’s Fatigue"
 },
 "6c5f1950ebf8": {
 "channel_kind": "streamer",
@@ -37252,30 +36794,6 @@
 "Cancel/End"
 ],
 "title": "‘Leanne’ Canceled by Netflix: Could CBS Save It?"
-},
-"6c7d7795291d": {
-"first_seen": "2026-12-15T13:50:32+00:00",
-"id": "6c7d7795291d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXQ4WDFRUkZFUzhRSWwxeFhicUVSNUdLYllsYWFuVHhpcnhnSnBTbUZSWml4Ty13Y1AtR09OOHRzWHhFUHR5N1JaX2Ezb0VxZ3VISG5UVDUyRi13dkFKUFpGMTBTVjVyLWZrMFJBWGh4RlZFdFdVcXhIWEp5V05GUXI4YjRKR1BCTU9hOE56T3dpc3g4cGRRYzIxeWtEVU1pVU4wMzBiZEgwWjFBTXNv?oc=5",
-"outlet": "Cinemablend",
-"people": [],
-"published": "2026-12-15T13:03:39+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Seinfeld"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Cancel/End"
-],
-"title": "I Just Learned How Seinfeld Was Saved From Cancellation (Before It Even Aired)"
 },
 "6c8ecfd995ab": {
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -37368,6 +36886,27 @@
 "Upcoming"
 ],
 "title": "Nick Cannon’s Kids’ Mothers Bre Tiesi and LaNisha Cole Slam Each Other Amid Reality Show Premiere"
+},
+"6c9e87768ea8": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "6c9e87768ea8",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/The-Cat-in-the-Hat.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/news/2250230-the-cat-in-the-hat-digital-streaming-release-date-today",
+"outlet": "ComingSoon",
+"people": [
+"Bill Hader"
+],
+"published": "2026-12-22T11:55:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Bill Hader’s animated film The Cat in the Hat has officially arrived on digital platforms after its theatrical release. The $93 million production brings Dr. Seuss’s popular character into homes with a new animated adventure.",
+"tags": [],
+"title": "Bill Hader’s $93M The Cat in the Hat Finally Makes Its Way to Your Homes"
 },
 "6caeed33d206": {
 "first_seen": "2026-12-16T23:52:34+00:00",
@@ -38191,28 +37730,6 @@
 "Cancel/End"
 ],
 "title": "Netflix Cancels The Big Bang Theory Creator's 2-Season Sitcom as CBS Eyes Rescue"
-},
-"701e9d50a4ed": {
-"first_seen": "2026-12-15T11:21:29+00:00",
-"id": "701e9d50a4ed",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYl9HbXlWa1AxcVliYlV1RGNFTW5lN3lNUGVtRWE4MUlJeDRURjhhcmNic2t0YnFHQWdLRlFPUnQyYTJGcUgtMDctUzV1S01USlJQMWRHRU00RHhDR0ZQdDBHbUoxWTlONVo1UnNSNVZMaGI3eXVZckRqOEJ5RUw3YzQ3SkFfTXFoM2lpOVdWb1NRbHlRWndsLVlyZE9scThaOVU2Y3NwZm5sTWdZM1gwLW1R?oc=5",
-"outlet": "Us Weekly",
-"people": [],
-"published": "2026-12-15T11:16:58+00:00",
-"query": "\"Ted Lasso\" OR \"Nobody Wants This\" OR \"The Bear\" OR \"Jury Duty\" OR \"English Teacher\" OR \"Mid-Century Modern\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted Lasso"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Which TV Shows Had the Most Shocking Recastings in 2026? From ‘Ted Lasso’ to ‘The Testaments’"
 },
 "704851445ac3": {
 "first_seen": "2026-12-16T21:23:46+00:00",
@@ -42446,7 +41963,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-21T19:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -43185,28 +42702,6 @@
 "tags": [],
 "title": "'SNL': Michael B. Jordan Crashes Monologue to Joke About Winning Oscar Over Timothée Chalamet"
 },
-"7ed15e74950d": {
-"first_seen": "2026-12-15T14:06:28+00:00",
-"id": "7ed15e74950d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS01ZSjFPQTlTWGR3N2ItNlhXZC1BV1ZvbEtzaER2eEh6aGd6dEdMSWMzSEY3ZWViazdDcWhaQ3ZlRGpYT3dVbzVSN1cwbWYyMW4tLVNCb2JEb21RbzNHN0hLeXE4ZTJtV3YtN3ZWdGlzdG1xaHBOblQ4VVM4U29xaFl6eUhKOWRwczFrTjZnNWpUb21DMVBnX09YY29kbjRSQjd6X3lKd2RqSzQ?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T10:15:06+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya’s Iris van Herpen Heels Rival Her Micro Minidress for ‘Dune: Part Three’"
-},
 "7ee01800ee39": {
 "first_seen": "2026-12-17T00:24:54+00:00",
 "id": "7ee01800ee39",
@@ -43696,6 +43191,25 @@
 "summary": "",
 "tags": [],
 "title": "Zendaya (And I) Knew THAT Dune: Part Three Scene Would Get Meme-ed, And They Don’t Disappoint"
+},
+"805daf855f23": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "805daf855f23",
+"image": "",
+"kind": "article",
+"link": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/",
+"outlet": "IndieWire",
+"people": [],
+"published": "2026-12-22T14:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Seven years after its last installment, the \"Jumanji\" franchise returns for a lighthearted but limp final adventure.",
+"tags": [],
+"title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series"
 },
 "8069265b4275": {
 "channel_kind": "outlet",
@@ -44485,28 +43999,6 @@
 "tags": [],
 "title": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie"
 },
-"82a08fa78e35": {
-"first_seen": "2026-12-15T13:23:33+00:00",
-"id": "82a08fa78e35",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdFJIaTQ1QTJubElmaWdoUnZONVEwOXBoWlpMQ001WDNUc3NOc0lEZFl5bXN2QXQyV0swcF93MzJWSU9DZmxsRXQtcmlhdTZIVlhVX3JXMUNYVld4aVhmWDJLbFp0ODRrcUdvN2Qxc0V2Q1JUdXExbS05aUo4M1lUYTlmc1g3TEwtQ3lRLTVBQnVjcldTWXdjMUNEYlNsTGlNUWlV?oc=5",
-"outlet": "Parade Magazine",
-"people": [
-"Jimmy Fallon"
-],
-"published": "2026-12-15T12:39:07+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Fallon Gets Pulled Into MrBeast’s $5 Million Challenge With 1 Crazy Catch"
-},
 "82b77f7a6948": {
 "channel_kind": "talk",
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -44680,28 +44172,6 @@
 "tags": [],
 "title": "Timothée Chalamet Shares Never-Before-Seen Video From First ‘Dune’ Read-Through With Zendaya in 2019"
 },
-"833f2ff0e9c6": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "833f2ff0e9c6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EazF3UUY5VFFRUTlwOG0xVkhXS1NwNGQ1aW81SEdlZ21vWVR2bEtvaE5KMnNXTXVUOXlCTWpGRjN4Szltbjk0djZTTVNTV0l4XzM0N2FyVU5jclEzYXIwVzFIWkZHQWs?oc=5",
-"outlet": "IMDb",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T09:59:49+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Highlights Trump’s Marital Tension: ‘That Woman Has Had Enough’"
-},
 "833fc84a2919": {
 "first_seen": "2026-12-18T15:29:52+00:00",
 "id": "833fc84a2919",
@@ -44783,8 +44253,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-22T03:50:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -45360,28 +44830,6 @@
 ],
 "title": "Adam Scott Joins ‘Star Wars: Starfighter’ Cast as Ryan Gosling’s Droid Companion, First Photos Revealed"
 },
-"84e73ac430d1": {
-"first_seen": "2026-12-15T12:32:52+00:00",
-"id": "84e73ac430d1",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYWRMVmJMbF9UU3V1N01TWVJyUWdvSjVEM2lNWFNhU0xIWWxpM0lzVmpkM1ZzbGxzbUVlRVRJbUN6VDRiRDlpQms0eFZHdWM5Rm1tU2ZkN1hGb3BmWjlOSkVuRnJkM0h1NTFwY0dvOUN4X3VHSUkyVzh4ZVJsd0xMajQxSzFQU0I2aVY5amZpOTNVeXlyMWx2VkR2NjhHU3FxLXFiT1dpTQ?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T10:56:14+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Jokes About ‘Marital Tension’ Between Donald & Melania Trump"
-},
 "85140b685338": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "85140b685338",
@@ -45763,6 +45211,27 @@
 "summary": "",
 "tags": [],
 "title": "Kevin Hart’s Family: A Guide to the ‘Jumanji’ Star’s Wife & 4 Kids"
+},
+"85dceac44c99": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "85dceac44c99",
+"image": "",
+"kind": "article",
+"link": "https://www.thewrap.com/creative-content/movies/jumanji-open-world-review-dwayne-johnson-jack-black/",
+"outlet": "TheWrap",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-22T14:33:08+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Dwayne Johnson, Jack Black, Karen Gillan and Kevin Hart give their all, but the third film in the trilogy gets a little too real",
+"tags": [],
+"title": "‘Jumanji: Open World’ Review: Video Game Movie Loses the Franchise’s Winning Formula"
 },
 "85ea6b1c6402": {
 "first_seen": "2026-12-15T20:19:02+00:00",
@@ -46368,8 +45837,8 @@
 "Stephen Colbert"
 ],
 "published": "2026-12-21T23:31:02+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -46985,28 +46454,6 @@
 "tags": [],
 "title": "3rd Rock from the Sun (1996)"
 },
-"89d74345766d": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "89d74345766d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQODZGdHdHeXVGOVplSVNueDh2Ty0zTkRFaUZQd1RFdElpUnNZN3ZsSy1Ta2FDX2lIVjNTZEdJX1ZOV19MWFlQcjh3V204XzNqVFlZel9HX0tqSkRYZG8wU3hjbEJoZkx3MTRwdHVBVEFJUm5GMTUydG9HNWtsYWZaekNFdEtyZUEtcHZQSEVJSzd3NDU4T2JR?oc=5",
-"outlet": "Parade Magazine",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-15T11:35:54+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Did ‘Bridgerton’ Fame Complicate Nicola Coughlan’s Romance? The Actress Gets Candid"
-},
 "89ebad5e6733": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "89ebad5e6733",
@@ -47459,7 +46906,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-21T21:29:39+00:00",
+"published": "2026-12-22T12:24:00+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -47807,28 +47254,6 @@
 "summary": "Chris Evans, Chris Hemsworth and Pedro Pascal react to Gwyneth Paltrow's confusion over the MCU storylines while chatting with ET's Nischelle Turner about 'Avengers: Doomsday,' in theaters on Dec. 18.",
 "tags": [],
 "title": "Avengers: Doomsday’s Chris Evans REACTS to Gwyneth Paltrow’s MCU Confusion (Exclusive)"
-},
-"8c1389efc63e": {
-"first_seen": "2026-12-15T12:32:52+00:00",
-"id": "8c1389efc63e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ3pibEtSc2dRbEtyWEZyTjdoaG5jN2VHaERaRHdDS2N4OGZqekFpZU1hbWxOTV9QM1ZnZ0xjM2JxS0VOY3BfQWhZeExQWXBpbXcwVFZ4alY2b3l5UDkyS0FXd25ZcEl4VUpVUFhMazJkOTZCSS0weWtGSFdNQ19VeGd0bElaUU1lMm43Q0lwZGMyMFRRcEE?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-15T11:15:00+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Nicola Coughlan Has Addressed Age Gap Romance With Jake Dunn: 'I'm Very Happy'"
 },
 "8c315fd0ab73": {
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -48923,30 +48348,6 @@
 "tags": [],
 "title": "Americans are fed a steady diet of propaganda about Black people, and Leslie Jones isn’t having it"
 },
-"901e98af87a3": {
-"first_seen": "2026-12-15T13:32:37+00:00",
-"id": "901e98af87a3",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWJ3NThhdF84cVdjQ3REdXZQUWE2OFZyUTFFOW1rLTdVMXpDMjNlemJ0YkM2US1OOHloOEpBN21oMmoxZl9IT1FBNHM1R0o0OG5adGlvWnVtazlRdmNFMWJKSlNUQ19nc2Zadk5ZV1l6MXdOTnJKcUp3SF9CNnVwTmJleXZCdUFmQjhfSkZkR1hIMGp3MW5Geg?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Bryan Cranston"
-],
-"published": "2026-12-15T11:45:00+00:00",
-"query": "\"That '70s Show\" OR \"That '90s Show\" OR \"Malcolm in the Middle\" OR \"The Good Place\" OR \"Grace Under Fire\" OR \"Suddenly Susan\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Malcolm in the Middle"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Breaking Bad Almost Lost Bryan Cranston To Malcolm In The Middle"
-},
 "9027f0332bea": {
 "first_seen": "2026-12-19T02:18:34+00:00",
 "id": "9027f0332bea",
@@ -49692,28 +49093,6 @@
 ],
 "title": "Abby De La Rosa Reveals Relationship Status With Nick Cannon After ‘Raising the Cannons’ Cliffhanger"
 },
-"91b3611ae029": {
-"first_seen": "2026-12-15T11:35:22+00:00",
-"id": "91b3611ae029",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50bUw1MVhfRVhCcEpPSGtPdW1waF9mTS1ja2xIdHY1MHgzR0JXcEVpZDNUSVpRTW01QnZFeUVtQTZJUEFsXzI0TTRIdW5Dc1kxYVc4NEFBTS1HZS1XRHB3ekFKWnUtZElRWDhKa0RqNUVsRjVrQV9yOGpmSnFLaTQ?oc=5",
-"outlet": "Parade Magazine",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T11:09:28+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya Finally Settles Her Long-Running Debate With Tom Holland"
-},
 "91b6c256573f": {
 "first_seen": "2026-12-19T02:21:06+00:00",
 "id": "91b6c256573f",
@@ -50387,8 +49766,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:21:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -52084,8 +51463,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T05:48:25+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -52388,28 +51767,6 @@
 "summary": "",
 "tags": [],
 "title": "Rob Lowe's niece underwent water cremation following death by suicide aged 13"
-},
-"98c17e2289aa": {
-"first_seen": "2026-12-15T14:03:58+00:00",
-"id": "98c17e2289aa",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWVWdVhPLUhfU0hYWkloTTh2eUQzSUdfTm96R1dlS1pvTFd6UkdMSktRa1F1Z3gwTzFFc1RxTlNqU2w4eEhyZWl2eVg0OUNyWUp4OXFEcmc2LXdWWUVfUWxKbVR1RkxWNWZicmlVVlpyYnJ4ZW5RcWNncWV6a05mYTBWTkpweEJFblBxalNGaXgxdnpSYkxNeFpjanhHNFNzaXRJSXJR?oc=5",
-"outlet": "Us Weekly",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-15T13:13:46+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Rob Lowe Breaks Silence After Niece Fiona’s Death at 13: ‘We Face That Tragedy as a Family’"
 },
 "98fd26070856": {
 "first_seen": "2026-12-15T19:46:08+00:00",
@@ -53691,8 +53048,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T05:48:24+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -54224,30 +53581,6 @@
 "summary": "Harry Potter and the Philosopher's Stone stars John Lithgow (Albus Dumbledore), Nick Frost (Rubeus Hagrid), and Janet McTeer (Minerva McGonagall) talk about what wowed them on set, where they find magic in real life, John Lithgow's...",
 "tags": [],
 "title": "Meet John Lithgow, Nick Frost, & Janet McTeer | Harry Potter and the Philosopher’s Stone | HBO Max"
-},
-"9e0236d120df": {
-"first_seen": "2026-12-15T14:32:16+00:00",
-"id": "9e0236d120df",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUlp1VkExclQxQ1IwM0pZdkZrVURDOGE3N2lzT21FWXJqcjh5ekk3ZlloTFoxYXJtdkVqbW5OaDZUSkJwc0xQZGpwUTh3cDBBS3JGRHVMMTlYc0I1cjN6VWt4dzFXZHR5N3l1TlVqMDh1Y1RPZngyTTVSUWtsV1plTVM4TQ?oc=5",
-"outlet": "IMDb",
-"people": [
-"Seth Meyers"
-],
-"published": "2026-12-15T07:01:08+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Late Night with Seth Meyers"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Late Night with Seth Meyers (2014)"
 },
 "9e1434a47db2": {
 "first_seen": "2026-12-18T02:19:10+00:00",
@@ -56266,32 +55599,6 @@
 "tags": [],
 "title": "Danny DeVito, 82, poses on zebra carpet after sparking concern with walking stick"
 },
-"a3ae4230dae6": {
-"first_seen": "2026-12-15T14:24:42+00:00",
-"id": "a3ae4230dae6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kcDVlTDJTWXBCUDhJa003Q0k0aGN2MW1TNUJwZkZKenVJaXliUjAzMlFNT0pIYW9wT1NheWdkWGFYWWF2akZfQTZ2MHh3QkxZMW5NN2EtNHktNHZCSlZDcnR3UE5fLWVVUk1PVjVrN2U1RlU0LV9jazNibw?oc=5",
-"outlet": "Yahoo News Canada",
-"people": [
-"Eric McCormack"
-],
-"published": "2026-12-15T13:41:59+00:00",
-"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Will & Grace"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
-],
-"title": "'Will & Grace' alum Eric McCormack to star in new Acorn TV mystery series"
-},
 "a3bd17a5a563": {
 "first_seen": "2026-12-22T00:07:27+00:00",
 "id": "a3bd17a5a563",
@@ -56585,6 +55892,27 @@
 "Interview"
 ],
 "title": "Zendaya Reveals How She Will Spend Christmas Holidays With Husband Tom Holland"
+},
+"a50f0e6ec999": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "a50f0e6ec999",
+"image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/J3-12086_r.jpg?w=1024",
+"kind": "article",
+"link": "https://www.comingsoon.net/movies/reviews/2250004-jumanji-open-world-review-kevin-harts-hilarious-action-adventure",
+"outlet": "ComingSoon",
+"people": [
+"Kevin Hart"
+],
+"published": "2026-12-22T14:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jumanji: Open World brings the franchise to a close, reuniting Dwayne Johnson, Kevin Hart, Jack Black, and Karen Gillan for another adventure inside the beloved video game.",
+"tags": [],
+"title": "Jumanji: Open World Review: Kevin Hart’s Hilarious Action-Adventure"
 },
 "a559f2dd372d": {
 "first_seen": "2026-12-21T17:02:41+00:00",
@@ -60076,30 +59404,6 @@
 ],
 "title": "Owen Wilson's Near-Perfect 'Ted Lasso' Replacement Series Debuts New Look at This Week's Episode"
 },
-"b1e658411e99": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "b1e658411e99",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nRHFKUTdEYTVNdWFzVm5wRkNmU0lRaUVYQ1pVeGhDMXBaM0FvbFVWN2pvdlc2SzF6MTdCZ2U4Y21EZnRmVUN6RV9ZTExTbHUyMklMbEFlRlA0UlFvUm5mZk15QlR6Wk1pam1sZ19nWU5wdXp3UDRwc2doQkhIbU0?oc=5",
-"outlet": "Yahoo Lifestyle Canada",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-15T09:21:56+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Upcoming"
-],
-"title": "WATCH: Nicola Coughlan and Jake Dunn's 2025 red carpet debut"
-},
 "b215941a6505": {
 "first_seen": "2026-12-17T06:30:31+00:00",
 "id": "b215941a6505",
@@ -60352,28 +59656,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel Extends ABC Contract, Jabs at Donald Trump in Monologue"
-},
-"b2a4b9f0b2d7": {
-"first_seen": "2026-12-15T13:02:50+00:00",
-"id": "b2a4b9f0b2d7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXhnSjF4WUxyVnEyT0xYd19uLVo5ajViRHZOMHQ5bXBnVzFVRmx0MUNENmN0dzBHRkRaS0M3Wms2N09tazRBeV9VaEZaM0dxanY2ZlZ4eUMyM3BGMkwtTGZZVFg1V2VkV21taHJyRVU4enZ2Z1VvdkxWT2VFMFpEZXRDallVODFu?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-14T15:32:02+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Camille Grammer Shockingly Defends Ex Kelsey Grammer Over 'Doomsday' Rumor"
 },
 "b2a69e28713e": {
 "first_seen": "2026-12-15T20:16:13+00:00",
@@ -61638,30 +60920,6 @@
 ],
 "title": "Zendaya Says She and Tom Holland Argue Over Who Had the More Difficult On-Screen Suit: ‘I Win’"
 },
-"b6f3976017b4": {
-"first_seen": "2026-12-15T11:37:58+00:00",
-"id": "b6f3976017b4",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMm91NmdES0Nva3BKVFlCU1RzaWliOURmUzNtZDR0Ym4zeE9xby1tLVlQOERWMkxCekM1cDhWTkFJRW1mdGdJNmJPODBvQ3g3VHNhVlZBdGk2UzlsY1EwUGxXdFVKejVWaldxSy1HVEt5YU1OMFZfUWRuNmNwZjY5bkNXNmVjaElIbVIzTUdGTWZDUTVJTm9feEt0U2NaLVVkS0ZaLWJvWnByOWw5Q0RKU09BejM4dWFpWHNEbW9PZnNRaGVXOEE?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Nick Cannon"
-],
-"published": "2026-12-14T20:24:25+00:00",
-"query": "\"Nick Cannon\" OR \"Raini Rodriguez\" OR \"Ross Lynch\" OR \"Laura Marano\" OR \"Calum Worthy\" OR \"Raven Goodwin\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Bre Tiesi Reveals the One Important Rule in Her Open Relationship That Nick Cannon Occasionally Breaks"
-},
 "b6fb43bce322": {
 "first_seen": "2026-12-15T23:00:13+00:00",
 "id": "b6fb43bce322",
@@ -62244,30 +61502,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Only Murders in London’: Steve Martin and Martin Short Break Down That Morecambe & Wise Homage"
-},
-"b842d9959a10": {
-"first_seen": "2026-12-15T13:32:37+00:00",
-"id": "b842d9959a10",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWZOYWg5TGxLSEc2dkg1Z3JGTXN6aktVLWhLZEUyRHdlUTBJVmp6VXZsTE9SekdPamJDNHdqNURUZTdBQ01yYzhQLVpYQVFNWWs4cEJHaWw4U0Q3TW5jLTM2dEMtbmdOUEN6LVpjRHVRVmlsd2tZbWxTNy1BM2VCRUNSSFNXRmdYM0ZKNFNMTWItaFVEeWhEUGhwZ3A4cE52dTBtWUpn?oc=5",
-"outlet": "Yahoo",
-"people": [],
-"published": "2026-12-15T13:03:39+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Seinfeld"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Cancel/End"
-],
-"title": "I Just Learned How Seinfeld Was Saved From Cancellation (Before It Even Aired)"
 },
 "b86f8058e329": {
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -63415,28 +62649,6 @@
 "Interview"
 ],
 "title": "Jimmy Kimmel claims Trump is having marriage trouble and says Melania has 'officially had enough'"
-},
-"bc1417b0a3d7": {
-"first_seen": "2026-12-15T12:23:10+00:00",
-"id": "bc1417b0a3d7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNa1JXbWhFNWV0UUtDcWNtb3RfODRiWkVuVnB4c19nOEZ0VmpvSDNpNHF5R1BDRVlrNnllUzVxRHQwTDJMd1VvSlBJc3JMT0ZHWG03amVUMkUyZHVKb2ZmVE5xZXpaX19kZU9KQzNrdXVtTk1HVVR0RWE1aE5EQ1ZXMHgxNVRFYzZaR1FXN0xHNDJEbGtteXdGbQ?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T11:53:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "The Rise Of Zendaya"
 },
 "bc1d87d0bdb1": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -65554,28 +64766,6 @@
 ],
 "title": "Regina King Reveals How Son Ian's Death by Suicide Changed Her Nearly 5 Years Later: ‘I'm Not Who I Was'"
 },
-"c2ee8e7c7219": {
-"first_seen": "2026-12-15T13:55:33+00:00",
-"id": "c2ee8e7c7219",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1lOVTZvX3hMT3VTLS0xaXFOS2xMUlVzUFdrR3gxNExQS0FWNi1SRTJ3dUs2dkdKTDhtRzFDa25uVW5wU1dHMkRvTXBxakZMWUpVSDZHeFc5Zl9Ec1lOZ3ByUk1VeXp2VVpxTlVRTG5pRDFraXNhYjJ1ekJFbnhCbzhNaS1BR3J0b3JPdA?oc=5",
-"outlet": "Yahoo Sports",
-"people": [
-"Will Smith"
-],
-"published": "2026-12-15T13:25:19+00:00",
-"query": "\"Will Smith\" OR \"Tatyana Ali\" OR \"Alfonso Ribeiro\" OR \"Jaleel White\" OR \"Raven-Symoné\" OR \"Kel Mitchell\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Will Smith's second goal of night adds to Sharks' advantage over Canucks"
-},
 "c2fdff0391a6": {
 "first_seen": "2026-12-20T18:49:51+00:00",
 "id": "c2fdff0391a6",
@@ -66691,8 +65881,8 @@
 "people": [
 "Jimmy Kimmel"
 ],
-"published": "2026-12-21T17:03:23+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"published": "2026-12-21T17:03:24+00:00",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -66939,28 +66129,6 @@
 "summary": "",
 "tags": [],
 "title": "Melissa McCarthy and husband Ben Falcone make rare red carpet appearance with daughters"
-},
-"c6d134964251": {
-"first_seen": "2026-12-15T14:13:55+00:00",
-"id": "c6d134964251",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tb1oxdmVRTkRHMW1aQk1xUjJQNVhSMVJHSWY2aF94Q2NxYkplMWtxYzlHYm8zcHRjYTktV1pUNmhndzcweUpVdlo5c20zSmVlRkpuMFVtcng0VExvT3VONkxjeG4zdw?oc=5",
-"outlet": "IMDb",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T13:42:55+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Spots New Signs of Marital Strain Between Trump & Melania"
 },
 "c6f5327ef9ed": {
 "channel_kind": "outlet",
@@ -68014,6 +67182,26 @@
 "tags": [],
 "title": "Are Nick Cannon & Brittany Bell Together? Their Relationship Status, Kids & More"
 },
+"ca5f59ffd232": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "ca5f59ffd232",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNmszblFWMktaY3BnT2w0TlhxbDM0ZnI2T3JaZnVOTW9GVmVIMWZzNVhmLWdZQS13SGNfUktRSVQ2Q0hxMTdyY1dZdmM2THJEYkpoWHRiNVFHbmRRX2tkN3NuaHZnSGp3emR4MG1Td2d6UWFTR05ZNERrU2l0akt1VXRtLWRiTjlKOVFqX25LVQ?oc=5",
+"outlet": "IndieWire",
+"people": [],
+"published": "2026-12-22T14:00:00+00:00",
+"query": "\"comedy series\"",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series"
+},
 "ca60e5049ed0": {
 "channel_kind": "talk",
 "first_seen": "2026-12-18T08:29:09+00:00",
@@ -68125,28 +67313,6 @@
 "tags": [],
 "title": "Who Did Stephen Tobolowsky Play On That '70s Show?"
 },
-"cabd07cd6911": {
-"first_seen": "2026-12-15T13:02:50+00:00",
-"id": "cabd07cd6911",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU2ZBZnVlRVVYT1NSZF9DbnZrMk1IY1VveVdGSy1HSWtueHVzaEJfLVJ4V2hrUFpUNW03LWkwOUUxV3A0S1RhMlFwMDYtZnFtZXdYbHNsWkk3aWtXLUZfTThBRmRXXzA5M2YxTnhaVWF4Ym5RSFh1VGllZFlheEprUw?oc=5",
-"outlet": "Yahoo News UK",
-"people": [],
-"published": "2026-12-14T15:55:33+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Cheers"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Why Woody Harrelson skipped the “Cheers” reunion at NBC100"
-},
 "cac786cd6c06": {
 "first_seen": "2026-12-17T15:49:09+00:00",
 "id": "cac786cd6c06",
@@ -68210,6 +67376,27 @@
 "summary": "Chris Pratt’s very fun book-to-screen action adaptation, Way of the Warrior Kid, is winning over a global audience.",
 "tags": [],
 "title": "Chris Pratt’s Very Fun New Action Movie Is Officially Global Streaming Hit"
+},
+"cb26b286c75e": {
+"first_seen": "2026-12-22T14:39:31+00:00",
+"id": "cb26b286c75e",
+"image": "https://www.tvinsider.com/wp-content/uploads/2026/12/richard-portnow-1014x570.jpg",
+"kind": "article",
+"link": "https://www.tvinsider.com/1345266/the-sopranos-richard-portnow-dead-tributes/",
+"outlet": "TV Insider",
+"people": [],
+"published": "2026-12-22T11:39:41+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Beloved actor, who was found dead Sunday, also appeared in 'Seinfeld,' 'Matlock,' and more. Richard Portnow, the actor best known for his role in The Sopranos, has reportedly died by suicide. He was 79. According to People, law enforcement confirmed that the L.A.",
+"tags": [],
+"title": "‘The Sopranos’ Richard Portnow Had Been ‘Struggling’ Before His Sudden Death"
 },
 "cb3985f7c0d6": {
 "first_seen": "2026-12-16T15:35:07+00:00",
@@ -69440,28 +68627,6 @@
 "tags": [],
 "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’"
 },
-"ce4ae4054d67": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "ce4ae4054d67",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MWUhySVMyeUFtRWZNd2ROcmVLenYzVFZjOVdMSDlYdmJiMWdibVVXNV8yVjd6ZE1pLXBqbFRNNldHUDhCLXNqTnpWRV8wUQ?oc=5",
-"outlet": "IMDb",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-14T20:22:31+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Nicola Coughlan Defends 13-Year Age Gap with Younger Boyfriend Jake Dunn"
-},
 "ce6bdfc8aa05": {
 "first_seen": "2026-12-15T15:31:01+00:00",
 "id": "ce6bdfc8aa05",
@@ -69686,28 +68851,6 @@
 "summary": "",
 "tags": [],
 "title": "'Sunset P.I.' Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson | Exclusive"
-},
-"cf041f6098cc": {
-"first_seen": "2026-12-15T11:35:22+00:00",
-"id": "cf041f6098cc",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX3R2QVg0NE5YdDZWcXk2aFRlY3M2b1d0QU15TjFGRnVhaFotX3JBN2RTVnNYWFlJQXV4MTF1VHNDdUdpc0tlWFF5UkRXTEpKSE9aUXczYlFiT0diZGJRcTJCdEhPUU9lMi1tWXhGLTg5UmRxNnBuRGRGVkVJcU4xaVh5UFl5MDlqVXE1SzN5R2FINkU2eGJLQndXYmtaUnNveGxycjQxTmgxTFU?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T10:12:10+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya’s Iris van Herpen Heels Rival Her Micro Minidress for ‘Dune: Part Three’"
 },
 "cf19d54a03aa": {
 "first_seen": "2026-12-16T17:26:17+00:00",
@@ -70260,26 +69403,6 @@
 "summary": "",
 "tags": [],
 "title": "Regina King shares rare insight into grief over son Ian’s death by suicide 5 years later: ‘I’m not who I was’"
-},
-"cff04431b159": {
-"first_seen": "2026-12-15T13:30:04+00:00",
-"id": "cff04431b159",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xZm0td0Roa3N1c25mTWVYYU1rdEdHeDN2cng5aUk5ZUdKOGplRVdoNTM5bmFFdDcwZ3NKLVI5RXU2eENaVElTSG9OaFBUdE5FUXF3cVYwN2dpSlBueW1PZGpBd3NQQzlHNF9sQllST0NSWFFZ?oc=5",
-"outlet": "IMDb",
-"people": [],
-"published": "2026-12-15T11:23:12+00:00",
-"query": "sitcom",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Memorable supporting characters-TV sitcoms"
 },
 "cfffac35dafc": {
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -70981,30 +70104,6 @@
 "tags": [],
 "title": "Crushed it. #NathanForYou #NathanFielder"
 },
-"d20ccc743d4d": {
-"first_seen": "2026-12-15T11:35:22+00:00",
-"id": "d20ccc743d4d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCVUR1LVdJaktSelFFczZ2cmFOQkozUTFCVkZWdVdjMWFTT1JuT3psM21wbU9ERFJLTFNtTDFraXR5ZHdDVWR5bmtzdXV6Zw?oc=5",
-"outlet": "IMDb",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T04:30:00+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Zendaya Says She’s ‘Earned’ a Bit More Openness While Navigating Fame: ‘Spent So Much of My Life Guarded’"
-},
 "d2268d7a5368": {
 "first_seen": "2026-12-16T17:23:43+00:00",
 "id": "d2268d7a5368",
@@ -71261,28 +70360,6 @@
 "summary": "",
 "tags": [],
 "title": "EXCLUSIVE: Elizabeth Hurley 'Helped Repair Miley Cyrus' Strained Relationship With Dad Billy Ray Ahead of Her Wedding to Maxx Morando'"
-},
-"d2f8bd7cbaf7": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "d2f8bd7cbaf7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcm9iX2xsaVBfWnVYMDVFUFNVWnRMUFRwcU05VHhIYmZpNzVfYy1INDBRQUVjaWpSd21QNlkybGFPQkl2RlNfYVEyTWJjX2ZEUEFjVXZvM2NRVklUenZkLVlPcldFdWVPNmY4N0E0TnR2TE5YWE5yUThqUm1OeDd0eGEyWTVLTV9Ld3BTUElDeno?oc=5",
-"outlet": "Mashable",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T10:49:56+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel reacts to Trump hosting world leaders at his golf course"
 },
 "d2fda9b31504": {
 "first_seen": "2026-12-16T17:01:29+00:00",
@@ -71657,28 +70734,6 @@
 "Arrest"
 ],
 "title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
-},
-"d434a9642206": {
-"first_seen": "2026-12-15T14:03:58+00:00",
-"id": "d434a9642206",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWWZMWkM4bm84WFdoeFpNQjIyX2ZhYnEtbE1xcVk2WVQ5SVZjU2IwbFZtaHNVdm42Q2lCUVlEVW9GQ3hFX1hoRkpSTE9zcC04a01YSHhNY0U1alhDQUt2QWZBbzFuMjNYMi1vUnYwUHlQUElLMnJEZzkydURlMldYTS1LSjc?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-15T14:12:28+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Rob Lowe speaks out after 'unimaginable' death of niece Fiona at 13"
 },
 "d44241108652": {
 "first_seen": "2026-12-17T12:13:16+00:00",
@@ -72214,28 +71269,6 @@
 "Upcoming"
 ],
 "title": "Jimmy Kimmel Makes Rare Red Carpet Appearance with Sons Billy, 9, and Kevin, 33, at Avengers: Doomsday Premiere"
-},
-"d5a681bbab4e": {
-"first_seen": "2026-12-15T13:15:41+00:00",
-"id": "d5a681bbab4e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWh4SEd5dzF4Q0Y0aXFObVRVUWhJNG9qejAwenpDNXlNbEdfSWFVZTM1amJ5aXNxLVVqMVh0Zmw1cVpwUEdxTE5pX21qLTZ3ai1fVXhoeTRDMkJEbXVUVHdWdlBndmtsUHZOeGozMlZYRWE2TFFUSENiR3d2X1pvWXJyUnFfXzhyMVZlM25QMzdYa3REaUgyeHRB?oc=5",
-"outlet": "HELLO!",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T12:45:25+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya wore a leather outfit from the Gareth Pugh Spring 2012 collection to Dune: Part Three photocall in London"
 },
 "d5b66d339ca3": {
 "first_seen": "2026-12-16T21:15:55+00:00",
@@ -73265,30 +72298,6 @@
 "summary": "",
 "tags": [],
 "title": "Chris Pratt Teams Up With Rogue One Star for Sci-Fi Adventure Based on a 6-Month-Old Book"
-},
-"d8617c0f5121": {
-"first_seen": "2026-12-15T14:01:18+00:00",
-"id": "d8617c0f5121",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNmFQZWxldEpfN002Q3Vjc1RiekdoSTJFMkZLS09QY3doalR1NGJSejJhdHYzbm9VaW5vaVFETlR3ZUd3MDdUeU8wR2FIY1VMdWV5R1I1VGtiRTk5aEIxYnBob25VVmZfTWNPdjl0WTAtT3ZiLWxDeUVjTXVkZ1VYWnZTdEtVT0RENm1nUWdZTVpMVnl0?oc=5",
-"outlet": "Parade Magazine",
-"people": [
-"Drew Carey"
-],
-"published": "2026-12-15T13:40:00+00:00",
-"query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Drew Carey Reveals the 3 Numbers That Could Help You Win Big on ‘The Price Is Right’ (Exclusive)"
 },
 "d894ea9cf655": {
 "first_seen": "2026-12-18T08:47:46+00:00",
@@ -74509,28 +73518,6 @@
 "summary": "",
 "tags": [],
 "title": "Rick and Morty (2013)"
-},
-"dd2587e2ff5f": {
-"first_seen": "2026-12-15T14:13:55+00:00",
-"id": "dd2587e2ff5f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWDN6TjJtYkVCMWFiX01MYkc2aHV2R05Hdnp2VUVKNjhWd2FyMjMxa3o5aHBpZ3B4YW41bG42VWZsZjNiSnRDRHdjSE4tcVZybU95bmsxdVpTWmszbGV3a0ZlMHlpT1lYWkJacDJlOFJiRk96cmRpNXhscUVFREJuamVUUnNTVnlUc3lGMUFRZHpwOXlyVUJsSDJ6XzBTRmp0OUNpag?oc=5",
-"outlet": "Parade Magazine",
-"people": [
-"Seth Meyers"
-],
-"published": "2026-12-15T13:35:42+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Seth Meyers Rips Donald Trump Over ‘Corruption’ at G20 Summit in Brutal Takedown"
 },
 "dd5fc6158804": {
 "first_seen": "2026-12-21T16:54:42+00:00",
@@ -77367,28 +76354,6 @@
 ],
 "title": "Marshals Star Luke Grimes Made His TV Debut In A Soap Opera Alongside Rob Lowe"
 },
-"e6da73767428": {
-"first_seen": "2026-12-15T11:43:05+00:00",
-"id": "e6da73767428",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpbGRKdE5Jc0dSZnJPQnhjZzk1YXdoOGdJaFJjMDFsb2FtOXJUR3RJRHFzUlh1UWcxa0pDZmRlZ3JwRE9PN1RMXzdTWDR6UVd2Sk1ZVURmMW5tZEU?oc=5",
-"outlet": "BBC",
-"people": [
-"Daisy May Cooper"
-],
-"published": "2026-12-14T16:33:49+00:00",
-"query": "\"Mythic Quest\" OR \"The Completely Made-Up Adventures of Dick Turpin\" OR \"Such Brave Girls\" OR \"This Country\" OR \"Absolutely Fabulous\" OR \"Blackadder\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Daisy May Cooper on how she adapted after divorce"
-},
 "e708d1a05bed": {
 "first_seen": "2026-12-16T03:00:18+00:00",
 "id": "e708d1a05bed",
@@ -80221,8 +79186,8 @@
 "outlet": "The Hollywood Reporter India",
 "people": [],
 "published": "2026-12-22T08:50:17+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
-"query_relevant": false,
+"query": "\"comedy series\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -81317,7 +80282,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T01:30:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "late-night show guests",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -82034,30 +80999,6 @@
 "summary": "",
 "tags": [],
 "title": "Alec Baldwin Calls Solo Parenting Seven Kids for Three Weeks ‘One of the Most Demoralizing Periods of My Entire Life’"
-},
-"f52514d37197": {
-"first_seen": "2026-12-15T12:32:52+00:00",
-"id": "f52514d37197",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzWUxSN0M0VVlVZVp0UVNDdXRORk1PZFVjSnp1cWhkSEZtcEZOMjdhUER4OElkdGI2QmJOSWwyVXZkZTFPVE5BaEFwOEJfMk9TaC1DS0VTVk5vaVRabzk4TzBqd1E2azJpWWNaWFppeXhHNjhGMEV5UE9URk5SaU0?oc=5",
-"outlet": "Yahoo Life UK",
-"people": [
-"Nicola Coughlan"
-],
-"published": "2026-12-15T09:21:56+00:00",
-"query": "\"Olivia Colman\" OR \"Daisy May Cooper\" OR \"Charlie Cooper\" OR \"Nicola Coughlan\" OR \"Saoirse-Monica Jackson\" OR \"Louisa Harland\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Upcoming"
-],
-"title": "WATCH: Nicola Coughlan and Jake Dunn's 2025 red carpet debut"
 },
 "f52ae87fa4e0": {
 "first_seen": "2026-12-20T21:09:03+00:00",
@@ -83011,28 +81952,6 @@
 "summary": "",
 "tags": [],
 "title": "Netflix Reality Show About Nick Cannon's Blended Family Hits Number One on US Charts"
-},
-"f7a2d12918a3": {
-"first_seen": "2026-12-15T13:23:33+00:00",
-"id": "f7a2d12918a3",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWlU3YlFfWGNTbVQ1N0dBOG9QY201eG1BR3pjYTkweUJYZjRqcHJZWDhJU0xkQm5QSXZSYjFOYVlwblhkM3ZDU3VtZGg4Z0NXZXl4dVFpazdWOXVaTWlQbWliNEd4X3hETnVLc0gyd3Brb3ZKb29pRkpkUVVOVnJxMEhuaXlzV3ZCbnc?oc=5",
-"outlet": "TV Insider",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-15T12:59:10+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Spots New Signs of Marital Strain Between Trump & Melania"
 },
 "f7a84079473b": {
 "first_seen": "2026-12-15T20:03:01+00:00",
