@@ -978,7 +978,7 @@
 "time": "2026-12-21T23:11:50+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -2558,8 +2558,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T19:09:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -7080,6 +7080,30 @@
 "tags": [],
 "title": "The Kominsky Method (2018)"
 },
+"0ef7e74f81df": {
+"first_seen": "2026-12-22T03:58:32+00:00",
+"id": "0ef7e74f81df",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmp5NUd6VDdGeE42eS1SQWo2b0FKeEtTY1BhQzdQM242RGFNaEtoQTRCYkR1R0w2Z2Q2SG8tSGtOMjcyaXdINzNwYmRhOTY1NUx2RUV0clI1emQtTzcwc05aVGNWM2F4WEhSV2d6cTFxT0MzSzBocU5fNERJQ3RqQW1vY2o?oc=5",
+"outlet": "Yahoo News UK",
+"people": [
+"Wendi McLendon-Covey"
+],
+"published": "2026-12-22T01:08:00+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "“Bridesmaids” star Wendi McLendon-Covey reveals cut “Magic Mike” scene where she and Channing Tatum ‘bang’"
+},
 "0f2e02aac73c": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-16T17:30:15+00:00",
@@ -8057,7 +8081,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T16:12:22+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -11038,7 +11062,7 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:51:26+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -12214,7 +12238,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:46:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -14646,28 +14670,6 @@
 "Interview"
 ],
 "title": "Chevy Chase, 83, cancels planned National Lampoon appearance and Q&A over health concerns"
-},
-"25f9fd1edab9": {
-"first_seen": "2026-12-15T03:57:42+00:00",
-"id": "25f9fd1edab9",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFhPTl9kdnlad0VOYnAxVHRscHhvc0Q5VThad090M2ZScXJtcnZFQTFsemxCRWNEb3FydUpxWlF0eTcydG1wRmoxZEh0cUpRWTJfUXYxblJrdHNROVg4RjBmOGVyd05VWm91emZDWXdfQU53a0o1bXg4T1B0ckNTTHA2OFE?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Kelsey Grammer"
-],
-"published": "2026-12-15T01:43:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kelsey Grammer's ex Camille defends him amid Avengers tension rumors despite calling him 'awful'"
 },
 "2618274ea37a": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -18577,7 +18579,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-21T16:00:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -21082,7 +21084,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -22288,7 +22290,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T04:45:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -22532,6 +22534,28 @@
 "Upcoming"
 ],
 "title": "Fox Winter Schedule: 'Family Guy,' 'American Dad,' 'Bob's Burgers' Return as 'The Interrogator' Premieres"
+},
+"3fdc51ab048a": {
+"first_seen": "2026-12-22T03:58:32+00:00",
+"id": "3fdc51ab048a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1scVNQZTFVQTl2MzJtc1dJY3JVMWVaREZfXzdVM0lBUTVCb1N1V2ZjRWhMSWxHVXljZG9GSEdPM0Q3eENKQnNqTGFGLXkxYm5OckZjYUxYRVBidUVHaV9NcQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T17:00:48+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Young Sheldon"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Annie Potts Speaks Out on L.A. Production Exodus, Claims Ex-‘Young Sheldon’ Colleagues Are “Driving Ubers,” Losing Insurance: “It’s Just Got to Change”"
 },
 "3fec65b66ca5": {
 "first_seen": "2026-12-17T15:51:42+00:00",
@@ -24270,8 +24294,8 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-21T14:56:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -25401,8 +25425,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -26078,8 +26102,8 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-21T16:50:00+00:00",
-"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -33643,7 +33667,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T21:17:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -36511,7 +36535,7 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -41485,6 +41509,28 @@
 "tags": [],
 "title": "The 32 best comedy series on HBO Max to watch for a hearty chuckle"
 },
+"793689c67c4a": {
+"first_seen": "2026-12-22T03:58:32+00:00",
+"id": "793689c67c4a",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObHFNeGhsNHdtN3lYT3JHbnplNEV6SnBhaXM1ajlkZlcwaXlQMjVHWjRySzVXb3NqT0E2N2RldnNuV0sxdFo0MXdXSnhoYlpCcHM0OS1VZ0NtbWltZkNmYk5kOWdNdW10YnpyMWpXenpNSnRaNXVDaHBvd2toenF5YUxCeWRLRWVvSWVSN2lJYXQ?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T21:05:10+00:00",
+"query": "\"It's Always Sunny\" OR \"Always Sunny\" OR \"How I Met Your Mother\" OR \"How I Met Your Father\" OR \"Frasier\" OR \"The Goldbergs\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"How I Met Your Mother"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "\"How I Met Your Mother\" Cast Celebrates St. Patrick's Day"
+},
 "7942a01ed3e8": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "7942a01ed3e8",
@@ -42597,7 +42643,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-21T19:12:00+00:00",
-"query": "sitcom",
+"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -47272,8 +47318,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T12:44:34+00:00",
-"query": "\"sitcom star\" OR \"sitcom actor\" OR \"sitcom actress\"",
-"query_relevant": true,
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47630,7 +47676,7 @@
 "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
 "outlet": "TVLine",
 "people": [],
-"published": "2026-12-21T22:44:38+00:00",
+"published": "2026-12-21T21:40:25+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
 "rehash": false,
@@ -48545,7 +48591,7 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-21T15:20:19+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50580,8 +50626,8 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:21:00+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57846,7 +57892,7 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"sitcom star\") (site:tvguide.com OR site:ew.com OR site:people.com OR site:netflix.com)",
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -58376,11 +58422,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkxhRUZZSmF0Smc1a1pjaDZUZnBtOE45R0c1QWFTMVJkWUdhRnYzR3Yzbnk4dksyT1ZzQ3ZlOTBWSFFrYXRGUmdvM0xXWkEtTkpHekcxUWdDSmFaNk5OOG4xMlZJV0d1X3B2ZFNWVE9GSHNDNnFkMjdmM2tVakJua3pYZlNQeXItSi1Zam5VNDNrYXlDa3JMWFB4QXdiVTVmVGd6OTNLMHBDQmlBRHZJNTBFNXhmVVdTLU52QnBmMUItdw?oc=5",
 "outlet": "Parade Magazine",
-"people": [
-"Ty Burrell"
-],
+"people": [],
 "published": "2026-12-21T15:21:24+00:00",
-"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58394,7 +58438,7 @@
 "tags": [
 "Interview"
 ],
-"title": "Marvel Star Sebastian Stan Admits He Was 'Terrified' of 'Modern Family's Ty Burrell During First Acting Gig: 'I Was Scared'"
+"title": "Longtime Marvel Star Admits He Was ‘Terrified’ of 2-Time Emmy-Winning ‘Modern Family’ Actor During First Acting Gig: ‘I Was Scared’"
 },
 "ab25cc7cb1d8": {
 "first_seen": "2026-12-17T21:39:53+00:00",
@@ -59551,7 +59595,7 @@
 "outlet": "The Hollywood Reporter",
 "people": [],
 "published": "2026-12-21T16:00:20+00:00",
-"query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66686,7 +66730,7 @@
 "Larry David"
 ],
 "published": "2026-12-21T19:58:20+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66876,6 +66920,30 @@
 "tags": [],
 "title": "Rob Lowe Rates His Past Red Carpet Fashion Choices"
 },
+"c59c8727aae1": {
+"first_seen": "2026-12-22T03:58:32+00:00",
+"id": "c59c8727aae1",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLTlWWkpGWnpJaHVIQjhmUEdfZUNRX09mb29DaVE3X055YjI5MDdqMWJJY2RrcFdXUVB3eUJaWTg5Y2RjdGthNXN4WmhZSkpPdnBYbk9fQ1NhWlFJN3dNTEJJakRQYWlmVGprUzVRcWNWOHhTUTN3a0RqYUdxTHE5Q01STWExOXowTHI4?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-21T23:42:15+00:00",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death"
+],
+"title": "Richard Portnow, From The Sopranos And Seinfeld, Dead At 79,  Read Obituary"
+},
 "c5b0da58a80c": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "c5b0da58a80c",
@@ -67062,7 +67130,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-21T17:03:23+00:00",
-"query": "late-night show guests",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -71992,8 +72060,8 @@
 "outlet": "Comic Book Resources",
 "people": [],
 "published": "2026-12-21T04:00:11+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -72922,7 +72990,7 @@
 "outlet": "Decider",
 "people": [],
 "published": "2026-12-21T14:30:00+00:00",
-"query": "\"Jason Alexander\" OR \"Steve Carell\" OR \"Jenna Fischer\" OR \"Angela Kinsey\" OR \"Rainn Wilson\" OR \"John Krasinski\"",
+"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -81594,7 +81662,7 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T01:30:00+00:00",
-"query": "late-night show guests",
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
