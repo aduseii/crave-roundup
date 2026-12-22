@@ -922,7 +922,7 @@
 "time": "2026-12-22T10:57:34+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 84,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -8840,8 +8840,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T10:07:15+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10971,8 +10971,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T12:51:26+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -20994,8 +20994,8 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-21T22:40:00+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -23235,27 +23235,6 @@
 "tags": [],
 "title": "it’s the thought that counts"
 },
-"4241acf1aee1": {
-"first_seen": "2026-12-15T11:02:58+00:00",
-"id": "4241acf1aee1",
-"image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/jenna-ortega-1.jpg",
-"kind": "article",
-"link": "https://collider.com/jenna-ortega-the-gallerist-removed-from-490-theaters-box-office/",
-"outlet": "Collider",
-"people": [
-"Jenna Ortega"
-],
-"published": "2026-12-15T11:01:12+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jenna Ortega's follow-up to Klara and the Sun, the satirical comedy The Gallerist, saw a decrease in theater count after a week of release.",
-"tags": [],
-"title": "Jenna Ortega’s New Movie Officially Removed From 490 Theaters in Just 1 Week"
-},
 "4251feed0e3f": {
 "first_seen": "2026-12-18T21:45:12+00:00",
 "id": "4251feed0e3f",
@@ -25249,8 +25228,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -30697,28 +30676,6 @@
 "summary": "",
 "tags": [],
 "title": "Where Charlie Sheen Stands With Two and a Half Men’s Jon Cryer Stand After Netflix Doc"
-},
-"58db4957cf70": {
-"first_seen": "2026-12-15T11:00:14+00:00",
-"id": "58db4957cf70",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzV6SXpfUFZiSTBpOFJzMHVxeEhqR2RpWTRDQzNOUXczcnJ6ZVJTcWZoZ2tXa1JHaU0zVzlXNVFlay0tcjVqM1F5MXdHWWg1TXhFV05Ia2JmczVCUHZ6WEpGVjBVSGE3amh0RWpVZ0pQOGYyVDI5M19VUlJZNjRNa3VGMnljVG00ZUl2N1VWR3JWTjdlNTFQb1ZKTlk2MDlRYkZTVmQ2b1hNc2RYdXVpQ1EwZmVjcm1PWkk1NUc4SVg?oc=5",
-"outlet": "primetimer.com",
-"people": [],
-"published": "2026-12-15T10:27:00+00:00",
-"query": "\"Night Court\" OR \"The Conners\" OR \"Roseanne\" OR \"St. Denis Medical\" OR \"Brooklyn Nine-Nine\" OR \"The Office\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"St. Denis Medical"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "St. Denis Medical season 3 episode 6 recap: AI brings new challenges to St. Denis Hospital"
 },
 "58e11041468e": {
 "first_seen": "2026-12-19T07:45:24+00:00",
@@ -36307,8 +36264,8 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "\"Tisha Campbell\" OR \"Martin Lawrence\" OR \"Queen Latifah\" OR \"Bob Saget\" OR \"John Stamos\" OR \"Candace Cameron Bure\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -46013,8 +45970,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T01:56:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57645,8 +57602,8 @@
 "Jean Smart"
 ],
 "published": "2026-12-21T14:20:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -57979,8 +57936,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:07:46+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -66709,8 +66666,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-21T17:03:23+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -81312,8 +81269,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T01:30:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
