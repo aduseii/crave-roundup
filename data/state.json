@@ -978,7 +978,7 @@
 "time": "2026-12-21T23:11:50+00:00"
 }
 ],
-"gn_cursor": 12,
+"gn_cursor": 18,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1887,6 +1887,10 @@
 "tmdbtv:disenchantment": {
 "at": "2026-12-20T02:19:45+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hHEqDPbO6z4Xje5tOf3Wm1mdMtI.jpg"
+},
+"tmdbtv:everybody loves raymond": {
+"at": "2026-12-22T04:01:54+00:00",
+"u": "https://image.tmdb.org/t/p/w780/zPyVcPi5vFjjHbZsYYbbIG1I0oL.jpg"
 },
 "tmdbtv:everybody still hates chris": {
 "at": "2026-12-20T15:06:32+00:00",
@@ -25425,8 +25429,8 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -36535,8 +36539,8 @@
 "Candace Cameron Bure"
 ],
 "published": "2026-12-21T20:31:21+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
+"query": "\"A Different World\" OR \"The Cosby Show\" OR \"Fresh Prince\" OR \"Family Matters\" OR \"Full House\" OR \"Fuller House\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -40215,6 +40219,30 @@
 ],
 "title": "Fox Sets New Season Winter Premiere Dates For ‘Family Guy’, Bob’s Burgers’, ‘American Dad!’"
 },
+"74f8e45752e7": {
+"first_seen": "2026-12-22T04:01:11+00:00",
+"id": "74f8e45752e7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpRUhWT290RTlLdjRsZXNyQW81RFFlSU9oZDVscnZ2YW0wTXZDSUJBMjU1R1drc1VPeWtpczB3SmhqVk1VVHYyT1FuUG9faXFOTE8zbnlTR011X3hUOFBYYVBVTkJjV1HSAWxBVV95cUxQaF9BUE13U1JNZFZmUTZ0U2x2QWNwTWdJcjBoVVRJdktMMEtDLUhReGFlOU1JU0xhMklJV0JGM0M5UE41Q2Y4amdnQ2NRZHRUc0NXckdjNWNVMnFFNV9SS2d3RUU5azRSN2ZYZVg?oc=5",
+"outlet": "Hollywood Life",
+"people": [
+"Ray Romano"
+],
+"published": "2026-12-22T00:00:00+00:00",
+"query": "\"Everybody Loves Raymond\" OR \"The King of Queens\" OR \"Everybody Hates Chris\" OR \"Everybody Still Hates Chris\" OR \"Black-ish\" OR \"Grown-ish\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Everybody Loves Raymond"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ray Romano Then & Now: See Photos of the ‘Everybody Loves Raymond’ Alum"
+},
 "74fd8d394b86": {
 "channel_kind": "streamer",
 "first_seen": "2026-12-15T17:30:16+00:00",
@@ -43537,6 +43565,28 @@
 "summary": "The Jake Johnson-led workplace comedy debuts Monday, Feb. 8 on NBC",
 "tags": [],
 "title": "‘Sunset P.I.’ Recruits Guest Stars Rob Huebel, Gillian Jacobs, Jenn Lyon, John Reynolds and Casey Wilson | Exclusive"
+},
+"7f1b6e0cc3c3": {
+"first_seen": "2026-12-22T04:01:11+00:00",
+"id": "7f1b6e0cc3c3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaTgzOFhSak15aWVleWY2cDFzR3pjY1gzalNlRjJlaFpJYlMtUlRrbmJiWGRQZ3p1U3FfRDloOXZ5ZDZrbVg5OHBna3YwazlFYmR1cklLWnRCTWUxaHJBZmNvOUtiS3VWRWg1alNYT05fRzJYM0d2ZzBzSGxTcVZ0Vk50eGFsZw?oc=5",
+"outlet": "IMDb",
+"people": [],
+"published": "2026-12-21T09:17:06+00:00",
+"query": "\"30 Rock\" OR \"Will & Grace\" OR \"Mad About You\" OR \"Home Improvement\" OR \"Last Man Standing\" OR \"The Middle\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"30 Rock"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "30 Rock (2006)"
 },
 "7f1ba204463b": {
 "first_seen": "2026-12-16T16:40:36+00:00",
@@ -81180,6 +81230,28 @@
 "Upcoming"
 ],
 "title": "Danny DeVito Makes Rare Red Carpet Appearance with His Kids Lucy and Jacob at Jumanji: Open World Premiere"
+},
+"f1549036e489": {
+"first_seen": "2026-12-22T04:01:11+00:00",
+"id": "f1549036e489",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0UlgtdnBlOVdxODF3VEJlcVJhczNnci05MVNJSWlIMzhKVWVua0h0eDBzSURscjBnOEVkaXpFeWpJRjc4SElNbjE0aVFBcWVXRzQ0alZCUUp2c1E2SEVaMVB2QnB4NC12MDFpZEhlNjU?oc=5",
+"outlet": "LateNighter",
+"people": [],
+"published": "2024-03-14T07:18:52+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Tonight Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "The Tonight Show with Jay Leno Archives"
 },
 "f158cc3a9b06": {
 "first_seen": "2026-12-20T18:49:51+00:00",
