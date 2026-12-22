@@ -58,7 +58,6 @@
 "9c90893acec9": "2026-12-16T11:12:55+00:00",
 "9ef7a6c1a1ca": "2026-12-19T20:36:19+00:00",
 "a036368aa318": "2026-12-21T16:17:39+00:00",
-"a25ee87c5cf7": "2026-12-15T18:13:39+00:00",
 "a2b9b714d483": "2026-12-20T14:40:45+00:00",
 "a34479bc7ecc": "2026-12-16T22:44:57+00:00",
 "a63e918d7f88": "2026-12-18T19:49:31+00:00",
@@ -283,12 +282,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Frasier' star Kelsey Grammer, 71, joined his wife and children for a rare outing. The appearance comes amid controversy. (via HELLO!)"
-},
-"a25ee87c5cf7": {
-"at": "2026-12-15T18:16:53+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'It's Always Sunny in Philadelphia' star Kaitlin Olson gets fired in the trailer for 'High Potential' Season 3. (via People)"
 },
 "a34479bc7ecc": {
 "at": "2026-12-16T22:45:26+00:00",
@@ -861,7 +854,7 @@
 "time": "2026-12-22T17:51:38+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 12,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1026,10 +1019,6 @@
 "tmdbperson:ariel winter": {
 "at": "2026-12-22T11:00:31+00:00",
 "u": "https://image.tmdb.org/t/p/w300/d7OaOQznTp8o2PhpSJATPfxKjol.jpg"
-},
-"tmdbperson:ashton kutcher": {
-"at": "2026-12-15T18:11:05+00:00",
-"u": "https://image.tmdb.org/t/p/w300/qJlM29jTncF9GpmE0PPVwbp5iPB.jpg"
 },
 "tmdbperson:austin falk": {
 "at": "2026-12-20T08:23:09+00:00",
@@ -1330,10 +1319,6 @@
 "tmdbperson:josh radnor": {
 "at": "2026-12-16T15:38:19+00:00",
 "u": "https://image.tmdb.org/t/p/w300/rHx4D70iRUkka5kl9064kOvmSQs.jpg"
-},
-"tmdbperson:kaitlin olson": {
-"at": "2026-12-15T18:16:58+00:00",
-"u": "https://image.tmdb.org/t/p/w300/z84SKRCVl9zPhP9AINVS8Bx8dRO.jpg"
 },
 "tmdbperson:kaley cuoco": {
 "at": "2026-12-21T16:47:23+00:00",
@@ -8514,8 +8499,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T10:08:36+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -10827,28 +10812,6 @@
 "tags": [],
 "title": "Fictional Male Nerds, who are much cooler than the \"Big Bang Theory\" guys!"
 },
-"1bc8fd793726": {
-"first_seen": "2026-12-15T18:10:36+00:00",
-"id": "1bc8fd793726",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNajJJdzQxN3dwSkw3QTJyQ1dfUzlCNlYxNXZoaGJzSnpOemtVVEs2QjR5YUpjYzRrX2ppTHJJU1prVTdwaG9TRVljWjB2b1JldWhzQWRvRGxtN2wzUFZaZGZCWVJyb25xakNSMjhKakV4LS1HZC1RRnNhUDA0cS1ybDRZaHYtWWNsQ0VOSVFB?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Mindy Kaling"
-],
-"published": "2026-12-15T17:00:00+00:00",
-"query": "\"Mindy Kaling\" OR \"B.J. Novak\" OR \"Ed Helms\" OR \"Michael Schur\" OR \"Amy Poehler\" OR \"Nick Offerman\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Mindy Kaling's Dream Cast for 'Inside Out' of Her Own Emotions!"
-},
 "1bd15a0568c2": {
 "first_seen": "2026-12-21T16:25:14+00:00",
 "id": "1bd15a0568c2",
@@ -11483,7 +11446,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:46:00+00:00",
-"query": "\"Amy Davidson\" OR \"Martin Spanjers\" OR \"David Spade\" OR \"Patrick Warburton\" OR \"Megyn Price\" OR \"Oliver Hudson\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -17518,8 +17481,8 @@
 "outlet": "E! News",
 "people": [],
 "published": "2026-12-22T15:44:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -18215,8 +18178,8 @@
 "Seth Meyers"
 ],
 "published": "2026-12-22T00:01:00+00:00",
-"query": "\"Ana Gasteyer\" OR \"Rachel Dratch\" OR \"Cecily Strong\" OR \"Bill Hader\" OR \"Fred Armisen\" OR \"Seth Meyers\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23173,8 +23136,8 @@
 "Ashton Kutcher"
 ],
 "published": "2026-12-22T13:00:40+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -24344,7 +24307,7 @@
 "outlet": "IMDb",
 "people": [],
 "published": "2026-12-21T18:17:13+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query": "sitcom",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -28902,28 +28865,6 @@
 "tags": [],
 "title": "‘SNL’s’ Michael Che Nails Trump With Brutal ‘Stroke’ Joke"
 },
-"561f91e3837d": {
-"first_seen": "2026-12-15T18:10:36+00:00",
-"id": "561f91e3837d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NVJKX3FtT1QyRWxvNjE4alJkSE9abjU1T1JTblBXNnNPdTY0a2lFY0JjNDJBSnhMV1l5VG5vcVlkZFp3MHZRZ1JnaVZoVGFfQ0lZNW0tc0dVdjBoQ2hHal9NbjI5Q1B6NEs5WDZDN0V5UQ?oc=5",
-"outlet": "IMDb",
-"people": [
-"Ashton Kutcher"
-],
-"published": "2026-12-15T02:38:44+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Ashton Kutcher"
-},
 "5642a5e6aa5e": {
 "first_seen": "2026-12-15T22:35:21+00:00",
 "id": "5642a5e6aa5e",
@@ -31628,28 +31569,6 @@
 "tags": [],
 "title": "Martin Short & Steve Martin react to ‘Only Murders’ James Bond ranking"
 },
-"5e8d1f4c0e34": {
-"first_seen": "2026-12-15T18:13:08+00:00",
-"id": "5e8d1f4c0e34",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUDJiMEFnUzBXTXRGWFdCbXRQVllyZndLbzh3YUltLWFDQjBiSURfTFNqeFhUSkhJeDBaVlR1ZlNKQmJKRk1fTDRRT2Y0amxnUXlibnpoRE9MNXkwSmVvTk9mV2J3dFMxNW51eG5VUlY2U3JkQV9tYUQtdE9yMzZ5NW4yWUN3dXdEUFNVVFp2bjd5bS1xZ1hYVtIBngFBVV95cUxNTzZwLXNDOXkyZHZIUUJORV9IR1prbkV4NVhRMldNajBvWnVUcnloeTdQVllLX2tFcDJxWmc4OGhaazNQRDhUZlB5OE9pb0Z6dFpEMkpBY2xzVnFWMmNtTlNrTzJNQVBtc3F2MXhhd3dnT01DQUJVVnBtSGFZSzFtc1hBMFlVRFRERmJEdlk3ek1ob1JodmZkLUhsTjM2Zw?oc=5",
-"outlet": "ComingSoon.net",
-"people": [
-"Kristen Bell"
-],
-"published": "2026-12-15T16:15:00+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Keke Palmer Takes Over For Kristen Bell in Rare Hollywood Hosting Switch"
-},
 "5e9da5caa25a": {
 "first_seen": "2026-12-16T17:30:15+00:00",
 "id": "5e9da5caa25a",
@@ -32278,7 +32197,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T21:17:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -35448,8 +35367,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T13:13:14+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -43164,7 +43083,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-22T03:50:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44655,8 +44574,8 @@
 "Stephen Colbert"
 ],
 "published": "2026-12-21T23:31:02+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -48562,7 +48481,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:21:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -48801,8 +48720,8 @@
 "outlet": "AOL.com",
 "people": [],
 "published": "2026-12-21T23:55:05+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
-"query_relevant": false,
+"query": "sitcom",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -49878,7 +49797,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-22T13:47:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -50259,8 +50178,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T05:48:25+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -51846,8 +51765,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T05:48:24+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "late-night show guests",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -53796,31 +53715,6 @@
 ],
 "title": "Mindy Kaling talks ‘life-changing’ GLP-1 journey: ‘I’d love to help remove any stigma’"
 },
-"a25ee87c5cf7": {
-"first_seen": "2026-12-15T18:13:08+00:00",
-"id": "a25ee87c5cf7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNkFXZlBGaFJsNEQ3cTNvTl9Zb0hNeDRwbldXYmY0OHBpNHlpcmMzQmx4WDVKcXRtWDYwQV9jdnllYkh1ZjFVbmM5TnZMX2djSktsN2Q2ZlNIdUJlcGU1bGJzVmxzaU9wNVF2NDVpMjlnemhYRFFqeUhLUFk0WHZxZ3ZteFYyclFpWklUT1FLQVgtYWJCWmc?oc=5",
-"outlet": "People.com",
-"people": [
-"Kaitlin Olson"
-],
-"published": "2026-12-15T18:00:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Exit",
-"Trailer"
-],
-"title": "Kaitlin Olson’s Morgan Gets Fired in ‘High Potential’ Season 3 Trailer (Exclusive)"
-},
 "a284621c1efe": {
 "first_seen": "2026-12-16T15:10:45+00:00",
 "id": "a284621c1efe",
@@ -54716,7 +54610,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-22T04:36:00+00:00",
-"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -55376,7 +55270,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-22T01:45:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -60278,6 +60172,28 @@
 "tags": [],
 "title": "'King of the Hill' Season 14 delivers a culinary episode more stressful than 'The Bear'"
 },
+"b8dc922812da": {
+"first_seen": "2026-12-22T18:17:05+00:00",
+"id": "b8dc922812da",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObTdYdFhSZGNza204ZzNjTGN0eFQxQVZGUjNxbWJPYlcwUHRQV3VrNEZDMDM2TGVZSGpkWHNTbEE2MVlpaW5xR2tXLWtac1J4UzVVVERBT09SbVdwNllqdUNWUkhyeDZZa0FlUjYwdDg0R0xSLTBqVWxZNWpOZWZHZmNpUkVmTTE1YnNzdzF5UDhxdzExXzhxdTI2dkdFSktkWjRJLTA0bFdjMmVN?oc=5",
+"outlet": "Cinemablend",
+"people": [],
+"published": "2026-12-22T17:54:35+00:00",
+"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Georgie & Mandy's First Marriage"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Georgie & Mandy’s First Marriage Cut A Scene In Its Fall Finale I Wish We Could’ve Seen"
+},
 "b8ee1ca77364": {
 "first_seen": "2026-12-16T03:29:46+00:00",
 "id": "b8ee1ca77364",
@@ -64198,7 +64114,7 @@
 "Larry David"
 ],
 "published": "2026-12-21T19:58:20+00:00",
-"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -64396,7 +64312,7 @@
 "outlet": "TVLine",
 "people": [],
 "published": "2026-12-21T23:42:15+00:00",
-"query": "\"Married... with Children\" OR \"I Love Lucy\" OR \"The Golden Girls\" OR \"Golden Girls\" OR \"Saved by the Bell\" OR \"Boy Meets World\"",
+"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -65165,28 +65081,6 @@
 "summary": "",
 "tags": [],
 "title": "Frasier (1993)"
-},
-"c886f46d4d26": {
-"first_seen": "2026-12-15T18:13:08+00:00",
-"id": "c886f46d4d26",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZEhlb0dqWmhERnlxd2M4RkRWOE9qZUIyZW1tQVhGLVd4NEowQklzYVVkNVJvNEdweTdJcXJmZXktdGt6Z21BbEUwV045QXkybldYX0QzSEV6MGEwQlJ1NjhPTkJudGI0WW1URk9TNTF4eEJibWczVHJnVjltY1NPNkwzOGZ3bmpLZGVNOA?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Hilary Duff"
-],
-"published": "2026-12-15T17:30:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Relive the Magic: Hilary Duff's \"Last Christmas\" at Jingle Ball"
 },
 "c888e50d3053": {
 "first_seen": "2026-12-17T14:12:15+00:00",
@@ -69016,28 +68910,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Happy Days’ Star Cathy Silvers, 65, Is a Blonde Beauty in Rare Appearance Alongside TV Royalty"
-},
-"d3846b400eca": {
-"first_seen": "2026-12-15T18:13:08+00:00",
-"id": "d3846b400eca",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbGFESkEtT1BkaDNLNS00WUZyOGc1aTRRblE2Qmc3RGJjdy04YzRVOVR0MVk0Z0t6TjNYeFJBVVNNLWNVT2pIX0JLZnVMYnA0bG9HSUs4b0NYQWxndVdja01qSFJPTlBQSzNSa21KVkVqeDFsekdSV3FCbjdwT2N3Y0pkanZ4Rmx1b2xsX0xwOVJkLU0tc2tnVkFn?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Ted Danson"
-],
-"published": "2026-12-14T20:02:45+00:00",
-"query": "\"Kelsey Grammer\" OR \"Ted Danson\" OR \"Kristen Bell\" OR \"Neil Patrick Harris\" OR \"Josh Radnor\" OR \"Jason Segel\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "The Cheers Cast Reunited at NBC100 with Ted Danson Behind the Bar & Surprise Guests"
 },
 "d385711f31f5": {
 "first_seen": "2026-12-17T19:52:40+00:00",
@@ -77416,8 +77288,8 @@
 "outlet": "The Hollywood Reporter India",
 "people": [],
 "published": "2026-12-22T08:50:17+00:00",
-"query": "\"Workaholics\" OR \"What We Do in the Shadows\" OR \"Reservation Dogs\" OR \"Schitt's Creek\" OR \"Silicon Valley\" OR \"Fresh Off the Boat\"",
-"query_relevant": false,
+"query": "\"comedy series\"",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -78468,8 +78340,8 @@
 "Jimmy Kimmel"
 ],
 "published": "2026-12-22T01:30:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
+"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [],
