@@ -1,7 +1,6 @@
 {
 "alerted": {
 "003b2931a017": "2026-12-21T16:20:16+00:00",
-"05f51887f972": "2026-12-15T23:03:23+00:00",
 "06917ad45c97": "2026-12-18T19:49:31+00:00",
 "095496efed60": "2026-12-20T02:17:12+00:00",
 "09aab51baf74": "2026-12-16T19:37:58+00:00",
@@ -39,7 +38,6 @@
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67d522787264": "2026-12-17T02:54:07+00:00",
 "69b93b6553ef": "2026-12-16T20:40:14+00:00",
-"6b846b000672": "2026-12-15T23:03:23+00:00",
 "6bd3aaccae41": "2026-12-21T23:50:22+00:00",
 "7005e715fa22": "2026-12-18T19:49:31+00:00",
 "70d011e57993": "2026-12-19T23:40:44+00:00",
@@ -203,12 +201,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Abbott Elementary' star Chris Perfetti, Isa Briones, Susannah Flood, and Tré Scott have been cast in the Broadway production of 'Gloria'. (via Deadline)"
-},
-"6b846b000672": {
-"at": "2026-12-15T23:03:58+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "Tim Baltz, Tom Segura, and Luke Wilson are set to star in the new Fox comedy series 'Layover'. The half-hour series is set at a bar and grill in the Milwaukee Airport and follows the employees and travelers whose lives collide. (via TheWrap)"
 },
 "7288a019f954": {
 "at": "2026-12-16T19:32:41+00:00",
@@ -847,7 +839,7 @@
 "time": "2026-12-22T22:07:10+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 78,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -952,10 +944,6 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/sunset-pi-guest-stars-rob-huebel-gillian-jacobs/": {
 "at": "2026-12-16T19:10:21+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/Sunset-PI.jpg"
-},
-"og:https://www.thewrap.com/creative-content/tv-shows/tim-baltz-tom-segura-luke-wilson-fox-comedy-series-layover/": {
-"at": "2026-12-15T23:04:03+00:00",
-"u": "https://www.thewrap.com/wp-content/uploads/2026/12/Tim-Baltz-Tom-Segura-and-Luke-Wilson.jpg"
 },
 "og:https://www.thewrap.com/culture-lifestyle/culture/emma-stone-method-acting-age-good-hang-amy-poehler/": {
 "at": "2026-12-22T17:54:25+00:00",
@@ -2060,10 +2048,6 @@
 "tmdbtv:the inbetweeners": {
 "at": "2026-12-16T12:49:22+00:00",
 "u": "https://image.tmdb.org/t/p/w780/4NIZwLomPqU01RR24T0fWp3Rr6n.jpg"
-},
-"tmdbtv:the king of queens": {
-"at": "2026-12-15T23:04:03+00:00",
-"u": "https://image.tmdb.org/t/p/w780/xF4zSVyrOBO60Lwu2wDN0dBjEgk.jpg"
 },
 "tmdbtv:the kominsky method": {
 "at": "2026-12-19T07:48:39+00:00",
@@ -11144,6 +11128,28 @@
 "tags": [],
 "title": "Verdict Reached In ‘Scrubs’ Producer Eric Weinberg’s Multiple Rape & Sex Crimes Trial"
 },
+"9ef261f72bf3": {
+"first_seen": "2026-12-22T23:07:22+00:00",
+"id": "9ef261f72bf3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeG5MRFBwV1pJaG5rVm01VkhnaktrT3lJYVdNaDQ0SWRnMnUwb2hfRDdMYmIydnQ4MnJVdEYzdDRXWGlYcENBVW1UbmRVVm1jYnZZdmNpNnJMOEtIOFVQWF9mbUdCMWNiQTh5N1Q2cW50ZlY2UnVxSlV4Q3hELVl0dXlpTG1uOVlOTklLYWc0WnE3di1iQ3lKcmpoQkcwMlFFcDU3U1FR?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Nick Cannon"
+],
+"published": "2026-12-22T23:05:18+00:00",
+"query": "site:usmagazine.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Rosie O’Donnell’s Daughter’s Health Scare, Nick Cannon’s Monthly Expenses for Kids, More Top Stories"
+},
 "9ef7a6c1a1ca": {
 "first_seen": "2026-12-19T20:35:44+00:00",
 "id": "9ef7a6c1a1ca",
@@ -11704,26 +11710,6 @@
 "summary": "",
 "tags": [],
 "title": "Jason Momoa Performs ‘Jingle Balls’ by Thrusting a Bell in His Crotch with Jimmy Fallon on The Tonight Show"
-},
-"ab9b2dad15b6": {
-"first_seen": "2026-12-15T23:02:46+00:00",
-"id": "ab9b2dad15b6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVEN0Tzd2RGFlYkUzSklHcmlhd3pBTjl5N2lrSlV6aE9BbWE4SjgzMEJZVm1NaEZScWJrVzZWdW9JTHF4YWw2Z1MwZl9NTTYxQ19BejRfMFVMNjhkNzduMlFFVFp2SFNyVFVoRlpveUdSTXhpaG1FYTNGQUkzU3kzdDdzaXlJeGIwdlluWkpZZnIwNElFc2pKbFdUVzdVak94?oc=5",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-15T23:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura"
 },
 "abcf5eefacca": {
 "first_seen": "2026-12-17T03:44:31+00:00",
