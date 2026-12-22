@@ -908,7 +908,7 @@
 "time": "2026-12-22T10:57:34+00:00"
 }
 ],
-"gn_cursor": 30,
+"gn_cursor": 54,
 "images": {
 "og:https://collider.com/the-murder-of-jonbenet-ramsey-streaming-success-netflix-december-2026/": {
 "at": "2026-12-16T03:00:55+00:00",
@@ -1021,10 +1021,6 @@
 "og:https://www.thewrap.com/creative-content/tv-shows/seth-meyers-trump-g20-summit-recap-a-closer-look/": {
 "at": "2026-12-17T15:26:50+00:00",
 "u": "https://www.thewrap.com/wp-content/uploads/2026/12/seth-g20.jpg"
-},
-"og:https://www.thewrap.com/creative-content/tv-shows/seth-meyers-trump-honorary-fbi-agent-reaction/": {
-"at": "2026-12-15T14:54:07+00:00",
-"u": "https://www.thewrap.com/wp-content/uploads/2026/12/seth-meyers-trump-fbi.jpg"
 },
 "og:https://www.thewrap.com/creative-content/tv-shows/south-park-season-30-name-change-reversed/": {
 "at": "2026-12-16T16:26:47+00:00",
@@ -7803,7 +7799,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T16:12:22+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -8723,8 +8719,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-22T10:07:15+00:00",
-"query": "\"The Daily Show\" OR \"The IT Crowd\" OR \"Peep Show\" OR \"Gavin & Stacey\" OR \"Derry Girls\" OR \"Fawlty Towers\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -11884,6 +11880,30 @@
 "tags": [],
 "title": "Why Mr. Beauchamp From Only Murders In The Building Looks So Familiar"
 },
+"1de05d64326e": {
+"first_seen": "2026-12-22T14:59:59+00:00",
+"id": "1de05d64326e",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSUFqeDN4aHNQRldUOTRTUWpBclEyY2cxV1JGRGUxbUNuSFpqcEM0Q0hTdXNlSDJ6ZXV6Q2dfRnFxOERIYXlWNEJ6b21UNFI0MmpXcTNhU0ROMTZkMnBxdVIzYmVWU0JQcTJxUVQ3dTgzR3JDSHprdWFXNlA1RkNKT3k5NFpNUHlRRDZVaHBsc0l5dmFnSUlHZE9UVmpqQUEwbDgyV2w4aw?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Sofia Vergara"
+],
+"published": "2026-12-22T12:49:19+00:00",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Joe Manganiello Says His 8-Year Marriage to Sofia Vergara ‘Was Not Meant to Last Forever’"
+},
 "1de17469a66a": {
 "first_seen": "2026-12-16T17:30:15+00:00",
 "id": "1de17469a66a",
@@ -12983,7 +13003,7 @@
 "Wendi McLendon-Covey"
 ],
 "published": "2026-12-21T22:32:35+00:00",
-"query": "\"Steve Martin\" OR \"Jason Sudeikis\" OR \"Hannah Waddingham\" OR \"Brett Goldstein\" OR \"Kristen Wiig\" OR \"Maya Rudolph\"",
+"query": "\"Rob McElhenney\" OR \"Glenn Howerton\" OR \"Frankie Muniz\" OR \"Bryan Cranston\" OR \"Wendi McLendon-Covey\" OR \"Tracee Ellis Ross\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -18364,7 +18384,7 @@
 "outlet": "Netflix Junkie",
 "people": [],
 "published": "2026-12-22T10:01:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -23710,8 +23730,8 @@
 "Ashton Kutcher"
 ],
 "published": "2026-12-22T13:00:40+00:00",
-"query": "sitcom",
-"query_relevant": true,
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
+"query_relevant": false,
 "rehash": false,
 "relevant": true,
 "shows": [],
@@ -23990,28 +24010,6 @@
 "summary": "",
 "tags": [],
 "title": "‘South Park’ Officially Marks the End of an Era Ahead of Season 30"
-},
-"44f1b122d34c": {
-"first_seen": "2026-12-15T14:56:10+00:00",
-"id": "44f1b122d34c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92YkVYNWlQRXdQQThyVTcwRkczeFNUbDM2Z2lKVkRDc09pTDdVenhyT3ZJQlVwV0ZRYVNzZ3JqSDBZeFdiczNvX1R5S2N2NGlFNVMwalNTeHRadktDbHhMb3VQLWhCWUUyc1g4NlpOMGt0akgxTURmN2pRNjBlZHc?oc=5",
-"outlet": "Yahoo News New Zealand",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T14:22:17+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya shares her 'ongoing battle' with Tom Holland"
 },
 "4516355f6334": {
 "first_seen": "2026-12-17T14:39:09+00:00",
@@ -32519,6 +32517,28 @@
 ],
 "title": "Hollywood star Mindy Kaling reveals why she turned to GLP-1"
 },
+"5ef6d050d9d3": {
+"first_seen": "2026-12-22T14:59:59+00:00",
+"id": "5ef6d050d9d3",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNlB3dXBkcTl5Zjc0T2ZwOTkxZ3dOa2VVLXdCd1ZVQlNqTHBWMXdSUFM1S2NNRWRORC1TdklCM2E3OWQ3X193NWV4NHdjZVFBM3VNZ0UtckYzaDc4WngzRU1jSkU5RVM2NGRoRi04dVRYOFlSRm9uNmhhQXlvTkhhSTRJU1BiVWhFLXQ4TXZHVU5WdWhZSTktd0FR?oc=5",
+"outlet": "Yahoo",
+"people": [
+"Hilary Duff"
+],
+"published": "2026-12-22T08:15:05+00:00",
+"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query_relevant": false,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Hilary Duff Uses the $22 Concealer Shoppers Say Makes Them ‘Look 30 Years Younger’"
+},
 "5f17aa096da0": {
 "first_seen": "2026-12-16T00:00:13+00:00",
 "id": "5f17aa096da0",
@@ -33077,7 +33097,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T21:17:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37096,7 +37116,7 @@
 "Hilary Duff"
 ],
 "published": "2026-12-22T08:16:05+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -37264,27 +37284,6 @@
 "Interview"
 ],
 "title": "Martin Sheen Addresses Son Charlie Sheen’s Sobriety Journey"
-},
-"6d9320b899c6": {
-"first_seen": "2026-12-15T14:56:10+00:00",
-"id": "6d9320b899c6",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F09%2Frob-lowe-chad-lowe-kim-143086915_6df98d.jpg?w%3D1024",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/15/celebrity-news/rob-lowe-breaks-his-silence-on-13-year-old-niece-fionas-tragic-death-we-face-that-tragedy-as-a-family/",
-"outlet": "Page Six",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-15T14:55:53+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Chad and his wife, Kim Painter, confirmed their \"smart\" and \"creative\" 13-year-old's heartbreaking passing in a statement on Sept. 29.",
-"tags": [],
-"title": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’"
 },
 "6dcc0da5254a": {
 "first_seen": "2026-12-21T06:54:27+00:00",
@@ -39541,7 +39540,7 @@
 "Ray Romano"
 ],
 "published": "2026-12-22T00:00:00+00:00",
-"query": "\"Everybody Loves Raymond\" OR \"The King of Queens\" OR \"Everybody Hates Chris\" OR \"Everybody Still Hates Chris\" OR \"Black-ish\" OR \"Grown-ish\"",
+"query": "\"Cedric the Entertainer\" OR \"Tichina Arnold\" OR \"Ray Romano\" OR \"Kevin James\" OR \"Jennifer Aniston\" OR \"Courteney Cox\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -40329,27 +40328,6 @@
 "summary": "",
 "tags": [],
 "title": "Lizzo Throws Shade at Trump’s Tariffs With ‘Tariffied’ Shirt on ‘SNL’: Watch"
-},
-"7747f2ea667a": {
-"first_seen": "2026-12-15T14:53:31+00:00",
-"id": "7747f2ea667a",
-"image": "",
-"kind": "article",
-"link": "https://www.thewrap.com/creative-content/tv-shows/seth-meyers-trump-honorary-fbi-agent-reaction/",
-"outlet": "TheWrap",
-"people": [
-"Seth Meyers"
-],
-"published": "2026-12-15T14:51:37+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "\"Trump could be the bad cop,\" the NBC host jokes",
-"tags": [],
-"title": "Seth Meyers Thinks Up New CBS Crime Drama After Trump Is Made Honorary FBI Agent: ‘The Dementalist’"
 },
 "774f403170e7": {
 "first_seen": "2026-12-22T04:17:20+00:00",
@@ -41722,7 +41700,7 @@
 "outlet": "Page Six",
 "people": [],
 "published": "2026-12-21T19:00:20+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -44341,7 +44319,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-22T03:50:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -45139,54 +45117,6 @@
 "tags": [],
 "title": "In a sea of great Jackson Lamb one-liners, this might just be the best. #SlowHorses,  Now Streaming"
 },
-"85af89de0850": {
-"first_seen": "2026-12-15T14:56:10+00:00",
-"id": "85af89de0850",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcWRuOEd6djZpVGRrMktJRlZGeFN4ZDVCZWhoV01rWWhYa1ZIRmYyNFhKUE1TOTlsT2taTmc1T0ZWc1BxRUlMSTZGbVNPRGl0djB2VXZwZldFOEd6eDJJNDRpaGJXUkRGaHlxWmpoUEV1UWZ6Vmd1OUVHUTBGWjNsbm9WLXZYSFUtZ25Qa2lWNW5rVDNaSWI5SzdUT1c0ZldrY0Yxdm1LU2pwN0U?oc=5",
-"outlet": "Good Morning America",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T14:14:32+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Zendaya talks 'Dune: Part Three,' says it's 'bittersweet' to wrap trilogy"
-},
-"85b0de76dedf": {
-"first_seen": "2026-12-15T14:56:10+00:00",
-"id": "85b0de76dedf",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHpTUUFjWE1vR01yNV9PdF9Ic0lTM2Y5T09yMmtrUjNnMVJ6WTB6QTdobURIU1YtN1dnWWFodVBvS24ydEF0UWRlUTY5U2pGOHcxYVE3WUN3VEh6RFBoYnBOVzZoalJOa3p2Q3hsMUppNUJBLXdkWXR5azNMa3cwX1BpRXQ?oc=5",
-"outlet": "Yahoo",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T08:47:46+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Zendaya talks 'Dune: Part Three’ and more"
-},
 "85b822f239b5": {
 "first_seen": "2026-12-18T08:29:09+00:00",
 "id": "85b822f239b5",
@@ -45508,9 +45438,9 @@
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMVNfRWo1T0w3UHN3SHpwNW5QSnRjZVpILXItSlhxVDg3RlYtQlBvWTUzS3hXRzlNTmwwVmkwdm1sTDRBNjBwWjFrRklMc1NtVUVnbTl0dEZPRUoyN1hwV25aQzZRaVpWS21KaTBWWTZVU3FwSldyaVFSUm9QRXBXX3R2UW5VQzg?oc=5",
 "outlet": "LateNighter",
 "people": [],
-"published": "2026-12-22T01:56:33+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"published": "2026-12-22T01:56:34+00:00",
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -47889,7 +47819,7 @@
 "outlet": "HELLO!",
 "people": [],
 "published": "2026-12-21T15:20:19+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -49832,7 +49762,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-21T18:21:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56056,7 +55986,7 @@
 "outlet": "The Independent",
 "people": [],
 "published": "2026-12-22T04:36:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -56715,7 +56645,7 @@
 "Charlie Sheen"
 ],
 "published": "2026-12-22T01:45:00+00:00",
-"query": "\"Abbott Elementary\" OR \"Young Sheldon\" OR \"Georgie & Mandy's First Marriage\" OR \"Big Bang Theory\" OR \"Two and a Half Men\" OR \"Mike & Molly\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -57405,8 +57335,8 @@
 "outlet": "LateNighter",
 "people": [],
 "published": "2026-12-21T15:07:46+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
+"query": "(sitcom OR \"comedy series\" OR \"comedy special\" OR \"late night\") (site:latenighter.com OR site:vulture.com OR site:thecomicscomic.com)",
+"query_relevant": true,
 "rehash": false,
 "relevant": true,
 "shows": [
@@ -57625,7 +57555,7 @@
 "outlet": "Parade Magazine",
 "people": [],
 "published": "2026-12-21T15:21:24+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Zooey Deschanel\" OR \"Jake Johnson\" OR \"Max Greenfield\" OR \"Lamorne Morris\" OR \"Sofia Vergara\" OR \"Ty Burrell\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -58969,7 +58899,7 @@
 "outlet": "Variety",
 "people": [],
 "published": "2026-12-22T05:28:43+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
+"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -63598,27 +63528,6 @@
 "tags": [],
 "title": "Casting News: Eric McCormack's Acorn TV Mystery, High Potential Season 3 Guest Stars, And More"
 },
-"be73cf1b6e99": {
-"first_seen": "2026-12-15T14:50:53+00:00",
-"id": "be73cf1b6e99",
-"image": "https://deadline.com/wp-content/uploads/2026/01/Olafur-Darri-Olafsson-1.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460/",
-"outlet": "Deadline",
-"people": [],
-"published": "2026-12-15T14:50:28+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "EXCLUSIVE: Severance actor Ólafur Darri Ólafsson, who will play Thor in Amazon’s upcoming God Of War series and Drago in How to Train Your Dragon 2, is attached to star in satirical comedy Halo’d, about Bungie, the original company behind smash video game Halo.",
-"tags": [
-"Casting"
-],
-"title": "‘Severance’ & ‘God Of War’ Actor Ólafur Darri Ólafsson Attached To Star In Satirical Comedy ‘Halo’d’ About Origins Of Hit Video Game"
-},
 "be83c58fbef7": {
 "first_seen": "2026-12-21T23:11:50+00:00",
 "id": "be83c58fbef7",
@@ -65597,7 +65506,7 @@
 "Larry David"
 ],
 "published": "2026-12-21T19:58:20+00:00",
-"query": "\"Parks and Recreation\" OR \"Parks and Rec\" OR \"Modern Family\" OR \"New Girl\" OR \"Seinfeld\" OR \"Curb Your Enthusiasm\"",
+"query": "\"Lisa Kudrow\" OR \"Matt LeBlanc\" OR \"David Schwimmer\" OR \"Jerry Seinfeld\" OR \"Julia Louis-Dreyfus\" OR \"Larry David\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
@@ -66788,28 +66697,6 @@
 "Upcoming"
 ],
 "title": "Bre Tiesi & Lanisha Cole Feud Over Nick Cannon’s Parenting After ‘Raising the Cannons’ Premiere"
-},
-"c8e8a71e3f0b": {
-"first_seen": "2026-12-15T14:56:10+00:00",
-"id": "c8e8a71e3f0b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYXFIOV9lY1R1X0ZIbUhZRFd6S19TdHEzYnNpNzctSEJaSXNHRmlpaDg4a0E1Q3FRNFdRbVVEUXNnM3p2NnJZVmV0M2JhZ094dWM0RGpTaU1DM1V4Q3k3RXlPQ05Ta21DamhwVGZjQUJONDdicTE0WDB1dGRiMi1EMA?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T11:09:28+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya Wins Costume Debate with Tom Holland: Who Had the Tougher Outfit?"
 },
 "c90612a6521d": {
 "first_seen": "2026-12-20T02:19:16+00:00",
@@ -77155,28 +77042,6 @@
 "tags": [],
 "title": "The hunt for Jurek Walter is on. A new episode of #Nocturne is now streaming."
 },
-"e98a2abefd74": {
-"first_seen": "2026-12-15T14:56:10+00:00",
-"id": "e98a2abefd74",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWw1MjZQOWliRHhxU2VDYmZHRnlyWHh0OUhCWDhwMkJBSm1lMmNMbTRVY293UVN0QXZjLXBPZ3NnRjFyYXg2MWYtaU9sWXhEWWMyZ3ZjUm9RYTBtMGRoelJkQzdNdkhuU2Nac3pscnJGMjFramw4d1hSZktVVDRZeDBMSQ?oc=5",
-"outlet": "AOL.com",
-"people": [
-"Zendaya"
-],
-"published": "2026-12-15T14:22:17+00:00",
-"query": "\"Billy Ray Cyrus\" OR \"Zendaya\" OR \"Bella Thorne\" OR \"Kamil McFadden\" OR \"Veronica Dunne\" OR \"Miranda Cosgrove\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Zendaya shares her 'ongoing battle' with Tom Holland"
-},
 "e98de8af8290": {
 "first_seen": "2026-12-18T02:19:10+00:00",
 "id": "e98de8af8290",
@@ -82671,7 +82536,7 @@
 "Jimmy Fallon"
 ],
 "published": "2026-12-21T21:07:31+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
+"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
 "query_relevant": false,
 "rehash": false,
 "relevant": true,
