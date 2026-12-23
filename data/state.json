@@ -12,6 +12,7 @@
 "1d768255008f": "2026-12-16T22:26:07+00:00",
 "1d8b6c167d19": "2026-12-18T19:49:31+00:00",
 "1f9ed90bab78": "2026-12-23T14:10:47+00:00",
+"20f3539207d1": "2026-12-23T21:32:12+00:00",
 "2155c4446096": "2026-12-18T19:49:31+00:00",
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
 "29095b197438": "2026-12-21T17:00:38+00:00",
@@ -654,7 +655,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 90,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1303,10 +1304,6 @@
 "tmdbperson:spencer daniels": {
 "at": "2026-12-23T06:30:35+00:00",
 "u": "https://image.tmdb.org/t/p/w300/yFePed7zzGyvdoU1c3XdilsHw1r.jpg"
-},
-"tmdbperson:stephen colbert": {
-"at": "2026-12-16T21:24:20+00:00",
-"u": "https://image.tmdb.org/t/p/w300/zQ6pvfqIqYiV4TB7lDoaJL52H93.jpg"
 },
 "tmdbperson:stephen merchant": {
 "at": "2026-12-22T11:00:31+00:00",
@@ -2106,33 +2103,6 @@
 "Interview"
 ],
 "title": "Annie Potts says “Young Sheldon” workers are driving Ubers, losing insurance amid Hollywood production exodus: ‘It’s just got to change’"
-},
-"0d33999b25d7": {
-"first_seen": "2026-12-16T21:30:16+00:00",
-"id": "0d33999b25d7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUHBnMjQzOVIyYWU3NHllMnZzd0hXRVVuZlJyUXVjUzRtdk9GQ2JDS1czNkJCMXJrQ2dOc3pfdGJUREM0VTVtbTJPenR3MjRibV9GV2YwSzdtMGhiVUlra2tKRnNPTmpXNTdSM1ozd0ZLRVUwZVNPTWEwQlhvbWxNWWlaYWl1OExEZkxNS0lEdkR0d21SYUplR1FtNnVTNDlObUYtdXhqa2U?oc=5",
-"outlet": "People.com",
-"people": [
-"Seth MacFarlane",
-"Patrick Stewart"
-],
-"published": "2026-12-16T21:17:18+00:00",
-"query": "\"Robert Webb\" OR \"Greg Davies\" OR \"Alex Horne\" OR \"Seth MacFarlane\" OR \"Alex Borstein\" OR \"Seth Green\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Ted"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Seth MacFarlane Reflects on Patrick Stewart’s Posthumous Role in ‘Ted’ Animated Series (Exclusive)"
 },
 "0d7801fedfb0": {
 "first_seen": "2026-12-18T19:46:37+00:00",
@@ -3085,30 +3055,6 @@
 "tags": [],
 "title": "‘SNL’ Star Ben Marshall on His Planet Fitness Campaign (Exclusive)"
 },
-"202589d3c687": {
-"first_seen": "2026-12-16T21:23:46+00:00",
-"id": "202589d3c687",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2pIcGVaV1VtMnBHd01BRXhIOUk4SFVvWGNkRGVlQV9KTFhzbWdERDVqSWdSeU54WWhHWEx6N0k1azE1Q1h6N1RJalVkWDlfLTlkRC1Sa2pKTVZ6R0NhNWVfUnlKVU1CQ25YRHRrV0JNcGNreC1lNjRuU21ISS1wYUphaWpNWGtua3ZodF9rcHVtZ1ZtNE1FdlAtYU5lY2tqUGZJ?oc=5",
-"outlet": "Page Six",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-16T20:38:00+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Upcoming"
-],
-"title": "Jimmy Kimmel makes rare red carpet appearance with his sons at ‘Avengers: Doomsday’ premiere"
-},
 "204ec986aecc": {
 "first_seen": "2026-12-18T21:19:29+00:00",
 "id": "204ec986aecc",
@@ -3152,6 +3098,31 @@
 "summary": "",
 "tags": [],
 "title": "Wendi McLendon-Covey Still Gets Paid (Very Little) for Her Cut ‘Magic Mike’ Cameo"
+},
+"20f3539207d1": {
+"first_seen": "2026-12-23T21:32:02+00:00",
+"id": "20f3539207d1",
+"image": "https://ew.com/thmb/L27UK_lKGXL3X2LB3fRa0EV0EMs=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/jane-leeves-frasier-122226-9f21d46fd0ed447cb0d567dd70829473.jpg",
+"kind": "article",
+"link": "https://ew.com/frasier-cast-never-got-through-this-scene-without-crying-12407630",
+"outlet": "Entertainment Weekly",
+"people": [
+"Jane Leeves"
+],
+"published": "2026-12-23T21:30:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Frasier"
+],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "The sitcom ran for 11 seasons.",
+"tags": [
+"Interview"
+],
+"title": "Jane Leeves says “Frasier” cast never got through this scene without crying"
 },
 "2194d3bb9924": {
 "first_seen": "2026-12-22T17:51:38+00:00",
@@ -3697,28 +3668,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Fallon and Gordon Ramsay spark rumors of secret Super Bowl ad after dining at celeb hotspot: sources"
-},
-"3029452a57b9": {
-"first_seen": "2026-12-16T21:23:46+00:00",
-"id": "3029452a57b9",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSnlZcXRMSS1xTDVCV3BtdkRsVWVkbmE3akxOU0ZSTDNnaUdZV1J1ckI5R2hXYW5LTlZ3T05Zd1ZpTmJXWDlfUTZlSFZRQ3UwQzhGNHRvTjBaSnM4RUoyRWlRX0lUMzZ5T2p5SVk1b1FuTEppbkUyeTI4RzA2LUIwaTR3aw?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-16T21:07:59+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel’s late-night contract extended by ABC for another year, to May 2028"
 },
 "303cff5f8a60": {
 "first_seen": "2026-12-23T19:19:09+00:00",
@@ -6098,30 +6047,6 @@
 "tags": [],
 "title": "Grace Reiter Already Has the Internet Laughing. Now She’s Taking Over ‘SNL’"
 },
-"673486118845": {
-"first_seen": "2026-12-16T21:23:46+00:00",
-"id": "673486118845",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnpCd0ZoSEUwVXo4UG5oV0V3YjlkQzdCN1g4WDAtUHhqZFBtVFFZdGVROGxrOGxJdWZKSkZMQXhIMDdCTkg4cjZIdXFLcTlHZGpoQVVzaHdfSmtIbHQtNUl4RE5YU09VNExuWXFOM183enl2NmthNFZ1WWcwQXU5V0dVUGh2a185Qm1pdWZvRjYzWFZTYk52M0hB?oc=5",
-"outlet": "Variety",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-16T20:28:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Renewal"
-],
-"title": "Jimmy Kimmel Renewed on ABC Through 2028, but Summer Hosts Cut"
-},
 "677fbeba6a8e": {
 "first_seen": "2026-12-22T17:51:38+00:00",
 "id": "677fbeba6a8e",
@@ -6893,28 +6818,6 @@
 "summary": "",
 "tags": [],
 "title": "Zac Efron-Will Ferrell Comedy ‘Judgement Day’ To Bow This March On Prime Video"
-},
-"74a9c6a624c4": {
-"first_seen": "2026-12-16T21:23:46+00:00",
-"id": "74a9c6a624c4",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWJmNGdXNkhZWmZOamR6QjFZb2l6U2FxNWt2dTduZjZUbnp1YW1aRWJrTEN4T1RiaS1DUXgtb0lhQVBUMl9ZdnZQeTZLU0EwTUMyOUljMXQ3bEowZldGdFc2QzM4ZDRPY01zZEwtVlVtM1hmY29NdHB0OFoySnpoMm5zbVlQc3I0MkF2Vk1aUElMYXJ6SzFGdjlhblVDell2OXhPNTk3UlhaNHJw?oc=5",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-16T21:49:16+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Extends ABC Deal for One Year,  With Budget Cuts"
 },
 "74e8348d5f24": {
 "first_seen": "2026-12-21T23:11:50+00:00",
