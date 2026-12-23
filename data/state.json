@@ -54,6 +54,7 @@
 "8be0bfb299cd": "2026-12-18T19:49:31+00:00",
 "8d751982f67c": "2026-12-16T17:33:44+00:00",
 "9856a3056197": "2026-12-18T19:49:31+00:00",
+"98bb287bd1a9": "2026-12-23T12:51:04+00:00",
 "991b5df52f0e": "2026-12-23T11:32:00+00:00",
 "9ef7a6c1a1ca": "2026-12-19T20:36:19+00:00",
 "a036368aa318": "2026-12-21T16:17:39+00:00",
@@ -780,7 +781,7 @@
 "time": "2026-12-23T06:30:18+00:00"
 }
 ],
-"gn_cursor": 73,
+"gn_cursor": 91,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -1450,6 +1451,10 @@
 "at": "2026-12-22T17:54:25+00:00",
 "u": "https://image.tmdb.org/t/p/w300/l4No5Eu6j0U80hCIkaSn17AOWrj.jpg"
 },
+"tmdbperson:seth macfarlane": {
+"at": "2026-12-23T12:51:05+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8oQJqM51Z0Qtdb7sE6ZfX1peNCB.jpg"
+},
 "tmdbperson:seth meyers": {
 "at": "2026-12-19T17:56:18+00:00",
 "u": "https://image.tmdb.org/t/p/w300/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
@@ -1945,10 +1950,6 @@
 "tmdbtv:the high life": {
 "at": "2026-12-18T08:32:33+00:00",
 "u": "https://image.tmdb.org/t/p/w780/36RI9OnCGxeQgFavesvJLORNKzh.jpg"
-},
-"tmdbtv:the inbetweeners": {
-"at": "2026-12-16T12:49:22+00:00",
-"u": "https://image.tmdb.org/t/p/w780/4NIZwLomPqU01RR24T0fWp3Rr6n.jpg"
 },
 "tmdbtv:the kominsky method": {
 "at": "2026-12-19T07:48:39+00:00",
@@ -8728,6 +8729,28 @@
 "Streaming"
 ],
 "title": "‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons"
+},
+"98bb287bd1a9": {
+"first_seen": "2026-12-23T12:50:54+00:00",
+"id": "98bb287bd1a9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQlJOME45WjlHZ2lRSFExa3daX1BCbzU5R2NBTElaSjlUcFJydkg2am9uU1p3Snl5TldQREJMWndzRVotSExvaHp5aFFqT1lNbmsyeUNJdFF3YnkwRlFBZ19lYUdYOWZnOVdzc3NFRnowWHhhRzBYeEk2UEFDSy1RS3psNnlLR3JoRUU1VXBTUllYRUJ1SFVscFNWTEd6bUZXV3c?oc=5",
+"outlet": "TVLine",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-23T12:39:01+00:00",
+"query": "site:tvline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane's Newest Animated Adult Sitcom Is A Massive Hit On Peacock"
 },
 "98bd246d4848": {
 "first_seen": "2026-12-23T01:12:37+00:00",
