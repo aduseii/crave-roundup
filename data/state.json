@@ -790,7 +790,7 @@
 "time": "2026-12-23T06:30:18+00:00"
 }
 ],
-"gn_cursor": 60,
+"gn_cursor": 90,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -1503,10 +1503,6 @@
 "tmdbperson:tim allen": {
 "at": "2026-12-21T01:08:10+00:00",
 "u": "https://image.tmdb.org/t/p/w300/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
-},
-"tmdbperson:tina fey": {
-"at": "2026-12-16T09:35:43+00:00",
-"u": "https://image.tmdb.org/t/p/w300/rwg0frGWZjIbFnzDVM0NPBCFY9U.jpg"
 },
 "tmdbperson:tommy savas": {
 "at": "2026-12-20T08:23:09+00:00",
@@ -2519,7 +2515,9 @@
 "kind": "article",
 "link": "https://ew.com/annie-potts-young-sheldon-workers-driving-ubers-amid-hollywood-exodus-12252003",
 "outlet": "Entertainment Weekly",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-20T14:01:00+00:00",
 "rehash": false,
 "relevant": true,
@@ -2774,7 +2772,9 @@
 "kind": "article",
 "link": "https://www.usmagazine.com/entertainment/news/young-sheldons-annie-potts-clarifies-negative-show-comments/",
 "outlet": "Us Weekly",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-16T14:48:16+00:00",
 "rehash": false,
 "relevant": true,
@@ -4343,7 +4343,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaF9WYnRvQXlTR20yYmROdEI3SDhZdVVvbEdWWHhpZ0RpWWtwZEJuOUxzQm8zN0JNc29JQkpWYmtNUVRvQjVobXJYcG5mV0tId1RranhLSEVab0tWWlVWb1hoZGl5VVN1ZUNBbmRpOU9yaWZkNDVXenBvcHhETVdieHFHQlVMWDho?oc=5",
 "outlet": "Entertainment Weekly",
-"people": [],
+"people": [
+"Henry Winkler"
+],
 "published": "2026-12-19T16:00:00+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
@@ -4368,7 +4370,9 @@
 "kind": "article",
 "link": "https://www.hollywoodreporter.com/tv/tv-news/annie-potts-la-production-exodus-young-sheldon-coworkers-ubers-1236781306/",
 "outlet": "The Hollywood Reporter",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-21T15:59:51+00:00",
 "rehash": false,
 "relevant": true,
@@ -5735,7 +5739,8 @@
 "link": "https://ew.com/alyssa-milano-celebrates-54th-birthday-no-makeup-no-filter-selfie-12397467",
 "outlet": "Entertainment Weekly",
 "people": [
-"Jaime Pressly"
+"Jaime Pressly",
+"Alyssa Milano"
 ],
 "published": "2026-12-19T23:35:47+00:00",
 "rehash": false,
@@ -5743,7 +5748,7 @@
 "shows": [],
 "sitcom": false,
 "source_type": "direct",
-"strong": false,
+"strong": true,
 "summary": "Famous friends like Amanda Seyfried and Jaime Pressly took to the comments to share their love and well-wishes.",
 "tags": [],
 "title": "Alyssa Milano celebrates 54th birthday with ‘no makeup, no filter’ selfie"
@@ -6108,7 +6113,8 @@
 "link": "https://ew.com/henry-winkler-reveals-why-started-writing-childrens-books-12371955",
 "outlet": "Entertainment Weekly",
 "people": [
-"John Ritter"
+"John Ritter",
+"Henry Winkler"
 ],
 "published": "2026-12-19T16:00:00+00:00",
 "rehash": false,
@@ -6118,7 +6124,7 @@
 ],
 "sitcom": false,
 "source_type": "direct",
-"strong": false,
+"strong": true,
 "summary": "The “Happy Days” star recalled how a Broadway stint with John Ritter preceded an unexpected career change.",
 "tags": [],
 "title": "Henry Winkler started writing children’s books because he ‘could not get hired’ as an actor"
@@ -7975,7 +7981,8 @@
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2ZZNmdIUE5UMmJXMDFnZjg1Qnp1eml4dTBhLXNLVnJMUUVVZDduMlBfZ0VGNjlfbXFUZG5MejBGMkxyc2Zady1lSHdKTVJTU0h3d3VUQ0F1U0c0VDNDTXV3czdPS1RyaTc2YmtjOVV4VEFLOGRnZmxyU3k3M1ZoM3NjaWR1UDVkR2Y2eTFGOERLdkFBWUJLRU9mZUt6Yk9GTDhGX18tMHk2MElMRzlpRVQ2MA?oc=5",
 "outlet": "People.com",
 "people": [
-"Candace Cameron Bure"
+"Candace Cameron Bure",
+"Jodie Sweetin"
 ],
 "published": "2026-12-21T20:31:21+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
@@ -8289,10 +8296,12 @@
 "published": "2026-12-22T19:00:00+00:00",
 "rehash": false,
 "relevant": true,
-"shows": [],
+"shows": [
+"Have I Got News for You"
+],
 "sitcom": false,
 "source_type": "direct",
-"strong": false,
+"strong": true,
 "summary": "Have I got news for you about “Have I Got News For You.” CNN has renewed the comedy-news program,  one of the most-watched and most-streamed series on its schedule,  for a sixth cycle. The series will return on Saturday, January 30, with 20 new episodes.",
 "tags": [
 "Renewal"
@@ -8514,7 +8523,8 @@
 "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ2ItNWtQQUZjdld2Z1BuUWlRd09vWnpFWTNNRDJ4dU5DU3lqYldzdC1EUXQ5aTNCR090ME50N1Q5OGE5eDduaHc2UmRHckNMRXh6UndXdUVoRENyUThuMmhSM1NIUWwwNXVNR3ZGQlhxaWl1aDZBSE5DbFRFZkIxMEtsc0dDY0E?oc=5",
 "outlet": "People.com",
 "people": [
-"Tony Danza"
+"Tony Danza",
+"Alyssa Milano"
 ],
 "published": "2026-12-22T19:13:35+00:00",
 "query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
@@ -8739,7 +8749,9 @@
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkh4SU8taVg4RC1xc24zeW9vNlBIUE1QejV3WWMyX2dPQmNYQlpOeGVoZ04xTXJyMTBjeGZGSzE4OVdiY3VCczFpS2l3dWpwU2VuZ0p3cVNPLWZ1ZFRqTUZVb1JkRVZyRmV3cU5OR2J4X1N5ODhpOUhrRnF3T3BRaUJDN1pFSkswaWRSdHJuSXczWm80WnBRY0dB?oc=5",
 "outlet": "Entertainment Weekly",
 "people": [
-"John Ritter"
+"John Ritter",
+"Henry Winkler",
+"Ron Howard"
 ],
 "published": "2026-12-21T20:15:25+00:00",
 "query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
@@ -8851,7 +8863,9 @@
 "kind": "article",
 "link": "https://www.eonline.com/news/1439024/dylan-sprouse-wife-barbara-palvins-relationship-almost-ended-over-food?cmpid=rss-syndicate-genericrss-us-top_stories",
 "outlet": "E! News",
-"people": [],
+"people": [
+"Dylan Sprouse"
+],
 "published": "2026-12-22T22:03:17+00:00",
 "rehash": false,
 "relevant": true,
@@ -8860,7 +8874,7 @@
 ],
 "sitcom": false,
 "source_type": "direct",
-"strong": false,
+"strong": true,
 "summary": "Barbara Palvin almost threw husband Dylan Sprouse overboard. When the Victoria's Secret angel and the Suite Life of Zack & Cody star began dating, before tying the knot in 2023 and welcoming their...",
 "tags": [
 "Interview"
@@ -9504,7 +9518,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWxybzNNa2xZbGt1YnViR2VRQi1EczZOOTNuTWlpOUdPV09JREFseVJGS2hXOXNrUHc1SHpGSkdrV1BNbFJ1UjB2Ujh0VTFFeFd4NVNybzdrTmI4YkZTNkdyYzBad0lxNHliWTFfVGNxRk1nc2FDQmxwREpyenBnTmkxV0IwaGFNNzRxWVdDYnA1QlpHTVNSeHVXSEhDM1JNQm4tUVRVQQ?oc=5",
 "outlet": "Variety",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-21T00:19:00+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
@@ -9623,7 +9639,9 @@
 "link": "https://ew.com/henry-winkler-reveals-name-of-friend-group-with-ron-howard-john-ritter-12403661",
 "outlet": "Entertainment Weekly",
 "people": [
-"John Ritter"
+"John Ritter",
+"Henry Winkler",
+"Ron Howard"
 ],
 "published": "2026-12-21T20:15:25+00:00",
 "rehash": false,
@@ -9857,26 +9875,6 @@
 "summary": "",
 "tags": [],
 "title": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years"
-},
-"8b3718b527a2": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "8b3718b527a2",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0SzVzek9BWTlMRlJOdkwyS3RtYnp4Si1oWjZXeG1zM2tuUFVIVWN0QjVya0FPdGZVNnFDajJQY2VTY1daRnJuTnA5S2FmUDlm?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-23T01:03:38+00:00",
-"query": "site:tvline.com when:6h",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Sitcom"
 },
 "8b50d7991fb8": {
 "first_seen": "2026-12-20T02:31:49+00:00",
@@ -10196,7 +10194,9 @@
 "kind": "article",
 "link": "https://www.tvline.com/2346694/shifting-gears-kat-dennings-first-hit-sitcom-streaming-free-2-broke-girls/",
 "outlet": "TVLine",
-"people": [],
+"people": [
+"Kat Dennings"
+],
 "published": "2026-12-19T16:12:00+00:00",
 "rehash": false,
 "relevant": true,
@@ -10506,7 +10506,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONTRPRHZzY3BjZEduTW1obkxXams5TF9hQ2JMNG5rZ2ExMXNLYnAwWllzdUNKbjJtOEV2dHlqZDFwNVJqOFRRelpjdzBReTRpd2pBTWFJdWhlQVA0MnJ0cnU4MzdUb3pRVFVBSGt6ZWc0dkQ2SkluUUhxbThPb1gtdGlyY3RLRko0SWNTMEE4VE50VU9WMlpMV3hRRm9pWlBqWVBrNFcwY2ZpTHJtcjYyYnBSN3p1SXZKUnpmZFhzdw?oc=5",
 "outlet": "People.com",
-"people": [],
+"people": [
+"Holly Robinson Peete"
+],
 "published": "2026-12-22T18:00:00+00:00",
 "query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
 "query_relevant": true,
@@ -10596,7 +10598,9 @@
 "kind": "article",
 "link": "https://www.tvline.com/2345434/ghosts-rose-mciver-power-ranger/",
 "outlet": "TVLine",
-"people": [],
+"people": [
+"Rose McIver"
+],
 "published": "2026-12-18T16:12:00+00:00",
 "rehash": false,
 "relevant": true,
@@ -10605,7 +10609,7 @@
 ],
 "sitcom": true,
 "source_type": "direct",
-"strong": false,
+"strong": true,
 "summary": "New Zealand native Rose McIver played Yellow Ranger Summer Landsdown in \"Power Rangers RPM\" long before starring in the hit CBS sitcom \"Ghosts.\"",
 "tags": [],
 "title": "Ghosts Star Rose McIver Was Also A Popular Power Ranger"
@@ -11314,7 +11318,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ0FGeUwxeTFfN3ZWQVBBdHFad2FIamQyYzVWVzZ3ajdRU1o2UFBkRGx2SDMzOEcyX3dPRDl3QmoydWdCYlJXUnlJX0hUcDZpU0t6UVlyU1FocE9Da1ZQd0xiaF9qb1k3djRfYThOSG1YY3BaRUNqaTFDbnctbEswTGVtSjhBbWFXRF9JMHd2QXB4V3RkalloMkwxaF9IU0Z4dkxxOVFFN1dSZw?oc=5",
 "outlet": "Us Weekly",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-16T14:48:34+00:00",
 "query": "\"Kaley Cuoco\" OR \"Johnny Galecki\" OR \"Mayim Bialik\" OR \"Iain Armitage\" OR \"Montana Jordan\" OR \"Jon Cryer\"",
 "query_relevant": false,
@@ -11805,7 +11811,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY00wb0NNNndyZlp0ZGZIQTFYWHc1SmlqaW1JcGhTVDdqRHNzSnBQelRvMllldGtOTHdxXzQ2a3EyS2lTRXJldlY3MWpqTVlUMHZMeUE0M0YzT3VRVFh5dXdQNzZBaDJVcE9CRWlpWHBVai1pVXlKNUxSSnRETXE1QnM0Z01MeG9DazV6RTNTS3cyMTFyM1MyUVlYQmFxRVpQWFpwc1F1RnNHRVJfMDNQem5yTW1FeTRBTmNJ?oc=5",
 "outlet": "The Hollywood Reporter",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-21T16:00:20+00:00",
 "query": "\"Good Times\" OR \"Sanford and Son\" OR \"Murphy Brown\" OR \"Designing Women\" OR \"The Nanny\" OR \"Spin City\"",
 "query_relevant": false,
@@ -11820,28 +11828,6 @@
 "summary": "",
 "tags": [],
 "title": "Annie Potts Speaks Out on L.A. Production Exodus, Claims Ex-‘Young Sheldon’ Colleagues Are “Driving Ubers,” Losing Insurance: “It’s Just Got to Change”"
-},
-"b00a275dfb65": {
-"first_seen": "2026-12-22T14:49:48+00:00",
-"id": "b00a275dfb65",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRXVfeFBfbG5JMlBwYVVZeG5YNmI3WEFhc3R4LUotSDgtSGh3T0JXSlRXa0lwVFRQc1ZzaUhZSTNaaldDaEp4U3IwQlA2eXNaYjlRMmt2aWRQWHJZQjI2V0xsOFhKbThjeGVVQWFTcFQ3QkdXa2R0dEd1bV9aeU80d0JR?oc=5",
-"outlet": "Variety",
-"people": [],
-"published": "2026-12-22T05:28:43+00:00",
-"query": "\"Maria Canals-Barrera\" OR \"David DeLuise\" OR \"Miley Cyrus\" OR \"Emily Osment\" OR \"Mitchel Musso\" OR \"Jason Earles\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Saturday Night Live"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Saturday Night Live (TV Show)"
 },
 "b09cc6ba9997": {
 "first_seen": "2026-12-22T18:04:22+00:00",
@@ -13436,7 +13422,9 @@
 "kind": "article",
 "link": "https://variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801/",
 "outlet": "Variety",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-21T00:19:47+00:00",
 "rehash": false,
 "relevant": true,
@@ -13950,7 +13938,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3N5bUtSOGVFWWtrT3ZxMUVjSzJxdVB0R3A0TWFMbE9pbkM3YWdkOGxEMFNOVEZyWnplTzBON1FLQjRqbnV3bVFxNnhhQkZ2UUJMR2J0WHBpejRCNlcwMU9YR1cxVWduT2tWaTJpWkxSMGtZNHMwWGRtTzF3UmJ0aHRCeGFkZE9qMzNFZ3lyZ1FuejlrZkJGd0Nra2FOOTc5WHlVSnFjV1k?oc=5",
 "outlet": "TVLine",
-"people": [],
+"people": [
+"Kat Dennings"
+],
 "published": "2026-12-19T16:12:00+00:00",
 "query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
 "query_relevant": true,
@@ -13970,7 +13960,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZW8yTVJQdWJpZXRUTWR2Skw2dmg2OF83YmpKbHhGODB2cU8xMkNIUzN1eUFldmdzNVppREQ5dzVGTVA4NzZITkdvM1hBck1EdFR1cFhSZW5RakxxSHhHalJSUVN3c2JqbGdDMTJKOGhMdTlmd2ZrODY1RVB6MVdYbXg3MWE5M051M2IxQ2VDY0ZaamFXcmFTcA?oc=5",
 "outlet": "Entertainment Weekly",
-"people": [],
+"people": [
+"Annie Potts"
+],
 "published": "2026-12-20T14:01:00+00:00",
 "query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
 "query_relevant": true,
@@ -14570,7 +14562,9 @@
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM01QcDU5UTE1YjBHcnhpTkZwNjJGU0ZZOGdkT1FVZi0tTW5uUE1nRDZMb2JDd3Q3Zy1yQkZ6eldVRWp2RWJLV19OSTV3ZkE3bjlqdTlqdkQtQVRVS2FhTkQ0TGd6bzVlZ2J5RlpiaEJKVXlKQ211LW14eUp6T3BDZ01hS2Jta0kteU83cW5ia3dVN0hiNGZ3TkVXdTQ5ZnZyeGRQeFlnQnc5b1ZlTzR6WFVaX0E1TW5w?oc=5",
 "outlet": "People.com",
 "people": [
-"John Ritter"
+"John Ritter",
+"Henry Winkler",
+"Ron Howard"
 ],
 "published": "2026-12-18T19:24:41+00:00",
 "query": "\"Drew Carey\" OR \"Ryan Stiles\" OR \"Colin Mochrie\" OR \"Wayne Brady\" OR \"John Ritter\" OR \"Katey Sagal\"",
@@ -15311,7 +15305,9 @@
 "kind": "article",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRFNpZ3czUnpwMThNa1drS05XQ0tUVjA1WVpqS0NWZFlkaUZMcE5RSDBweC04ZzNSdTFzdjJhbDZVeHVDQlZIemFpYWxZU0NCc1JyN2F5MC1LaUUzbVBMSUhoMVAtdy0xaENBaXIzQmhTWDhBMUc1SENGWTVQbnpGUVBqOFE1d3dlQjZfc1pFSFVGTENaMXlQOW9pUGJwc0U1b3VsX1Y0QmV6UFFNYXdsaHRmc3ZiUl9GOGc?oc=5",
 "outlet": "People.com",
-"people": [],
+"people": [
+"Henry Winkler"
+],
 "published": "2026-12-22T18:40:19+00:00",
 "query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
 "query_relevant": true,
@@ -16002,7 +15998,9 @@
 "kind": "article",
 "link": "https://www.usmagazine.com/celebrity-moms/news/nikki-glaser-gets-candid-about-whether-she-wants-kids/",
 "outlet": "Us Weekly",
-"people": [],
+"people": [
+"Craig Robinson"
+],
 "published": "2026-12-17T12:46:37+00:00",
 "rehash": false,
 "relevant": true,
