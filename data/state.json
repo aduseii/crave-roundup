@@ -40,6 +40,7 @@
 "5aea847e24a2": "2026-12-18T19:49:31+00:00",
 "5e3377fd875a": "2026-12-21T06:57:54+00:00",
 "61bded11e896": "2026-12-17T23:15:36+00:00",
+"628d375d1881": "2026-12-23T17:18:09+00:00",
 "66c1e5ae84c2": "2026-12-18T19:49:31+00:00",
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67d522787264": "2026-12-17T02:54:07+00:00",
@@ -778,7 +779,7 @@
 "time": "2026-12-23T06:30:18+00:00"
 }
 ],
-"gn_cursor": 36,
+"gn_cursor": 48,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -907,6 +908,10 @@
 "tmdbperson:alyson hannigan": {
 "at": "2026-12-21T16:49:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg"
+},
+"tmdbperson:anna faris": {
+"at": "2026-12-23T17:18:09+00:00",
+"u": "https://image.tmdb.org/t/p/w300/tptTb0BQwCpKWETNqzkZzzf5qSZ.jpg"
 },
 "tmdbperson:annie murphy": {
 "at": "2026-12-19T12:54:09+00:00",
@@ -6115,6 +6120,28 @@
 "tags": [],
 "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F, ing Die’"
 },
+"628d375d1881": {
+"first_seen": "2026-12-23T17:18:02+00:00",
+"id": "628d375d1881",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSVdlcko3TjA3UmE0ZzNjUUxQNzhFQkNDc3JaNjFESXNvSF91LXVsT3YwU1k4YXNsTHRFY1VpNklqbVZTeFc4YkZ6bDYwLUhzLUtoOENaQ09wcWJzd0N4dTNNcWxFTlh5SmM2MnJ0bE1jX0MxdGFTeGZaaTlCel9lQVlIMm1zMllRMkxvdTdUbGJVTW5aTGtkc2M3ZVFQYkRqZFg1SUJlVQ?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Anna Faris"
+],
+"published": "2026-12-23T17:16:08+00:00",
+"query": "site:usmagazine.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Anna Faris Shares Rare Glimpse of Son Jack on ‘Mother-Son Trip’ in Maui: ‘So Grateful’"
+},
 "62bfd6f7453a": {
 "first_seen": "2026-12-18T08:29:09+00:00",
 "id": "62bfd6f7453a",
@@ -9755,27 +9782,6 @@
 "tags": [],
 "title": "One Hogan's Heroes Star Hilariously Reprised Their Role On The Simpsons"
 },
-"b45259c13d4c": {
-"first_seen": "2026-12-16T17:15:21+00:00",
-"id": "b45259c13d4c",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-139121098.jpg?crop=0px%2C64px%2C3000px%2C1697px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/jennifer-aniston-90s-airport-sweater-look-for-less/",
-"outlet": "Us Weekly",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-16T11:15:51+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Some of the most chic airport outfit inspiration comes courtesy of Jennifer Aniston,  and we’re not just talking about her recent looks. The star’s ’90s travel wardrobe is filled with timeless outfit formulas that we’d happily recreate today.",
-"tags": [],
-"title": "Copy Jennifer Aniston’s Chic ’90s Airport Sweater Look for $30"
-},
 "b45c661904ac": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "b45c661904ac",
@@ -12065,7 +12071,7 @@
 "Ron Howard"
 ],
 "published": "2026-12-23T15:42:46+00:00",
-"query": "site:people.com when:1h",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
