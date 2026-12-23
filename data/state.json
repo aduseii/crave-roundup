@@ -16,7 +16,6 @@
 "224eefce66f9": "2026-12-17T08:36:00+00:00",
 "29095b197438": "2026-12-21T17:00:38+00:00",
 "2995e9b6c947": "2026-12-21T16:20:15+00:00",
-"2b92aa74e1c4": "2026-12-16T20:46:07+00:00",
 "2c649c29de4b": "2026-12-19T23:33:06+00:00",
 "2ca4bbe31648": "2026-12-19T02:03:48+00:00",
 "2e69d6cb936a": "2026-12-23T15:34:59+00:00",
@@ -45,9 +44,9 @@
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67d522787264": "2026-12-17T02:54:07+00:00",
 "686d4233025c": "2026-12-23T15:00:45+00:00",
-"69b93b6553ef": "2026-12-16T20:40:14+00:00",
 "6bd3aaccae41": "2026-12-21T23:50:22+00:00",
 "7005e715fa22": "2026-12-18T19:49:31+00:00",
+"7015770de7b8": "2026-12-23T20:48:50+00:00",
 "70d011e57993": "2026-12-19T23:40:44+00:00",
 "77610f3a3cf8": "2026-12-17T05:38:26+00:00",
 "784ee480c621": "2026-12-23T16:28:49+00:00",
@@ -120,12 +119,6 @@
 "model": "gemini-3-flash-preview",
 "text": "'Family Guy' creator Seth MacFarlane has revived his raunchiest movie franchise to make another 'Family Guy'. (via Comic Book Resources)"
 },
-"2b92aa74e1c4": {
-"at": "2026-12-16T20:46:45+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "Disney+’s dark ‘Riverdale’ reboot has confirmed more ‘Sabrina the Teenage Witch’ characters. (via ScreenRant)"
-},
 "2c441c0062b5": {
 "at": "2026-12-17T06:35:22+00:00",
 "from_article": true,
@@ -143,12 +136,6 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "Hilary Duff has canceled her Nashville Jingle Ball performance after a doctor ordered her to rest. (via People)"
-},
-"69b93b6553ef": {
-"at": "2026-12-16T20:40:44+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'Abbott Elementary' star Chris Perfetti, Isa Briones, Susannah Flood, and Tré Scott have been cast in the Broadway production of 'Gloria'. (via Deadline)"
 },
 "77610f3a3cf8": {
 "at": "2026-12-17T05:39:09+00:00",
@@ -665,7 +652,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 49,
+"gn_cursor": 79,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -846,10 +833,6 @@
 "tmdbperson:chevy chase": {
 "at": "2026-12-19T17:56:17+00:00",
 "u": "https://image.tmdb.org/t/p/w300/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg"
-},
-"tmdbperson:chris perfetti": {
-"at": "2026-12-16T20:40:49+00:00",
-"u": "https://image.tmdb.org/t/p/w300/qBTVPc07f3lxqCnM9ou4SOHt9js.jpg"
 },
 "tmdbperson:chris pratt": {
 "at": "2026-12-17T08:06:12+00:00",
@@ -1694,10 +1677,6 @@
 "tmdbtv:roseanne": {
 "at": "2026-12-21T16:26:31+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hwCKVqEAoPQK91I3ewx64N1zLhS.jpg"
-},
-"tmdbtv:sabrina the teenage witch": {
-"at": "2026-12-16T20:46:51+00:00",
-"u": "https://image.tmdb.org/t/p/w780/4PhaaA593zHfAyYUIXVWTih3qcD.jpg"
 },
 "tmdbtv:sealab 2021": {
 "at": "2026-12-21T06:58:03+00:00",
@@ -6228,28 +6207,6 @@
 ],
 "title": "David Lascher says Brad Pitt’s visits to Juliette Lewis’ sitcom dressing room left it smelling like weed"
 },
-"69b93b6553ef": {
-"first_seen": "2026-12-16T20:39:37+00:00",
-"id": "69b93b6553ef",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ0RUZlFYUFpOWUptZXVOY05taE5hLXdKbGhMYzR5WnByS09JaUZHVlZBQ0l4TU5aQ0JXcmdnaDNPMlYyZkRmTmxMN01sUGMwVVZjZnBaRnFiQ2NhT0xSWGxMbW5wYm5fZ0ZuRDBDSThWbklfcEVrZ3RuVG5TOHNDQTJham9xNGk1Z1JXSGRPTnVtZ3VwTlRIZkVCbXZGWlk?oc=5",
-"outlet": "Deadline",
-"people": [
-"Chris Perfetti"
-],
-"published": "2026-12-16T20:25:00+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’"
-},
 "69c899dd8182": {
 "first_seen": "2026-12-21T23:11:50+00:00",
 "id": "69c899dd8182",
@@ -6543,6 +6500,28 @@
 "Renewal"
 ],
 "title": "CNN Renews ‘Have I Got News For You’ With Expanded Sixth Season"
+},
+"7015770de7b8": {
+"first_seen": "2026-12-23T20:48:42+00:00",
+"id": "7015770de7b8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYU42OWhDaDdTNlNjeHFHSV9qNlRNWGRYNXA4NTQ3aXZZdnNnaE8teHZka3VJZUR3LWFRTU90dnI2QUZCSUJ4NGYzX0VDOFZ4Z3JQNEZ5UEhxUWx5YktUR2p1Wmh0Y1ZPSDA5WlVybzV3ZUZ4ZnZtRWJIbW1MRGRnT20xaEdEZGthSmc?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-23T20:44:50+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"SNL"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Macaulay Culkin ‘Had to’ Memorize His ‘SNL’ Lines as a Kid Rather Than Use Cue Cards ‘Because of My Father’"
 },
 "7059dd49772c": {
 "first_seen": "2026-12-23T19:02:03+00:00",
@@ -8159,28 +8138,6 @@
 "tags": [],
 "title": "Amanda Bynes Denies Using Nitrous Oxide After She's Seen With Canister"
 },
-"90e7de6f7a37": {
-"first_seen": "2026-12-16T20:45:29+00:00",
-"id": "90e7de6f7a37",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRk95elo0Sm9BdXlYUFV0U0NVUmtfZnlxX3U1RDJxY3lWNXFCWDFVQnZrelFUX2xpRDMyeWd5b2pYQ2k1N1ctd0VDc0xkSU9vQVNBcmk4VVdkc1hBZFpDNk1jVmI4Umk0OWJYX1ozaVdnT2g2R3BLZ1oxYjJCMW82N2ZMaWpjVUZtWmlZZ1lSMzVPUjh0TEhIZEFSUDU5NVZZV01RWHhXQUJMY3p4QWVoQThZMjQ4U1JQN1Z1OW5aMkozaVdJN2pTRjM0OUxPQXVPTXdhYUw0NndBWDExY19BOGZXZ3JzNU9DZS1vOGhPdHd6MUtmQ2xaVzVYMUZMOHRNNGxJWQ?oc=5",
-"outlet": "Page Six",
-"people": [
-"Mindy Kaling"
-],
-"published": "2026-12-16T18:53:00+00:00",
-"query": "\"The Mindy Project\" OR \"Never Have I Ever\" OR \"Kim's Convenience\" OR \"Letterkenny\" OR \"Shoresy\" OR \"Only Murders in the Building\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Mindy Kaling shares rare pic of her 3 kids as she celebrates daughter Katherine's 9th birthday"
-},
 "9164d2c8dda2": {
 "first_seen": "2026-12-19T17:53:32+00:00",
 "id": "9164d2c8dda2",
@@ -9080,7 +9037,7 @@
 "tags": [
 "Upcoming"
 ],
-"title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Winning Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)"
+"title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)"
 },
 "ab25cc7cb1d8": {
 "first_seen": "2026-12-17T21:39:53+00:00",
@@ -11518,29 +11475,6 @@
 "summary": "The Murder of JonBenét Ramsey grew its audience 52% in its first full week on Netflix, gathering 12 million views from December 14 to 20. The limited series, starring Melissa McCarthy and Clive Owen, rose to the top of the English TV list for the week as well, reaching the Top 10 in 88 countries...",
 "tags": [],
 "title": "‘The Murder Of JonBenét Ramsey’ Weekly Audience Grows 52% To No. 1 In Netflix TV; ‘From’ Sneaks To Third Place"
-},
-"e0f8b449e0a9": {
-"first_seen": "2026-12-16T20:39:37+00:00",
-"id": "e0f8b449e0a9",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjimmy-kimmel-kevin-kimmel-billy-152238809.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/16/parents/jimmy-kimmel-attends-avengers-doomsday-premiere-with-his-sons/",
-"outlet": "Page Six",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-16T20:38:38+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Kimmel is proud father of two sons and two daughters.",
-"tags": [
-"Upcoming"
-],
-"title": "Jimmy Kimmel makes rare red carpet appearance with his sons at ‘Avengers: Doomsday’ premiere"
 },
 "e24b8ff2907d": {
 "first_seen": "2026-12-19T20:35:44+00:00",
