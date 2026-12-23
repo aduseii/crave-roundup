@@ -99,7 +99,7 @@
 "f3d60c1aeb2f": "2026-12-16T17:33:44+00:00",
 "f4b556dfd27f": "2026-12-18T19:49:32+00:00",
 "f869530610c9": "2026-12-17T19:55:36+00:00",
-"f8a274e74b26": "2026-12-16T16:57:30+00:00",
+"fa19511c4a85": "2026-12-23T17:00:51+00:00",
 "fb9f3aa00265": "2026-12-18T19:49:32+00:00",
 "ff41a2515dc4": "2026-12-20T22:06:48+00:00",
 "fff3fb1a625b": "2026-12-18T21:20:02+00:00"
@@ -308,12 +308,6 @@
 "from_article": false,
 "model": "gemini-flash-latest",
 "text": "'Friends' stars Jennifer Aniston and Courteney Cox’s friendship is reportedly under strain as a romance with Jim Curtis has left her former co-star feeling sidelined. (via AOL)"
-},
-"f8a274e74b26": {
-"at": "2026-12-16T16:59:21+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'iCarly' star Miranda Cosgrove has joined Charlie Sheen and Martin Sheen in the upcoming AMC sitcom 'Happy Jack'. The series marks Charlie Sheen’s return to television. (via Deadline)"
 }
 },
 "editions": [
@@ -783,7 +777,7 @@
 "time": "2026-12-23T06:30:18+00:00"
 }
 ],
-"gn_cursor": 97,
+"gn_cursor": 0,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -4699,32 +4693,6 @@
 "tags": [],
 "title": "Rob Lowe breaks down what it’s like to have one son who is a ‘normie’,  and one who has substance abuse struggles"
 },
-"40d9b776f4ea": {
-"first_seen": "2026-12-16T16:56:56+00:00",
-"id": "40d9b776f4ea",
-"image": "https://www.tvline.com/img/gallery/south-park-officially-changes-its-title-again-ahead-of-season-30-premiering-in-2027/l-intro-1797440005.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2348100/south-park-season-30-title-change-explained-south-america/",
-"outlet": "TVLine",
-"people": [
-"Trey Parker",
-"Matt Stone"
-],
-"published": "2026-12-16T16:50:25+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"South Park"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "South America will once again be known as South Park when the show returns to Comedy Central in 2027 - creators Trey Parker and Matt Stone explain why.",
-"tags": [
-"Upcoming"
-],
-"title": "South Park Officially Changes Its Title Again Ahead Of Season 30, Premiering In 2027"
-},
 "411235109423": {
 "first_seen": "2026-12-16T23:31:09+00:00",
 "id": "411235109423",
@@ -6940,6 +6908,30 @@
 "Streaming"
 ],
 "title": "HBO's Greatest Sports Comedy Series Is Now Streaming On Netflix"
+},
+"7203219c0e8a": {
+"first_seen": "2026-12-23T17:00:40+00:00",
+"id": "7203219c0e8a",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Nemesis.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/",
+"outlet": "Deadline",
+"people": [
+"Gabrielle Dennis"
+],
+"published": "2026-12-23T17:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "EXCLUSIVE: Netflix’s crime drama Nemesis will return for its second season without a third of its Season 1 main cast. Four series regulars, Gabrielle Dennis, Domenick Lombardozzi, Ariana Guerra and Cedric Joe, are not coming back, Deadline has learned.",
+"tags": [
+"Exit",
+"Streaming"
+],
+"title": "‘Nemesis’: Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts"
 },
 "72d7809d9f0e": {
 "first_seen": "2026-12-16T17:12:46+00:00",
@@ -12722,6 +12714,27 @@
 ],
 "title": "South Park Officially Changes Its Title Again Ahead Of Season 30, Premiering In 2027"
 },
+"f59c4a911d7f": {
+"first_seen": "2026-12-23T17:00:40+00:00",
+"id": "f59c4a911d7f",
+"image": "https://ew.com/thmb/MvtsNeUn9ddolAyJJlVIvTnNdu0=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/heated-rivalry-1-f9b6b7a4ef184533aac7fa4f7c99781f.jpg",
+"kind": "article",
+"link": "https://ew.com/heated-rivalry-season-2-exclusive-preview-shane-ilya-grow-up-12361190",
+"outlet": "Entertainment Weekly",
+"people": [
+"Jacob Tierney"
+],
+"published": "2026-12-23T17:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Showrunner Jacob Tierney and producer Brendan Brady preview what’s to come in an exclusive new interview.",
+"tags": [],
+"title": "“Heated Rivalry” bosses promise ‘the same smutty show’ in season 2 as Shane and Ilya ‘grow up a bit’ (exclusive)"
+},
 "f5c4b582c0f3": {
 "channel_kind": "outlet",
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -12837,6 +12850,31 @@
 "summary": "",
 "tags": [],
 "title": "Mindy Kaling Celebrates Daughter Kit’s 9th Birthday With Rare Photos of All 3 Kids"
+},
+"fa19511c4a85": {
+"first_seen": "2026-12-23T17:00:40+00:00",
+"id": "fa19511c4a85",
+"image": "https://ew.com/thmb/y6brIChiLa-r2msaeqtumshkcCk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Andy-Richter-Will-Ferrel-120526-07ad073d2a094c9a8301734268beb0da.jpg",
+"kind": "article",
+"link": "https://ew.com/andy-richter-reveals-elf-scene-could-have-been-creepy-12344241",
+"outlet": "Entertainment Weekly",
+"people": [
+"Zooey Deschanel",
+"Andy Richter",
+"Will Ferrell"
+],
+"published": "2026-12-23T17:00:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The actor reflects on the surprisingly sweet scene between Will Ferrell and Zooey Deschanel in the beloved Christmas comedy.",
+"tags": [
+"Interview"
+],
+"title": "Andy Richter reveals why one of his favorite “Elf” scenes ‘could have so easily been creepy’"
 },
 "fac329f208a6": {
 "first_seen": "2026-12-17T06:13:29+00:00",
