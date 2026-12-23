@@ -271,10 +271,14 @@ SKIP_ALERT: list[re.Pattern] = []
 
 
 class Watchlist:
-    def __init__(self, shows: list[str], people: list[str]):
+    """Your own shows and people, plus the big sitcom library. The library is only matched against
+    stories that come in; it is never searched for name by name, so its size costs nothing."""
+    def __init__(self, shows: list[str], people: list[str],
+                 library_shows: list[str] | None = None, library_people: list[str] | None = None):
         self.shows: list[tuple[str, re.Pattern]] = []
         self.search_shows: list[str] = []
-        for line in shows:
+        own = len(shows)
+        for n_line, line in enumerate(shows + (library_shows or [])):
             quoted = line.endswith("*")
             name = line[:-1].strip() if quoted else line.strip()
             esc = re.escape(fold(name))
@@ -283,7 +287,7 @@ class Watchlist:
             else:
                 flags = re.I if len(name.split()) >= 2 else 0
                 pat = re.compile(r"(?<![\w])" + esc + r"(?![\w])", flags)
-            if not quoted or len(name.split()) >= 2:
+            if n_line < own and (not quoted or len(name.split()) >= 2):
                 # one-word titles like Ghosts* are too vague to search for
                 self.search_shows.append(name)
             self.shows.append((name, pat))
@@ -291,12 +295,26 @@ class Watchlist:
             (n, re.compile(r"(?<![\w])" + re.escape(fold(n)) + r"(?![\w])", re.I))
             for n in people
         ]
+        lib = [(n, re.compile(r"(?<![\w])" + re.escape(fold(n)) + r"(?![\w])", re.I)) for n in library_people or []]
+        # look names up by their first word, so thousands of them stay fast
+        self._shows_by_word = self._index(self.shows)
+        self._people_by_word = self._index(self.people + lib)
+
+    @staticmethod
+    def _index(entries: list[tuple[str, re.Pattern]]) -> dict[str, list]:
+        out: dict[str, list] = {}
+        for i, (n, p) in enumerate(entries):
+            words = re.findall(r"\w+", fold(n).lower())
+            if words:
+                out.setdefault(words[0], []).append((i, n, p))
+        return out
 
     def match(self, text: str) -> tuple[list[str], list[str]]:
         t = fold(text)
-        shows = [n for n, p in self.shows if p.search(t)]
-        people = [n for n, p in self.people if p.search(t)]
-        return shows, people
+        words = set(re.findall(r"\w+", t.lower()))
+        def find(index):
+            return [n for _, n, _ in sorted(e for w in words for e in index.get(w, []) if e[2].search(t))]
+        return find(self._shows_by_word), find(self._people_by_word)
 
 
 COMEDY_RE = re.compile(
@@ -387,12 +405,18 @@ def annotate(item: dict, wl: Watchlist) -> dict:
     item["shows"] = shows
     item["people"] = people
     item["sitcom"] = sitcom
-    item["relevant"] = bool(shows or people or sitcom or comedy_tv)
+    # Film and music stars don't make a story sitcom news by themselves, unless they have passed away.
+    title_folded = fold(item["title"])
+    in_title = [n for n in people if fold(n).lower() in title_folded.lower()]
+    core = [n for n in people if fold(n) not in CROSSOVER]
+    item["relevant"] = bool(shows or core or sitcom or comedy_tv
+                            or (in_title and "Death" in tag_title(item["title"], shows)))
     # "strong": the headline itself names a watched show/person or says sitcom/comedy TV.
     # Only strong stories can be breaking news.
     t_shows, t_people = wl.match(item["title"])
     t = fold(item["title"])
-    item["strong"] = bool(t_shows or t_people or SITCOM_RE.search(t)
+    t_core = [n for n in t_people if fold(n) not in CROSSOVER or "Death" in tag_title(item["title"], t_shows)]
+    item["strong"] = bool(t_shows or t_core or SITCOM_RE.search(t)
                           or (COMEDY_RE.search(t) and TV_RE.search(t)))
     # A watched actor alone does not make unrelated drama coverage breaking news.
     if t_people and not t_shows and not SITCOM_RE.search(t) and not COMEDY_RE.search(t):
@@ -2543,7 +2567,9 @@ def run(mode: str) -> int:
     cfg = only_majors(json.loads((CONFIG_DIR / "sources.json").read_text(encoding="utf-8")))
     USER_AGENT = cfg.get("user_agent", USER_AGENT)
     wl = Watchlist(load_lines(CONFIG_DIR / "watchlist_shows.txt"),
-                   load_lines(CONFIG_DIR / "watchlist_people.txt"))
+                   load_lines(CONFIG_DIR / "watchlist_people.txt"),
+                   load_lines(CONFIG_DIR / "library_shows.txt"),
+                   load_lines(CONFIG_DIR / "library_people.txt") + load_lines(CONFIG_DIR / "crossover_people.txt"))
     first_run = not STATE_FILE.exists()
     _SECRETS.append(os.environ.get("GEMINI_API_KEY", ""))
     global FRESH_HOURS, BREAKING_ALERT_HOURS, REPEAT_HOURS, NOT_NEWS

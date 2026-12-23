@@ -343,6 +343,14 @@ check(len(_st(("Dana Fictional Hospitalized After Birth Of Baby", "TMZ"),
 check(not _st(("Nick Crossover Feuds With His Ex", "TMZ"), ("Dana Fictional's Concealer Has Shoppers Raving", "TMZ"),
               ("Dana Fictional Opens Up", "Some Blog")), "Telegram: gossip, shopping and other outlets are left out")
 check(len(_st(("Nick Crossover Joins 'Maple Street'", "TMZ"))) == 1, "Telegram: crossover star in a sitcom is sent")
+_lib = roundup.Watchlist(["Maple Street"], ["Dana Fictional"], ["Oak Lane Diner", "Pilot*"], ["Zoë Library", "Nick Crossover"])
+check(_lib.match("Zoe Library Returns To 'Oak Lane Diner'") == (["Oak Lane Diner"], ["Zoë Library"]), "library: shows and stars are matched, accents or not")
+check(_lib.match("Pilot Lands Plane")[0] == [] and _lib.match("NBC Orders 'Pilot'")[0] == ["Pilot"], "library: starred titles only count in quotes")
+check("Oak Lane Diner" not in _lib.search_shows and len(_lib.people) == 1, "library: never adds searches")
+_film = roundup.annotate({"title": "Nick Crossover Exits Space Thriller", "kind": "article"}, _lib)
+check(not _film["relevant"], "library: a film star's film news isn't sitcom news")
+_gone = roundup.annotate({"title": "Nick Crossover Dies At 80", "kind": "article"}, _lib)
+check(_gone["relevant"] and _gone["strong"], "library: a film star's death still counts")
 roundup.CROSSOVER, roundup.SKIP_ALERT = _cross, _skip
 
 # Telegram: the chat is found from the user's Start message and remembered
