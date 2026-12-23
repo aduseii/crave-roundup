@@ -34,7 +34,6 @@
 "47d1fe7f2133": "2026-12-21T23:14:44+00:00",
 "4b1d773006b1": "2026-12-22T17:54:24+00:00",
 "4fb4adf6449f": "2026-12-18T19:49:31+00:00",
-"50f4805a3e2f": "2026-12-16T20:21:07+00:00",
 "56d8ed5c503c": "2026-12-23T18:42:42+00:00",
 "5a4fd8e53e45": "2026-12-19T02:03:48+00:00",
 "5ab42b243af4": "2026-12-18T19:49:32+00:00",
@@ -57,7 +56,6 @@
 "814b1297d449": "2026-12-23T17:46:32+00:00",
 "83a2043ae806": "2026-12-19T20:36:20+00:00",
 "84185b3a93bc": "2026-12-17T03:25:54+00:00",
-"84dc0598769d": "2026-12-16T20:21:07+00:00",
 "89ebad5e6733": "2026-12-18T19:49:31+00:00",
 "8be0bfb299cd": "2026-12-18T19:49:31+00:00",
 "9856a3056197": "2026-12-18T19:49:31+00:00",
@@ -86,7 +84,6 @@
 "dd77aef73c8e": "2026-12-18T19:49:32+00:00",
 "e226b816391a": "2026-12-19T12:48:50+00:00",
 "e24b8ff2907d": "2026-12-19T20:36:19+00:00",
-"e334438bf463": "2026-12-16T20:17:38+00:00",
 "e473371e7fc0": "2026-12-16T20:29:36+00:00",
 "e4bb593deeef": "2026-12-23T12:12:40+00:00",
 "e5846f2527d7": "2026-12-22T03:56:27+00:00",
@@ -94,7 +91,6 @@
 "ebdb32eae046": "2026-12-17T04:45:16+00:00",
 "ed1afefea0ea": "2026-12-23T18:12:36+00:00",
 "edbea07ba396": "2026-12-17T21:32:39+00:00",
-"ee206fd11dc6": "2026-12-16T20:21:07+00:00",
 "efadfd058904": "2026-12-16T22:38:02+00:00",
 "f1676971568a": "2026-12-23T15:39:21+00:00",
 "f33c66acd3ca": "2026-12-20T18:52:37+00:00",
@@ -179,23 +175,11 @@
 "model": "gemini-flash-lite-latest",
 "text": "'Parks and Recreation' star has joined the cast of a new 'Star Wars' movie at 53 years old (via Parade Magazine)"
 },
-"84dc0598769d": {
-"at": "2026-12-16T20:21:41+00:00",
-"from_article": true,
-"model": "gemini-3-flash-preview",
-"text": "'Severance' star Adam Scott has been cast in 'Star Wars: Starfighter' as the voice of a droid named Ratchet. The character is the longtime companion of Ryan Gosling’s character, Kade Auberon. \"Ratchet and Kade are partners in crime,\" Adam Scott says. (via Just Jared)"
-},
 "a34479bc7ecc": {
 "at": "2026-12-16T22:45:26+00:00",
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Curb Your Enthusiasm' star Larry David reveals he considered leaving before the Knicks’ 29-point NBA Finals Game 4 comeback. (via Yahoo Sports)"
-},
-"e334438bf463": {
-"at": "2026-12-16T20:18:21+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "'Star Wars' actor cast in key role for Chris Pratt's upcoming sci-fi movie (via ScreenRant)"
 },
 "e473371e7fc0": {
 "at": "2026-12-16T20:30:14+00:00",
@@ -688,12 +672,8 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 98,
+"gn_cursor": 19,
 "images": {
-"og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
-"at": "2026-12-16T20:18:26+00:00",
-"u": ""
-},
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
 "u": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/f29c72ee-d09a-40fb-97f9-e12b1869612d/thumbnail/1200x630/ade7ed4a8be088bb58e9eb2e1a472f03/cbsn-fusion-timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown-thumbnail.jpg"
@@ -797,10 +777,6 @@
 "og:https://www.tmz.com/2026/12/22/joe-manganiello-tried-to-have-kids-with-sofia-vergara/": {
 "at": "2026-12-22T22:07:19+00:00",
 "u": "https://imagez.tmz.com/image/23/16by9/2026/12/22/23f462e2129d46078a53bfede06e03b1_xl.png"
-},
-"tmdbperson:adam scott": {
-"at": "2026-12-16T20:21:46+00:00",
-"u": "https://image.tmdb.org/t/p/w300/6FAkJAUfGSXoUFTkhZNItvQgrmj.jpg"
 },
 "tmdbperson:alec baldwin": {
 "at": "2026-12-17T19:55:36+00:00",
@@ -3606,29 +3582,6 @@
 "tags": [],
 "title": "All About Melissa McCarthy and Ben Falcone’s 2 Kids, Daughters Vivian and Georgette"
 },
-"2c441c0062b5": {
-"first_seen": "2026-12-16T20:26:25+00:00",
-"id": "2c441c0062b5",
-"image": "https://deadline.com/wp-content/uploads/2026/12/gloria-1-e1797452569633.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521/",
-"outlet": "Deadline",
-"people": [
-"Chris Perfetti"
-],
-"published": "2026-12-16T20:25:38+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Abbott Elementary"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Gloria, Branden Jacobs-Jenkins’ Pulitzer Prize-finalist play making its Broadway premiere this spring, will star Isa Briones (HBO’s The Pitt, Broadway’s Just in Time), Susannah Flood (Broadway’s Liberation), Chris Perfetti (Abbott Elementary) and Tré Scott (A.C.T.’s Sweat).",
-"tags": [],
-"title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’"
-},
 "2c649c29de4b": {
 "first_seen": "2026-12-19T23:32:35+00:00",
 "id": "2c649c29de4b",
@@ -5578,31 +5531,6 @@
 "summary": "",
 "tags": [],
 "title": "For ‘Club Kid’s Jordan Firstman, Writing From The Heart Hurts “Like A Bad Ayahuasca Trip”"
-},
-"59c46c10cc85": {
-"first_seen": "2026-12-16T20:23:49+00:00",
-"id": "59c46c10cc85",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVEVSdi14RU12QmVyNkVLb05zNFhZeUJYVVM1dWs2b3pjRUtMbldPSm00Rk50NFpjY3VtdV85a3hDemlFLV9LeXBpTHdsUWFVUmV5Z2VjV2x5YUEwY1FxRE1ERGZqV2NJWkRfSENDdHRaY2ZVb0pzaFpCSzdpcWU1TF9zcVA4WHRXZ25IT2RhNjluY3B6TW5XRk55WVE?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"Regina King",
-"Regina King"
-],
-"published": "2026-12-16T20:12:02+00:00",
-"query": "\"Hal Williams\" OR \"Regina King\" OR \"Aisha Tyler\" OR \"Lacey Chabert\" OR \"Melissa Joan Hart\" OR \"Caroline Rhea\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Death"
-],
-"title": "Regina King is still trying to understand ‘the why’ after son died by suicide 5 years ago"
 },
 "59ff9ed5cda6": {
 "first_seen": "2026-12-19T17:53:32+00:00",
@@ -8795,25 +8723,6 @@
 "summary": "The \"Dune\" actor and the reality star, who have been dating since 2023, held hands as they entered the party.",
 "tags": [],
 "title": "Kylie Jenner and Timothée Chalamet flaunt their romance with loved-up display at ‘SNL’ after-party"
-},
-"9be15d1f8491": {
-"first_seen": "2026-12-16T20:17:04+00:00",
-"id": "9be15d1f8491",
-"image": "",
-"kind": "article",
-"link": "https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/",
-"outlet": "Deadline",
-"people": [],
-"published": "2026-12-16T20:15:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "CAA on Wednesday said that hit has promoted a total of 29 staffers to agent or executive status, moves that cross the divisions of Property Sales, Music, Production, Comedy Touring, CAA Brand Consulting, Motion Picture Marketing, Television Scripted, Books, Motion Pictures, CAA Community & Impact,...",
-"tags": [],
-"title": "CAA Promotes 29 To Agents Or Executives"
 },
 "9c02b81ffbb4": {
 "first_seen": "2026-12-23T16:15:45+00:00",
@@ -12118,7 +12027,7 @@
 "Anna Faris",
 "Chris Pratt"
 ],
-"published": "2026-12-23T17:28:12+00:00",
+"published": "2026-12-23T18:58:12+00:00",
 "query": "site:usmagazine.com when:6h",
 "query_relevant": true,
 "rehash": false,
