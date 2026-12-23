@@ -54,7 +54,6 @@
 "784ee480c621": "2026-12-23T16:28:49+00:00",
 "7c29cb643b27": "2026-12-21T06:57:54+00:00",
 "7e8d4a36617d": "2026-12-23T13:19:20+00:00",
-"80c21ab11f1d": "2026-12-16T20:07:20+00:00",
 "814b1297d449": "2026-12-23T17:46:32+00:00",
 "83a2043ae806": "2026-12-19T20:36:20+00:00",
 "84185b3a93bc": "2026-12-17T03:25:54+00:00",
@@ -81,7 +80,6 @@
 "c569e6fc3a50": "2026-12-18T19:49:32+00:00",
 "ccb319cddb11": "2026-12-19T23:38:11+00:00",
 "cfb6321a34d4": "2026-12-18T19:49:32+00:00",
-"d19ddab17711": "2026-12-16T20:14:22+00:00",
 "d23856001d2d": "2026-12-21T17:00:38+00:00",
 "d41c15acaf7d": "2026-12-18T21:20:02+00:00",
 "da5ecc42b02a": "2026-12-19T23:33:06+00:00",
@@ -175,12 +173,6 @@
 "model": "gemini-flash-lite-latest",
 "text": "Jimmy Kimmel has extended his deal with ABC to keep 'Jimmy Kimmel Live!' on the air through May 2028. The one-year renewal includes budget cuts that eliminate new summer episodes and feature a pay cut for Kimmel. (via The Hollywood Reporter)"
 },
-"80c21ab11f1d": {
-"at": "2026-12-16T20:08:54+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'The Pitt' star Shawn Hatosy has joined an Elisabeth Moss series. 'iCarly' star Miranda Cosgrove is also set to play Charlie Sheen’s daughter. (via TVLine)"
-},
 "84185b3a93bc": {
 "at": "2026-12-17T03:26:28+00:00",
 "from_article": false,
@@ -198,12 +190,6 @@
 "from_article": false,
 "model": "gemini-3-flash-preview",
 "text": "'Curb Your Enthusiasm' star Larry David reveals he considered leaving before the Knicks’ 29-point NBA Finals Game 4 comeback. (via Yahoo Sports)"
-},
-"d19ddab17711": {
-"at": "2026-12-16T20:14:56+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'227' star Regina King says she is still trying to understand \"the why\" five years after her son passed away by suicide. King shares that she considers work \"a gift\" that helps her get through her grief. (via Entertainment Weekly) 🕊️"
 },
 "e334438bf463": {
 "at": "2026-12-16T20:18:21+00:00",
@@ -702,7 +688,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 68,
+"gn_cursor": 98,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -1923,30 +1909,6 @@
 "tags": [],
 "title": "What To Watch Sunday: The Gilded Age And The Institute Finales, New Hallmark Movie, And More"
 },
-"00f20e444456": {
-"first_seen": "2026-12-16T20:13:44+00:00",
-"id": "00f20e444456",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMlFVX1JrNzhtRV85RmpRZkc4LWZwd05YSXU0bDlKNXZEZGZWeTBGTHJ2V295bTVtZ1o4ZTFhMkV4bVlpc1BFcXhDUW5HWEoxSE8xNW9jS0QwWXhkREszNzFOVFBuQWk5WTVnQjFURFA3aEgtR2NzVUJKYkZoWEEyMkwwalU?oc=5",
-"outlet": "People.com",
-"people": [
-"Christina Applegate"
-],
-"published": "2026-12-16T20:06:01+00:00",
-"query": "\"Bianca Kajlich\" OR \"David Faustino\" OR \"Christina Applegate\" OR \"Ed O'Neill\" OR \"Rico Rodriguez\" OR \"Nolan Gould\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Christina Applegate Says Her Pain Gets Dismissed Post-MS Misdiagnosis But She’s ‘Screaming Every Day’"
-},
 "0126b21a2587": {
 "first_seen": "2026-12-21T16:17:10+00:00",
 "id": "0126b21a2587",
@@ -2631,30 +2593,6 @@
 "summary": "",
 "tags": [],
 "title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’"
-},
-"14c1d3a900ed": {
-"first_seen": "2026-12-16T20:11:02+00:00",
-"id": "14c1d3a900ed",
-"image": "https://www.tvline.com/img/gallery/casting-news-the-pitt-star-joins-elisabeth-moss-drama-miranda-cosgrove-to-play-charlie-sheens-daughter-and-more/l-intro-1797448817.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2348434/shawn-hatosy-cast-elisabeth-moss-peacock-series-miranda-cosgrove-charlie-sheen-sitcom/",
-"outlet": "TVLine",
-"people": [
-"Charlie Sheen",
-"Miranda Cosgrove"
-],
-"published": "2026-12-16T20:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The Pitt star Shawn Hatosy joins Elisabeth Moss in Peacock's The Break-In, Miranda Cosgrove boards Happy Jack, and more TV casting news.",
-"tags": [
-"Casting"
-],
-"title": "Casting News: The Pitt Star Joins Elisabeth Moss Drama, Miranda Cosgrove To Play Charlie Sheen's Daughter, And More"
 },
 "14e029625aad": {
 "first_seen": "2026-12-17T11:05:56+00:00",
@@ -7661,31 +7599,6 @@
 ],
 "title": "Jimmy Kimmel Mockingly Thanks Donald Trump for His Show’s Renewal: ‘Credit Where Credit Is Due’"
 },
-"80c21ab11f1d": {
-"first_seen": "2026-12-16T20:06:43+00:00",
-"id": "80c21ab11f1d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWRDamVub3pvQUVaczFxRW5WcTZfV3FycFhvQlI1bVJhbG4ybF90NGhhTjN5TUUydzFranRrcUxXbjhJVF92Ml9LcFdtNXFwNDJTVlN3Q0FyR0F2WnN2QXBLWDJPSUNKRVlTd3prQURDWUNRVldwQmxobHZuZ0dKdmp4Z0QzYlBqT3UtM0EzQ1hjUnNXM3IzRFJsWE1nNXk1Ykh5WXMzd1gyNTJFYmxLS3E0anVoNGk2?oc=5",
-"outlet": "TVLine",
-"people": [
-"Charlie Sheen",
-"Miranda Cosgrove"
-],
-"published": "2026-12-16T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
-],
-"title": "The Pitt's Shawn Hatosy Joins Elisabeth Moss Series, Miranda Cosgrove To Play Charlie Sheen's Daughter"
-},
 "814b1297d449": {
 "first_seen": "2026-12-23T17:46:24+00:00",
 "id": "814b1297d449",
@@ -9271,6 +9184,7 @@
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbE56bnhTaHQ1cnlpcExDWFpXcDR1ZUJfWUkybWZqTVFuTERvQm56VS1UOWpGRVpOWHNMNm03QjBLUjZ3dmJnaU5XeGFob0hTbF83ZGlSbHBBeU9DX2JNVWgwb3loTEJpSGU3bzdYTUlVNTZfcXdPUHZDRzZ4Uk5lU0Y5b2FXMWlWSE1aeVhLOURQSEUxQ1VMcE81ek5YVjQ?oc=5",
 "outlet": "Variety",
 "people": [
+"Jennifer Aniston",
 "Jenna Ortega"
 ],
 "published": "2026-12-23T19:55:00+00:00",
@@ -9283,8 +9197,10 @@
 "source_type": "gnews",
 "strong": true,
 "summary": "",
-"tags": [],
-"title": "Jenna Ortega's 'Nasty' Wins Battle to Keep Title"
+"tags": [
+"Upcoming"
+],
+"title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Winning Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)"
 },
 "ab25cc7cb1d8": {
 "first_seen": "2026-12-17T21:39:53+00:00",
@@ -11153,30 +11069,6 @@
 "summary": "Chalamet hosted the Dec. 19 episode of season 52,  the last episode of 2026,  with musical guest Charli XCX.",
 "tags": [],
 "title": "Kylie Jenner supports Timothée Chalamet at “Saturday Night Live” in behind-the-scenes photos"
-},
-"d19ddab17711": {
-"first_seen": "2026-12-16T20:13:44+00:00",
-"id": "d19ddab17711",
-"image": "https://ew.com/thmb/FWltURPehYl3C2wj2G8bc6S9nWM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Regina-King-Aspire-with-Emma-Grede-121626-19c8bae214534ae19d4bbd06f070c356.jpg",
-"kind": "article",
-"link": "https://ew.com/regina-king-still-trying-to-understand-the-why-after-son-died-by-suicide-12386410",
-"outlet": "Entertainment Weekly",
-"people": [
-"Regina King",
-"Regina King"
-],
-"published": "2026-12-16T20:12:02+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "King says she considers work “a gift” that helps her get through grief.",
-"tags": [
-"Death"
-],
-"title": "Regina King is still trying to understand ‘the why’ after son died by suicide 5 years ago"
 },
 "d1e3567869d5": {
 "first_seen": "2026-12-19T20:35:44+00:00",
