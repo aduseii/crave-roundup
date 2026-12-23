@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.67
+  "fetch_seconds": 0.2
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.31
+  "fetch_seconds": 2.26
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.35
+  "fetch_seconds": 0.3
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.73
+  "fetch_seconds": 0.43
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.19
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -69,13 +69,13 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.28
+  "fetch_seconds": 0.3
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 11,
+  "count": 12,
   "resolved": ""
  },
  {
@@ -88,9 +88,9 @@
  {
   "type": "search",
   "name": "site:pagesix.com when:6h",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 429"
+  "ok": true,
+  "count": 27,
+  "resolved": ""
  },
  {
   "type": "search",
@@ -103,28 +103,28 @@
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 22,
+  "count": 23,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:eonline.com when:6h",
-  "ok": false,
-  "count": 0,
-  "error": "FetchError: HTTP 429"
+  "ok": true,
+  "count": 6,
+  "resolved": ""
  },
  {
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 20,
+  "count": 21,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:deadline.com when:6h",
   "ok": true,
-  "count": 18,
+  "count": 19,
   "resolved": ""
  },
  {
@@ -147,35 +147,5 @@
   "ok": true,
   "count": 12,
   "resolved": ""
- },
- {
-  "type": "wikidata",
-  "name": "birthdays",
-  "ok": true,
-  "count": 6
- },
- {
-  "type": "wikidata",
-  "name": "deaths",
-  "ok": true,
-  "count": 6
- },
- {
-  "type": "wikidata",
-  "name": "premieres",
-  "ok": true,
-  "count": 2
- },
- {
-  "type": "wikidata",
-  "name": "finales",
-  "ok": true,
-  "count": 6
- },
- {
-  "type": "tmdb",
-  "name": "upcoming premieres",
-  "ok": true,
-  "count": 21
  }
 ]
