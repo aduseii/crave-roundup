@@ -28,3 +28,6 @@
 \bhere'?s (why|how|what|when)\b
 \bfan theor(y|ies)\b
 \bbehind[- ]the[- ]scenes (secrets|facts|details)\b
+# bare page titles that Google News sometimes lists as stories
+^\W*\w+\W*$
+\(tv (?:show|series)\)\s*$

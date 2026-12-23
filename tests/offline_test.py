@@ -322,6 +322,29 @@ check('id="sec-anniversaries"' in eve and "Happy birthday to the beautiful Test 
 arc = (OUT / "docs" / "archive.html").read_text()
 check("2026-11-07-morning.html" in arc and "2026-11-07-evening.html" in arc, "archive lists both editions")
 
+# Telegram: every comedy story from the chosen outlets, one message per story, no gossip or shopping
+_now = roundup.now_utc()
+_wl = roundup.Watchlist(["Maple Street"], ["Dana Fictional", "Nick Crossover"])
+_cross, _skip = roundup.CROSSOVER, roundup.SKIP_ALERT
+roundup.CROSSOVER = {"Nick Crossover"}
+roundup.SKIP_ALERT = [re.compile(r"\bshoppers?\b", re.I)]
+def _st(*rows):
+    st = {"items": {}}
+    roundup.merge(st, [{"id": str(i), "title": t, "summary": "", "link": f"https://x.example/{i}", "outlet": o,
+                        "kind": "article", "source_type": "rss", "published": roundup.iso(_now)}
+                       for i, (t, o) in enumerate(rows)], _wl, _now)
+    return roundup.telegram_clusters(st, _now, {"only_majors": {"outlets": ["TMZ", "Us Weekly"]}})
+_c = _st(("Dana Fictional Spends $500,000 A Month On Her Twelve Kids", "TMZ"),
+         ("Dana Fictional's Monthly Expenses For Twelve Kids Will Shock You", "Us Weekly"))
+check(len(_c) == 1 and len(_c[0]["sources"]) == 2, "Telegram: two outlets' wording of one story is one message")
+check("COMEDY TV" in roundup.alert_text(_c[0]), "Telegram: ordinary story isn't labelled breaking")
+check(len(_st(("Dana Fictional Hospitalized After Birth Of Baby", "TMZ"),
+              ("Dana Fictional Dies After Birth Of Baby Hospitalized", "TMZ"))) == 2, "Telegram: a death is never merged into an earlier story")
+check(not _st(("Nick Crossover Feuds With His Ex", "TMZ"), ("Dana Fictional's Concealer Has Shoppers Raving", "TMZ"),
+              ("Dana Fictional Opens Up", "Some Blog")), "Telegram: gossip, shopping and other outlets are left out")
+check(len(_st(("Nick Crossover Joins 'Maple Street'", "TMZ"))) == 1, "Telegram: crossover star in a sitcom is sent")
+roundup.CROSSOVER, roundup.SKIP_ALERT = _cross, _skip
+
 # Telegram: the chat is found from the user's Start message and remembered
 UPDATES = {"ok": True, "result": [
     {"update_id": 1, "message": {"chat": {"id": 111, "type": "private", "username": "someoneelse"}, "text": "/start"}},

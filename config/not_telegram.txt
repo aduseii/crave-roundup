@@ -1,0 +1,12 @@
+# Headlines matching any of these never go to Telegram and rank low on the site. One regex per line.
+\bshoppers?\b
+\b(?:copy|get|shop) the look\b
+\bjoin the trend\b
+\bfrom \$\d+
+\$\d+ (?:concealer|serum|moisturizer|cream|foundation|mascara|dress|sweater|boots|sneakers|jeans|bag)\b
+\b(?:pant|jeans|shoe|dress|sneaker|boot) (?:style|trend)\b
+\bon sale\b|\bamazon (?:deal|find)s?\b
+\bwhat to watch\b|\bsave the dates?\b|\btop stories\b
+\bhow to watch\b|\bwhere to (?:watch|stream)\b
+\bpartner(?:s)? and mom of\b|^who is\b|^all about\b|^meet\b
+\bhoroscope\b|\bquiz\b|\bcrossword\b

@@ -59,6 +59,7 @@ Posted marks and the header line are saved in your browser, so they're per devic
 ## Only fresh news
 
 - Each roundup shows only what's new since the last one, and only stories published in the last 30 days. A story is never repeated in a later roundup (even when another outlet covers it again); this memory lasts 30 days.
+- **Every comedy story on Telegram:** `config/sources.json` → `telegram` → `all_comedy_stories` sends each comedy TV and sitcom actor story from the `only_majors` outlets, one message per story. Set it to `false` for breaking news only. `config/not_telegram.txt` holds headline patterns that are never sent; `config/crossover_people.txt` lists people whose private-life news is skipped.
 - Breaking alerts on Telegram fire only for stories less than 6 hours old. Slightly older breaking stories still appear on the Breaking page.
 - Rehashed "old news" (ranked lists, "you totally missed", "before they were famous", "why X left", "everything we know"...) is filtered out. The patterns are in `config/not_news.txt`; delete a line if it drops stories you want.
 - The hours are in `config/sources.json` → `freshness`.

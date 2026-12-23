@@ -259,6 +259,17 @@ def load_not_news() -> list[re.Pattern]:
 NOT_NEWS: list[re.Pattern] = []
 
 
+def load_story_rules() -> None:
+    """People and headlines that shouldn't count as sitcom news on their own."""
+    global CROSSOVER, SKIP_ALERT
+    CROSSOVER = {fold(n) for n in load_lines(CONFIG_DIR / "crossover_people.txt")}
+    SKIP_ALERT = [re.compile(x, re.I) for x in load_lines(CONFIG_DIR / "not_telegram.txt")]
+
+
+CROSSOVER: set[str] = set()
+SKIP_ALERT: list[re.Pattern] = []
+
+
 class Watchlist:
     def __init__(self, shows: list[str], people: list[str]):
         self.shows: list[tuple[str, re.Pattern]] = []
@@ -740,6 +751,37 @@ def same_event(it: dict, c: dict) -> bool:
     return shared_show or shared_person
 
 
+# Big developments always stand alone: a death is never folded into an earlier story about the person.
+HARD_TAGS = {"Death", "Cancel/End", "Renewal", "Exit", "Arrest"}
+VAGUE = {stem(w) for w in """reveals reveal shares share talks talk recalls recall explains explain opens open
+admits admit calls call tells tell claims claim gets get makes make every amid former costar exclusive video watch photos
+photo year years time really still best how plus same other all him you your they them can did does not don
+actor actress comedian""".split()}
+
+
+def same_story(it: dict, c: dict) -> bool:
+    """Outlets word one story very differently ('pays in child support' / 'monthly expenses of 12 kids').
+    Same watched person or show, close in time, and the rest of the headline overlaps."""
+    people = set(it["people"]) & c["people"]
+    shows = set(it["shows"]) & c["shows"]
+    if not people and not shows:
+        return False
+    if set(it.get("tags", [])) & HARD_TAGS != c["tags"] & HARD_TAGS:
+        return False
+    names = tokens(" ".join(people | shows)) | VAGUE
+    a = tokens(it["title"]) - names
+    for m in c["members"]:
+        if abs((item_time(it) - item_time(m)).total_seconds()) > 36 * 3600:
+            continue
+        if len(people & set(m["people"])) >= 2:
+            return True
+        b = tokens(m["title"]) - names
+        both = len(a & b)
+        if both >= 2 and both / min(len(a), len(b)) >= 0.4:
+            return True
+    return False
+
+
 def jaccard(a: set, b: set) -> float:
     return len(a & b) / len(a | b) if a and b else 0.0
 
@@ -754,10 +796,14 @@ def build_clusters(items: list[dict]) -> list[dict]:
             for c in clusters:
                 if c["kind"] == "video":
                     continue
+                if set(it["people"]) & c["people"] and ("Death" in it["tags"]) != ("Death" in c["tags"]):
+                    continue  # a death always gets its own story, however alike the headlines are
                 s = jaccard(tk, c["tokens"])
                 shared = set(it["shows"]) & c["shows"]
                 if same_event(it, c):
                     s = max(s, 0.99)
+                elif s < 0.5 and same_story(it, c):
+                    s = max(s, 0.5)
                 if s >= (0.34 if shared else 0.5) and s > best_score:
                     best, best_score = c, s
         if best:
@@ -835,6 +881,26 @@ def already_shown(c: dict, shown: list[dict]) -> bool:
 MOVIE_RE = re.compile(r"\b(?:movies?|films?|box office|avengers|marvel|mcu|dceu?|jumanji|sequel|theaters?)\b", re.I)
 
 
+def is_comedy_story(c: dict) -> bool:
+    """A headline about a comedy show, or an actor known for one: not shopping, film reviews or
+    the private lives of people who are mainly singers or film stars."""
+    for m in c["members"]:
+        title = fold(m["title"])
+        if not m.get("strong") or any(p.search(title) for p in SKIP_ALERT):
+            continue
+        core = [n for n in m["people"] if fold(n) not in CROSSOVER and fold(n).lower() in title.lower()]
+        show = [n for n in m["shows"] if fold(n).lower() in title.lower()]
+        if show or SITCOM_RE.search(title) or COMEDY_RE.search(title) or m_breaking(m):
+            return True
+        if core and not MOVIE_RE.search(title):
+            return True
+    return False
+
+
+def m_breaking(m: dict) -> bool:
+    return bool(set(m.get("tags", [])) & HARD_TAGS)
+
+
 def score(c: dict, now: dt.datetime) -> float:
     s = 2.0 * len(c["sources"])
     s += 5 if c["breaking"] else 0
@@ -846,6 +912,8 @@ def score(c: dict, now: dt.datetime) -> float:
     s -= 2 if c["kind"] == "video" else 0
     if not c["shows"] and not c["sitcom"] and MOVIE_RE.search(fold(c["members"][0]["title"])):
         s -= 6  # a sitcom actor's film news stays in News but out of the top ten
+    if c["kind"] == "article":
+        s += 3 if is_comedy_story(c) else -4  # sitcom stars and shows above general celebrity gossip
     return s
 
 
@@ -1327,12 +1395,14 @@ def send_telegram(text: str, cfg: dict | None = None) -> bool:
 
 def alert_text(c: dict) -> TelegramMessage:
     p = c["primary"]
-    kind = {"Death": "In memoriam", "Cancel/End": "Cancellation / Ending", "Renewal": "Renewal"}.get(
-        c["breaking"][0], c["breaking"][0])
+    if c["breaking"]:
+        kind = {"Death": "In memoriam", "Cancel/End": "Cancellation / Ending"}.get(c["breaking"][0], c["breaking"][0])
+    else:
+        kind = ", ".join((sorted(c["shows"]) + sorted(c["people"]))[:2]) or "Comedy TV"
     delay = max(0, int((c["first_seen"] - c["time"]).total_seconds() // 60))
     hours, minutes = divmod(delay, 60)
     elapsed = f"{hours}h {minutes}m" if hours else f"{minutes}m"
-    label = "🔴 BREAKING NEWS" if delay <= 60 else "NEWS UPDATE"
+    label = ("📺 COMEDY TV" if not c["breaking"] else "🔴 BREAKING NEWS" if delay <= 60 else "NEWS UPDATE")
     sources = c["sources"][:3]
     outlets = " · ".join(html.escape(outlet) for outlet, _ in sources)
     published = c["time"].strftime("%d %b · %I:%M %p UTC").replace(" 0", " ")
@@ -1344,7 +1414,7 @@ def alert_text(c: dict) -> TelegramMessage:
                for i, (outlet, link) in enumerate(sources) if link.startswith(("https://", "http://"))]
     url = site_url()
     if url:
-        buttons.append([{"text": "View Crave Roundup", "url": f"{url}/breaking.html"}])
+        buttons.append([{"text": "View Crave Roundup", "url": f"{url}/{'breaking' if c['breaking'] else 'live'}.html"}])
     draft = DRAFTS.get(c["key"], {}).get("text")
     if draft:
         lines += ["", "<b>Draft caption (check before posting):</b>", html.escape(draft[:1500])]
@@ -2211,6 +2281,17 @@ def breaking_clusters(state: dict, now: dt.datetime) -> list[dict]:
     return clusters
 
 
+def telegram_clusters(state: dict, now: dt.datetime, cfg: dict) -> list[dict]:
+    """Every comedy TV and sitcom actor story from the chosen outlets, for Telegram. Breaking news first."""
+    outlets = (cfg.get("only_majors") or {}).get("outlets", []) + ["People.com"]
+    items = [it for it in state["items"].values()
+             if it["kind"] == "article" and it.get("relevant") and it.get("strong")
+             and is_fresh(it, now, 48) and outlet_allowed(it.get("outlet", ""), outlets, True)]
+    clusters = [c for c in build_clusters(items) if is_comedy_story(c)]
+    clusters.sort(key=lambda c: (not c["breaking"], c["time"]))
+    return clusters
+
+
 def live_clusters(state: dict, now: dt.datetime) -> list[dict]:
     """Every comedy story first seen in the last LIVE_PAGE_HOURS, newest first, between roundups."""
     cutoff = now - dt.timedelta(hours=LIVE_PAGE_HOURS)
@@ -2471,6 +2552,7 @@ def run(mode: str) -> int:
     BREAKING_ALERT_HOURS = float(fr.get("breaking_alert_max_age_hours", BREAKING_ALERT_HOURS))
     REPEAT_HOURS = float(fr.get("repeat_memory_hours", REPEAT_HOURS))
     NOT_NEWS = load_not_news()
+    load_story_rules()
     if os.environ.get("TELEGRAM_BOT_TOKEN"):
         telegram_chat(cfg)
     state = load_state()
@@ -2502,13 +2584,18 @@ def run(mode: str) -> int:
     clusters = breaking_clusters(state, now)
     alerted = state.setdefault("alerted", {})
     alert_cutoff = now - dt.timedelta(hours=BREAKING_ALERT_HOURS)
-    fresh = [c for c in clusters if not any(m["id"] in alerted for m in c["members"])
-             and c["time"] >= alert_cutoff]  # older stories still show on the page, but don't buzz your phone
+    def unsent(cs):  # older stories still show on the page, but don't buzz your phone
+        return [c for c in cs if not any(m["id"] in alerted for m in c["members"]) and c["time"] >= alert_cutoff]
+    fresh = unsent(clusters)
+    queue = list(fresh)
+    if cfg.get("telegram", {}).get("all_comedy_stories"):
+        have = {m["id"] for c in fresh for m in c["members"]}
+        queue += [c for c in unsent(telegram_clusters(state, now, cfg)) if not have & {m["id"] for m in c["members"]}]
     sent = 0
     if first_run:
         log("First run: noting current breaking stories without alerting")
     else:
-        for c in fresh[:MAX_ALERTS]:
+        for c in queue[:MAX_ALERTS]:
             if send_telegram(alert_text(c), cfg):
                 sent += 1
                 for m in c["members"]:
@@ -2520,10 +2607,10 @@ def run(mode: str) -> int:
         draft_many(fresh[:MAX_ALERTS], cfg, limit=MAX_ALERTS)
     # Only acknowledge delivered alerts; failed and overflow alerts can retry.
     if first_run:
-        for c in fresh:
+        for c in queue:
             for m in c["members"]:
                 alerted[m["id"]] = iso(now)
-    log(f"{len(fresh)} new breaking stories, {sent} Telegram alerts sent")
+    log(f"{len(fresh)} new breaking stories, {len(queue)} to send, {sent} Telegram alerts sent")
 
     write_assets()
     write_captions_page()
