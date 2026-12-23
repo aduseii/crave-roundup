@@ -9,7 +9,6 @@
 "15f7c15ec4d9": "2026-12-23T09:49:02+00:00",
 "16eb32b54889": "2026-12-18T23:16:47+00:00",
 "1d117f108f08": "2026-12-19T20:36:19+00:00",
-"1d768255008f": "2026-12-16T22:26:07+00:00",
 "1d8b6c167d19": "2026-12-18T19:49:31+00:00",
 "1f9ed90bab78": "2026-12-23T14:10:47+00:00",
 "20f3539207d1": "2026-12-23T21:32:12+00:00",
@@ -111,12 +110,6 @@
 "from_article": true,
 "model": "gemini-flash-lite-latest",
 "text": "''The Pitt' star Shawn Hatosy will star opposite Elisabeth Moss in Peacock's upcoming limited series 'The Break-In'. He will play the husband of Moss' character, whose life is upended after a fatal home invasion. (via TVLine)'"
-},
-"1d768255008f": {
-"at": "2026-12-16T22:26:43+00:00",
-"from_article": false,
-"model": "gemini-flash-lite-latest",
-"text": "Isa Briones, Chris Perfetti, and Susannah Flood will star in 'Gloria' on Broadway (via The Hollywood Reporter)"
 },
 "224eefce66f9": {
 "at": "2026-12-17T08:38:23+00:00",
@@ -657,7 +650,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 4,
+"gn_cursor": 28,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -678,6 +671,10 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/annie-potts-la-production-exodus-young-sheldon-coworkers-ubers-1236781306/": {
 "at": "2026-12-21T16:17:40+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2240601554.jpg?crop=0px%2C112px%2C5000px%2C2798px&resize=1440%2C810"
+},
+"og:https://www.hollywoodreporter.com/tv/tv-news/lamorne-morris-jon-hamm-gag-fargo-finale-scene-1236783441/": {
+"at": "2026-12-23T22:28:15+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2024/01/FARGO_508_0361r-H-2024.jpg?w=1296&h=730&crop=1"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/melissa-mccarthy-working-in-tv-connor-storrie-new-movie-1236780115/": {
 "at": "2026-12-18T19:49:33+00:00",
@@ -2836,30 +2833,6 @@
 "summary": "The “Dune” star used the final moments of Saturday night’s episode of the NBC sketch comedy show to call for stricter AI regulations.",
 "tags": [],
 "title": "Timothée Chalamet drops F-bomb on ‘SNL’ with ominous AI warning: ‘We don’t all want to f–king die’"
-},
-"1d768255008f": {
-"first_seen": "2026-12-16T22:25:32+00:00",
-"id": "1d768255008f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeFhTUVJRSWxPUGNWbDlKUUVUY0tuVjBqUEVkQmFIbG5QMm1kRTU1NlBaS21wMzAxZGE5ZjBQcWVENjNDT18tRGhnVjNNbVo4YmRjS1dRNUQxXzMzVHVPcHBKRTFqekVsbTd6RnVkT0E4RWwyNmxxWGZIYmJ1LWtaUXM1aGx5THdoTzlHWlNUWmdqVXd1Z2xJcE5oSWRUUzFKX1hQTEtHM0tlMmVTMkFOT2MwUEFpQXQ0Snc?oc=5",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Chris Perfetti"
-],
-"published": "2026-12-16T21:56:59+00:00",
-"query": "\"Chris Perfetti\" OR \"Chuck Lorre\" OR \"Leanne Morgan\" OR \"Melissa McCarthy\" OR \"Billy Gardell\" OR \"Jim Parsons\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Casting"
-],
-"title": "Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway"
 },
 "1de05d64326e": {
 "first_seen": "2026-12-22T14:59:59+00:00",
@@ -8699,6 +8672,32 @@
 ],
 "title": "Julie Chen Moonves Reveals What She Told Leah Remini About Joining 'RHOBH'"
 },
+"9cecb5e8ab31": {
+"first_seen": "2026-12-23T22:28:07+00:00",
+"id": "9cecb5e8ab31",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/lamorne-morris-jon-hamm-gag-fargo-finale-scene-1236783441/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Lamorne Morris",
+"Jon Hamm"
+],
+"published": "2026-12-23T22:27:36+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"New Girl"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "“I was so stressed about this death scene, and I hadn’t died on camera before,” the 'New Girl' actor revealed.",
+"tags": [
+"Interview"
+],
+"title": "Lamorne Morris Recalls Jon Hamm Gag During ‘Fargo’ Finale Scene: “He Took So Much Pressure Off”"
+},
 "9d306e852ae3": {
 "first_seen": "2026-12-18T08:29:09+00:00",
 "id": "9d306e852ae3",
@@ -11952,7 +11951,7 @@
 "Anna Faris",
 "Chris Pratt"
 ],
-"published": "2026-12-23T18:58:12+00:00",
+"published": "2026-12-23T20:28:12+00:00",
 "query": "site:usmagazine.com when:6h",
 "query_relevant": true,
 "rehash": false,
