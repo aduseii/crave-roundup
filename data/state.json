@@ -65,7 +65,6 @@
 "9ef7a6c1a1ca": "2026-12-19T20:36:19+00:00",
 "a036368aa318": "2026-12-21T16:17:39+00:00",
 "a2b9b714d483": "2026-12-20T14:40:45+00:00",
-"a34479bc7ecc": "2026-12-16T22:44:57+00:00",
 "a63e918d7f88": "2026-12-18T19:49:31+00:00",
 "a6b5cf113f38": "2026-12-23T20:03:07+00:00",
 "a9ee71069e0e": "2026-12-23T19:58:46+00:00",
@@ -91,9 +90,9 @@
 "e5846f2527d7": "2026-12-22T03:56:27+00:00",
 "e6b8872d39e2": "2026-12-23T15:48:00+00:00",
 "ebdb32eae046": "2026-12-17T04:45:16+00:00",
+"ec98ab317f0b": "2026-12-23T22:45:28+00:00",
 "ed1afefea0ea": "2026-12-23T18:12:36+00:00",
 "edbea07ba396": "2026-12-17T21:32:39+00:00",
-"efadfd058904": "2026-12-16T22:38:02+00:00",
 "f1676971568a": "2026-12-23T15:39:21+00:00",
 "f33c66acd3ca": "2026-12-20T18:52:37+00:00",
 "f4b556dfd27f": "2026-12-18T19:49:32+00:00",
@@ -170,12 +169,6 @@
 "from_article": true,
 "model": "gemini-3-flash-preview",
 "text": "'Malcolm in the Middle: Life’s Still Unfair' is being called the perfect weekend binge on Disney+. The four-part revival picks up 20 years after the original series and follows Malcolm as he reunites with his family for Hal and Lois' 40th wedding anniversary. (via Collider)"
-},
-"efadfd058904": {
-"at": "2026-12-16T22:39:41+00:00",
-"from_article": false,
-"model": "gemini-3-flash-preview",
-"text": "'Spider-Man' star Felicity Jones is in final talks to star alongside 'Parks and Recreation' star Chris Pratt in the upcoming sci-fi time-travel movie 'The Traveler'. The film is an adaptation of Joseph Eckert’s debut novel of the same name. (via Deadline)"
 }
 },
 "editions": [
@@ -650,7 +643,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 52,
+"gn_cursor": 76,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -11947,6 +11940,29 @@
 "summary": "The broadcast network’s centennial celebration included cast reunions of hits like “The Office” and “ER,” but not the frontier classic.",
 "tags": [],
 "title": "Melissa Gilbert cosigns fan frustration over “Little House on the Prairie”’s absence from NBC100"
+},
+"ec98ab317f0b": {
+"first_seen": "2026-12-23T22:45:20+00:00",
+"id": "ec98ab317f0b",
+"image": "https://ew.com/thmb/otnOf8EAp5giyJSoRx2Ijo02ePQ=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/macauley-culkin-tout-b870b9063f804e2a9ce02af5b3e11af4.jpg",
+"kind": "article",
+"link": "https://ew.com/macaulay-culkin-recalls-hosting-snl-at-11-without-cue-cards-12411401",
+"outlet": "Entertainment Weekly",
+"people": [],
+"published": "2026-12-23T22:42:52+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The “Home Alone” star recalled how his father made him perform without cue cards, even memorizing sketches that never made it to air.",
+"tags": [
+"Interview"
+],
+"title": "Macaulay Culkin reveals why he memorized every line when he hosted “Saturday Night Live” at 11"
 },
 "ecc2cec668d2": {
 "first_seen": "2026-12-19T17:53:32+00:00",
