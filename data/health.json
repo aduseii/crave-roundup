@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.21
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 1.77
+  "fetch_seconds": 0.35
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.34
+  "fetch_seconds": 0.4
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.19
  },
  {
   "type": "feed",
@@ -69,27 +69,27 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.35
+  "fetch_seconds": 0.29
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 16,
+  "count": 14,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
   "ok": true,
-  "count": 54,
+  "count": 55,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 33,
+  "count": 34,
   "resolved": ""
  },
  {
@@ -103,7 +103,7 @@
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 27,
+  "count": 29,
   "resolved": ""
  },
  {
@@ -124,14 +124,14 @@
   "type": "search",
   "name": "site:deadline.com when:6h",
   "ok": true,
-  "count": 22,
+  "count": 23,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:variety.com when:6h",
   "ok": true,
-  "count": 25,
+  "count": 27,
   "resolved": ""
  },
  {
