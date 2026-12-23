@@ -70,6 +70,7 @@
 "b45c661904ac": "2026-12-18T19:49:31+00:00",
 "b7825010444f": "2026-12-18T19:49:31+00:00",
 "ba6b5ffa6477": "2026-12-18T19:49:31+00:00",
+"c1f96683e3d8": "2026-12-23T16:11:34+00:00",
 "c2d69980e78b": "2026-12-16T16:46:27+00:00",
 "c49157fc210f": "2026-12-19T02:24:08+00:00",
 "c558642549c5": "2026-12-18T21:20:02+00:00",
@@ -788,7 +789,7 @@
 "time": "2026-12-23T06:30:18+00:00"
 }
 ],
-"gn_cursor": 50,
+"gn_cursor": 80,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -813,10 +814,6 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/annie-potts-la-production-exodus-young-sheldon-coworkers-ubers-1236781306/": {
 "at": "2026-12-21T16:17:40+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2240601554.jpg?crop=0px%2C112px%2C5000px%2C2798px&resize=1440%2C810"
-},
-"og:https://www.hollywoodreporter.com/tv/tv-news/ed-helms-cnn-series-snafu-coming-2027-podcast-book-1236774302/": {
-"at": "2026-12-16T16:02:28+00:00",
-"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2295113459.jpg?crop=0px%2C205px%2C5000px%2C2798px&resize=1440%2C810"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/": {
 "at": "2026-12-16T20:49:30+00:00",
@@ -1117,6 +1114,10 @@
 "tmdbperson:james corden": {
 "at": "2026-12-20T18:52:37+00:00",
 "u": "https://image.tmdb.org/t/p/w300/xGB0gfZ48M27gQjjL7inJIh1Pqj.jpg"
+},
+"tmdbperson:james maslow": {
+"at": "2026-12-23T16:11:35+00:00",
+"u": "https://image.tmdb.org/t/p/w300/yWU57nqz43oD0Hk7ZVffEyTgN0x.jpg"
 },
 "tmdbperson:james roday rodriguez": {
 "at": "2026-12-19T21:10:49+00:00",
@@ -10508,6 +10509,28 @@
 "tags": [],
 "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’"
 },
+"c1f96683e3d8": {
+"first_seen": "2026-12-23T16:11:26+00:00",
+"id": "c1f96683e3d8",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONFZySGhOTWsxX1k5OE9paExQeUh0ZkdOZ2I3Mm1mNUF6NUxoZ1Z0WVoxbjNoM0xMS1VOdGhqc21aOEtfY2tmZ1F3SXQ5Y2h5TjhpeUZLZTZhQU5rNVY5NlBQZHpQNXQ2SGVZb2x1b3l0RjVCYXBELUVEdjJoWUpydXdzcVRJOHBkUTlVR2QyeWpTTzRYVVpvZ1oyQnY0dkYzak42YlV1ekhiaWc2?oc=5",
+"outlet": "People.com",
+"people": [
+"James Maslow"
+],
+"published": "2026-12-23T16:06:11+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Lisa Rinna Congratulates ‘Son’ James Maslow on His Marriage Over 15 Years After Playing His Mom on Big Time Rush"
+},
 "c254c6a2680c": {
 "first_seen": "2026-12-19T07:45:24+00:00",
 "id": "c254c6a2680c",
@@ -12531,27 +12554,6 @@
 "summary": "",
 "tags": [],
 "title": "Ted: The Animated Series: Will Mila Kunis And Giorgia Whigham Return?"
-},
-"f085e3182f75": {
-"first_seen": "2026-12-16T16:01:58+00:00",
-"id": "f085e3182f75",
-"image": "",
-"kind": "article",
-"link": "https://www.hollywoodreporter.com/tv/tv-news/ed-helms-cnn-series-snafu-coming-2027-podcast-book-1236774302/",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Ed Helms"
-],
-"published": "2026-12-16T16:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The series, based on his podcast and book 'SNAFU,' is from Universal Television Alternative Studio and will debut on CNN in 2027.",
-"tags": [],
-"title": "Ed Helms to Host New Original Series for CNN (Exclusive)"
 },
 "f0c45a892bcc": {
 "first_seen": "2026-12-20T22:24:11+00:00",
