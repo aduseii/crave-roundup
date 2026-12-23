@@ -58,6 +58,7 @@
 "814b1297d449": "2026-12-23T17:46:32+00:00",
 "83a2043ae806": "2026-12-19T20:36:20+00:00",
 "84185b3a93bc": "2026-12-17T03:25:54+00:00",
+"87d82c276d51": "2026-12-23T23:22:00+00:00",
 "89ebad5e6733": "2026-12-18T19:49:31+00:00",
 "8be0bfb299cd": "2026-12-18T19:49:31+00:00",
 "9856a3056197": "2026-12-18T19:49:31+00:00",
@@ -74,7 +75,9 @@
 "b7825010444f": "2026-12-18T19:49:31+00:00",
 "b793c33f130e": "2026-12-23T22:13:04+00:00",
 "ba6b5ffa6477": "2026-12-18T19:49:31+00:00",
+"bbeb3014ca22": "2026-12-23T23:22:00+00:00",
 "c1f96683e3d8": "2026-12-23T16:11:34+00:00",
+"c3a9a42e92ea": "2026-12-23T23:22:00+00:00",
 "c49157fc210f": "2026-12-19T02:24:08+00:00",
 "c558642549c5": "2026-12-18T21:20:02+00:00",
 "c569e6fc3a50": "2026-12-18T19:49:32+00:00",
@@ -638,7 +641,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 39,
+"gn_cursor": 69,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1675,10 +1678,6 @@
 "tmdbtv:seinfeld": {
 "at": "2026-12-21T23:14:45+00:00",
 "u": "https://image.tmdb.org/t/p/w780/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
-},
-"tmdbtv:shrinking": {
-"at": "2026-12-16T23:17:55+00:00",
-"u": "https://image.tmdb.org/t/p/w780/8lWcmMKvIbilcIMaTNTk5nEcYYS.jpg"
 },
 "tmdbtv:silicon valley": {
 "at": "2026-12-22T11:00:30+00:00",
@@ -11323,28 +11322,6 @@
 "tags": [],
 "title": "‘The Murder of JonBenét Ramsey’ Jumps 52%, Hitting 12 Million Views in Second Week on Netflix"
 },
-"db2961edad16": {
-"first_seen": "2026-12-16T23:12:06+00:00",
-"id": "db2961edad16",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX180YjItenpoMnZrdDEza1RleUE3V1FHRnBKWUVSVlh0bG4xSDZ5WHFDNjRIT1pLRHBEM2tkRlU5UzFKcHotTjdYdWtiZXg3em80MENiTmhwTDcxdkdHSmNYV0tWdi1HV1ltSXljV3hkeklTTElfQVhHY09HYUlUYjNpWEc0ZTZHQkZDZHF4am1RalJIT0FuZzZ6UU1pZi1uVHkzS0ExSkVyeDhO?oc=5",
-"outlet": "Us Weekly",
-"people": [
-"Jimmy Kimmel"
-],
-"published": "2026-12-16T22:38:29+00:00",
-"query": "\"Jimmy Fallon\" OR \"Jimmy Kimmel\" OR \"Stephen Colbert\" OR \"Conan O'Brien\" OR \"John Oliver\" OR \"Jon Stewart\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jimmy Kimmel Reaches Deal With Disney Amid Ongoing Attacks From Donald Trump, 1st Amendment Concerns"
-},
 "db7f5931d381": {
 "first_seen": "2026-12-18T19:46:37+00:00",
 "id": "db7f5931d381",
@@ -12052,7 +12029,7 @@
 "Anna Faris",
 "Chris Pratt"
 ],
-"published": "2026-12-23T20:28:12+00:00",
+"published": "1970-01-01T00:00:00+00:00",
 "query": "site:usmagazine.com when:6h",
 "query_relevant": true,
 "rehash": false,
