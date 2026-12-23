@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.76
+  "fetch_seconds": 0.21
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.19
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.31
+  "fetch_seconds": 0.39
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.45
+  "fetch_seconds": 0.46
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.26
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.11
  },
  {
   "type": "feed",
@@ -69,13 +69,13 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.31
+  "fetch_seconds": 0.33
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 16,
+  "count": 15,
   "resolved": ""
  },
  {
@@ -124,7 +124,7 @@
   "type": "search",
   "name": "site:deadline.com when:6h",
   "ok": true,
-  "count": 17,
+  "count": 18,
   "resolved": ""
  },
  {
@@ -145,7 +145,7 @@
   "type": "search",
   "name": "site:tvline.com when:6h",
   "ok": true,
-  "count": 13,
+  "count": 12,
   "resolved": ""
  }
 ]
