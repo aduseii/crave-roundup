@@ -714,7 +714,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 51,
+"gn_cursor": 63,
 "images": {
 "og:https://deadline.com/2026/12/caa-promotions-agents-executives-1237252237/": {
 "at": "2026-12-16T20:18:26+00:00",
@@ -3977,7 +3977,7 @@
 "Robert Carradine"
 ],
 "published": "2026-12-23T19:15:11+00:00",
-"query": "site:people.com when:1h",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -10467,28 +10467,6 @@
 "summary": "",
 "tags": [],
 "title": "'Star Wars: Starfighter' Adds Adam Scott To the Cast"
-},
-"c4f3afdb56e7": {
-"first_seen": "2026-12-16T19:21:05+00:00",
-"id": "c4f3afdb56e7",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWFGZkpfempqOGVrTHI1TVAwaTJSMWtGcFF3Q2FtZ3NKMkQ0SWFRS1lQaXJRQnlRRzU5QmIxSWl6Sl9hOHRFWTBaVE9oSmw3M2VBWUhfMVFSMGFXUUp1aUJHV0hsM2JUaXVhYm1wX2VqbVJ0cmNoTnlYLW15X0NyUk5fYnl0bGZfNnVnTVMwWjBDTkRsUGpPenVZRFF0TW5KVnVqZ1gxN05qWk0?oc=5",
-"outlet": "Us Weekly",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-16T17:00:13+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "What Chad Lowe’s Family Has Said About Daughter Fiona’s Death at Age 13: Rob Lowe and More"
 },
 "c50b05c1ca2f": {
 "first_seen": "2026-12-23T05:30:02+00:00",
