@@ -5,7 +5,6 @@
 "06917ad45c97": "2026-12-18T19:49:31+00:00",
 "095496efed60": "2026-12-20T02:17:12+00:00",
 "101cbc674283": "2026-12-23T17:09:32+00:00",
-"10ffaa7c2c47": "2026-12-17T02:54:07+00:00",
 "12f5e5167a50": "2026-12-23T22:58:21+00:00",
 "15f7c15ec4d9": "2026-12-23T09:49:02+00:00",
 "16eb32b54889": "2026-12-18T23:16:47+00:00",
@@ -47,7 +46,6 @@
 "66c1e5ae84c2": "2026-12-18T19:49:31+00:00",
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67c9b2f69374": "2026-12-24T00:41:59+00:00",
-"67d522787264": "2026-12-17T02:54:07+00:00",
 "686d4233025c": "2026-12-23T15:00:45+00:00",
 "6bd3aaccae41": "2026-12-21T23:50:22+00:00",
 "7005e715fa22": "2026-12-18T19:49:31+00:00",
@@ -134,12 +132,6 @@
 "from_article": false,
 "model": "gemini-3.8-flash",
 "text": "ABC has extended Jimmy Kimmel’s late-night contract for another year through May 2028. (via Entertainment Weekly)"
-},
-"67d522787264": {
-"at": "2026-12-17T02:54:46+00:00",
-"from_article": false,
-"model": "gemini-flash-latest",
-"text": "Hilary Duff has canceled her Nashville Jingle Ball performance after a doctor ordered her to rest. (via People)"
 },
 "77610f3a3cf8": {
 "at": "2026-12-17T05:39:09+00:00",
@@ -644,7 +636,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 100,
+"gn_cursor": 21,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -3332,7 +3324,7 @@
 "people": [
 "Robert Carradine"
 ],
-"published": "2026-12-23T23:49:24+00:00",
+"published": "2026-12-24T01:19:25+00:00",
 "query": "site:usmagazine.com when:6h",
 "query_relevant": true,
 "rehash": false,
@@ -8014,28 +8006,6 @@
 "tags": [],
 "title": "NBC Originally Considered Two Major Movie Stars To Play Michael Scott On The Office"
 },
-"8d8fed43e0d1": {
-"first_seen": "2026-12-17T02:53:35+00:00",
-"id": "8d8fed43e0d1",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQkZSLWZUeUI4NlQ3YjFDTjIwNXVqM01tTTNaU2xEVHhROE9LVVNJVUxfZnhmYlZRMDJNLUtGRlhGV0pDZWxVSlZFZXRqbWVYQzdKMXJVNXpPSENYMGJVZlpnR1I4eWJSYVZGUHRtdXpWSkk4RExkQ3ppYjROd3hKWUpLU1BiX2QxUE1sV1VORUhsYzJRTnloaWY4T2NJcklXa1ZzNThkWXczSjl1Snc?oc=5",
-"outlet": "Us Weekly",
-"people": [
-"Hilary Duff"
-],
-"published": "2026-12-17T02:29:16+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Hilary Duff Pulls Out of Nashville’s Jingle Ball Concert After Feeling ‘Under the Weather’"
-},
 "8dda9012a694": {
 "first_seen": "2026-12-23T23:24:02+00:00",
 "id": "8dda9012a694",
@@ -12150,7 +12120,7 @@
 "Anna Faris",
 "Chris Pratt"
 ],
-"published": "2026-12-23T23:28:12+00:00",
+"published": "2026-12-24T00:58:12+00:00",
 "query": "site:usmagazine.com when:6h",
 "query_relevant": true,
 "rehash": false,
