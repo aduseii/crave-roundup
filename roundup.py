@@ -501,7 +501,11 @@ def fetch_rss(name: str, url: str, params: dict | None = None) -> tuple[list[dic
         link = (e.get("link") or "").strip()
         if not title or not link:
             continue
+        description = e.get("summary") or e.get("description") or ""
+        embedded = IG_LINK.search(description)
         items.append({
+            **({"ig_link": embedded.group(0)} if embedded else {}),
+            **({"ig_mention": True} if IG_MENTION.search(clean_html(description)) else {}),
             "id": sha(link),
             "title": title,
             "link": link,
@@ -2355,6 +2359,60 @@ def telegram_allowed(it: dict) -> bool:
     return not any(pattern.search(title) for pattern in SKIP_ALERT)
 
 
+# Ghana uses GMT year-round. A delayed worker combines missed windows.
+def instagram_slot(now: dt.datetime) -> dt.datetime:
+    now = now.astimezone(UTC)
+    day = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    return max(day + dt.timedelta(hours=h) for h in (-3, 7, 14, 21)
+               if h <= now.hour)
+
+
+IG_LINK = re.compile(r"https?://(?:www\.)?instagram\.com/(?:p|reel|tv)/[A-Za-z0-9_-]+/?", re.I)
+IG_MENTION = re.compile(r"\b(?:instagram|insta stories|IG (?:story|stories|post|reel)s?)\b", re.I)
+
+
+def instagram_report(c: dict) -> bool:
+    # Never delay breaking developments. This is reported coverage, not
+    # a claim that we have inspected the actor's account or verified authorship.
+    return bool(c["people"] and not c["breaking"] and any(
+        m.get("ig_link") or m.get("ig_mention") or IG_MENTION.search(m["title"] + " " + (m.get("summary") or ""))
+        for m in c["members"]))
+
+
+def instagram_digest(state, reports, now, cfg, sent=0):
+    slot = instagram_slot(now)
+    last = parse_iso(state.get("instagram_digest_slot"))
+    if last and last >= slot:
+        return 0
+    alerted = state.setdefault("alerted", {})
+    pending = [c for c in reports if not any(m["id"] in alerted for m in c["members"])]
+    # Mark only delivered entries. If a page fails, retry the remainder next check.
+    count = 0
+    for start in range(0, len(pending), 8):
+        page = pending[start:start + 8]
+        lines = [f"<b>Instagram catch-up · {slot:%H:%M} GMT</b>",
+                 "<i>From news coverage</i>"]
+        for c in page:
+            title = html.escape(trim(c["primary"]["title"], 155)[:160])
+            outlet, url = c["sources"][0]
+            source = f'<a href="{html.escape(url, quote=True)}">{html.escape(outlet)}</a>'
+            link = next((m.get("ig_link") for m in c["members"] if m.get("ig_link")), "")
+            if link and IG_LINK.fullmatch(link):
+                source += f' · <a href="{link}">Instagram</a>'
+            lines += ["", title, source]
+        if sent or count:
+            time.sleep(1.05)
+        if not send_telegram(TelegramMessage("\n".join(lines)), cfg):
+            return count
+        count += 1
+        for c in page:
+            for m in c["members"]:
+                alerted[m["id"]] = iso(now)
+        save_state(state)
+    state["instagram_digest_slot"] = iso(slot)
+    return count
+
+
 def telegram_priority(c: dict):
     return (0 if HARD_TAGS.intersection(c["breaking"]) else 1 if c["breaking"] else 2,
             -c["time"].timestamp())
@@ -2672,9 +2730,20 @@ def run(mode: str) -> int:
     eligible = [m for c in clusters for m in c["members"] if telegram_allowed(m)]
     fresh = sorted(unsent(build_clusters(eligible)), key=telegram_priority)
     queue = list(fresh)
+    reports = []
     if cfg.get("telegram", {}).get("all_comedy_stories"):
         have = {m["id"] for c in fresh for m in c["members"]}
-        queue += [c for c in unsent(telegram_clusters(state, now, cfg)) if not have & {m["id"] for m in c["members"]}]
+        # Remember the current window on activation, avoiding a retroactive
+        # ping. Ordinary Instagram reports can wait longer than six hours.
+        state.setdefault("instagram_digest_slot", iso(instagram_slot(now)))
+        for c in telegram_clusters(state, now, cfg):
+            if any(m["id"] in have or m["id"] in alerted for m in c["members"]):
+                continue
+            if instagram_report(c):
+                if c["time"] >= now - dt.timedelta(hours=24):
+                    reports.append(c)
+            elif c["time"] >= alert_cutoff:
+                queue.append(c)
     queue.sort(key=telegram_priority)
     sent = 0
     if first_run:
@@ -2692,11 +2761,13 @@ def run(mode: str) -> int:
                 delay = (now_utc() - c["time"]).total_seconds()
                 log(f"  Telegram accepted {c['key']}: publication-to-alert {delay:.0f}s")
                 save_state(state)
+        if cfg.get("telegram", {}).get("all_comedy_stories"):
+            sent += instagram_digest(state, reports, now, cfg, sent)
         # Caption generation must never delay the initial breaking notification.
         draft_many(fresh[:MAX_ALERTS], cfg, limit=MAX_ALERTS)
     # Only acknowledge delivered alerts; failed and overflow alerts can retry.
     if first_run:
-        for c in queue:
+        for c in queue + reports:
             for m in c["members"]:
                 alerted[m["id"]] = iso(now)
     log(f"{len(fresh)} new breaking stories, {len(queue)} to send, {sent} Telegram alerts sent")
