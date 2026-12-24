@@ -41,6 +41,7 @@
 "5ab42b243af4": "2026-12-18T19:49:32+00:00",
 "5aea847e24a2": "2026-12-18T19:49:31+00:00",
 "5e3377fd875a": "2026-12-21T06:57:54+00:00",
+"611291c3e876": "2026-12-24T10:33:09+00:00",
 "615701f46f5c": "2026-12-23T21:34:23+00:00",
 "61bded11e896": "2026-12-17T23:15:36+00:00",
 "628d375d1881": "2026-12-23T17:18:09+00:00",
@@ -586,7 +587,7 @@
 "time": "2026-12-24T06:31:27+00:00"
 }
 ],
-"gn_cursor": 64,
+"gn_cursor": 88,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -699,6 +700,10 @@
 "tmdbperson:alyson hannigan": {
 "at": "2026-12-21T16:49:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg"
+},
+"tmdbperson:amanda bynes": {
+"at": "2026-12-24T10:33:10+00:00",
+"u": "https://image.tmdb.org/t/p/w300/7bpm17KLd3e7pfEDUBdu8kKtc14.jpg"
 },
 "tmdbperson:amy poehler": {
 "at": "2026-12-24T02:05:58+00:00",
@@ -5764,6 +5769,28 @@
 "summary": "",
 "tags": [],
 "title": "Sebastian Stan was ‘scared s---less’ by Ty Burrell when they played father and son"
+},
+"611291c3e876": {
+"first_seen": "2026-12-24T10:33:01+00:00",
+"id": "611291c3e876",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EV1Z5YjVDcE9Xd0lWME5DNExaQkFDbHdudGxZeFAyU21BaFVFQkJ4TDh6SG0zY1hWeDhKNnFqbURpOVNIX1p1RDFpX0tQc2Voem5KQmc5S1FTcHBFZDRod1p3NEs3dUJCVHUtZDhITi0wWVVRaWc?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Seth MacFarlane"
+],
+"published": "2026-12-24T08:40:16+00:00",
+"query": "site:hollywoodreporter.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth MacFarlane Sets Up First Project ‘The Winds of War’ | THR News"
 },
 "615701f46f5c": {
 "first_seen": "2026-12-23T21:34:15+00:00",
