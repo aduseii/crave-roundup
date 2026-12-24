@@ -54,6 +54,7 @@
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67c9b2f69374": "2026-12-24T00:41:59+00:00",
 "686d4233025c": "2026-12-23T15:00:45+00:00",
+"68c63af29b33": "2026-12-24T18:05:09+00:00",
 "6bd3aaccae41": "2026-12-21T23:50:22+00:00",
 "7005e715fa22": "2026-12-18T19:49:31+00:00",
 "7015770de7b8": "2026-12-23T20:48:50+00:00",
@@ -93,6 +94,7 @@
 "c558642549c5": "2026-12-18T21:20:02+00:00",
 "c569e6fc3a50": "2026-12-18T19:49:32+00:00",
 "c5fd3a23a7b0": "2026-12-23T21:06:17+00:00",
+"ca657e8984c7": "2026-12-24T18:05:09+00:00",
 "ccb319cddb11": "2026-12-19T23:38:11+00:00",
 "cfb6321a34d4": "2026-12-18T19:49:32+00:00",
 "d0b7e3000fe1": "2026-12-24T15:00:54+00:00",
@@ -110,6 +112,7 @@
 "ec98ab317f0b": "2026-12-23T22:45:28+00:00",
 "ed1afefea0ea": "2026-12-23T18:12:36+00:00",
 "edbea07ba396": "2026-12-17T21:32:39+00:00",
+"ee3ec58c3e2f": "2026-12-24T18:05:09+00:00",
 "f1676971568a": "2026-12-23T15:39:21+00:00",
 "f33c66acd3ca": "2026-12-20T18:52:37+00:00",
 "f4b556dfd27f": "2026-12-18T19:49:32+00:00",
@@ -603,7 +606,7 @@
 "time": "2026-12-24T17:30:04+00:00"
 }
 ],
-"gn_cursor": 22,
+"gn_cursor": 34,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -632,6 +635,10 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/melissa-mccarthy-working-in-tv-connor-storrie-new-movie-1236780115/": {
 "at": "2026-12-18T19:49:33+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2310444365.jpg?crop=0px%2C98px%2C5000px%2C2798px&resize=1440%2C810"
+},
+"og:https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/": {
+"at": "2026-12-24T18:05:09+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/01/The_Studio_Photo_010801-H-2026.jpg?w=1296&h=730&crop=1"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/watch-iheartradio-jingle-ball-2026-holiday-special-free-abc-1236779441/": {
 "at": "2026-12-17T21:32:39+00:00",
@@ -1288,6 +1295,10 @@
 "tmdbperson:will ferrell": {
 "at": "2026-12-24T06:31:44+00:00",
 "u": "https://image.tmdb.org/t/p/w300/yjGbyQzVjpQl8xFkFGa7JxKZWQb.jpg"
+},
+"tmdbperson:will friedle": {
+"at": "2026-12-24T18:05:09+00:00",
+"u": "https://image.tmdb.org/t/p/w300/Ao3fp9f4loVQ1Vvk6ph8HU5p0Lu.jpg"
 },
 "tmdbperson:will smith": {
 "at": "2026-12-22T15:03:03+00:00",
@@ -6400,6 +6411,31 @@
 ],
 "title": "David Lascher says Brad Pitt’s visits to Juliette Lewis’ sitcom dressing room left it smelling like weed"
 },
+"68c63af29b33": {
+"first_seen": "2026-12-24T18:05:01+00:00",
+"id": "68c63af29b33",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Seth Rogen"
+],
+"published": "2026-12-24T18:03:16+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Studio"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "They also hope that this spurs the long-gestating film to finally get made: \"I want to see this movie so f***ing badly. I think everyone will after this. And they’ll want Julia Garner to be the star of it.”",
+"tags": [
+"Interview"
+],
+"title": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line"
+},
 "68d099369506": {
 "first_seen": "2026-12-23T22:15:06+00:00",
 "id": "68d099369506",
@@ -10949,6 +10985,32 @@
 "tags": [],
 "title": "Why Jimmy Fallon Thought Donnie Wahlberg Was Mad At Him While Filming Band Of Brothers"
 },
+"ca657e8984c7": {
+"first_seen": "2026-12-24T18:05:01+00:00",
+"id": "ca657e8984c7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2hNeDlucG9YUXk3cFR2YzluTV9GeDdzVFhfV2ZTVmQtRVFnNk9qdlo3VHE5d0ltUDFwRkhQY3VUWDBoaDRGRGNYZ2dTNGkyOFRYcnVXQVo4ZlRWRlRtM042U2RzLW1fcTRfRTdnNkJUOWRYZTZFMzMya0kwTGM0LURrV3dYTEJHSlIwaTBBcl9XNnlFNjA3LVNvMnZjeUExSmYzemh3a1ZBOEo5VzVzSzQtLTA5czg?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Seth Rogen"
+],
+"published": "2026-12-24T18:03:25+00:00",
+"query": "site:hollywoodreporter.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Studio"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line"
+},
 "ca727626774c": {
 "first_seen": "2026-12-17T19:52:40+00:00",
 "id": "ca727626774c",
@@ -12377,6 +12439,30 @@
 "summary": "Jimmy Kimmel’s return for another year of late-night antics at ABC isn’t the laughing matter people might think it is. In order to keep “Jimmy Kimmel Live” going through the end of the 2027-2028 season, the host agreed to cut both the show’s budget and his salary, according to two people familiar...",
 "tags": [],
 "title": "Jimmy Kimmel’s New Deal Won’t Keep Late Night From Facing Twilight Years"
+},
+"ee3ec58c3e2f": {
+"first_seen": "2026-12-24T18:05:01+00:00",
+"id": "ee3ec58c3e2f",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcURYZDBwM2ZXQzM0MFgtR2E2NWFLZnVYLVl0X0RuMFA0VTRCaVJoOG84R0NoZHJOQ3oxWjFvUXMxdmJ3Qng5Tzk3RFFPeGRBbGdPRWVXYmhNdnA5aV96TV9EcEhMYmFhVWoyT3REeDhwd0xnQjVSeVZ2TlBBSmliZVZOWkJyaEVU?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Will Friedle"
+],
+"published": "2026-12-24T18:00:00+00:00",
+"query": "site:ew.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Will Friedle reveals the very surprising reason why he barely uses deodorant anymore"
 },
 "eedbcf31d601": {
 "first_seen": "2026-12-20T08:19:32+00:00",
