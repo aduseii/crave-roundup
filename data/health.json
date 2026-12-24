@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.19
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.18
+  "fetch_seconds": 0.19
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.34
+  "fetch_seconds": 0.59
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.08
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.33
+  "fetch_seconds": 0.52
  },
  {
   "type": "search",
@@ -103,7 +103,7 @@
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 9,
+  "count": 10,
   "resolved": ""
  },
  {
@@ -131,14 +131,14 @@
   "type": "search",
   "name": "site:variety.com when:6h",
   "ok": true,
-  "count": 13,
+  "count": 15,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 11,
+  "count": 10,
   "resolved": ""
  },
  {
