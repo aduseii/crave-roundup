@@ -634,11 +634,6 @@ def collect(mode: str, cfg: dict, wl: Watchlist, cursor: int = 0) -> tuple[list[
             raise error
         return result
 
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        for f, result, error, elapsed in pool.map(fetch_one, cfg.get("feeds", [])):
-            record("feed", f["name"], lambda: unpack(result, error))
-            health[-1]["fetch_seconds"] = round(elapsed, 2)
-
     gn = cfg.get("google_news", {})
     pause = float(gn.get("pause_seconds", 1.0))
     # (query, topical): topical searches are comedy-specific, so every result counts
@@ -654,9 +649,25 @@ def collect(mode: str, cfg: dict, wl: Watchlist, cursor: int = 0) -> tuple[list[
         n = min(len(rest), max(0, int(gn.get("breaking_rotation", 6))))
         queries += [rest[(cursor + i) % len(rest)] for i in range(n)]
     log(f"Google News ({len(queries)} searches)")
-    for q, topical in queries:
-        record("search", q, lambda q=q, t=topical: fetch_gnews(gn, q, t))
-        time.sleep(pause)
+    # Overlap the paced search stream with publisher requests. Keep RSS first
+    # when merging results, even when Google responds sooner.
+    def searches():
+        for i, (q, topical) in enumerate(queries):
+            if i:
+                time.sleep(pause)
+            try:
+                yield q, fetch_gnews(gn, q, topical), None
+            except Exception as e:
+                yield q, None, e
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        feeds = pool.map(fetch_one, cfg.get("feeds", []))
+        results = list(searches())
+        for f, result, error, elapsed in feeds:
+            record("feed", f["name"], lambda: unpack(result, error))
+            health[-1]["fetch_seconds"] = round(elapsed, 2)
+    for q, result, error in results:
+        record("search", q, lambda: unpack(result, error))
 
     if mode != "breaking":
         log("YouTube")
@@ -1390,6 +1401,17 @@ def send_telegram(text: str, cfg: dict | None = None) -> bool:
     chat = _TG_CHAT.get("id") or (telegram_chat(cfg or {}) if token else None)
     if not token or not chat:
         return False
+    if time.monotonic() < _TG_CHAT.get("retry_at", 0):
+        return False
+
+    def limited(response):
+        if response.status_code != 429:
+            return False
+        wait = int(response.json().get("parameters", {}).get("retry_after", 30))
+        _TG_CHAT["retry_at"] = time.monotonic() + max(1, wait)
+        log(f"  Telegram rate limited, deferring alerts for {wait}s")
+        return True
+
     data = {"chat_id": chat, "text": str(text), "disable_web_page_preview": "true"}
     if isinstance(text, TelegramMessage):
         data["parse_mode"] = "HTML"
@@ -1402,17 +1424,28 @@ def send_telegram(text: str, cfg: dict | None = None) -> bool:
             try:
                 r = SESSION.post(f"https://api.telegram.org/bot{token}/sendPhoto",
                                  data=photo_data, timeout=8)
-                if r.status_code < 400:
+                if r.status_code == 200 and r.json().get("ok"):
                     return True
+                if limited(r):
+                    return False
             except requests.RequestException:
                 pass  # a failed thumbnail must not prevent the news alert
         r = SESSION.post(f"https://api.telegram.org/bot{token}/sendMessage",
                          data=data, timeout=20)
-        if r.status_code >= 400:
+        if r.status_code == 400 and isinstance(text, TelegramMessage):
+            # A rejected keyboard must not strand an otherwise valid story.
+            plain = html.unescape(re.sub(r"<[^>]+>", "", str(text)))
+            urls = [b["url"] for row in text.buttons for b in row if "url" in b]
+            fallback = "\n".join([plain[:2800], *urls])[:4000]
+            r = SESSION.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                             data={"chat_id": chat, "text": fallback}, timeout=20)
+        if limited(r):
+            return False
+        if r.status_code != 200 or not r.json().get("ok"):
             log(f"  Telegram refused the alert: HTTP {r.status_code}")
             return False
         return True
-    except requests.RequestException as e:
+    except (requests.RequestException, ValueError) as e:
         log(f"  Telegram error: {type(e).__name__}")
         return False
 
@@ -1423,25 +1456,37 @@ def alert_text(c: dict) -> TelegramMessage:
         kind = {"Death": "In memoriam", "Cancel/End": "Cancellation / Ending"}.get(c["breaking"][0], c["breaking"][0])
     else:
         kind = ", ".join((sorted(c["shows"]) + sorted(c["people"]))[:2]) or "Comedy TV"
-    delay = max(0, int((c["first_seen"] - c["time"]).total_seconds() // 60))
+    delay = max(0, int((now_utc() - c["time"]).total_seconds() // 60))
     hours, minutes = divmod(delay, 60)
     elapsed = f"{hours}h {minutes}m" if hours else f"{minutes}m"
     label = ("📺 COMEDY TV" if not c["breaking"] else "🔴 BREAKING NEWS" if delay <= 60 else "NEWS UPDATE")
     sources = c["sources"][:3]
-    outlets = " · ".join(html.escape(outlet) for outlet, _ in sources)
-    published = c["time"].strftime("%d %b · %I:%M %p UTC").replace(" 0", " ")
+    age = elapsed + " ago" if delay else "just now"
+    published = c["time"].strftime("%H:%M GMT")
     lines = [f"<b>{label}</b> · {html.escape(kind)}", "",
-             f"<b>{html.escape(p['title'])}</b>", "",
-             f"Source: {outlets}",
-             f"<i>Published {published} · Detected {elapsed} later</i>"]
-    buttons = [[{"text": "Read article" if i == 0 else outlet, "url": link}]
-               for i, (outlet, link) in enumerate(sources) if link.startswith(("https://", "http://"))]
+             f"<b>{html.escape(p['title'][:350])}</b>"]
+    summary = clean_html(p.get("summary", ""))
+    # Avoid repeating feed headlines or displaying truncated sentences.
+    if len(summary) >= 50 and not summary.startswith(p["title"]) and jaccard(tokens(summary), tokens(p["title"])) < .65:
+        end = re.search(r'[.!?](?:[”"])?(?=\s|$)', summary[:235])
+        if end and end.end() >= 50 and not summary[:end.end()].endswith("..."):
+            lines += ["", html.escape(summary[:end.end()])]
+    lines += ["", f"<i>{html.escape(p['outlet'])} · {published} · {age}</i>"]
+    links = [{"text": outlet, "url": link} for outlet, link in sources
+             if link.startswith(("https://", "http://"))]
+    buttons = [links] if links else []
     url = site_url()
-    if url:
-        buttons.append([{"text": "View Crave Roundup", "url": f"{url}/{'breaking' if c['breaking'] else 'live'}.html"}])
     draft = DRAFTS.get(c["key"], {}).get("text")
     if draft:
         lines += ["", "<b>Draft caption (check before posting):</b>", html.escape(draft[:1500])]
+    actions = []
+    copy = draft or p["title"]
+    if 0 < len(copy) <= 256:
+        actions.append({"text": "Copy draft" if draft else "Copy headline", "copy_text": {"text": copy}})
+    if url:
+        actions.append({"text": "Roundup", "url": f"{url}/{'breaking' if c['breaking'] else 'live'}.html"})
+    if actions:
+        buttons.append(actions)
     photo = c.get("image") or ""
     return TelegramMessage("\n".join(lines), buttons,
                            photo if photo.startswith(("https://", "http://")) else "")
@@ -2305,14 +2350,24 @@ def breaking_clusters(state: dict, now: dt.datetime) -> list[dict]:
     return clusters
 
 
+def telegram_allowed(it: dict) -> bool:
+    title = fold(it["title"])
+    return not any(pattern.search(title) for pattern in SKIP_ALERT)
+
+
+def telegram_priority(c: dict):
+    return (0 if HARD_TAGS.intersection(c["breaking"]) else 1 if c["breaking"] else 2,
+            -c["time"].timestamp())
+
+
 def telegram_clusters(state: dict, now: dt.datetime, cfg: dict) -> list[dict]:
     """Every comedy TV and sitcom actor story from the chosen outlets, for Telegram. Breaking news first."""
     outlets = (cfg.get("only_majors") or {}).get("outlets", []) + ["People.com"]
     items = [it for it in state["items"].values()
              if it["kind"] == "article" and it.get("relevant") and it.get("strong")
-             and is_fresh(it, now, 48) and outlet_allowed(it.get("outlet", ""), outlets, True)]
+             and telegram_allowed(it) and is_fresh(it, now, 48) and outlet_allowed(it.get("outlet", ""), outlets, True)]
     clusters = [c for c in build_clusters(items) if is_comedy_story(c)]
-    clusters.sort(key=lambda c: (not c["breaking"], c["time"]))
+    clusters.sort(key=telegram_priority)
     return clusters
 
 
@@ -2612,16 +2667,24 @@ def run(mode: str) -> int:
     alert_cutoff = now - dt.timedelta(hours=BREAKING_ALERT_HOURS)
     def unsent(cs):  # older stories still show on the page, but don't buzz your phone
         return [c for c in cs if not any(m["id"] in alerted for m in c["members"]) and c["time"] >= alert_cutoff]
-    fresh = unsent(clusters)
+    # Apply exclusions before clustering so a blocked headline cannot
+    # become the lead or source of an otherwise eligible alert.
+    eligible = [m for c in clusters for m in c["members"] if telegram_allowed(m)]
+    fresh = sorted(unsent(build_clusters(eligible)), key=telegram_priority)
     queue = list(fresh)
     if cfg.get("telegram", {}).get("all_comedy_stories"):
         have = {m["id"] for c in fresh for m in c["members"]}
         queue += [c for c in unsent(telegram_clusters(state, now, cfg)) if not have & {m["id"] for m in c["members"]}]
+    queue.sort(key=telegram_priority)
     sent = 0
     if first_run:
         log("First run: noting current breaking stories without alerting")
     else:
         for c in queue[:MAX_ALERTS]:
+            if time.monotonic() < _TG_CHAT.get("retry_at", 0):
+                break
+            if sent:
+                time.sleep(1.05)
             if send_telegram(alert_text(c), cfg):
                 sent += 1
                 for m in c["members"]:
