@@ -50,10 +50,8 @@
 "5f22c6ba6389": "2026-12-24T18:00:51+00:00",
 "611291c3e876": "2026-12-24T10:33:09+00:00",
 "615701f46f5c": "2026-12-23T21:34:23+00:00",
-"61bded11e896": "2026-12-17T23:15:36+00:00",
 "628d375d1881": "2026-12-23T17:18:09+00:00",
 "66c1e5ae84c2": "2026-12-18T19:49:31+00:00",
-"675f1d09d9be": "2026-12-17T23:12:55+00:00",
 "67c9b2f69374": "2026-12-24T00:41:59+00:00",
 "686d4233025c": "2026-12-23T15:00:45+00:00",
 "68c63af29b33": "2026-12-24T18:05:09+00:00",
@@ -74,6 +72,7 @@
 "90d878a2e861": "2026-12-24T08:22:42+00:00",
 "96ea9ce4eb5b": "2026-12-24T03:27:08+00:00",
 "9856a3056197": "2026-12-18T19:49:31+00:00",
+"987bbc8cd769": "2026-12-24T23:16:34+00:00",
 "98bb287bd1a9": "2026-12-23T12:51:04+00:00",
 "991b5df52f0e": "2026-12-23T11:32:00+00:00",
 "99e2e7ef4a5e": "2026-12-24T01:50:47+00:00",
@@ -609,7 +608,7 @@
 "time": "2026-12-24T17:30:04+00:00"
 }
 ],
-"gn_cursor": 20,
+"gn_cursor": 32,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -931,10 +930,6 @@
 "at": "2026-12-22T11:00:30+00:00",
 "u": "https://image.tmdb.org/t/p/w300/lftmmrZSSHfWpPxBUEc20On8GH0.jpg"
 },
-"tmdbperson:jennette mccurdy": {
-"at": "2026-12-17T23:12:55+00:00",
-"u": "https://image.tmdb.org/t/p/w300/cBG9ifemTBneYnjSBrWj3fDYi9c.jpg"
-},
 "tmdbperson:jennifer aniston": {
 "at": "2026-12-21T06:57:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
@@ -1046,10 +1041,6 @@
 "tmdbperson:laura marano": {
 "at": "2026-12-19T18:06:51+00:00",
 "u": "https://image.tmdb.org/t/p/w300/fpW1Swq6BfAoAw88ZhKf1pssu30.jpg"
-},
-"tmdbperson:leanne morgan": {
-"at": "2026-12-17T23:15:37+00:00",
-"u": "https://image.tmdb.org/t/p/w300/e2BhxZdgZKzDxita7MUbo3c9JgK.jpg"
 },
 "tmdbperson:leila arcieri": {
 "at": "2026-12-18T08:32:33+00:00",
@@ -4764,27 +4755,6 @@
 "tags": [],
 "title": "Seth Meyers’ 5-year-old daughter serenades “Late Night ”audience with her favorite Christmas song"
 },
-"46c8a8588a41": {
-"first_seen": "2026-12-17T23:12:17+00:00",
-"id": "46c8a8588a41",
-"image": "https://deadline.com/wp-content/uploads/2026/12/The-Invite.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/the-invite-script-read-the-screenplay-olivia-wilde-movie-1237253511/",
-"outlet": "Deadline",
-"people": [
-"Rashida Jones"
-],
-"published": "2026-12-17T23:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Invite, director Olivia Wilde’s dark comedy written by Will McCormack and Rashida Jones, based on Spanish filmmaker Cesc Gay’s 2020 film Sentimental.",
-"tags": [],
-"title": "‘The Invite’: Read The Screenplay By Will McCormack & Rashida Jones That Finds Comedy In The Uncomfortable Realities Of Marriage"
-},
 "470be96217b6": {
 "first_seen": "2026-12-18T15:27:18+00:00",
 "id": "470be96217b6",
@@ -5483,7 +5453,7 @@
 "sitcom": false,
 "source_type": "direct",
 "strong": false,
-"summary": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, ended May 21 with Stephen Colbert going out in style.",
+"summary": "Late-night faced its biggest challenge ever this year with the loss of one of its most storied franchises and a political battle on another. The end of The Late Show, which began airing in 1993, took place on May 21 with Stephen Colbert going out in style.",
 "tags": [],
 "title": "The Top Late-Night Moments Of 2026"
 },
@@ -7773,29 +7743,6 @@
 "tags": [],
 "title": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie"
 },
-"83077fc5145f": {
-"first_seen": "2026-12-17T23:12:17+00:00",
-"id": "83077fc5145f",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261217/89c10525-559f-4e51-82ad-ea7a57789236_1797546504.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438914/jennette-mccurdy-marries-ari-katcher-wears-engagement-wedding-rings?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Jennette McCurdy"
-],
-"published": "2026-12-17T22:36:59+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"I'm Glad My Mom Died"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jennette McCurdy is starting a new chapter in her life. The I’m Glad My Mom Died author married her longtime partner Ari Katcher in a private ceremony, multiple outlets confirmed Dec. 17. A source...",
-"tags": [],
-"title": "Jennette McCurdy Marries Ari Katcher in Private Wedding"
-},
 "842920eb358b": {
 "first_seen": "2026-12-21T00:57:07+00:00",
 "id": "842920eb358b",
@@ -8374,28 +8321,6 @@
 ],
 "title": "‘Nobody Wants This’ Star Tovah Feldshuh Says Hollywood Pro-Israel Supporters Are on “Right Side of History”"
 },
-"929481d20945": {
-"first_seen": "2026-12-17T23:12:17+00:00",
-"id": "929481d20945",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZkFMVGtkdHZKVXRTTGl6aktlWEp4UGozSnB1RnhObTIzU0FQckNQbzRoZzF2NEZVY2tFMDlCX01jMnNQMm5IWGpMeGlrclN2SEFnbk11Z2g4ZWhDU2FpVGxhajRwY2ZCNnRmTmpERkJwUlhUMGtHOHFrcDlWWFZNSjEzVXlDMUFIX0JXY2R5SDNlN19GeGkyRG9Gck12Y0g1QVE0bnpIdw?oc=5",
-"outlet": "E! News",
-"people": [
-"Jennette McCurdy"
-],
-"published": "2026-12-17T22:36:00+00:00",
-"query": "\"Jennette McCurdy\" OR \"Nathan Kress\" OR \"Jerry Trainor\" OR \"Noah Munck\" OR \"Ariana Grande\" OR \"Victoria Justice\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Jennette McCurdy Marries Ari Katcher in Private Wedding"
-},
 "933c5bbd0183": {
 "first_seen": "2026-12-21T23:11:50+00:00",
 "id": "933c5bbd0183",
@@ -8647,6 +8572,31 @@
 "Streaming"
 ],
 "title": "‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons"
+},
+"987bbc8cd769": {
+"first_seen": "2026-12-24T23:16:27+00:00",
+"id": "987bbc8cd769",
+"image": "https://ew.com/thmb/SxTHvvP60nDQkYaJJ4C2PKa73Ds=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Dan-Lauria-Charles-Durning-Jack-Klugman-122126-0bcae545d38f4303b105db998519a248.jpg",
+"kind": "article",
+"link": "https://ew.com/dan-lauria-recalls-charles-durning-jack-klugman-dying-on-same-day-12403818",
+"outlet": "Entertainment Weekly",
+"people": [
+"Jack Klugman",
+"Dan Lauria",
+"Charles Durning"
+],
+"published": "2026-12-24T23:15:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Durning and Klugman died in 2012, at 89 and 90.",
+"tags": [
+"Interview"
+],
+"title": "Dan Lauria recalls Charles Durning and Jack Klugman dying hours apart on Christmas Eve"
 },
 "98bb287bd1a9": {
 "first_seen": "2026-12-23T12:50:54+00:00",
