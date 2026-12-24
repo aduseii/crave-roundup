@@ -609,7 +609,7 @@
 "time": "2026-12-24T17:30:04+00:00"
 }
 ],
-"gn_cursor": 4,
+"gn_cursor": 34,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -2086,7 +2086,7 @@
 "outlet": "People.com",
 "people": [],
 "published": "2026-12-24T21:46:31+00:00",
-"query": "site:people.com when:1h",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -8693,29 +8693,6 @@
 "tags": [],
 "title": "Indian ‘Gogglebox’ in the Works as Banijay Asia’s Deepak Dhar Plots New ‘Bigg Boss’ Languages and Season 2 of ‘Monk’ Adaptation ‘Mistry’ (EXCLUSIVE)"
 },
-"996e7e8141a0": {
-"first_seen": "2026-12-17T21:55:33+00:00",
-"id": "996e7e8141a0",
-"image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261217/bef96e90-0d86-46d0-8df5-fddbfe1ebf00_1797520772.jpg",
-"kind": "article",
-"link": "https://www.eonline.com/news/1438902/lamorne-morris-shares-rare-comments-on-daughter-lily-garfield?cmpid=rss-syndicate-genericrss-us-top_stories",
-"outlet": "E! News",
-"people": [
-"Lamorne Morris"
-],
-"published": "2026-12-17T21:52:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Lamorne Morris recently opened up a whole new world to his daughter. The Jumanji: Open World star revealed that he has recently been able to share some of his projects with his daughter Lily,...",
-"tags": [
-"Interview"
-],
-"title": "Lamorne Morris Reveals How He’s Earned Cool Dad Points"
-},
 "998e0f1dae03": {
 "first_seen": "2026-12-24T01:07:36+00:00",
 "id": "998e0f1dae03",
@@ -11610,30 +11587,6 @@
 "summary": "",
 "tags": [],
 "title": "Chevy Chase Pulls Out of 'Christmas Vacation' Event After Getting Sick"
-},
-"dfab34a4bd81": {
-"first_seen": "2026-12-17T21:50:19+00:00",
-"id": "dfab34a4bd81",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTTd0Z1d5Ull1UG84Ny1FTWg3NWZ2Q1pWVS03NEIyeHdRR0Rtd0t5V2tWTV9GZFB3YnNfMDY1blNDdmlQMEZCbmMxbFhjWng4SG0yV05HTmVUVHNsUGs4b0RnbjNWSExXRXlfQWFmaVo1dWVaeDJTTFNHMGc2cjRZUmNZVXJsTUU4VlphcVBVY1M0WlM5WlJRRzMxWQ?oc=5",
-"outlet": "Deadline",
-"people": [],
-"published": "2026-12-17T21:45:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Free Bert"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Trailer"
-],
-"title": "‘Free Bert’: Netflix Comedy Series Unveils Season 2 Trailer & Photos"
 },
 "e07888e76a0d": {
 "first_seen": "2026-12-18T19:46:37+00:00",
