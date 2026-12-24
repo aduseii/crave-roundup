@@ -606,7 +606,7 @@
 "time": "2026-12-24T17:30:04+00:00"
 }
 ],
-"gn_cursor": 27,
+"gn_cursor": 39,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -627,6 +627,10 @@
 "og:https://www.hollywoodreporter.com/tv/tv-news/annie-potts-la-production-exodus-young-sheldon-coworkers-ubers-1236781306/": {
 "at": "2026-12-21T16:17:40+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2240601554.jpg?crop=0px%2C112px%2C5000px%2C2798px&resize=1440%2C810"
+},
+"og:https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/": {
+"at": "2026-12-24T18:46:04+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg?crop=0px%2C193px%2C3600px%2C2015px&resize=1440%2C810"
 },
 "og:https://www.hollywoodreporter.com/tv/tv-news/lamorne-morris-jon-hamm-gag-fargo-finale-scene-1236783441/": {
 "at": "2026-12-23T22:28:15+00:00",
@@ -3706,8 +3710,10 @@
 "source_type": "gnews",
 "strong": true,
 "summary": "",
-"tags": [],
-"title": "Robert Carradine’s Family Reaches Conditional Settlement in Wrongful Death Lawsuit"
+"tags": [
+"Death"
+],
+"title": "Robert Carradine’s Family Reaches Wrongful Death Lawsuit Settlement with UCLA After Actor Died While Under Psychiatric Care"
 },
 "30fee1aee088": {
 "first_seen": "2026-12-23T04:57:26+00:00",
@@ -6933,6 +6939,27 @@
 "Streaming"
 ],
 "title": "‘Nemesis’: Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts"
+},
+"7207ff771095": {
+"first_seen": "2026-12-24T18:45:52+00:00",
+"id": "7207ff771095",
+"image": "",
+"kind": "article",
+"link": "https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Lily Collins"
+],
+"published": "2026-12-24T18:45:38+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The Lily Collins-starring comedy initially faced criticism from French media outlets, but now the Netflix hit is wrapping on its own terms after six seasons with the denouement creator Darren Star envisioned \"for a long time.\"",
+"tags": [],
+"title": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”"
 },
 "72e48fa1aeef": {
 "first_seen": "2026-12-21T23:11:50+00:00",
