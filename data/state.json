@@ -73,6 +73,7 @@
 "a63e918d7f88": "2026-12-18T19:49:31+00:00",
 "a6b5cf113f38": "2026-12-23T20:03:07+00:00",
 "a9ee71069e0e": "2026-12-23T19:58:46+00:00",
+"af6420992f03": "2026-12-24T11:09:20+00:00",
 "b103f8151389": "2026-12-17T21:32:39+00:00",
 "b45c661904ac": "2026-12-18T19:49:31+00:00",
 "b7825010444f": "2026-12-18T19:49:31+00:00",
@@ -587,7 +588,7 @@
 "time": "2026-12-24T06:31:27+00:00"
 }
 ],
-"gn_cursor": 69,
+"gn_cursor": 81,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -828,10 +829,6 @@
 "tmdbperson:ethan suplee": {
 "at": "2026-12-20T08:22:32+00:00",
 "u": "https://image.tmdb.org/t/p/w300/gGSb8P9nQdDNu0JC65zyAyMUFhS.jpg"
-},
-"tmdbperson:eugene levy": {
-"at": "2026-12-17T11:06:29+00:00",
-"u": "https://image.tmdb.org/t/p/w300/epZE1ZohKhEFCdCKYFyvtJEj0I7.jpg"
 },
 "tmdbperson:franc luz": {
 "at": "2026-12-22T11:00:39+00:00",
@@ -1577,6 +1574,10 @@
 "at": "2026-12-24T00:41:59+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg"
 },
+"tmdbtv:scrubs": {
+"at": "2026-12-24T11:09:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
+},
 "tmdbtv:sealab 2021": {
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/e1WQUxuwgfwEEKPQ49wqxKf5fqA.jpg"
@@ -1596,10 +1597,6 @@
 "tmdbtv:south park": {
 "at": "2026-12-21T16:23:12+00:00",
 "u": "https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg"
-},
-"tmdbtv:speechless": {
-"at": "2026-12-17T11:06:29+00:00",
-"u": "https://image.tmdb.org/t/p/w780/yKfN1bnjsR8kBg4FedE9ShFRVm.jpg"
 },
 "tmdbtv:st. denis medical": {
 "at": "2026-12-21T16:17:40+00:00",
@@ -2463,28 +2460,6 @@
 "summary": "",
 "tags": [],
 "title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’"
-},
-"14e029625aad": {
-"first_seen": "2026-12-17T11:05:56+00:00",
-"id": "14e029625aad",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13TGJoQ2IwWWhaWmNzWGJHamZpSkhIeG94aUVLbHJJdE15X0h6amZqX2pyT1Q3cU1wSFJpdENMOWJOWW5aUUtLcmhFQy05X01HYllwOTVyaHJCbWFvU05ITVpqaDZWcEQzOWVfeHVrakJ0S0xuSnpIcmh0WQ?oc=5",
-"outlet": "People.com",
-"people": [
-"Eugene Levy"
-],
-"published": "2026-12-17T11:02:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Happy 80th Birthday, Eugene Levy! See the Emmy Winner’s Rare Photos with His Wife of 49 Years Deborah Divine"
 },
 "14f1a34bbbd8": {
 "first_seen": "2026-12-20T13:04:10+00:00",
@@ -9329,6 +9304,30 @@
 "tags": [],
 "title": "Annie Potts Speaks Out on L.A. Production Exodus, Claims Ex-‘Young Sheldon’ Colleagues Are “Driving Ubers,” Losing Insurance: “It’s Just Got to Change”"
 },
+"af6420992f03": {
+"first_seen": "2026-12-24T11:09:12+00:00",
+"id": "af6420992f03",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWTNVczdSTHRXQW5NSEtlYzdEUlJzR014NEdkSmRXRUNwY0ZtTXk1YlNKWnUzQS1hNmJMTWt2eVZRZmo1MG1wb2Y4eXgtRklnU3BEZG9mcXdXa1ZHOW5UV3BvckVOWk95Y3BZSTFLYUZYbkxaM3VXWnF4eWNfWkhLZw?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-24T10:28:57+00:00",
+"query": "site:hollywoodreporter.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Scrubs"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Upcoming"
+],
+"title": "‘Dancing With the Stars,’ ‘911’ and ‘Scrubs’ (but Not ‘Celebrity Jeopardy!’) Set Fall Debut Dates on ABC"
+},
 "b103f8151389": {
 "first_seen": "2026-12-17T21:32:05+00:00",
 "id": "b103f8151389",
@@ -11822,32 +11821,6 @@
 "Upcoming"
 ],
 "title": "Marshals Star Luke Grimes Made His TV Debut In A Soap Opera Alongside Rob Lowe"
-},
-"e789c407784f": {
-"first_seen": "2026-12-17T11:05:56+00:00",
-"id": "e789c407784f",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGFaWi1UYko4N2hCOFZFZDIzZXR3dnd5bGZEZEdDZ19NR1VUeU5EbEdMOEotbmhrZWQ1YTRCR2t5YlV2TGF2NFE1eWZiNHhNb3VwczExaWtsYWM4QkE2cDBBQXkwa3dnTndCY3lSR0pMeWExZFNTTXZDcG9zTUk3Q08xTGo0bFBtWm5OaHVjdjV6TnFmZzQ3Xzk3bU5OWFNBSHdTcmhFM0Q?oc=5",
-"outlet": "People.com",
-"people": [
-"Nina Dobrev"
-],
-"published": "2026-12-17T11:00:54+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Speechless"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Zoey Deutch Says Her St. Barts Bachelorette with Nina Dobrev Left Her ‘Speechless’: ‘Best of All Time’"
 },
 "e8026078e572": {
 "first_seen": "2026-12-23T16:56:24+00:00",
