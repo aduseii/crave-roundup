@@ -45,6 +45,7 @@
 "628d375d1881": "2026-12-23T17:18:09+00:00",
 "66c1e5ae84c2": "2026-12-18T19:49:31+00:00",
 "675f1d09d9be": "2026-12-17T23:12:55+00:00",
+"67c9b2f69374": "2026-12-24T00:41:59+00:00",
 "67d522787264": "2026-12-17T02:54:07+00:00",
 "686d4233025c": "2026-12-23T15:00:45+00:00",
 "6bd3aaccae41": "2026-12-21T23:50:22+00:00",
@@ -641,7 +642,7 @@
 "time": "2026-12-23T17:30:52+00:00"
 }
 ],
-"gn_cursor": 55,
+"gn_cursor": 73,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1670,6 +1671,10 @@
 "tmdbtv:roseanne": {
 "at": "2026-12-21T16:26:31+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hwCKVqEAoPQK91I3ewx64N1zLhS.jpg"
+},
+"tmdbtv:saturday night live": {
+"at": "2026-12-24T00:41:59+00:00",
+"u": "https://image.tmdb.org/t/p/w780/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg"
 },
 "tmdbtv:sealab 2021": {
 "at": "2026-12-21T06:58:03+00:00",
@@ -6122,6 +6127,30 @@
 "Interview"
 ],
 "title": "Candace Cameron Bure’s daughter reveals ‘super difficult’ postpartum preeclampsia diagnosis left her hospitalized"
+},
+"67c9b2f69374": {
+"first_seen": "2026-12-24T00:41:52+00:00",
+"id": "67c9b2f69374",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalJrQi1pRVI2TXJvLTBELTFYNmhuUFBYM25vZ3FEWlpDbWF2NC1ER0VwcVNEanpDZkwzN18xNHpCZ2VaVWhXYjdMTWVHNE1SV1ZfS1R0N3JQRldmdng4V1BaN0gxdDFBd3FaejZDNC10RHFMRTJncWdiSG5VZXk3eA?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [],
+"published": "2026-12-23T23:06:10+00:00",
+"query": "site:hollywoodreporter.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Saturday Night Live"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Renewal"
+],
+"title": "‘Saturday Night Live U.K.’ Gets Season 2 Renewal From Sky"
 },
 "67d522787264": {
 "first_seen": "2026-12-17T02:05:23+00:00",
