@@ -1,0 +1,40 @@
+name: Telegram ping
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/telegram-ping-1224.yml']
+permissions:
+  contents: read
+jobs:
+  ping:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Send a single Sitcom Crave Telegram test ping'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm Telegram accepted the ping for the configured chat
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAMBOT || secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN || secrets.BOT_TOKEN || secrets.TELEGRAM }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          from datetime import datetime, timezone
+          token = os.environ['TELEGRAM_BOT_TOKEN'].strip().split()[0]
+          chat = os.environ['TELEGRAM_CHAT_ID'].strip() or str(json.load(open('data/telegram.json'))['chat_id'])
+          text = '📺 Sitcom Crave • Test ping\n\nTelegram alerts are connected.\n' + datetime.now(timezone.utc).strftime('%d %b %Y · %H:%M:%S GMT')
+          payload = json.dumps(dict(chat_id=chat, text=text)).encode()
+          try:
+              req = urllib.request.Request('https://api.telegram.org/bot'+token+'/sendMessage', data=payload, headers={'Content-Type':'application/json'})
+              with urllib.request.urlopen(req,timeout=15) as response:
+                  result = json.load(response)
+          except urllib.error.HTTPError as e:
+              raise SystemExit('Telegram HTTP ' + str(e.code))
+          except Exception:
+              raise SystemExit('No confirmation')
+          if not result.get('ok') or not result.get('result',{}).get('message_id'):
+              raise SystemExit('Telegram did not confirm')
+          print('Telegram accepted one test ping')
+          PY
