@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.53
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.06
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.38
+  "fetch_seconds": 0.81
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.05
+  "fetch_seconds": 0.23
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.19
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -69,20 +69,20 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.26
+  "fetch_seconds": 0.21
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 8,
+  "count": 11,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
   "ok": true,
-  "count": 38,
+  "count": 40,
   "resolved": ""
  },
  {
@@ -110,14 +110,14 @@
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 7,
+  "count": 8,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 11,
+  "count": 12,
   "resolved": ""
  },
  {
@@ -131,7 +131,7 @@
   "type": "search",
   "name": "site:variety.com when:6h",
   "ok": true,
-  "count": 6,
+  "count": 5,
   "resolved": ""
  },
  {
