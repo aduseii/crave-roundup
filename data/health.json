@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.06
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.05
+  "fetch_seconds": 0.07
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.35
+  "fetch_seconds": 0.29
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.44
+  "fetch_seconds": 1.84
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.04
+  "fetch_seconds": 0.05
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -69,13 +69,13 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.19
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 1,
+  "count": 2,
   "resolved": ""
  },
  {
@@ -96,7 +96,7 @@
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 2,
+  "count": 3,
   "resolved": ""
  },
  {
@@ -110,14 +110,14 @@
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 3,
+  "count": 4,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 2,
+  "count": 1,
   "resolved": ""
  },
  {
@@ -131,7 +131,7 @@
   "type": "search",
   "name": "site:variety.com when:6h",
   "ok": true,
-  "count": 11,
+  "count": 9,
   "resolved": ""
  },
  {
@@ -145,7 +145,7 @@
   "type": "search",
   "name": "site:tvline.com when:6h",
   "ok": true,
-  "count": 1,
+  "count": 2,
   "resolved": ""
  }
 ]
