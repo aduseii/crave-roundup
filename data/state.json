@@ -105,16 +105,15 @@
 "c1f96683e3d8": "2026-12-23T16:11:34+00:00",
 "c3a9a42e92ea": "2026-12-23T23:22:00+00:00",
 "c49157fc210f": "2026-12-19T02:24:08+00:00",
-"c558642549c5": "2026-12-18T21:20:02+00:00",
 "c5fd3a23a7b0": "2026-12-23T21:06:17+00:00",
 "c9f49bef7c87": "2026-12-25T14:19:46+00:00",
 "ca657e8984c7": "2026-12-24T18:05:09+00:00",
 "cbe0904fd045": "2026-12-25T21:01:37+00:00",
 "ccb319cddb11": "2026-12-19T23:38:11+00:00",
 "cef6e9e97af0": "2026-12-25T01:42:55+00:00",
+"cfe8373d2c11": "2026-12-25T21:20:46+00:00",
 "d0b7e3000fe1": "2026-12-24T15:00:54+00:00",
 "d23856001d2d": "2026-12-21T17:00:38+00:00",
-"d41c15acaf7d": "2026-12-18T21:20:02+00:00",
 "d99b967b6900": "2026-12-24T15:35:53+00:00",
 "da5ecc42b02a": "2026-12-19T23:33:06+00:00",
 "db6085e3572e": "2026-12-24T14:09:18+00:00",
@@ -136,8 +135,7 @@
 "f9ee5a2fce00": "2026-12-23T17:33:42+00:00",
 "fa19511c4a85": "2026-12-23T17:00:51+00:00",
 "fe66785c8d59": "2026-12-25T00:34:32+00:00",
-"ff41a2515dc4": "2026-12-20T22:06:48+00:00",
-"fff3fb1a625b": "2026-12-18T21:20:02+00:00"
+"ff41a2515dc4": "2026-12-20T22:06:48+00:00"
 },
 "drafts": {},
 "editions": [
@@ -632,7 +630,7 @@
 "time": "2026-12-25T17:31:31+00:00"
 }
 ],
-"gn_cursor": 87,
+"gn_cursor": 99,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -965,10 +963,6 @@
 "tmdbperson:joanne campbell": {
 "at": "2026-12-20T08:23:09+00:00",
 "u": ""
-},
-"tmdbperson:joel mchale": {
-"at": "2026-12-18T21:20:02+00:00",
-"u": "https://image.tmdb.org/t/p/w300/jFtqHLCrmGSIJtwdxloO3KM98iC.jpg"
 },
 "tmdbperson:john bird": {
 "at": "2026-12-24T06:31:53+00:00",
@@ -1594,6 +1588,10 @@
 "at": "2026-12-24T06:31:52+00:00",
 "u": "https://image.tmdb.org/t/p/w500/bKErPpM3yDHuXjKaOx72THwQyLG.jpg"
 },
+"tmdbtv:the andy griffith show": {
+"at": "2026-12-25T21:20:46+00:00",
+"u": "https://image.tmdb.org/t/p/w780/szx8lk5wIv1jU3NpMBZVjjs96Fi.jpg"
+},
 "tmdbtv:the baldy man": {
 "at": "2026-12-24T06:31:52+00:00",
 "u": "https://image.tmdb.org/t/p/w780/v5jZ2zPgUabParvjvM8WtU2buFp.jpg"
@@ -1883,27 +1881,6 @@
 "summary": "Not everyone on the cast of The Andy Griffith Show was as comfortable displaying their musical talents as Griffith, especially Elinor Donahue.",
 "tags": [],
 "title": "How Andy Griffith Show Star Elinor Donahue Was Tricked Into Singing For The Sitcom"
-},
-"06016b31957b": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "06016b31957b",
-"image": "https://deadline.com/wp-content/uploads/2026/12/The-Debut.jpg",
-"kind": "article",
-"link": "https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/",
-"outlet": "Deadline",
-"people": [],
-"published": "2026-12-18T21:15:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": false,
-"summary": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Debut, A24’s musical comedy from writer-director-actor Jesse Eisenberg starring Julianne Moore and Paul Giamatti.",
-"tags": [
-"Upcoming"
-],
-"title": "‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes"
 },
 "0613459d42dc": {
 "first_seen": "2026-12-24T03:46:26+00:00",
@@ -3051,28 +3028,6 @@
 "summary": "If there’s one thing we’d happily borrow from Kristen Bell’s Nobody Wants This wardrobe, it’s her collection of cozy knits. Her character, Joanne, has inspired quite a few of our fashion wish lists, but it’s her brown-and-beige Fair Isle cardigan that we’re particularly interested in copying this...",
 "tags": [],
 "title": "Get Kristen Bell’s ‘Nobody Wants This’ Fair Isle Sweater Look"
-},
-"204ec986aecc": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "204ec986aecc",
-"image": "https://ew.com/thmb/WvkK429XhNz_xFUZjZRjedoolfM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Eric-Weinberg47-05212024-33eca57c00024d8e9cccddb85901c6e1.jpg",
-"kind": "article",
-"link": "https://ew.com/scrubs-producer-eric-weinberg-found-guilty-in-sexual-assault-trial-12358694",
-"outlet": "Entertainment Weekly",
-"people": [],
-"published": "2026-12-18T20:41:14+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Scrubs",
-"Californication"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Weinberg is a five-time Emmy nominee who also worked on “Californication” and “Politically Incorrect.”",
-"tags": [],
-"title": "“Scrubs” producer Eric Weinberg found guilty in rape and sexual assault trial"
 },
 "2063e3f0ce06": {
 "first_seen": "2026-12-21T23:11:50+00:00",
@@ -10331,30 +10286,6 @@
 ],
 "title": "Kevin James, Freddie Stroma and More on Their Netflix NASCAR Sitcom ‘The Crew’ | THR Interview"
 },
-"c558642549c5": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "c558642549c5",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2NGOWJtV0N6Z0NkbjljSVBmaWtLYUtZMWl0MEJmQ3ZXRjlPRGEtbjZDMXZPcm5rN0tGUFA3emttZm5qT1poRlA3c0VxU0YzdlROMlRFR2dHTlZ5NHJ4VkwzQlRWbWxvWkFaQ25HTlhpMXpwSU5JRE5iNEY2M05pSFdBYkNzUWs1RjNxUldSbnpVVmlYZWQ2QkFyV2lWZFhvSGotcU9UZzdBZjFkNDNZb2pfWW5EbmNu?oc=5",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-18T20:50:00+00:00",
-"query": "sitcom (dies OR \"passed away\" OR canceled OR renewed OR exits OR arrested OR revival OR reboot)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Scrubs"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Arrest"
-],
-"title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
-},
 "c59c8727aae1": {
 "first_seen": "2026-12-22T03:58:32+00:00",
 "id": "c59c8727aae1",
@@ -10628,29 +10559,6 @@
 ],
 "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’"
 },
-"c8a782d9928d": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "c8a782d9928d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR0JyWllWU1dnWDk4dEI2RTg5dGtELTVPelA0Nm1YUkJwQ0FER0xfSmxQbmE1VHRwOUNoaTVacGVzMk5iQ3NCb2tvdjBfM2NmU1Yxdm1XMHpac3d5Z1F6a2pUN3dhN0ZXc0pOYnh4S0swRFhqZUFrTWNKbTYwdnMzZ0QzYkdrLUJnbnI4aUQ4cUpvd2hRQjlLVzU5WTVFZDJnNkE?oc=5",
-"outlet": "Deadline",
-"people": [
-"Trey Parker",
-"Matt Stone"
-],
-"published": "2026-12-18T20:00:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount"
-},
 "c93909bece27": {
 "first_seen": "2026-12-20T13:12:01+00:00",
 "id": "c93909bece27",
@@ -10909,6 +10817,31 @@
 ],
 "title": "Actress Jenifer Lewis Explains Getting Duped Out of $50K by Alleged Con Man"
 },
+"cfe8373d2c11": {
+"first_seen": "2026-12-25T21:20:39+00:00",
+"id": "cfe8373d2c11",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSHhNSmIxa1ZQWUpqSmdwckNwcGEzTWY0WVlESjFmWGk5LVNkMWl4Wk12NWpvemdSOUVwX1ZrUS1tSG9ReGh6MF80Rl9SWGRRdzVsQlFkWnZVeW1NVFdXUUZWelctLVFlb3daYXZyV0FwMldubHJYMHc4TVJ1VGdqYU95cw?oc=5",
+"outlet": "TVLine",
+"people": [
+"Andy Griffith",
+"Don Knotts"
+],
+"published": "2026-12-25T21:12:00+00:00",
+"query": "site:tvline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Andy Griffith Show"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "How Don Knotts Changed The Andy Griffith Show's Entire Dynamic"
+},
 "cfffac35dafc": {
 "first_seen": "2026-12-19T17:53:32+00:00",
 "id": "cfffac35dafc",
@@ -11138,29 +11071,6 @@
 "Interview"
 ],
 "title": "Andy Richter reveals why one of his favorite ‘Elf’ scenes could have been creepy"
-},
-"d41c15acaf7d": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "d41c15acaf7d",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Frobert-maschio-attends-premiere-abc-152592436.jpg?w%3D1024",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/18/celebrity-news/scrubs-actor-robert-maschio-arrested-on-suspicion-of-domestic-violence/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-18T20:50:03+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Scrubs"
-],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "The actor is best known for playing Dr. Todd \"The Todd\" Quinlan on the medical sitcom.",
-"tags": [
-"Arrest"
-],
-"title": "‘Scrubs’ actor Robert Maschio arrested on suspicion of domestic violence"
 },
 "d4f2c15d9122": {
 "first_seen": "2026-12-22T10:57:34+00:00",
@@ -12699,33 +12609,6 @@
 "summary": "",
 "tags": [],
 "title": "Chris Henchy (Brooke Shields' spouse): News and Updates"
-},
-"fff3fb1a625b": {
-"first_seen": "2026-12-18T21:19:29+00:00",
-"id": "fff3fb1a625b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ2sxRnFwRHpZYlNJVXZTZ3NZdGJQUWUzenl6enlqWnVxdXR3MEw5MTZxLWlSdk5HaEJfLUpYQ3VPczE3VHlfc0V1STJDdFVNZDdhS1RNZmpZakZBRTR2Ynh5dk13LTEwazBNZGItWXA3MGtDM2dnbzdENENaSlB4SGZ0RGQ4dDJBbkxDS1QxZjJNc3gtQ0xTb3N2VU5DSnRpd3ZuQl9qcEV3MXhiaDROSXY2N0psRGc?oc=5",
-"outlet": "Variety",
-"people": [
-"Trey Parker",
-"Matt Stone"
-],
-"published": "2026-12-18T21:03:00+00:00",
-"query": "\"Family Guy\" OR \"Bob's Burgers\" OR \"King of the Hill\" OR \"South Park\" OR \"Futurama\" OR \"American Dad\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"South Park"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Exit"
-],
-"title": "Kendrick Lamar Exits Movie From 'South Park's Trey Parker & Matt Stone"
 }
 },
 "shown": [
