@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.22
+  "fetch_seconds": 0.16
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.24
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.52
+  "fetch_seconds": 0.38
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.19
+  "fetch_seconds": 0.17
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.11
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.24
+  "fetch_seconds": 0.26
  },
  {
   "type": "search",
@@ -89,14 +89,14 @@
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 14,
+  "count": 15,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 12,
+  "count": 11,
   "resolved": ""
  },
  {
@@ -110,14 +110,14 @@
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 14,
+  "count": 12,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 6,
+  "count": 5,
   "resolved": ""
  },
  {
@@ -138,7 +138,7 @@
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 54,
+  "count": 52,
   "resolved": ""
  },
  {
