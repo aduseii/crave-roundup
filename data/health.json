@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.12
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.2
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.35
+  "fetch_seconds": 0.26
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.1
+  "fetch_seconds": 0.04
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.03
  },
  {
   "type": "feed",
@@ -82,7 +82,7 @@
   "type": "search",
   "name": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
   "ok": true,
-  "count": 27,
+  "count": 28,
   "resolved": ""
  },
  {
@@ -96,14 +96,14 @@
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 10,
+  "count": 11,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 21,
+  "count": 20,
   "resolved": ""
  },
  {
@@ -138,7 +138,7 @@
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 9,
+  "count": 8,
   "resolved": ""
  },
  {
