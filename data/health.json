@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.14
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.17
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.27
+  "fetch_seconds": 3.65
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.04
+  "fetch_seconds": 0.08
  },
  {
   "type": "feed",
@@ -61,15 +61,15 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.04
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
   "name": "TVLine",
-  "ok": true,
-  "count": 20,
-  "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.12
+  "ok": false,
+  "count": 0,
+  "error": "FetchError: no stories in feed",
+  "fetch_seconds": 0.14
  },
  {
   "type": "search",
@@ -89,28 +89,28 @@
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 8,
+  "count": 9,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 11,
+  "count": 12,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 9,
+  "count": 8,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 8,
+  "count": 7,
   "resolved": ""
  },
  {
@@ -138,14 +138,14 @@
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 3,
+  "count": 2,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tvline.com when:6h",
   "ok": true,
-  "count": 23,
+  "count": 24,
   "resolved": ""
  }
 ]
