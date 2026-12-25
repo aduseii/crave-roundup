@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.06
+  "fetch_seconds": 0.04
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.04
+  "fetch_seconds": 0.03
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.23
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.03
+  "fetch_seconds": 0.05
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.76
  },
  {
   "type": "feed",
@@ -69,7 +69,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.19
+  "fetch_seconds": 0.15
  },
  {
   "type": "search",
@@ -89,7 +89,7 @@
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 14,
+  "count": 15,
   "resolved": ""
  },
  {
@@ -110,14 +110,14 @@
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 8,
+  "count": 9,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 20,
+  "count": 21,
   "resolved": ""
  },
  {
@@ -131,51 +131,21 @@
   "type": "search",
   "name": "site:variety.com when:6h",
   "ok": true,
-  "count": 8,
+  "count": 7,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 7,
+  "count": 11,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tvline.com when:6h",
   "ok": true,
-  "count": 32,
+  "count": 33,
   "resolved": ""
- },
- {
-  "type": "wikidata",
-  "name": "birthdays",
-  "ok": true,
-  "count": 9
- },
- {
-  "type": "wikidata",
-  "name": "deaths",
-  "ok": true,
-  "count": 6
- },
- {
-  "type": "wikidata",
-  "name": "premieres",
-  "ok": true,
-  "count": 0
- },
- {
-  "type": "wikidata",
-  "name": "finales",
-  "ok": true,
-  "count": 11
- },
- {
-  "type": "tmdb",
-  "name": "upcoming premieres",
-  "ok": true,
-  "count": 20
  }
 ]
