@@ -633,9 +633,14 @@
 "edition": "evening",
 "name": "2026-12-25-evening",
 "time": "2026-12-25T17:31:31+00:00"
+},
+{
+"edition": "morning",
+"name": "2026-12-26-morning",
+"time": "2026-12-26T06:30:46+00:00"
 }
 ],
-"gn_cursor": 103,
+"gn_cursor": 12,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -985,6 +990,10 @@
 "at": "2026-12-21T23:14:44+00:00",
 "u": "https://image.tmdb.org/t/p/w300/s2cF0TVUTPWUaGKfM2ADZQdkypc.jpg"
 },
+"tmdbperson:jon barinholtz": {
+"at": "2026-12-26T06:31:02+00:00",
+"u": "https://image.tmdb.org/t/p/w300/3n4FbBuABKLx8WDcxdPsVu3sgL1.jpg"
+},
 "tmdbperson:jon cryer": {
 "at": "2026-12-22T11:00:30+00:00",
 "u": "https://image.tmdb.org/t/p/w300/7PB7dDNHP9l5LlCCw6GP8GjaCAE.jpg"
@@ -1049,6 +1058,10 @@
 "at": "2026-12-25T23:57:46+00:00",
 "u": "https://image.tmdb.org/t/p/w300/qII1QOuKOiGUT5OxDf7c90bakYA.jpg"
 },
+"tmdbperson:leslie dwyer": {
+"at": "2026-12-26T06:31:02+00:00",
+"u": "https://image.tmdb.org/t/p/w300/paA9nZd0ca6lgLUX147ppqqqcQp.jpg"
+},
 "tmdbperson:liz smith": {
 "at": "2026-12-24T06:31:52+00:00",
 "u": "https://image.tmdb.org/t/p/w300/obQNPM2T7ZWZnOxuPsWSJpZfQan.jpg"
@@ -1084,6 +1097,10 @@
 "tmdbperson:molly shannon": {
 "at": "2026-12-21T06:57:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/5ZTbNpJtDRU4ZCH24nJvFRxaqAD.jpg"
+},
+"tmdbperson:nadia dajani": {
+"at": "2026-12-26T06:31:02+00:00",
+"u": "https://image.tmdb.org/t/p/w300/kpmBP0s5GRys5aNVjM0daShXFFa.jpg"
 },
 "tmdbperson:nate bargatze": {
 "at": "2026-12-21T23:14:47+00:00",
@@ -1241,6 +1258,10 @@
 "at": "2026-12-20T18:52:37+00:00",
 "u": "https://image.tmdb.org/t/p/w300/2L2lENLehoG1OPgxtugS9gG1bdy.jpg"
 },
+"tmdbperson:tiffany brissette": {
+"at": "2026-12-26T06:31:02+00:00",
+"u": "https://image.tmdb.org/t/p/w300/zpV8IuFfXL3lJYaFrnsNPOimT0C.jpg"
+},
 "tmdbperson:tim allen": {
 "at": "2026-12-21T01:08:10+00:00",
 "u": "https://image.tmdb.org/t/p/w300/k8XPNHBO459FaqkqqM4tfX5GMKk.jpg"
@@ -1280,6 +1301,10 @@
 "tmdbperson:zach braff": {
 "at": "2026-12-21T00:57:41+00:00",
 "u": "https://image.tmdb.org/t/p/w300/koIHwqE6hWIXuOIDHNADwSuGq6N.jpg"
+},
+"tmdbperson:zach mills": {
+"at": "2026-12-26T06:31:02+00:00",
+"u": "https://image.tmdb.org/t/p/w300/rdMYlbLiSdQdpnqqttAk0oIocaE.jpg"
 },
 "tmdbtv:30 rock": {
 "at": "2026-12-19T13:38:15+00:00",
@@ -1325,6 +1350,10 @@
 "at": "2026-12-21T16:43:16+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ArLn4fRjLqqMtyPTB22qaTK4Cxt.jpg"
 },
+"tmdbtv:bonino": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": ""
+},
 "tmdbtv:cabin pressure": {
 "at": "2026-12-24T06:31:51+00:00",
 "u": ""
@@ -1348,6 +1377,10 @@
 "tmdbtv:conrad bloom": {
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/694XsSGgX9X1unOwsVvRoch1gQw.jpg"
+},
+"tmdbtv:curry and chips": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": "https://image.tmdb.org/t/p/w780/9nTImgbjpWO7d4hMDxQh7apWGpH.jpg"
 },
 "tmdbtv:dad": {
 "at": "2026-12-21T06:58:03+00:00",
@@ -1396,6 +1429,10 @@
 "tmdbtv:fleabag": {
 "at": "2026-12-25T09:36:08+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hXdQ4MWsEOX6qg6VydKrLb3YJ4g.jpg"
+},
+"tmdbtv:for the love of ada": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": "https://image.tmdb.org/t/p/w780/jopyMRwhGpNDO9b3NVgUm7gzdjc.jpg"
 },
 "tmdbtv:frasier": {
 "at": "2026-12-19T07:48:39+00:00",
@@ -1472,6 +1509,10 @@
 "tmdbtv:kim's convenience": {
 "at": "2026-12-21T01:13:23+00:00",
 "u": "https://image.tmdb.org/t/p/w780/oh5ZkLhrrt1EmGfRZ4qqm743X6b.jpg"
+},
+"tmdbtv:kiss me kate": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": "https://image.tmdb.org/t/p/w780/3dv07a2hn8WDAliYC4o4g9R4sQw.jpg"
 },
 "tmdbtv:letterkenny": {
 "at": "2026-12-25T07:07:55+00:00",
@@ -1573,6 +1614,10 @@
 "at": "2026-12-21T16:23:12+00:00",
 "u": "https://image.tmdb.org/t/p/w780/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg"
 },
+"tmdbtv:spy": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": "https://image.tmdb.org/t/p/w780/uyezzUlDHeVPYK68Ut2TYQK7ZwW.jpg"
+},
 "tmdbtv:st. denis medical": {
 "at": "2026-12-21T16:17:40+00:00",
 "u": "https://image.tmdb.org/t/p/w780/u698B6dIpdoPz1CXmESuELHS9wr.jpg"
@@ -1580,6 +1625,10 @@
 "tmdbtv:still open all hours": {
 "at": "2026-12-23T06:30:35+00:00",
 "u": "https://image.tmdb.org/t/p/w780/iZkDyhoFf98cXAbX7RkVIDUfOml.jpg"
+},
+"tmdbtv:suddenly susan": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": "https://image.tmdb.org/t/p/w780/4EQAi7r9iTo84WzyS351ssPxAAX.jpg"
 },
 "tmdbtv:talia in the kitchen": {
 "at": "2026-12-23T06:30:35+00:00",
@@ -1640,6 +1689,10 @@
 "tmdbtv:the michael richards show": {
 "at": "2026-12-19T07:48:47+00:00",
 "u": "https://image.tmdb.org/t/p/w780/4GDfsTrzVRVQ3dqGvcDcXPpUXiC.jpg"
+},
+"tmdbtv:the royal bodyguard": {
+"at": "2026-12-26T06:31:01+00:00",
+"u": "https://image.tmdb.org/t/p/w500/l4y32vsPTdIZjukjALnOP1kc0pq.jpg"
 },
 "tmdbtv:the royle family": {
 "at": "2026-12-25T07:07:55+00:00",
@@ -12784,1968 +12837,6 @@
 }
 },
 "shown": [
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"3436f5b0c526",
-"ecb455728dde"
-],
-"people": [
-"Candace Cameron Bure"
-],
-"shows": [
-"Full House",
-"Fuller House"
-],
-"tags": [
-"Interview"
-],
-"tokens": [
-"bure",
-"cameron",
-"candace",
-"close",
-"full",
-"fuller",
-"gets",
-"house",
-"olsen",
-"residual",
-"she",
-"skipp",
-"stay",
-"still",
-"substanti",
-"surpris",
-"them",
-"twin",
-"wasn"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"7fb4a5b9cb34"
-],
-"people": [
-"Ashton Kutcher",
-"Mila Kunis"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"ashton",
-"before",
-"else",
-"kuni",
-"kutcher",
-"mila",
-"mind",
-"romance",
-"someone"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"eed927d4e2cb",
-"86b88f1e6046",
-"e04d707542a6"
-],
-"people": [],
-"shows": [
-"South Park"
-],
-"tags": [],
-"tokens": [
-"america",
-"auto",
-"clean",
-"come",
-"drop",
-"finale",
-"grand",
-"kenny",
-"park",
-"south",
-"theft"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"0d74c531e578",
-"2e0da5c77c42"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"adult",
-"among",
-"animation",
-"ash",
-"cast",
-"comedy",
-"dirt",
-"high",
-"lauren",
-"mae",
-"martin",
-"school",
-"shozer"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"3cd0c3bc9f9d",
-"c0da94428fba",
-"bac6e38c51c1",
-"97c246ede801",
-"b8f3db2f806d",
-"59a1d987b875",
-"dec8d4af704a"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Cancel/End",
-"Interview"
-],
-"tokens": [
-"comedy",
-"fate",
-"ferrell",
-"hawk",
-"netflix",
-"reveal"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"d354e9dbb49f",
-"2d273da20056"
-],
-"people": [],
-"shows": [
-"South Park"
-],
-"tags": [],
-"tokens": [
-"america",
-"bottom",
-"cartman",
-"finale",
-"get",
-"gta",
-"inspir",
-"kyle",
-"outag",
-"park",
-"power",
-"south",
-"stan"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"8b04ab8489aa",
-"6b92befb674c",
-"4dfeae109109"
-],
-"people": [],
-"shows": [
-"South Park"
-],
-"tags": [],
-"tokens": [
-"but",
-"celebrat",
-"center",
-"data",
-"finale",
-"gta",
-"kenny",
-"outag",
-"park",
-"south",
-"stand",
-"way",
-"zombie"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"f7e57bc1daa1"
-],
-"people": [
-"Charlie Sheen"
-],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"brought",
-"charlie",
-"cops",
-"door",
-"emilio",
-"estevez",
-"explosive",
-"fight",
-"kill",
-"reve",
-"sheen",
-"you"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"f331e9afb9d8",
-"7d0a0876ade5",
-"0001f9daacd9"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Renewal"
-],
-"tokens": [
-"decid",
-"fate",
-"ferrell",
-"netflix",
-"officially",
-"renew"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"b5e704874ac2",
-"6b6903792038"
-],
-"people": [],
-"shows": [
-"SNL"
-],
-"tags": [],
-"tokens": [
-"brassel",
-"career",
-"comedian",
-"gilli",
-"grace",
-"impact",
-"monologue",
-"predict",
-"rips",
-"scand",
-"shane",
-"snl"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"bd163a87179a"
-],
-"people": [
-"Charlie Sheen"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"during",
-"family",
-"fight",
-"holiday",
-"joke",
-"sami",
-"scream",
-"sheen"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"b527ffa4c34b"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"carson",
-"comedy",
-"holiday",
-"jerry",
-"maguire",
-"meet",
-"movie",
-"netflix",
-"scor",
-"sofia"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"3e5abcbb57b1",
-"360e73d7ef37"
-],
-"people": [
-"Jon Cryer"
-],
-"shows": [
-"Two and a Half Men"
-],
-"tags": [],
-"tokens": [
-"cbs",
-"half",
-"later",
-"men",
-"officially",
-"return",
-"year"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"aded7ef63c92"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Interview",
-"Upcoming"
-],
-"tokens": [
-"adds",
-"baptiste",
-"ben",
-"date",
-"dropout",
-"guest",
-"howell",
-"important",
-"kirby",
-"people",
-"release",
-"reveal",
-"schwartz",
-"very"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"c2800e6736af"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"80s",
-"alan",
-"carr",
-"chang",
-"could",
-"end",
-"ends",
-"four",
-"suggest"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"849ecf491587",
-"7d8ca748c4ad",
-"15a79b7d4e5a",
-"e30c14b89665",
-"a6a7c2d4b5c9"
-],
-"people": [
-"Ashton Kutcher",
-"Mila Kunis"
-],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"admit",
-"ashton",
-"fell",
-"friend",
-"kuni",
-"kutcher",
-"mila",
-"set",
-"she",
-"smok",
-"trying",
-"while"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"7c327c07d5dc"
-],
-"people": [
-"Sofia Vergara"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"dropp",
-"glamorou",
-"gown",
-"hometown",
-"jaw",
-"make",
-"return",
-"sheer",
-"sofia",
-"vergara"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"17efb2ba6dec"
-],
-"people": [],
-"shows": [
-"SNL"
-],
-"tags": [],
-"tokens": [
-"1985",
-"gwyneth",
-"hit",
-"later",
-"oscar",
-"paltrow",
-"reimagin",
-"snl",
-"sung",
-"winner",
-"year"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"3ba7fda4fe56"
-],
-"people": [
-"Jennifer Aniston"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"aniston",
-"black",
-"collagen",
-"friday",
-"jennifer",
-"off"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"e7380c44d537"
-],
-"people": [
-"Ashton Kutcher",
-"Mila Kunis"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"ashton",
-"best",
-"friend",
-"hollywood",
-"kuni",
-"kutcher",
-"mila",
-"set",
-"tried"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"4a9a8ad7a503",
-"8209959e2bb7",
-"bf2fdd0a4ed7",
-"5d76eed858a3"
-],
-"people": [],
-"shows": [
-"Full House"
-],
-"tags": [],
-"tokens": [
-"advice",
-"advis",
-"aunt",
-"becky",
-"fans",
-"follow",
-"full",
-"house",
-"lori",
-"loss",
-"loughlin",
-"not",
-"post",
-"thanksgiv",
-"weight"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"6b077935a808"
-],
-"people": [
-"Jennifer Aniston"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"aniston",
-"both",
-"confidence",
-"free",
-"give",
-"jennifer",
-"light",
-"makeup",
-"mask",
-"mine",
-"red",
-"therapy",
-"use"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"a578561cbb33"
-],
-"people": [],
-"shows": [
-"South Park"
-],
-"tags": [
-"Renewal"
-],
-"tokens": [
-"know",
-"park",
-"renew",
-"schedule",
-"south",
-"statu",
-"there"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"d8001567591b"
-],
-"people": [
-"Jennifer Aniston"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"aging",
-"aniston",
-"cream",
-"face",
-"favorite",
-"help",
-"jennifer",
-"moisturizer",
-"per",
-"reverse",
-"rich",
-"shopper",
-"skin",
-"ultra"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"d6399461711b"
-],
-"people": [],
-"shows": [
-"SNL"
-],
-"tags": [
-"Interview"
-],
-"tokens": [
-"chri",
-"comedian",
-"confidence",
-"eddie",
-"host",
-"match",
-"murphy",
-"only",
-"rock",
-"snl",
-"time"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"0f7147011c95"
-],
-"people": [
-"Hilary Duff"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"disappear",
-"duff",
-"fine",
-"hilary",
-"line",
-"make",
-"never",
-"pore",
-"practically",
-"settl",
-"skin",
-"tint"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"f97095fd1536"
-],
-"people": [
-"Will Smith"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"alway",
-"berg",
-"bowl",
-"funny",
-"hancock",
-"him",
-"incredibly",
-"love",
-"mosquito",
-"peter",
-"script",
-"sent",
-"smith",
-"truth",
-"war"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"3913fbb0c2f2"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Revival"
-],
-"tokens": [
-"animat",
-"comedy",
-"dethron",
-"hit",
-"old",
-"paramount",
-"sheridan",
-"spinoff",
-"taylor",
-"year",
-"yellowstone"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"36400fa12ae2",
-"67b1a908144e"
-],
-"people": [
-"Ashton Kutcher"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"actor",
-"anthropic",
-"ashton",
-"carpinteria",
-"comeback",
-"flood",
-"kutcher",
-"mansion",
-"near",
-"ravag",
-"windfall"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"3605fa29688b"
-],
-"people": [
-"Will Smith"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"berg",
-"bowl",
-"hancock",
-"mosquito",
-"peter",
-"smith",
-"war"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"481c8c9abb58"
-],
-"people": [
-"Janelle James"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"bobby",
-"cameo",
-"celebrity",
-"gta",
-"jame",
-"janelle",
-"moynihan"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"88e70435c3c8"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"ryan",
-"schwartz"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"59400c0a3bae",
-"7bfc1c690c7c"
-],
-"people": [
-"Ashton Kutcher",
-"Mila Kunis"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"ashton",
-"favorite",
-"kiss",
-"kuni",
-"kutcher",
-"mila",
-"same",
-"women"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"302da0ae6950"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Cancel/End"
-],
-"tokens": [
-"cancel",
-"comedy",
-"expensive",
-"netflix",
-"quietly"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"db4f9575c8ff"
-],
-"people": [
-"Tim Allen"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"allen",
-"animator",
-"but",
-"buzz",
-"coming",
-"hate",
-"him",
-"improvis",
-"lightyear",
-"love",
-"see",
-"story",
-"tim",
-"toy"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"157556cb93f0"
-],
-"people": [],
-"shows": [
-"M*A*S*H"
-],
-"tags": [
-"Interview"
-],
-"tokens": [
-"acting",
-"farr",
-"jamie",
-"legacy",
-"reflect",
-"skill"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"fdbd5f5a3dec"
-],
-"people": [
-"Steve Carell"
-],
-"shows": [
-"The Office"
-],
-"tags": [],
-"tokens": [
-"carell",
-"during",
-"film",
-"find",
-"office",
-"online",
-"shopp",
-"steve",
-"surpris"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"6c6401d61fd5"
-],
-"people": [
-"Tatyana Ali"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"ali",
-"danc",
-"learn",
-"let",
-"scor",
-"tatyana"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"62190d797c74"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Death"
-],
-"tokens": [
-"andy",
-"dies",
-"duran",
-"guitarist",
-"taylor"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"0cb2d6c93c42"
-],
-"people": [
-"Tracee Ellis Ross"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"best",
-"elli",
-"photo",
-"ross",
-"shoe",
-"through",
-"tracee",
-"year"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"fae6dcf09283"
-],
-"people": [
-"Ashton Kutcher",
-"Mila Kunis"
-],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"ashton",
-"best",
-"bizarre",
-"fall",
-"friend",
-"husband",
-"kuni",
-"kutcher",
-"love",
-"mila",
-"recall",
-"set",
-"stupidity",
-"trying",
-"while"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"893c56952856",
-"b83863c5464b"
-],
-"people": [
-"Bowen Yang"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"antisemitism",
-"bowen",
-"hollywood",
-"mark",
-"rise",
-"ruffalo",
-"yang"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"23085c6192d8",
-"344f9f864eaa"
-],
-"people": [
-"Candace Cameron Bure"
-],
-"shows": [
-"Full House"
-],
-"tags": [
-"Interview"
-],
-"tokens": [
-"bure",
-"cameron",
-"candace",
-"cent",
-"check",
-"claim",
-"jodie",
-"payment",
-"residu",
-"respond",
-"substanti",
-"sweetin"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"6735fdd766a1"
-],
-"people": [],
-"shows": [
-"SNL"
-],
-"tags": [],
-"tokens": [
-"behind",
-"group",
-"imeu",
-"israel",
-"snl",
-"support",
-"target"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"b1a303cfe374"
-],
-"people": [
-"Will Smith"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"appearance",
-"costar",
-"dwts",
-"former",
-"losing",
-"smith",
-"surprise"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"6a59bcf0765c"
-],
-"people": [
-"Kel Mitchell"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"age",
-"box",
-"different",
-"doing",
-"fame",
-"find",
-"grateful",
-"kel",
-"like",
-"mitchell",
-"not",
-"thing",
-"young"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"0da93ec4b6b5"
-],
-"people": [
-"John Stamos"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"during",
-"fly",
-"john",
-"macy",
-"might",
-"off",
-"parade",
-"stamo",
-"thanksgiv",
-"toupee",
-"windy",
-"worri"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"a33f93df15ee"
-],
-"people": [
-"Jennifer Aniston"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"aniston",
-"curti",
-"girlfriend",
-"jennifer",
-"jim",
-"message",
-"punny",
-"shar",
-"sweet",
-"unexpectedly"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"aeb3b3b00f49"
-],
-"people": [
-"John Stamos"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"day",
-"fear",
-"fly",
-"john",
-"macy",
-"major",
-"off",
-"parade",
-"stamo",
-"storm",
-"thanksgiv",
-"threaten",
-"toupee"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"38304209e2e9"
-],
-"people": [
-"Tatyana Ali"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"ali",
-"controversi",
-"dwts",
-"fans",
-"finale",
-"host",
-"hough",
-"julianne",
-"propose",
-"tatyana"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"f9cf7b8aefc4",
-"7f2a864f6ecf"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"200",
-"2005",
-"action",
-"alway",
-"friend",
-"later",
-"live",
-"longest",
-"philadelphia",
-"pilot",
-"runn",
-"season",
-"shot",
-"sitcom",
-"sunny",
-"three",
-"under",
-"year"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"cac7e6bec666"
-],
-"people": [
-"Candace Cameron Bure"
-],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"agent",
-"bure",
-"cameron",
-"candace",
-"check",
-"full",
-"gets",
-"house",
-"jodie",
-"residual",
-"she",
-"still",
-"sweetin",
-"tell"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"de914ea820da"
-],
-"people": [
-"Kristen Wiig"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"825k",
-"earlier",
-"home",
-"kristen",
-"loss",
-"pasadena",
-"purchas",
-"sell",
-"she",
-"wiig",
-"year"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"00d6b3b031cb"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Revival"
-],
-"tokens": [
-"accident",
-"cast",
-"follow",
-"gordon",
-"popular",
-"previou",
-"ramsay",
-"reviv",
-"tragic"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"dc8b49f23780"
-],
-"people": [
-"Larry David"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"david",
-"except",
-"golf",
-"head",
-"larry",
-"not",
-"swing",
-"turn",
-"twitter"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"38b89793b4d8"
-],
-"people": [
-"Sofia Vergara"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"bronze",
-"colombia",
-"foot",
-"match",
-"outfit",
-"sofia",
-"statue",
-"tall",
-"vergara",
-"visit",
-"wear"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"b0342ae7f69d"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"bbc",
-"emotion",
-"gets",
-"hail",
-"jewel",
-"like",
-"masterpiece",
-"perfectly",
-"rated",
-"sitcom",
-"update"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"4b9e7c7b729c",
-"bb96e402752a"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Trailer"
-],
-"tokens": [
-"cha",
-"cover",
-"earth",
-"fallon",
-"fire",
-"jimmy",
-"justin",
-"medley",
-"peek",
-"slide",
-"sneak",
-"timberlake",
-"tonight",
-"wind"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"a29679472d40"
-],
-"people": [
-"Tatyana Ali"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"ali",
-"bomb",
-"dwts",
-"finale",
-"jan",
-"laugh",
-"live",
-"off",
-"partner",
-"ravnik",
-"shock",
-"tatyana",
-"wasn"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"a61ab65c7a4d"
-],
-"people": [],
-"shows": [
-"SNL"
-],
-"tags": [],
-"tokens": [
-"adaptation",
-"france",
-"life",
-"short",
-"snl",
-"strange"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"16f51b685dbe"
-],
-"people": [
-"Amy Poehler"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"amy",
-"archaeologist",
-"being",
-"far",
-"glamorou",
-"nail",
-"poehler",
-"reality"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"13e27d4be902"
-],
-"people": [
-"Danny DeVito"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"before",
-"bone",
-"danny",
-"devito",
-"fame",
-"him",
-"hollywood",
-"job",
-"might",
-"surpris",
-"surprise",
-"work",
-"you"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"8dbd56d0cd4e",
-"062272371f77"
-],
-"people": [
-"Kristen Bell"
-],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"abus",
-"amid",
-"battle",
-"bell",
-"claim",
-"dax",
-"depression",
-"kristen",
-"offensive",
-"reveal",
-"shepard",
-"wife"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"9782fd0179ea",
-"af77e2d75941"
-],
-"people": [],
-"shows": [
-"Ghosts"
-],
-"tags": [
-"Upcoming"
-],
-"tokens": [
-"adefope",
-"debut",
-"end",
-"gags",
-"ghost",
-"laugh",
-"lolly",
-"make",
-"people",
-"sometim",
-"think",
-"west",
-"you"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"ced5fe24c3ad"
-],
-"people": [
-"Matt LeBlanc"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"gig",
-"gordon",
-"host",
-"land",
-"leblanc",
-"long",
-"matt",
-"once",
-"ramsay",
-"reviv",
-"runn",
-"surpris"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"64c174d18dca"
-],
-"people": [],
-"shows": [
-"The Tonight Show"
-],
-"tags": [],
-"tokens": [
-"amanda",
-"festive",
-"floral",
-"seyfri",
-"tonight"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"2d8ffb451b67",
-"5d2a90e499f6"
-],
-"people": [
-"Jenna Ortega"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"cine",
-"defiende",
-"deja",
-"espana",
-"fracaso",
-"jenna",
-"norteamericana",
-"ortega",
-"pelicula",
-"pero",
-"sala",
-"sin",
-"sony",
-"taquilla",
-"tras"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"59f6ddf328b4"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Trailer",
-"Upcoming"
-],
-"tokens": [
-"christma",
-"confus",
-"date",
-"horror",
-"movie",
-"release",
-"sets",
-"sheridan",
-"taylor",
-"trailer"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"e7c77f415758"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Trailer"
-],
-"tokens": [
-"action",
-"alba",
-"comparison",
-"cruise",
-"everyone",
-"jessica",
-"making",
-"mark",
-"movie",
-"tom",
-"trailer"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"681c2b509bba"
-],
-"people": [
-"Leanne Morgan"
-],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"glp",
-"leanne",
-"loss",
-"medication",
-"morgan",
-"reveal",
-"she",
-"struggl",
-"thankful",
-"turn",
-"weight",
-"year"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"79b43cb3d620"
-],
-"people": [],
-"shows": [
-"Abbott Elementary"
-],
-"tags": [],
-"tokens": [
-"6abc",
-"abbott",
-"appear",
-"davi",
-"day",
-"dunkin",
-"elementary",
-"parade",
-"stanford",
-"thanksgiv",
-"william"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"b0113da254b9"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"1980",
-"alan",
-"carr",
-"end",
-"near",
-"popular",
-"sitcom",
-"suggest"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"22adfc5e8c57"
-],
-"people": [
-"Charlie Sheen"
-],
-"shows": [
-"Two and a Half Men"
-],
-"tags": [],
-"tokens": [
-"charlie",
-"half",
-"men",
-"potenti",
-"replacement",
-"sheen"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"44fa1ae6c1c2"
-],
-"people": [
-"Candace Cameron Bure"
-],
-"shows": [],
-"tags": [],
-"tokens": [
-"bure",
-"cameron",
-"candace",
-"stunn",
-"style",
-"transformation"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"41df22ac55d6"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Trailer"
-],
-"tokens": [
-"bit",
-"drama",
-"feel",
-"jonbenet",
-"netflix",
-"ramsey",
-"trailer",
-"uneasy",
-"watch"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"ba56f60a31f5"
-],
-"people": [],
-"shows": [
-"Frasier"
-],
-"tags": [],
-"tokens": [
-"candid",
-"confession",
-"fat",
-"frasier",
-"jane",
-"leev",
-"make",
-"suit",
-"wear"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"73aa6e5e586e"
-],
-"people": [],
-"shows": [],
-"tags": [
-"Interview"
-],
-"tokens": [
-"but",
-"holdout",
-"house",
-"hugh",
-"important",
-"know",
-"laurie"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"2c6359486ba4"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"amandaland",
-"bafta",
-"british",
-"comedy",
-"head",
-"netflix",
-"winn"
-]
-},
-{
-"at": "2026-11-26T06:30:13+00:00",
-"edition": "2026-11-26-morning",
-"ids": [
-"ba36a201ee3b"
-],
-"people": [],
-"shows": [],
-"tags": [],
-"tokens": [
-"crown",
-"danc",
-"finale",
-"showstopp",
-"winner",
-"won"
-]
-},
 {
 "at": "2026-11-26T17:30:13+00:00",
 "edition": "2026-11-26-evening",
@@ -141463,6 +139554,567 @@
 "real",
 "viral",
 "wale"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"f48b9bc5e036",
+"8f13b78f9f65"
+],
+"people": [
+"Lena Dunham"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"christma",
+"daughter",
+"dunham",
+"during",
+"glimpse",
+"lena",
+"month",
+"old",
+"rare",
+"shar"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"224aa8b961ee",
+"b08901dcf4e3"
+],
+"people": [
+"Amy Poehler",
+"Aubrey Plaza",
+"Rachel Dratch"
+],
+"shows": [
+"Parks and Rec"
+],
+"tags": [],
+"tokens": [
+"amy",
+"aubrey",
+"christma",
+"costar",
+"day",
+"game",
+"knick",
+"park",
+"plaza",
+"poehler",
+"rec",
+"reunite"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"9a579855fcb5"
+],
+"people": [],
+"shows": [
+"The Bear"
+],
+"tags": [],
+"tokens": [
+"bear",
+"chao",
+"character",
+"clear",
+"curti",
+"holiday",
+"inspir",
+"jamie",
+"lee",
+"message",
+"shar",
+"stay",
+"troubl",
+"try"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"1d7351384b28",
+"a7375b41b67c"
+],
+"people": [
+"Amy Poehler"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"amy",
+"ben",
+"celebriti",
+"christma",
+"game",
+"knick",
+"meg",
+"poehler",
+"ryan",
+"spirit",
+"stiller"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"77dd739a497a"
+],
+"people": [
+"Aubrey Plaza",
+"Hilary Swank"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"2026",
+"all",
+"babi",
+"born",
+"celebrity",
+"kids",
+"welcom",
+"year"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"6b141c795015",
+"cfe8373d2c11"
+],
+"people": [
+"Andy Griffith",
+"Don Knotts"
+],
+"shows": [
+"The Andy Griffith Show"
+],
+"tags": [],
+"tokens": [
+"andy",
+"chang",
+"don",
+"dynamic",
+"entire",
+"griffith",
+"knott"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"1d8d08c680a8",
+"9a48cc6fa54b"
+],
+"people": [
+"Nick Frost"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"body",
+"delivery",
+"double",
+"find",
+"frost",
+"hagrid",
+"harry",
+"nick",
+"potter",
+"reimagin",
+"right",
+"wizard",
+"you"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"cbe0904fd045",
+"2f740fcbb746"
+],
+"people": [],
+"shows": [
+"California Dreams"
+],
+"tags": [
+"Interview"
+],
+"tokens": [
+"california",
+"cast",
+"dream",
+"egos",
+"entire",
+"massive",
+"they",
+"through",
+"work"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"98df51400294",
+"eea818932880"
+],
+"people": [
+"Craig T. Nelson"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"90s",
+"craig",
+"fans",
+"jaws",
+"miniseri",
+"must",
+"nelson",
+"sci",
+"thriller",
+"watch"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"afd0e2d0f885",
+"50e516d105fd",
+"7925388a0b7d"
+],
+"people": [
+"Jamie Foxx"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"baby",
+"christma",
+"detail",
+"family",
+"foxx",
+"jamie",
+"top",
+"welcom"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"e73233dca4f2",
+"8c5929ee53ab"
+],
+"people": [
+"Andy Griffith",
+"Ron Howard"
+],
+"shows": [
+"The Andy Griffith Show"
+],
+"tags": [],
+"tokens": [
+"andy",
+"appear",
+"episod",
+"father",
+"griffith",
+"howard",
+"ron",
+"sever"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"504e7fee0185",
+"105af6e4ccd2"
+],
+"people": [
+"Ernest Borgnine"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"borgnine",
+"cartoon",
+"ernest",
+"kids",
+"offbeat",
+"recogniz"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"6bc99b2232bb",
+"61238f02e806",
+"a728e015a8bf"
+],
+"people": [
+"Jenifer Lewis"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"50k",
+"con",
+"jenifer",
+"lewi",
+"man",
+"recall",
+"swindl"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"bd12ff2332f1"
+],
+"people": [
+"Bruno Gouery"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"emily",
+"finale",
+"having",
+"only",
+"pari",
+"spoiler",
+"wedd",
+"weigh"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"2c4eac76b46d"
+],
+"people": [
+"Elisa Donovan"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"clueles",
+"donovan",
+"elisa",
+"exclusive",
+"not",
+"reveal",
+"she",
+"still",
+"wardrobe",
+"wear",
+"whether"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"46f08383bfcd"
+],
+"people": [
+"Ellen DeGeneres",
+"Portia de Rossi"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"celebration",
+"christma",
+"cozy",
+"degener",
+"ellen",
+"lovely",
+"photo",
+"portia",
+"rossi"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"bd96be849146"
+],
+"people": [
+"Lena Dunham"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"christma",
+"dunham",
+"lena",
+"mom",
+"photo",
+"shar",
+"sweet"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"8730878b5160"
+],
+"people": [
+"Rebel Wilson"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"agruma",
+"celebrate",
+"christma",
+"daughter",
+"match",
+"month",
+"old",
+"pajama",
+"ramona",
+"rebel",
+"rose",
+"wife",
+"wilson"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"81ce3d8039a3"
+],
+"people": [
+"Kaley Cuoco"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"baby",
+"christma",
+"cuoco",
+"feel",
+"isn",
+"joke",
+"kaley",
+"magic",
+"old",
+"philomena",
+"week",
+"yet"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"9507297c1666"
+],
+"people": [
+"Nico Tortorella"
+],
+"shows": [],
+"tags": [
+"Pregnancy"
+],
+"tokens": [
+"baby",
+"bethany",
+"family",
+"five",
+"meyer",
+"nico",
+"now",
+"officially",
+"tortorella",
+"welcome",
+"wife"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"ac3f66d2517a"
+],
+"people": [
+"Sarah Jessica Parker"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"broderick",
+"christma",
+"jessica",
+"kids",
+"matthew",
+"morn",
+"parker",
+"rare",
+"sarah",
+"selfie",
+"share",
+"together"
+]
+},
+{
+"at": "2026-12-26T06:30:46+00:00",
+"edition": "2026-12-26-morning",
+"ids": [
+"6b70d8d16f4f"
+],
+"people": [
+"Rob Lowe"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"bigfoot",
+"crotch",
+"dress",
+"exclusive",
+"gett",
+"kick",
+"kids",
+"lowe",
+"recall",
+"rob",
+"scare",
+"son"
 ]
 }
 ]
