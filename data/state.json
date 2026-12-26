@@ -52,6 +52,7 @@
 "50b11464ebf8": "2026-12-25T14:19:46+00:00",
 "56d8ed5c503c": "2026-12-23T18:42:42+00:00",
 "57834a263912": "2026-12-26T15:14:41+00:00",
+"5b9c8bee7738": "2026-12-26T23:20:12+00:00",
 "5c881bfc20e7": "2026-12-24T17:06:33+00:00",
 "5e3377fd875a": "2026-12-21T06:57:54+00:00",
 "5f22c6ba6389": "2026-12-24T18:00:51+00:00",
@@ -659,7 +660,7 @@
 "time": "2026-12-26T17:31:15+00:00"
 }
 ],
-"gn_cursor": 97,
+"gn_cursor": 0,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1296,6 +1297,10 @@
 "tmdbtv:3rd rock from the sun": {
 "at": "2026-12-21T16:37:15+00:00",
 "u": "https://image.tmdb.org/t/p/w780/adsc78pBssCRr3iTgzxgdCPI1v2.jpg"
+},
+"tmdbtv:abbott elementary": {
+"at": "2026-12-26T23:20:12+00:00",
+"u": "https://image.tmdb.org/t/p/w780/s3owzvmihtDrunVxB2DyGjn9iJt.jpg"
 },
 "tmdbtv:absolutely fabulous": {
 "at": "2026-12-20T22:04:14+00:00",
@@ -2716,6 +2721,29 @@
 "summary": "",
 "tags": [],
 "title": "How Colin Hanks Made a John Candy Documentary Without the Usual Celebrity Scandal"
+},
+"16024ecf3483": {
+"first_seen": "2026-12-26T23:20:05+00:00",
+"id": "16024ecf3483",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgrateful-candace-cameron-bure-celebrates-153106504.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/26/parents/candace-cameron-bure-celebrates-first-christmas-as-a-grandma/",
+"outlet": "Page Six",
+"people": [
+"Candace Cameron Bure"
+],
+"published": "2026-12-26T23:19:19+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Full House"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The \"Full House\" star became a two-time grandma this year.",
+"tags": [],
+"title": "‘Grateful’ Candace Cameron Bure celebrates first Christmas as a grandma with sweet family photo"
 },
 "179297486513": {
 "first_seen": "2026-12-19T23:32:35+00:00",
@@ -5602,6 +5630,32 @@
 "summary": "",
 "tags": [],
 "title": "Joe Manganiello makes new bombshell claims about trying for kids with Sofía Vergara, failed marriage"
+},
+"5b9c8bee7738": {
+"first_seen": "2026-12-26T23:20:05+00:00",
+"id": "5b9c8bee7738",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZzdlRTJHNUZyX3dDUFBLbU9ySGpHVTJUMHBnTFpUUFpwMUZCdjF5bk90b3BOOW1WajdLS1N4WmROOUV6T1VNbHJ1MUVCMFdDNWU5c1RQUVlSMXUxV2RES3dtR1NlUVBKREtMaWNwQjVSLUZVTEJLd3dmVVR6MlQ1blRMREdXaWFjVUl2b3FuSkp3UVNhUVRjS2dzbjN4aldqbWp4cURIMHBCQQ?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Janelle James"
+],
+"published": "2026-12-26T23:18:08+00:00",
+"query": "site:usmagazine.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Abbott Elementary"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘Abbott Elementary’ Janelle James Reveals the ‘Isolating’ Part of Fame: ‘It’s Altered My Movements’"
 },
 "5c6003688fe6": {
 "first_seen": "2026-12-22T17:51:38+00:00",
