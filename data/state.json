@@ -642,7 +642,7 @@
 "time": "2026-12-26T06:30:46+00:00"
 }
 ],
-"gn_cursor": 27,
+"gn_cursor": 57,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1451,10 +1451,6 @@
 "tmdbtv:letterkenny": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/wdHK7RZNIGfskbGCIusSKN3vto6.jpg"
-},
-"tmdbtv:m*a*s*h": {
-"at": "2026-12-19T13:48:28+00:00",
-"u": "https://image.tmdb.org/t/p/w780/8nkOWsMtWZvp7IGuYdVbJeoWzQx.jpg"
 },
 "tmdbtv:married... with children": {
 "at": "2026-12-20T21:12:19+00:00",
@@ -3526,6 +3522,27 @@
 "tags": [],
 "title": "Why Avery From Frisco King Looks So Familiar"
 },
+"2b8f5af5609f": {
+"first_seen": "2026-12-26T13:57:38+00:00",
+"id": "2b8f5af5609f",
+"image": "https://www.tvline.com/img/gallery/saved-by-the-bell-wouldnt-exist-without-this-canceled-disney-channel-show/l-intro-1797887144.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2353323/saved-by-the-bell-canceled-disney-channel-show-good-morning-miss-bliss/",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-26T13:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": false,
+"summary": "Saved by the Bell was a staple of the '90s, but the legendary sitcom actually has another show to thank for why it even exists in the first place.",
+"tags": [
+"Cancel/End"
+],
+"title": "Saved By The Bell Wouldn't Exist Without This Canceled Disney Channel Show"
+},
 "2c4eac76b46d": {
 "first_seen": "2026-12-26T01:06:21+00:00",
 "id": "2c4eac76b46d",
@@ -4116,28 +4133,6 @@
 "summary": "",
 "tags": [],
 "title": "The Surprising Connection Between ‘I Love Lucy’ and the Taylor Sheridan Universe"
-},
-"3b0e2227f312": {
-"first_seen": "2026-12-19T13:47:57+00:00",
-"id": "3b0e2227f312",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2pZdTVqZjdIX2dUVUY2YnBBaThRWXRzMkRaNDV4Nmc0NGFobGpJci1TZ0dMRXB0M19RYXZPVTBkTDJ6VE9hRFljWERqNEhfelJqaE5femxaRU1nS2xVNnlTR2dmbEp6b2lOc0hvNFM1cmhIMm5NNDdoemY1RDRSbkE3WTJBcy1QT0xvSzFKb3Utdw?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-19T08:00:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "What To Watch Saturday: Timothée Chalamet Hosts SNL, New Hallmark Movie, And More"
 },
 "3b38372d0998": {
 "first_seen": "2026-12-24T20:49:33+00:00",
@@ -7544,31 +7539,6 @@
 "Interview"
 ],
 "title": "Henry Winkler reveals name of friend group with Ron Howard and John Ritter"
-},
-"86a79521b3d8": {
-"first_seen": "2026-12-19T13:55:37+00:00",
-"id": "86a79521b3d8",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOemlrVVI3WDdIcXIzdlNPQU1md0lTWl9IbGtXTGZyM1lmczk5a2VzOXkxVElUX2VCYUdWVndyNzdkeW1nNF9VVlNJdG12c1liVVFaSFZUQURhWm9HRGplNzZyS1NndmF6cXBDMHo0V3hxU04zek43UWpxbHlOXzJiUzR2MHg2NTdQcWE5V2xVVXhiTTZCTFdkQkg0STI?oc=5",
-"outlet": "People.com",
-"people": [
-"Charlie Sheen",
-"Denise Richards"
-],
-"published": "2026-12-19T10:03:00+00:00",
-"query": "\"Charlie Sheen\" OR \"Ashton Kutcher\" OR \"Mila Kunis\" OR \"Topher Grace\" OR \"Reba McEntire\" OR \"Tim Allen\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Charlie Sheen and Denise Richards’ Daughter Lola Admits She ‘Didn’t Think I Would Make It to 19’"
 },
 "8730878b5160": {
 "first_seen": "2026-12-25T23:47:04+00:00",
