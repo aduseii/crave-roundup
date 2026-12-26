@@ -640,7 +640,7 @@
 "time": "2026-12-26T06:30:46+00:00"
 }
 ],
-"gn_cursor": 10,
+"gn_cursor": 40,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -778,10 +778,6 @@
 "at": "2026-12-20T08:23:09+00:00",
 "u": "https://image.tmdb.org/t/p/w300/tLHoCFVjMFxnf6mIkUGbMg7cJrt.jpg"
 },
-"tmdbperson:barbara lott": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w300/vgvhFYGedvb2Hq0GRpGTIOgdNvJ.jpg"
-},
 "tmdbperson:belinda lang": {
 "at": "2026-12-23T06:30:35+00:00",
 "u": "https://image.tmdb.org/t/p/w300/uKBZCC7z9qrlXuqnXlScD6guHIQ.jpg"
@@ -869,10 +865,6 @@
 "tmdbperson:donald faison": {
 "at": "2026-12-20T14:53:36+00:00",
 "u": "https://image.tmdb.org/t/p/w300/gNwWP1CHob9Y8fjY69w7EwGxMoz.jpg"
-},
-"tmdbperson:eileen pollock": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w300/p5mz1cFe6uEP6EhpCagfjlLHcIK.jpg"
 },
 "tmdbperson:elisa donovan": {
 "at": "2026-12-26T01:06:32+00:00",
@@ -1046,10 +1038,6 @@
 "at": "2026-12-22T11:00:39+00:00",
 "u": ""
 },
-"tmdbperson:kristen bell": {
-"at": "2026-12-19T07:48:39+00:00",
-"u": "https://image.tmdb.org/t/p/w300/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
-},
 "tmdbperson:lamorne morris": {
 "at": "2026-12-22T17:54:25+00:00",
 "u": "https://image.tmdb.org/t/p/w300/9qPDnMsF7JbYSSn1K9yryFBmmXl.jpg"
@@ -1081,10 +1069,6 @@
 "tmdbperson:marcy hanson": {
 "at": "2026-12-22T11:00:39+00:00",
 "u": "https://image.tmdb.org/t/p/w300/oQc9XqowiEExqSkBlV7EIXFsnNM.jpg"
-},
-"tmdbperson:melissa mccarthy": {
-"at": "2026-12-19T07:48:40+00:00",
-"u": "https://image.tmdb.org/t/p/w300/9kStujG6IlbG5QOMSU8x8WYXgFa.jpg"
 },
 "tmdbperson:michelle thomas": {
 "at": "2026-12-22T11:00:40+00:00",
@@ -1142,10 +1126,6 @@
 "at": "2026-12-22T11:00:40+00:00",
 "u": "https://image.tmdb.org/t/p/w300/ud3EuN43xbZ8SmzrASbAX22QJDg.jpg"
 },
-"tmdbperson:patricia heaton": {
-"at": "2026-12-19T07:48:39+00:00",
-"u": "https://image.tmdb.org/t/p/w300/wC8h2Wd4xz77ndHajCA7czDz43W.jpg"
-},
 "tmdbperson:patrick baladi": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w300/aquPqJZgWRw8JAbaYqURLfxr5RN.jpg"
@@ -1202,14 +1182,6 @@
 "at": "2026-12-23T15:48:00+00:00",
 "u": "https://image.tmdb.org/t/p/w300/tDKn6gAgvARdQRfuem2JwyNcP3B.jpg"
 },
-"tmdbperson:rosa blasi": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w300/lhRsVoOXAx0bwn6eJcx38njZEMS.jpg"
-},
-"tmdbperson:rosalind knight": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w300/7DwIKes09YxRsAIrKOxrmP9PtIH.jpg"
-},
 "tmdbperson:sabrina carpenter": {
 "at": "2026-12-21T06:57:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/h2JcSqZ220VXDqb6xKBVcRquGGN.jpg"
@@ -1253,10 +1225,6 @@
 "tmdbperson:terry crews": {
 "at": "2026-12-22T04:17:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/pxTY4SglLo5hFcMH00MxPeC5u55.jpg"
-},
-"tmdbperson:tichina arnold": {
-"at": "2026-12-19T07:48:39+00:00",
-"u": "https://image.tmdb.org/t/p/w300/fJ8fFwwL0Z7BNFaaWQA1FZOZyzc.jpg"
 },
 "tmdbperson:tiffani thiessen": {
 "at": "2026-12-20T18:52:37+00:00",
@@ -1326,10 +1294,6 @@
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/rOcpnDqkwmrP65NFYgb1VyCxjjV.jpg"
 },
-"tmdbtv:an actor's life for me": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w500/zOh3Kohc8fxdnOfJFsxGeUgKCMJ.jpg"
-},
 "tmdbtv:anger management": {
 "at": "2026-12-22T11:00:39+00:00",
 "u": "https://image.tmdb.org/t/p/w780/n9JOYF83rMMeYdGWeqcm8bVF8XA.jpg"
@@ -1398,10 +1362,6 @@
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/xfjvqLE3JklZB8ARZ0iWLFBdAXe.jpg"
 },
-"tmdbtv:desmond's": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w780/uEuf5siLk2tlxx3tfjYZvvrqL9W.jpg"
-},
 "tmdbtv:disenchantment": {
 "at": "2026-12-20T02:19:45+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hHEqDPbO6z4Xje5tOf3Wm1mdMtI.jpg"
@@ -1438,14 +1398,6 @@
 "at": "2026-12-26T06:31:01+00:00",
 "u": "https://image.tmdb.org/t/p/w780/jopyMRwhGpNDO9b3NVgUm7gzdjc.jpg"
 },
-"tmdbtv:frasier": {
-"at": "2026-12-19T07:48:39+00:00",
-"u": "https://image.tmdb.org/t/p/w780/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg"
-},
-"tmdbtv:friends": {
-"at": "2026-12-19T07:48:39+00:00",
-"u": "https://image.tmdb.org/t/p/w780/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg"
-},
 "tmdbtv:full house": {
 "at": "2026-12-21T06:57:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/btUwsz9ttVBVyqtEyZvFBQFyJgv.jpg"
@@ -1478,14 +1430,6 @@
 "at": "2026-12-22T11:00:39+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ndGt5KKwaMLblidH5HiiES16XM1.jpg"
 },
-"tmdbtv:help me help you": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w780/jK3MYdCIBNK8WqG0PDmU25v83MW.jpg"
-},
-"tmdbtv:him & her": {
-"at": "2026-12-19T07:48:46+00:00",
-"u": "https://image.tmdb.org/t/p/w780/74Z2c9eHaZfwDOhaP4OUd5O19R1.jpg"
-},
 "tmdbtv:how do you want me?": {
 "at": "2026-12-22T11:00:39+00:00",
 "u": "https://image.tmdb.org/t/p/w780/clP2gGn1NYnn9IH0yN2qkA7hv4V.jpg"
@@ -1493,10 +1437,6 @@
 "tmdbtv:insecure": {
 "at": "2026-12-24T05:11:44+00:00",
 "u": "https://image.tmdb.org/t/p/w780/jS2R26p1S7JQtSCo4MjA9El45A8.jpg"
-},
-"tmdbtv:instant mom": {
-"at": "2026-12-19T07:48:46+00:00",
-"u": "https://image.tmdb.org/t/p/w780/qrtSdP09nLG6YVVrnVEQ170cGZ5.jpg"
 },
 "tmdbtv:jimmy kimmel live": {
 "at": "2026-12-21T16:20:16+00:00",
@@ -1534,17 +1474,9 @@
 "at": "2026-12-24T06:31:52+00:00",
 "u": "https://image.tmdb.org/t/p/w500/znyyPzeUBbtqNIofE4rEGj3CHZN.jpg"
 },
-"tmdbtv:meet the wife": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": ""
-},
 "tmdbtv:modern family": {
 "at": "2026-12-21T16:29:04+00:00",
 "u": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg"
-},
-"tmdbtv:mongrels": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w780/lNEedc9MRT6h27QFPfn4VGonjfV.jpg"
 },
 "tmdbtv:no place like home": {
 "at": "2026-12-22T11:00:39+00:00",
@@ -1557,10 +1489,6 @@
 "tmdbtv:only murders in the building": {
 "at": "2026-12-21T06:57:56+00:00",
 "u": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
-},
-"tmdbtv:paper moon": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w780/kVLLCtYpTx3rQI6YCAB52YAkeWL.jpg"
 },
 "tmdbtv:parks and recreation": {
 "at": "2026-12-20T08:22:32+00:00",
@@ -1682,17 +1610,9 @@
 "at": "2026-12-23T06:30:34+00:00",
 "u": "https://image.tmdb.org/t/p/w780/hQY1d2hmdFXXkLLkkIZNm7Dgmxo.jpg"
 },
-"tmdbtv:the kominsky method": {
-"at": "2026-12-19T07:48:39+00:00",
-"u": "https://image.tmdb.org/t/p/w780/rlD69tjmWcbcjY94imq7uaB0Tj8.jpg"
-},
 "tmdbtv:the last o.g.": {
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/lUKLz31z3desr58inCZHY5zEcv9.jpg"
-},
-"tmdbtv:the michael richards show": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w780/4GDfsTrzVRVQ3dqGvcDcXPpUXiC.jpg"
 },
 "tmdbtv:the royal bodyguard": {
 "at": "2026-12-26T06:31:01+00:00",
@@ -1701,10 +1621,6 @@
 "tmdbtv:the royle family": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/h7qobus8Ic3vBqF5kefMP7o0jrh.jpg"
-},
-"tmdbtv:the san pedro beach bums": {
-"at": "2026-12-19T07:48:47+00:00",
-"u": "https://image.tmdb.org/t/p/w500/sm6TFkHVuqhLWk5ryjTkUfJcc5p.jpg"
 },
 "tmdbtv:the studio": {
 "at": "2026-12-20T13:04:42+00:00",
