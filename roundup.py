@@ -1484,6 +1484,10 @@ def alert_text(c: dict) -> TelegramMessage:
     if draft:
         lines += ["", "<b>Draft caption (check before posting):</b>", html.escape(draft[:1500])]
     actions = []
+    if links and len(links[0]["url"]) <= 256:
+        actions.append({"text": "Copy news link", "copy_text": {"text": links[0]["url"]}})
+    elif links:
+        lines += ["", html.escape(links[0]["url"])]
     copy = draft or p["title"]
     if 0 < len(copy) <= 256:
         actions.append({"text": "Copy draft" if draft else "Copy headline", "copy_text": {"text": copy}})
@@ -2392,17 +2396,23 @@ def instagram_digest(state, reports, now, cfg, sent=0):
         page = pending[start:start + 8]
         lines = [f"<b>Instagram catch-up · {slot:%H:%M} GMT</b>",
                  "<i>From news coverage</i>"]
-        for c in page:
+        buttons = []
+        for i, c in enumerate(page, 1):
             title = html.escape(trim(c["primary"]["title"], 155)[:160])
             outlet, url = c["sources"][0]
             source = f'<a href="{html.escape(url, quote=True)}">{html.escape(outlet)}</a>'
             link = next((m.get("ig_link") for m in c["members"] if m.get("ig_link")), "")
             if link and IG_LINK.fullmatch(link):
                 source += f' · <a href="{link}">Instagram</a>'
-            lines += ["", title, source]
+            lines += ["", f"{i}. {title}", source]
+            if url.startswith(("https://", "http://")):
+                if len(url) <= 256:
+                    buttons.append([{"text": f"Copy news link {i}", "copy_text": {"text": url}}])
+                else:
+                    lines.append(html.escape(url))
         if sent or count:
             time.sleep(1.05)
-        if not send_telegram(TelegramMessage("\n".join(lines)), cfg):
+        if not send_telegram(TelegramMessage("\n".join(lines), buttons), cfg):
             return count
         count += 1
         for c in page:
