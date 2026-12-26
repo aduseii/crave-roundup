@@ -138,6 +138,7 @@
 "e6b8872d39e2": "2026-12-23T15:48:00+00:00",
 "e8d9f3e82947": "2026-12-25T01:08:31+00:00",
 "eaf0287433dc": "2026-12-24T18:48:14+00:00",
+"ec4c0a206659": "2026-12-26T21:14:08+00:00",
 "ec98ab317f0b": "2026-12-23T22:45:28+00:00",
 "ed1afefea0ea": "2026-12-23T18:12:36+00:00",
 "ed35b991c44d": "2026-12-25T15:06:43+00:00",
@@ -656,7 +657,7 @@
 "time": "2026-12-26T17:31:15+00:00"
 }
 ],
-"gn_cursor": 76,
+"gn_cursor": 82,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -878,6 +879,10 @@
 "at": "2026-12-21T06:58:04+00:00",
 "u": ""
 },
+"tmdbperson:delta burke": {
+"at": "2026-12-26T21:14:08+00:00",
+"u": "https://image.tmdb.org/t/p/w300/yfxtyiGXomUpDQXWjj60TmFIFHT.jpg"
+},
 "tmdbperson:donald faison": {
 "at": "2026-12-20T14:53:36+00:00",
 "u": "https://image.tmdb.org/t/p/w300/gNwWP1CHob9Y8fjY69w7EwGxMoz.jpg"
@@ -909,10 +914,6 @@
 "tmdbperson:hank azaria": {
 "at": "2026-12-21T01:02:53+00:00",
 "u": "https://image.tmdb.org/t/p/w300/yFDw4b0jucuFWNnGcBPfpYUtn16.jpg"
-},
-"tmdbperson:hasan minhaj": {
-"at": "2026-12-19T21:13:22+00:00",
-"u": "https://image.tmdb.org/t/p/w300/6vHHhLnbKBCPmYc90qAV2Cde95F.jpg"
 },
 "tmdbperson:henry winkler": {
 "at": "2026-12-25T23:57:46+00:00",
@@ -989,6 +990,10 @@
 "tmdbperson:john harvey": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w300/vie1fAho4zx4PaQEgFPpTcATKjw.jpg"
+},
+"tmdbperson:john lithgow": {
+"at": "2026-12-26T21:14:08+00:00",
+"u": "https://image.tmdb.org/t/p/w300/ajfuBSm1HuVqFJlbTmAlza62Xxr.jpg"
 },
 "tmdbperson:john quayle": {
 "at": "2026-12-21T06:58:04+00:00",
@@ -1069,6 +1074,10 @@
 "tmdbperson:lucas neff": {
 "at": "2026-12-21T17:10:02+00:00",
 "u": "https://image.tmdb.org/t/p/w300/9LxSvAJVPnxbQ0z5gJhYUfvFm9v.jpg"
+},
+"tmdbperson:mackenzie phillips": {
+"at": "2026-12-26T21:14:08+00:00",
+"u": "https://image.tmdb.org/t/p/w300/lKLvP6CMvwajNPNOApdpyeRx9l2.jpg"
 },
 "tmdbperson:maggie lawson": {
 "at": "2026-12-20T08:22:30+00:00",
@@ -12014,6 +12023,30 @@
 "summary": "",
 "tags": [],
 "title": "Amanda Bynes Shows Off Natural Brows During At-Home Bleach Hair Transformation"
+},
+"ec4c0a206659": {
+"first_seen": "2026-12-26T21:14:02+00:00",
+"id": "ec4c0a206659",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRmlERndpSVpkSGlMY2dYbVpkX1pZNUljdFpGbnBWSmg3VXJGX3hOSFNlV3RibTFwYnF4RzBFcXlwbW1yeE8xcENMdTJpNWFnT2dGVGdCRnFhVGNXMWkzVTdQSHBRNWNtMlpVMEdhUldRdnd0TkJZYnFVSTdFQjRreHdzbUJyb28xVnYwRXVBTlJWeFlqSlF2eQ?oc=5",
+"outlet": "People.com",
+"people": [
+"Mackenzie Phillips"
+],
+"published": "2026-12-26T21:09:41+00:00",
+"query": "site:people.com when:1h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Mackenzie Phillips Says She’s ‘Not Interested’ in Finding Love Again"
 },
 "ec98ab317f0b": {
 "first_seen": "2026-12-23T22:45:20+00:00",
