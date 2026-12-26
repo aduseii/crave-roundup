@@ -1,0 +1,58 @@
+name: Telegram copy-link test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/telegram-copy-test-1226.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.run_attempt == 1 && github.event.head_commit.message == 'Test native Telegram news link copy once'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Send and verify actual native copy button
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAMBOT || secrets.TELEGRAM_BOT_TOKEN || secrets.TELEGRAM_TOKEN || secrets.BOT_TOKEN || secrets.TELEGRAM }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, roundup
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip().split()
+          if not token:
+              raise SystemExit("Bot credentials missing")
+          os.environ["TELEGRAM_BOT_TOKEN"] = token[0]
+          chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+          if not chat:
+              chat = str(json.load(open("data/telegram.json"))["chat_id"])
+          link = "https://www.tvline.com/2354421/quote-of-the-day-ted-danson-self-improvement/"
+          card = roundup.alert_text({
+              "primary": {"title": "TEST ALERT • Check Copy news link (no breaking news)", "outlet": "TVLine", "summary": ""},
+              "key": "copy-test", "breaking": [], "shows": [], "people": [],
+              "time": roundup.now_utc(), "sources": [("TVLine", link)],
+          })
+          assert any(b.get("text") == "Copy news link" and b.get("copy_text", {}).get("text") == link
+                     for row in card.buttons for b in row), "Expected copy button missing"
+          try:
+              response = roundup.SESSION.post("https://api.telegram.org/bot" + token[0] + "/sendMessage",
+                  data={"chat_id": chat, "text": str(card), "parse_mode": "HTML",
+                        "disable_web_page_preview": "true",
+                        "reply_markup": json.dumps({"inline_keyboard": card.buttons})}, timeout=20)
+              result = response.json()
+          except Exception as exc:
+              raise SystemExit("No confirmation: " + type(exc).__name__) from None
+          if response.status_code != 200 or not result.get("ok"):
+              raise SystemExit("Telegram refused the test: HTTP " + str(response.status_code))
+          message = result["result"]
+          returned = message.get("reply_markup", {}).get("inline_keyboard", [])
+          assert any(b.get("text") == "Copy news link" and b.get("copy_text", {}).get("text") == link
+                     for row in returned for b in row), "Message accepted; copy button could not be confirmed"
+          print("Telegram accepted one test alert with the exact native copy news link button.")
+          PY
