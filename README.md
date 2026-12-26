@@ -20,7 +20,15 @@ Instagram, X and captions are handled by the Grok bot, not this site.
 
 Posted marks and the header line are saved in your browser, so they're per device.
 
-### The look (Nov 2026 revamp)
+### The look (Dec 2026 revamp)
+
+- Serif headlines (Newsreader) with Archivo for everything else, lots of white space, light and dark mode.
+- **Top stories:** the first one you haven't posted is the big lead story; the rest are ranked beside it on a computer and under it on a phone.
+- **Clean rows:** tap anywhere on a story (or its round circle) to pick it. Its buttons (**Write caption**, **Show caption**, **Mark not sitcom**) only appear once it's picked.
+- On a computer the sections show in two columns. The picked-stories bar floats at the bottom on every device.
+- **Settings** is in the top bar (the gear on iPhone).
+
+### Earlier look (Nov 2026)
 
 - **Pictures on every story:** taken from the feed, else the article's own share picture, else a TMDB still of the show or a TMDB photo of the person (TMDB needs the `TMDB_API_KEY` secret). Birthdays and death anniversaries use the Wikidata photo. A story with no picture gets a name tile. Pictures are remembered in `data/state.json` for 7 days so they aren't looked up twice.
 - **Breaking banner:** red strip at the top of the roundup with the newest breaking stories from the last 24 hours. It refreshes itself every 5 minutes from `docs/breaking.json`, which every breaking check writes. The Breaking tab shows a red count too. Stories you mark as posted drop off it.
