@@ -13,6 +13,7 @@
 "0ff4791a6980": "2026-12-24T10:04:56+00:00",
 "101cbc674283": "2026-12-23T17:09:32+00:00",
 "12f5e5167a50": "2026-12-23T22:58:21+00:00",
+"14aefb4959ea": "2026-12-26T19:05:17+00:00",
 "152976795c3a": "2026-12-26T17:01:50+00:00",
 "15f7c15ec4d9": "2026-12-23T09:49:02+00:00",
 "197adb6f863e": "2026-12-25T14:19:49+00:00",
@@ -661,7 +662,7 @@
 "time": "2026-12-26T17:31:15+00:00"
 }
 ],
-"gn_cursor": 13,
+"gn_cursor": 43,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1370,6 +1371,10 @@
 "tmdbtv:dear john": {
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/xfjvqLE3JklZB8ARZ0iWLFBdAXe.jpg"
+},
+"tmdbtv:designing women": {
+"at": "2026-12-26T19:05:17+00:00",
+"u": "https://image.tmdb.org/t/p/w780/n2g2XEvPYKpbo7MXvV6AoCG5OkA.jpg"
 },
 "tmdbtv:disenchantment": {
 "at": "2026-12-20T02:19:45+00:00",
@@ -2615,6 +2620,31 @@
 "summary": "The comedian says the injury has made him feel “so dangerous” lately.",
 "tags": [],
 "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’"
+},
+"14aefb4959ea": {
+"first_seen": "2026-12-26T19:05:11+00:00",
+"id": "14aefb4959ea",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNExoYlN2QzBhcHFPb0tDbk85aFVvc25sRWNnMlF1SHV0clEweUxoMEdqOGpHUDlyeGdKYjVrV1p1dmotS0xZV3hXWk9xNGlXX0d4VlR1M3BrYUJoajByWWJadnlGc2QzS21zS0FFYnIybVRyTjJmeTRObFZud0czY0lKNFB2cG5CSF9TcC1PZTV3ckl6Um9GOG1rc3hGZmdFT2FrSVdUcHl0dmN6ZFB3?oc=5",
+"outlet": "People.com",
+"people": [
+"John Ritter",
+"Delta Burke"
+],
+"published": "2026-12-26T19:00:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Designing Women"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "John Ritter Was Almost Cast in ‘Designing Women’ Before Delta Burke Stepped in"
 },
 "14f1a34bbbd8": {
 "first_seen": "2026-12-20T13:04:10+00:00",
