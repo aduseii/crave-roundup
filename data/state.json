@@ -24,6 +24,7 @@
 "28b89d3024b6": "2026-12-24T12:30:26+00:00",
 "29095b197438": "2026-12-21T17:00:38+00:00",
 "2995e9b6c947": "2026-12-21T16:20:15+00:00",
+"2c4eac76b46d": "2026-12-26T01:06:32+00:00",
 "2c649c29de4b": "2026-12-19T23:33:06+00:00",
 "2ca4bbe31648": "2026-12-19T02:03:48+00:00",
 "2e69d6cb936a": "2026-12-23T15:34:59+00:00",
@@ -636,7 +637,7 @@
 "time": "2026-12-25T17:31:31+00:00"
 }
 ],
-"gn_cursor": 57,
+"gn_cursor": 81,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -865,6 +866,10 @@
 "tmdbperson:eileen pollock": {
 "at": "2026-12-19T07:48:47+00:00",
 "u": "https://image.tmdb.org/t/p/w300/p5mz1cFe6uEP6EhpCagfjlLHcIK.jpg"
+},
+"tmdbperson:elisa donovan": {
+"at": "2026-12-26T01:06:32+00:00",
+"u": "https://image.tmdb.org/t/p/w300/vThds668uWdcsCtWO9znsgfm7Oa.jpg"
 },
 "tmdbperson:ellen degeneres": {
 "at": "2026-12-21T23:14:47+00:00",
@@ -3550,6 +3555,30 @@
 "summary": "The actress who plays the cheerleader Avery in \"Frisco King\" previously appeared in a Texas-set sitcom and a couple of Zack Snyder movies.",
 "tags": [],
 "title": "Why Avery From Frisco King Looks So Familiar"
+},
+"2c4eac76b46d": {
+"first_seen": "2026-12-26T01:06:21+00:00",
+"id": "2c4eac76b46d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ3dtMDE0dlhFSmJEU0FlTHlnRExtRFVrdHFxaGtvYUZOWGRmejBvd0hvNTdJbVEwN3N3RkJCa05HTTRKenlNTzhtZmR3alhJZTU0TEpuMEQ3VEFHeDRwSDJJTDlHdHdhRHJvR2lyN05KNEMtMnN2YU5GbEVaNHExMEd5MHg?oc=5",
+"outlet": "People.com",
+"people": [
+"Elisa Donovan"
+],
+"published": "2026-12-26T01:00:00+00:00",
+"query": "site:people.com when:1h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Elisa Donovan Reveals Whether or Not She’d Still Wear Her Wardrobe from ‘Clueless’ (Exclusive)"
 },
 "2c649c29de4b": {
 "first_seen": "2026-12-19T23:32:35+00:00",
@@ -8909,7 +8938,7 @@
 "people": [
 "Quinta Brunson"
 ],
-"published": "2026-12-25T19:31:27+00:00",
+"published": "2026-12-25T20:01:27+00:00",
 "query": "site:hollywoodreporter.com when:6h",
 "query_relevant": true,
 "rehash": false,
