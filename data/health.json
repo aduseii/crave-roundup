@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.12
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.21
+  "fetch_seconds": 0.25
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.46
+  "fetch_seconds": 0.88
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.56
+  "fetch_seconds": 0.31
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.24
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.16
+  "fetch_seconds": 0.07
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.1
+  "fetch_seconds": 0.05
  },
  {
   "type": "feed",
@@ -69,13 +69,13 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.3
+  "fetch_seconds": 0.35
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 5,
+  "count": 3,
   "resolved": ""
  },
  {
@@ -89,7 +89,7 @@
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 9,
+  "count": 8,
   "resolved": ""
  },
  {
@@ -103,14 +103,14 @@
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 10,
+  "count": 11,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 9,
+  "count": 10,
   "resolved": ""
  },
  {
@@ -138,14 +138,14 @@
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 5,
+  "count": 3,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tvline.com when:6h",
   "ok": true,
-  "count": 30,
+  "count": 29,
   "resolved": ""
  }
 ]
