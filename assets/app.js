@@ -130,7 +130,7 @@
       else if (!next) next = r;
     });
     $("sched-done").textContent = String(done);
-    $("sched-bar").style.transform = "scaleX(" + (done / rows.length).toFixed(3) + ")";
+    $("sched-bar").style.width = Math.round(done / rows.length * 100) + "%";
     if (next) next.classList.add("next");
   }
 
@@ -178,13 +178,14 @@
     box.hidden = false;
   }
   function refreshNewsroom() {
-    var main = document.querySelector(".lead") || document.querySelector("main.wrap");
+    var main = document.querySelector("main.wrap");
     if (!main || !window.fetch || location.protocol === "file:") return;
     var panel = document.getElementById("newsroom-status");
     if (!panel) {
       panel = document.createElement("details");
       panel.id = "newsroom-status";
       panel.className = "health";
+      panel.style.margin = "12px 0";
       var summary = document.createElement("summary");
       summary.textContent = "Newsroom status · checking";
       panel.appendChild(summary);
@@ -198,7 +199,7 @@
       refresh.textContent = "Refresh status";
       refresh.addEventListener("click", function () { refreshBreaking(); });
       panel.appendChild(refresh);
-      main.appendChild(panel);
+      main.insertBefore(panel, main.firstChild);
     }
     fetch(ROOT + "status.json?t=" + Date.now(), {cache: "no-store"})
       .then(function (r) { if (!r.ok) throw new Error("unavailable"); return r.json(); })
@@ -449,12 +450,7 @@
         var item = tog.closest(".item");
         if (tog.dataset.toggle === "mute") { openMute(item); return; }
         var panel = item.querySelector('[data-panel="' + tog.dataset.toggle + '"]');
-        if (panel) {
-          panel.hidden = !panel.hidden;
-          tog.classList.toggle("on", !panel.hidden);
-          tog.setAttribute("aria-expanded", panel.hidden ? "false" : "true");
-          tog.lastChild.textContent = tog.lastChild.textContent.replace(/^(Show|Hide) /, panel.hidden ? "Show " : "Hide ");
-        }
+        if (panel) { panel.hidden = !panel.hidden; tog.classList.toggle("on", !panel.hidden); }
         return;
       }
       var un = t.closest("[data-unmute]");
@@ -493,28 +489,6 @@
 
     var sh = $("showhidden");
     if (sh) sh.addEventListener("change", function () { document.body.classList.toggle("show-hidden", sh.checked); });
-
-    // keep sticky offsets in step with the header's real height
-    var top = document.querySelector("header.top");
-    function setHdr() { if (top) document.documentElement.style.setProperty("--hdr", (top.offsetHeight + 16) + "px"); }
-    setHdr();
-    window.addEventListener("resize", setHdr);
-    var sr = $("searchrow");
-    if (sr && window.MutationObserver) new MutationObserver(setHdr).observe(sr, { attributes: true });
-
-    // the Settings link in the header opens the settings panel
-    all('a[href="#settings"]').forEach(function (a) {
-      a.addEventListener("click", function (e) {
-        var d = $("settings");
-        if (!d) return;
-        e.preventDefault();
-        d.open = true;
-        d.scrollIntoView({ block: "start" });
-        var s = d.querySelector("summary");
-        if (s) s.focus({ preventScroll: true });
-      });
-    });
-    if (location.hash === "#settings" && $("settings")) $("settings").open = true;
 
     initChips();
     initWriter();
