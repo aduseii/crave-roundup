@@ -32,7 +32,6 @@
 "303cff5f8a60": "2026-12-23T19:19:17+00:00",
 "3250defa2294": "2026-12-19T20:36:19+00:00",
 "376f4fae8c31": "2026-12-24T05:11:44+00:00",
-"38cb8ac35773": "2026-12-19T13:04:39+00:00",
 "3927525e3b83": "2026-12-23T20:51:04+00:00",
 "39cec77b09df": "2026-12-22T15:03:03+00:00",
 "3e43905ae936": "2026-12-19T20:36:20+00:00",
@@ -41,6 +40,7 @@
 "47d1fe7f2133": "2026-12-21T23:14:44+00:00",
 "485f65c7a067": "2026-12-24T02:05:58+00:00",
 "4b1d773006b1": "2026-12-22T17:54:24+00:00",
+"4b99337c9b57": "2026-12-26T13:06:37+00:00",
 "4c036ba4d6e3": "2026-12-24T19:31:11+00:00",
 "4cf5b16434c6": "2026-12-24T14:09:18+00:00",
 "504e7fee0185": "2026-12-25T17:55:19+00:00",
@@ -640,7 +640,7 @@
 "time": "2026-12-26T06:30:46+00:00"
 }
 ],
-"gn_cursor": 101,
+"gn_cursor": 22,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -4866,6 +4866,28 @@
 "tags": [],
 "title": "Danny DeVito Makes Rare Red Carpet Appearance With His, Ex Rhea Perlman’s Kids"
 },
+"4b99337c9b57": {
+"first_seen": "2026-12-26T13:06:23+00:00",
+"id": "4b99337c9b57",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVmJpR1RpZHgwODYtb1pOYXR4aWw2RmZhSVhWSVI5bU9aY0NtSWZCMm43WnFoV0czR1UxdHF5MFZkV1p0ODA1OGFsUGFHWmw0VVRvRkRLdHVhT1VBUmJ0ZWdjbmUxNEVhM09QUXJqMnM2US0ySDYxcWhoZWdldm9DVjMtb3g4dWRlU3hKczB3?oc=5",
+"outlet": "TVLine",
+"people": [],
+"published": "2026-12-26T12:57:00+00:00",
+"query": "site:tvline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Tobey Maguire Starred In A '90s Sitcom That Nobody Talks About"
+},
 "4c036ba4d6e3": {
 "first_seen": "2026-12-24T19:31:02+00:00",
 "id": "4c036ba4d6e3",
@@ -5479,31 +5501,6 @@
 "summary": "",
 "tags": [],
 "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More"
-},
-"5d3beb5aa4f4": {
-"first_seen": "2026-12-19T13:04:07+00:00",
-"id": "5d3beb5aa4f4",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMGM2RUU0SndSaVFRX210VU5QRzVVbU51U3ctOUdVVkhTQnJBTGMtcHBrS1JTbGYwVTFRY1FueFFnZURKcGF2NG5CektkU0tJckhIS0xNUEtFRlJBdkRFMkR5OHRpZWFIcWJlX3VrNXZWWjFPSEtjSkFNR19PRFdtYXNzOGYxeE9uMmMwT2xnMVczMThBNE9KM2M5VWNqSmZ4YVBOVkdNR29aZw?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"John Ritter",
-"Delta Burke"
-],
-"published": "2026-12-19T13:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Designing Women"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Delta Burke asked for Gerald McRaney over John Ritter on ‘Designing Women’,  and ended up marrying him"
 },
 "5d8b6feb9765": {
 "first_seen": "2026-12-20T21:58:15+00:00",
@@ -10304,30 +10301,6 @@
 "summary": "",
 "tags": [],
 "title": "Brooke Shields puts on united front with husband Chris Henchy after his DWI arrest"
-},
-"c2b527cbba06": {
-"first_seen": "2026-12-19T13:01:17+00:00",
-"id": "c2b527cbba06",
-"image": "https://ew.com/thmb/BDl8NoBNpTp2ipXW_yLyPtjQ54o=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/john-ritter-1-cebc15d756ad45f5a836a706c1f11468.jpg",
-"kind": "article",
-"link": "https://ew.com/designing-women-delta-burke-reveals-why-she-wanted-gerald-mcraney-over-john-ritter-12325222",
-"outlet": "Entertainment Weekly",
-"people": [
-"John Ritter",
-"Delta Burke"
-],
-"published": "2026-12-19T13:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Designing Women"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Burke and husband Gerald McRaney recall how a casting decision led to a nearly four-decade love story.",
-"tags": [],
-"title": "John Ritter almost scored a “Designing Women” role,  but Delta Burke had a romantic reason for wanting someone else"
 },
 "c39e7d5ed8d7": {
 "channel_kind": "outlet",
