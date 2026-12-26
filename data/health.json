@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.26
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.04
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.26
+  "fetch_seconds": 0.23
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.37
+  "fetch_seconds": 0.36
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.07
+  "fetch_seconds": 0.06
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.21
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.12
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -75,7 +75,7 @@
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 7,
+  "count": 4,
   "resolved": ""
  },
  {
@@ -96,21 +96,21 @@
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 12,
+  "count": 13,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:usmagazine.com when:6h",
   "ok": true,
-  "count": 12,
+  "count": 11,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 3,
+  "count": 5,
   "resolved": ""
  },
  {
@@ -138,7 +138,7 @@
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 52,
+  "count": 47,
   "resolved": ""
  },
  {
