@@ -50,6 +50,7 @@
 "4cf5b16434c6": "2026-12-24T14:09:18+00:00",
 "504e7fee0185": "2026-12-25T17:55:19+00:00",
 "50b11464ebf8": "2026-12-25T14:19:46+00:00",
+"551466922550": "2026-12-26T23:56:19+00:00",
 "56d8ed5c503c": "2026-12-23T18:42:42+00:00",
 "57834a263912": "2026-12-26T15:14:41+00:00",
 "5b9c8bee7738": "2026-12-26T23:20:12+00:00",
@@ -657,7 +658,7 @@
 "time": "2026-12-26T17:31:15+00:00"
 }
 ],
-"gn_cursor": 84,
+"gn_cursor": 102,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -3319,30 +3320,6 @@
 "tags": [],
 "title": "Sarah Michelle Gellar and Freddie Prinze Jr. Share a Romantic Christmas Eve Kiss Under the Tree"
 },
-"228b6f2d6a3c": {
-"first_seen": "2026-12-19T23:50:21+00:00",
-"id": "228b6f2d6a3c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUmJBZjRuSl9sTEVfanlqLVR6bnR0a01FTk84c1RfRC1XbURWYUlJa2ZnR3VualA0TVRrQVRJcWJnVzBkWFZuSmdWUUk2R0daUmdNMGI1ZWotNFg2ZXZ1ZkJJOHJrd0ctb1JtR1FsRnpTMkxJNjR2OEd1NGV3LWg1QVhodzZ3TEZUbjZfdGl1ZnozeU5zcDRzMnBlWlU3UG5KejdldQ?oc=5",
-"outlet": "TVLine",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-19T23:12:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Upcoming"
-],
-"title": "Marshals Star Luke Grimes Made His TV Debut In A Soap Opera Alongside Rob Lowe"
-},
 "22debd0ee15a": {
 "first_seen": "2026-12-25T14:19:39+00:00",
 "id": "22debd0ee15a",
@@ -5303,6 +5280,32 @@
 "summary": "\"Only Murders in the Building\" star Selena Gomez didn't actually get her acting start on \"Wizards of Waverly Place.\" Instead, it was this popular kids show.",
 "tags": [],
 "title": "Selena Gomez Got Her Acting Start On A Kids Show Every Millennial Remembers"
+},
+"551466922550": {
+"first_seen": "2026-12-26T23:56:12+00:00",
+"id": "551466922550",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLUMteDJ5dmMxTXZYUnJ5QlZSblNOZjRIS1dacDJvcnhCVE5XdUIyQmd6bUcyOTNNM3oza0Jxa3ViQVUxb0h4bEhYUENhNkZSelZLNGFZbDEwZ1pJeW0tYVpyU0dzYXVpWW5qZ0NDVEQwcTJwYlBsQTB6Y1d4aGJTdFpYTEM?oc=5",
+"outlet": "TVLine",
+"people": [
+"Roseanne Barr"
+],
+"published": "2026-12-26T23:52:00+00:00",
+"query": "site:tvline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Roseanne"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Exit"
+],
+"title": "Roseanne Barr Threatened To Quit Her Own Sitcom After One Episode"
 },
 "55217011182b": {
 "first_seen": "2026-12-26T07:15:25+00:00",
