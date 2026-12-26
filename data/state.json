@@ -4,6 +4,7 @@
 "01d1ef2ce603": "2026-12-23T10:31:55+00:00",
 "020fd20eef99": "2026-12-24T17:36:59+00:00",
 "04ed9ddef4ab": "2026-12-26T09:26:35+00:00",
+"05c796a472c9": "2026-12-26T17:57:02+00:00",
 "095496efed60": "2026-12-20T02:17:12+00:00",
 "0a1dbafb0363": "2026-12-25T14:19:47+00:00",
 "0a5bff854b0a": "2026-12-24T21:49:36+00:00",
@@ -23,6 +24,7 @@
 "224aa8b961ee": "2026-12-26T00:55:42+00:00",
 "22608f44f7d0": "2026-12-25T10:39:28+00:00",
 "22debd0ee15a": "2026-12-25T14:19:47+00:00",
+"23b41750efe9": "2026-12-26T17:57:02+00:00",
 "2763eea7f152": "2026-12-24T21:17:33+00:00",
 "28b89d3024b6": "2026-12-24T12:30:26+00:00",
 "29095b197438": "2026-12-21T17:00:38+00:00",
@@ -658,7 +660,7 @@
 "time": "2026-12-26T17:31:15+00:00"
 }
 ],
-"gn_cursor": 57,
+"gn_cursor": 69,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -831,10 +833,6 @@
 "tmdbperson:cheerio meredith": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w300/qiZDS1wPZQQJmOrVPBkhO4S8RW1.jpg"
-},
-"tmdbperson:chevy chase": {
-"at": "2026-12-19T17:56:17+00:00",
-"u": "https://image.tmdb.org/t/p/w300/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg"
 },
 "tmdbperson:christine cavanaugh": {
 "at": "2026-12-22T11:00:40+00:00",
@@ -1216,10 +1214,6 @@
 "at": "2026-12-23T12:51:05+00:00",
 "u": "https://image.tmdb.org/t/p/w300/8oQJqM51Z0Qtdb7sE6ZfX1peNCB.jpg"
 },
-"tmdbperson:seth meyers": {
-"at": "2026-12-19T17:56:18+00:00",
-"u": "https://image.tmdb.org/t/p/w300/nCcvpJFHWYHfu5oPxTOyA1uSdqA.jpg"
-},
 "tmdbperson:sheryl lee ralph": {
 "at": "2026-12-21T23:14:47+00:00",
 "u": "https://image.tmdb.org/t/p/w300/eq7FeNDJFUVtdHAtvzNkOIapzX.jpg"
@@ -1431,10 +1425,6 @@
 "tmdbtv:hangin' with mr. cooper": {
 "at": "2026-12-22T18:07:25+00:00",
 "u": "https://image.tmdb.org/t/p/w780/idvQZx9CufFb3a5y6rojNJLkBSc.jpg"
-},
-"tmdbtv:happy days": {
-"at": "2026-12-19T17:56:17+00:00",
-"u": "https://image.tmdb.org/t/p/w780/lyAx1XlcrPaenfwvSYnOl4h4WMk.jpg"
 },
 "tmdbtv:heaven for betsy": {
 "at": "2026-12-23T06:30:35+00:00",
@@ -1680,10 +1670,6 @@
 "at": "2026-12-20T08:23:09+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sq6xJCU93A1JJxEUnYRzVrIrwxs.jpg"
 },
-"tmdbtv:universal basic guys": {
-"at": "2026-12-19T17:56:17+00:00",
-"u": "https://image.tmdb.org/t/p/w780/6RPSHN0AGd0fMPS3YxJUjQh3TqI.jpg"
-},
 "tmdbtv:victoria wood": {
 "at": "2026-12-21T06:58:04+00:00",
 "u": "https://image.tmdb.org/t/p/w780/tl0qss69R2slzA889lyG80Luj6F.jpg"
@@ -1882,6 +1868,31 @@
 "summary": "Even though he's one of the most enduring television stars in the history of the medium, Ted Danson is still looking for ways to evolve for the better.",
 "tags": [],
 "title": "Quote Of The Day By Ted Danson: 'I Thought, I'm Incapable Of Being...'"
+},
+"05c796a472c9": {
+"first_seen": "2026-12-26T17:56:54+00:00",
+"id": "05c796a472c9",
+"image": "https://www.tvline.com/img/gallery/hbo-canceled-ted-dansons-brilliant-detective-comedy-series-way-too-soon/l-intro-1797722127.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2353764/ted-danson-canceled-hbo-detective-comedy-series-bored-to-death/",
+"outlet": "TVLine",
+"people": [
+"Ted Danson",
+"Zach Galifianakis",
+"Jason Schwartzman"
+],
+"published": "2026-12-26T17:52:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The Cheers, Good Place, and Curb Your Enthusiasm star had a very productive run on a cult favorite series alongside Jason Schwartzman and Zach Galifianakis.",
+"tags": [
+"Cancel/End"
+],
+"title": "HBO Canceled Ted Danson's Brilliant Detective Comedy Series Way Too Soon"
 },
 "0613459d42dc": {
 "first_seen": "2026-12-24T03:46:26+00:00",
@@ -3329,6 +3340,30 @@
 "tags": [],
 "title": "Boston Blue Star Marcus Scribner Voiced A Surprising Jedi On A Star Wars TV Series"
 },
+"23b41750efe9": {
+"first_seen": "2026-12-26T17:56:54+00:00",
+"id": "23b41750efe9",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYm1jUGVMbFFUcno3eksycEtQeGdLUUpnaDZLOXotbEFOOWpqMjRyOFFhR1RKa3U5U3VXWU9FZ2U5OVFZRk9CYUdSRllPbjNuaG5Rd3VNZVZYWlFfQ1VsUG8tZWg1SHMtcFFaSnFnb3JkRWl1Y1RDd2pvU2E2TmpvdXJobjJIWnRPRmtwRzlvTUg3OWtkTkdVMS13?oc=5",
+"outlet": "TVLine",
+"people": [
+"Ted Danson"
+],
+"published": "2026-12-26T17:52:00+00:00",
+"query": "site:tvline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Cancel/End"
+],
+"title": "HBO Canceled Ted Danson's Brilliant Detective Comedy Series Way Too Soon"
+},
 "23decd40e513": {
 "first_seen": "2026-12-19T23:32:35+00:00",
 "id": "23decd40e513",
@@ -3416,32 +3451,6 @@
 "summary": "",
 "tags": [],
 "title": "Kylie Jenner supports Timothée Chalamet at ‘SNL’ in behind-the-scenes photos"
-},
-"2644f8ad6aef": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "2644f8ad6aef",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaF9WYnRvQXlTR20yYmROdEI3SDhZdVVvbEdWWHhpZ0RpWWtwZEJuOUxzQm8zN0JNc29JQkpWYmtNUVRvQjVobXJYcG5mV0tId1RranhLSEVab0tWWlVWb1hoZGl5VVN1ZUNBbmRpOU9yaWZkNDVXenBvcHhETVdieHFHQlVMWDho?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"Henry Winkler"
-],
-"published": "2026-12-19T16:00:00+00:00",
-"query": "(sitcom OR \"comedy series\" OR \"comedy actor\") (site:people.com OR site:ew.com OR site:apnews.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Happy Days"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "‘Happy Days’ star Henry Winkler reveals why he became a children’s author"
 },
 "272521634425": {
 "first_seen": "2026-12-21T16:17:10+00:00",
@@ -4443,28 +4452,6 @@
 ],
 "title": "Retta Says ‘Parks and Recreation’ Cast Members Still Texts Each Other ‘a Lot’ (Exclusive)"
 },
-"40c879aec075": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "40c879aec075",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xdGQzX1RFdnEwZGN2bjk4NHViMkgzbXVfelhRaEk3Ykg1ZURYYVE1eU0tVEVLbzVjbEhELVl5MXdhNDdlS0VfUU4xd2RBSE1tVmlZVEZsN3ZnZzVsMEZMRndsMndqVFZIMFJDVg?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-19T14:20:00+00:00",
-"query": "\"Jim Rash\" OR \"Chevy Chase\" OR \"Rob Lowe\" OR \"Rashida Jones\" OR \"Aziz Ansari\" OR \"Retta\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Rob Lowe breaks down what it’s like to have one son who is a ‘normie’,  and one who has substance abuse struggles"
-},
 "41b98f64d7d9": {
 "first_seen": "2026-12-23T22:30:17+00:00",
 "id": "41b98f64d7d9",
@@ -4774,52 +4761,6 @@
 "summary": "The holiday photos come weeks after her husband was arrested in Southampton on a misdemeanor DWI charge.",
 "tags": [],
 "title": "Brooke Shields shares holiday pic with husband Chris Henchy’s and daughters following his DWI arrest"
-},
-"4712cb6ecce6": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "4712cb6ecce6",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXZMTDdlZjNmNVc0QWJ0WTBUSm10YTB1VW02MW1GNE9Ial9OVWdxcWQwVmtTbzhBM3ZFUWJXMm15UFIwYUpnUURiOW1vazhpdGlmak1jeDlqZUhMb21reHdaekZJQTZqQ0FBSUs1TU1wTjRwVTFHR0psU2xkS2RWbUxNZHBxUzhXSFJUM083a2pkb1p0UGg3bThITQ?oc=5",
-"outlet": "TVLine",
-"people": [
-"Tim Allen"
-],
-"published": "2026-12-19T14:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "How Richard Pryor Inspired Shifting Gears Star Tim Allen's Approach To Sitcom Comedy"
-},
-"47cafb141fe7": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "47cafb141fe7",
-"image": "https://ew.com/thmb/WKwEE-A2tkrZmUma9p_cqOZczO8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Henry-Winkler-Televerse-Festival-2026-090926-4dc08eb80de44a9496a02517bd811c31.jpg",
-"kind": "article",
-"link": "https://ew.com/henry-winkler-reveals-why-started-writing-childrens-books-12371955",
-"outlet": "Entertainment Weekly",
-"people": [
-"John Ritter",
-"Henry Winkler"
-],
-"published": "2026-12-19T16:00:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Happy Days"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The “Happy Days” star recalled how a Broadway stint with John Ritter preceded an unexpected career change.",
-"tags": [],
-"title": "Henry Winkler started writing children’s books because he ‘could not get hired’ as an actor"
 },
 "484888824d03": {
 "first_seen": "2026-12-21T16:17:10+00:00",
@@ -5611,27 +5552,6 @@
 "summary": "",
 "tags": [],
 "title": "How Jordan Firstman Created 'Club Kid'"
-},
-"59ff9ed5cda6": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "59ff9ed5cda6",
-"image": "https://www.tvline.com/img/gallery/how-richard-pryor-inspired-shifting-gears-star-tim-allens-approach-to-sitcom-comedy/l-intro-1797346626.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2346592/richard-pryor-inspired-shifting-gears-tim-allen-comedy-approach/",
-"outlet": "TVLine",
-"people": [
-"Tim Allen"
-],
-"published": "2026-12-19T14:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Tim Allen says comedian Richard Pryor was a big influence on his career, teaching him how to perform in front of a live audience like he does on Shifting Gears.",
-"tags": [],
-"title": "How Richard Pryor Inspired Shifting Gears Star Tim Allen's Approach To Sitcom Comedy"
 },
 "5aa0039b3b16": {
 "first_seen": "2026-12-25T22:56:14+00:00",
@@ -8230,27 +8150,6 @@
 "tags": [],
 "title": "Jennifer Aniston, 57, and Bella Hadid, 30, Proved This Is the One Denim Trend That Works with Every Winter Shoe"
 },
-"9164d2c8dda2": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "9164d2c8dda2",
-"image": "https://www.tvline.com/img/gallery/shifting-gears-star-kat-dennings-first-hit-sitcom-is-streaming-for-free/l-intro-1797350229.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2346694/shifting-gears-kat-dennings-first-hit-sitcom-streaming-free-2-broke-girls/",
-"outlet": "TVLine",
-"people": [
-"Kat Dennings"
-],
-"published": "2026-12-19T16:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Before Kat Dennings starred in \"Shifting Gears,\" she co-starred in a successful sitcom that audiences can actually watch (and rewatch) free of charge.",
-"tags": [],
-"title": "Shifting Gears Star Kat Dennings' First Hit Sitcom Is Streaming For Free"
-},
 "928ab7ff5f51": {
 "first_seen": "2026-12-22T22:07:10+00:00",
 "id": "928ab7ff5f51",
@@ -10565,28 +10464,6 @@
 ],
 "title": "Melissa Joan Hart recalls fighting with producer who wouldn’t let her wear earmuffs in a scene while sick"
 },
-"c1b86204e95d": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "c1b86204e95d",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSExZQXRTSVRCWHluc3FsOW1VcDM3RkFjV09NUWF3R2RIdy1xRzE3Wm9tNno3NTBvT2FnZlM0WXJvOWxUM2lSQjhMY3hkNE1VU0dDUHhudXlVMlhNSWw5aU1lMmNkRktWZFEyX0kxeGhuX2Y0dGZGZEw0U2oxQTlfSkxzclk5eGpTZHJjQXowWFBrdmtSeTNkZkNaVQ?oc=5",
-"outlet": "Variety",
-"people": [
-"Chris Rock"
-],
-"published": "2026-12-19T17:00:00+00:00",
-"query": "\"Chris Rock\" OR \"Jennifer Freeman\" OR \"George O. Gore II\" OR \"Parker McKenna Posey\" OR \"Jazz Raycole\" OR \"Marla Gibbs\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’"
-},
 "c1f96683e3d8": {
 "first_seen": "2026-12-23T16:11:26+00:00",
 "id": "c1f96683e3d8",
@@ -11233,28 +11110,6 @@
 "summary": "",
 "tags": [],
 "title": "How Don Knotts Changed The Andy Griffith Show's Entire Dynamic"
-},
-"cfffac35dafc": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "cfffac35dafc",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ3N5bUtSOGVFWWtrT3ZxMUVjSzJxdVB0R3A0TWFMbE9pbkM3YWdkOGxEMFNOVEZyWnplTzBON1FLQjRqbnV3bVFxNnhhQkZ2UUJMR2J0WHBpejRCNlcwMU9YR1cxVWduT2tWaTJpWkxSMGtZNHMwWGRtTzF3UmJ0aHRCeGFkZE9qMzNFZ3lyZ1FuejlrZkJGd0Nra2FOOTc5WHlVSnFjV1k?oc=5",
-"outlet": "TVLine",
-"people": [
-"Kat Dennings"
-],
-"published": "2026-12-19T16:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Shifting Gears Star Kat Dennings' First Hit Sitcom Is Streaming For Free"
 },
 "d00cda210fcd": {
 "first_seen": "2026-12-20T14:40:14+00:00",
@@ -12322,25 +12177,6 @@
 ],
 "title": "Macaulay Culkin reveals why he memorized every line when he hosted “Saturday Night Live” at 11"
 },
-"ecc2cec668d2": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "ecc2cec668d2",
-"image": "https://www.tvline.com/img/gallery/ghosts-flower-actress-got-her-acting-start-on-an-acclaimed-period-piece-crime-drama/l-intro-1797349180.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2346664/ghosts-flower-actress-acting-start-period-piece-crime-drama-the-untouchables/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-19T15:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": false,
-"summary": "Long before she played the free-spirited hippie Flower in the hit CBS sitcom \"Ghosts,\" Sheila Carrasco made her debut as a child in a hard-hitting crime show.",
-"tags": [],
-"title": "Ghosts' Flower Actress Got Her Acting Start On An Acclaimed Period Piece Crime Drama"
-},
 "ed0834715b9c": {
 "first_seen": "2026-12-22T17:51:38+00:00",
 "id": "ed0834715b9c",
@@ -12796,28 +12632,6 @@
 "tags": [],
 "title": "“Heated Rivalry” bosses promise ‘the same smutty show’ in season 2 as Shane and Ilya ‘grow up a bit’ (exclusive)"
 },
-"f5c4b582c0f3": {
-"channel_kind": "outlet",
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "f5c4b582c0f3",
-"image": "https://i.ytimg.com/vi/ZzkgPU8B38w/hqdefault.jpg",
-"kind": "video",
-"link": "https://www.youtube.com/watch?v=ZzkgPU8B38w",
-"outlet": "Variety",
-"people": [
-"Chris Rock"
-],
-"published": "2026-12-19T16:00:22+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "youtube",
-"strong": true,
-"summary": "With 'Obsession,' Curry Barker created a box office phenomenon and now counts many fellow filmmakers as fans of his work. Chris Rock, director of this year's 'Misty Green,' is one of those fans, and saw 'Obsession' multiple times.",
-"tags": [],
-"title": "Curry Barker & Chris Rock | Directors on Directors"
-},
 "f956f36dead3": {
 "first_seen": "2026-12-20T08:19:32+00:00",
 "id": "f956f36dead3",
@@ -12934,27 +12748,6 @@
 "Interview"
 ],
 "title": "Andy Richter reveals why one of his favorite “Elf” scenes ‘could have so easily been creepy’"
-},
-"fb1163116619": {
-"first_seen": "2026-12-19T17:53:32+00:00",
-"id": "fb1163116619",
-"image": "https://ew.com/thmb/BFoxOjBpjhvddV3v0BgGCPOY9no=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/john-owen-matthew-rob-lowe-unstable-premiere-121526-7b800e07827c4bae914346f8f9cf303c.jpg",
-"kind": "article",
-"link": "https://ew.com/rob-lowe-sons-substance-abuse-issues-12382765",
-"outlet": "Entertainment Weekly",
-"people": [
-"Rob Lowe"
-],
-"published": "2026-12-19T14:20:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The actor shares sons John Owen and Matthew with wife Sheryl Berkoff.",
-"tags": [],
-"title": "Rob Lowe breaks down what it’s like to have one son who is a ‘normie’,  and one who has substance abuse struggles"
 },
 "fb6b702f478c": {
 "first_seen": "2026-12-26T14:06:13+00:00",
