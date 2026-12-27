@@ -154,7 +154,6 @@
 "ef8692010cc4": "2026-12-27T17:04:43+00:00",
 "f0fd59535815": "2026-12-25T00:59:51+00:00",
 "f1676971568a": "2026-12-23T15:39:21+00:00",
-"f33c66acd3ca": "2026-12-20T18:52:37+00:00",
 "f3bf1c6713a4": "2026-12-26T23:03:11+00:00",
 "f48b9bc5e036": "2026-12-26T01:36:09+00:00",
 "f4f51846ed4a": "2026-12-27T15:01:38+00:00",
@@ -681,7 +680,7 @@
 "time": "2026-12-27T17:32:01+00:00"
 }
 ],
-"gn_cursor": 6,
+"gn_cursor": 36,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -951,10 +950,6 @@
 "at": "2026-12-23T21:06:17+00:00",
 "u": "https://image.tmdb.org/t/p/w300/rNboIDJ2WfqE6vdTLWevG9pMNNn.jpg"
 },
-"tmdbperson:james corden": {
-"at": "2026-12-20T18:52:37+00:00",
-"u": "https://image.tmdb.org/t/p/w300/xGB0gfZ48M27gQjjL7inJIh1Pqj.jpg"
-},
 "tmdbperson:james komack": {
 "at": "2026-12-24T06:31:52+00:00",
 "u": "https://image.tmdb.org/t/p/w300/qC2YuxzIQHwoQDRuWoJeW2RmuQm.jpg"
@@ -1046,10 +1041,6 @@
 "tmdbperson:kevin connolly": {
 "at": "2026-12-24T17:36:59+00:00",
 "u": "https://image.tmdb.org/t/p/w300/1QDmx5t0anO0wkfABfgLtkuLFOy.jpg"
-},
-"tmdbperson:kevin hart": {
-"at": "2026-12-20T18:52:37+00:00",
-"u": "https://image.tmdb.org/t/p/w300/byiNydUlM6oP8diA7WMvYbNM7a1.jpg"
 },
 "tmdbperson:kevin james": {
 "at": "2026-12-23T05:30:13+00:00",
@@ -1230,10 +1221,6 @@
 "tmdbperson:terry crews": {
 "at": "2026-12-22T04:17:56+00:00",
 "u": "https://image.tmdb.org/t/p/w300/pxTY4SglLo5hFcMH00MxPeC5u55.jpg"
-},
-"tmdbperson:tiffani thiessen": {
-"at": "2026-12-20T18:52:37+00:00",
-"u": "https://image.tmdb.org/t/p/w300/2L2lENLehoG1OPgxtugS9gG1bdy.jpg"
 },
 "tmdbperson:tiffany brissette": {
 "at": "2026-12-26T06:31:02+00:00",
@@ -1651,10 +1638,6 @@
 "at": "2026-12-27T06:31:21+00:00",
 "u": "https://image.tmdb.org/t/p/w780/j7KnlbwQgxqtKJrH9AUC0fe2XPt.jpg"
 },
-"tmdbtv:the thick of it": {
-"at": "2026-12-20T18:52:37+00:00",
-"u": "https://image.tmdb.org/t/p/w780/rReAn187hBmmk5YoWA7I3amfaUK.jpg"
-},
 "tmdbtv:the thin blue line": {
 "at": "2026-12-23T06:30:34+00:00",
 "u": "https://image.tmdb.org/t/p/w780/o5aZkYCvZ4DQQmTHGCkDf43Xv7G.jpg"
@@ -1750,28 +1733,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Club Kid’ Review: A Party Animal Turns Papa Bear in Jordan Firstman’s Winsome and Clever Dramedy"
-},
-"01d3b6875ac1": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "01d3b6875ac1",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTVNfRzFGeTUybmEwUFlGOTlkUlc0akQ4MzlQODRZbGU0Zm5pNTVhS0xvcENfSjR2WGo4bkR4ZnVlUWx3M2FURzVxSjFFRnVBZ2t3eWtJZ3ppZWtVb2lYVXhvdDdjYUFFblNsVlRfZFFrVkg2aVZiQy0yamVJQWIyZVVzSlVkczhHeXdVdWZ1VmZlcThpdVh5eERndk84ejV6Y1NV?oc=5",
-"outlet": "Deadline",
-"people": [],
-"published": "2026-12-20T06:00:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”"
 },
 "020fd20eef99": {
 "first_seen": "2026-12-24T17:36:50+00:00",
@@ -3201,27 +3162,6 @@
 ],
 "title": "HBO Canceled Ted Danson's Brilliant Detective Comedy Series Way Too Soon"
 },
-"24a6e29c394e": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "24a6e29c394e",
-"image": "https://ew.com/thmb/IZL_Q3V1OABdgy3pg-PRZRaed60=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/timothee-chalamet-1-14e3495d8a694e19bda3ce2e36c9f61e.jpg",
-"kind": "article",
-"link": "https://ew.com/timothee-chalamet-snl-calls-for-ai-guardrails-during-goodnights-12399604",
-"outlet": "Entertainment Weekly",
-"people": [],
-"published": "2026-12-20T16:26:08+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The “Dune: Part Three” star also addressed his ballet and opera comments controversy from earlier in the year.",
-"tags": [],
-"title": "Timothée Chalamet calls for AI guardrails during “SNL” goodnights, drops uncensored F-bomb"
-},
 "24f49f23b47d": {
 "first_seen": "2026-12-25T08:05:09+00:00",
 "id": "24f49f23b47d",
@@ -3711,31 +3651,6 @@
 "tags": [],
 "title": "‘Saturday Night Live’ alum Dana Carvey revealed which superstar left him with best impression as the ‘nicest celebrity’"
 },
-"317ed3bce03e": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "317ed3bce03e",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVko5bERzeTBJTFk2cDVna1ZxTzM3Y2xaR0t0R3V3WmlDZHpzNU1HNEtfaFc2aVRvZkNjbU9rUl9pd2prU2RxX1d0RTRQcHhkdEJZVEVVWWJHeFo0aFc2NXE4VUF0VnIwQ0k3ZVFWS1RPTEFwQW5ZWmcycDRyXzNEVm1wWEdIb1R5SDViYkhhVFhIY1ZTdjNuQw?oc=5",
-"outlet": "Deadline",
-"people": [
-"Kenan Thompson",
-"Colman Domingo"
-],
-"published": "2026-12-20T17:57:00+00:00",
-"query": "\"Anthony Anderson\" OR \"Kenan Thompson\" OR \"Issa Rae\" OR \"Jean Smart\" OR \"Hannah Einbinder\" OR \"Martin Short\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Colman Domingo Praises Kenan Thompson's 'SNL' Impression"
-},
 "31d33ee61af1": {
 "first_seen": "2026-12-22T17:51:38+00:00",
 "id": "31d33ee61af1",
@@ -3822,26 +3737,6 @@
 "summary": "Leave it to Jennifer Aniston to make what’s essentially a wearable blanket look like something we’d wear to a fancy lunch. The actress’ draped ‘cocoon’ cardigan is everything we love about her winter style: comfortable, understated and just the right amount of classy.",
 "tags": [],
 "title": "Jennifer Aniston’s ‘Cocoon’ Cardigan Oozes *Classy Woman* Winter Style"
-},
-"35f11902b6cd": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "35f11902b6cd",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWjNWNk93ZGsxUkxWTF9ZU3dQbFI0WloweDNiLTgydExqenpXN1BvcnVIYTcwSHloZVVfc1B6d0dPb2VWWVAxbm81OFRkSnhqaTdoVzNjRHhFWktLYUNoSWtEbmNPX091bGprUE9UU184WFEyaFdVY2pEUjVIbE9lc01qSDc5S3VaV3NTV2w0cE9QNWpEZjJJVmpZajF6c3FTdzJwX2V0UzU?oc=5",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-20T15:12:00+00:00",
-"query": "(sitcom OR \"comedy series\") (site:tvguide.com OR site:tvline.com OR site:variety.com OR site:deadline.com)",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "After Gilligan's Island, Sherwood Schwartz Had A Fantasy Sitcom About The Fountain Of Youth"
 },
 "363db44de6c0": {
 "first_seen": "2026-12-24T14:54:18+00:00",
@@ -6175,28 +6070,6 @@
 "tags": [],
 "title": "Sam Elliott Played A Free Spirited Hippie On A Popular Workplace Sitcom"
 },
-"6ba7521ffca9": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "6ba7521ffca9",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXpxZERBS3FPSTkxVnl2YU9ia2xMUHZEQU1TVU9DLVBUZF9zbEpuVHR0d2xIOEhfLUNQSGlCOXE1eGdDMGhxT0kyYVVpZEF6cjBlQk9ETXJEY05MTnhlSURDQVVwdFNHQzBoV0lvaEQ4Ml95VExYVU5DdlBWSE1GMUJLTjFYcFJoNTRscnJtMDk3aGNpb2dralVYaFN6WG9oMEt3?oc=5",
-"outlet": "People.com",
-"people": [
-"Danny DeVito"
-],
-"published": "2026-12-20T16:59:00+00:00",
-"query": "\"Alyson Hannigan\" OR \"Cobie Smulders\" OR \"Hilary Duff\" OR \"Danny DeVito\" OR \"Charlie Day\" OR \"Kaitlin Olson\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Danny DeVito Shares What It Was Like Having His Kids as His ‘Boss’ in New Movie: ‘I Follow Orders Really Well’ (Exclusive)"
-},
 "6bc99b2232bb": {
 "first_seen": "2026-12-25T17:38:13+00:00",
 "id": "6bc99b2232bb",
@@ -6909,25 +6782,6 @@
 "tags": [],
 "title": "Brooke Shields puts on united front with husband Chris Henchy after his DWI arrest"
 },
-"786b5e6ef8fe": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "786b5e6ef8fe",
-"image": "https://www.tvline.com/img/gallery/after-gilligans-island-sherwood-schwartz-had-a-fantasy-sitcom-about-the-fountain-of-youth/l-intro-1797378586.jpg",
-"kind": "article",
-"link": "https://www.tvline.com/2347438/after-gilligans-island-sherwood-schwartz-fantasy-sitcom-fountain-of-youth/",
-"outlet": "TVLine",
-"people": [],
-"published": "2026-12-20T15:12:00+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": true,
-"source_type": "direct",
-"strong": true,
-"summary": "Some time after Gilligan's Island, Sherwood Schwartz had a new idea for a sitcom. Only, this youthful show wasn't quite as beloved.",
-"tags": [],
-"title": "After Gilligan's Island, Sherwood Schwartz Had A Fantasy Sitcom About The Fountain Of Youth"
-},
 "789afa181333": {
 "first_seen": "2026-12-21T23:11:50+00:00",
 "id": "789afa181333",
@@ -7288,28 +7142,6 @@
 "summary": "",
 "tags": [],
 "title": "Kaley Cuoco, Tom Pelphrey Celebrate Daughter Philomena’s First Christmas: Photos"
-},
-"81fe04a3fc50": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "81fe04a3fc50",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRFpuTm0xNTNvYXFFZ0VnVXhTTFZJZmZtakNjQXVjTEw5bDBLNFE0UWNGLUtBRjRvWlZEdWRCVW1YZkJMRXFEay1NcUpaY0V1dmk4LVUwSkE2UnJIRXRGYmpQMk1saXJrOHg3NHpXMlJKd0szdmlZcFpWM1ZhRk9kN3Q2Y2JETWktQm9UYjdjX0h6dw?oc=5",
-"outlet": "Variety",
-"people": [
-"Adam Scott"
-],
-"published": "2026-12-20T05:45:37+00:00",
-"query": "\"Aubrey Plaza\" OR \"Adam Scott\" OR \"Tina Fey\" OR \"Andy Samberg\" OR \"Terry Crews\" OR \"Stephanie Beatriz\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "‘Hokum’: How Star Adam Scott and Director Damian McCarthy Developed a Protagonist Who’s a ‘Total A–hole,’ Dodged ‘Cheap’ Jump Scares and Conjured Real Horror on Set"
 },
 "824c9c0f6d1d": {
 "first_seen": "2026-12-27T08:52:29+00:00",
@@ -8627,27 +8459,6 @@
 ],
 "title": "‘SNL’ Makes Its French Debut With Political Jabs, Poop Jokes and Plenty of Profanity"
 },
-"9bcd7922109d": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "9bcd7922109d",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2026-christmas-episode-pair-join-152732781.jpg",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/20/celebrity-news/kylie-jenner-and-timothee-chalamet-flaunt-their-romance-at-snl-after-party/",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-20T18:15:41+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The \"Dune\" actor and the reality star, who have been dating since 2023, held hands as they entered the party.",
-"tags": [],
-"title": "Kylie Jenner and Timothée Chalamet flaunt their romance with loved-up display at ‘SNL’ after-party"
-},
 "9c02b81ffbb4": {
 "first_seen": "2026-12-23T16:15:45+00:00",
 "id": "9c02b81ffbb4",
@@ -9197,28 +9008,6 @@
 "tags": [],
 "title": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)"
 },
-"abe85368c556": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "abe85368c556",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ3d1bnBnNEg4aUVFeWhwVERaSFZoR05qdnM3dko4OGE1aUpsRUxFUWF2YVRPb0NPc0Nyb2twZXN0c0dEVzU2SGo5Q1pyZEw3N0RWRjBGc2hVdF9YQkdnVDQ5cE85b3BjQ1p2eThYY1BYWC1PRVgwQkFuVFVieXlCcGRtWkZTbFBlc3d0OUxrRE5QZTd6Qy1iLXBWV1dRZ1c1QXNoR0FIUkpZT2p5OTJlWUFjX3kzdGppYzUxNnd3?oc=5",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-20T18:15:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kylie Jenner and Timothée Chalamet flaunt their romance with loved-up display at ‘SNL’ after-party"
-},
 "ac31fb5f71e6": {
 "first_seen": "2026-12-25T01:08:24+00:00",
 "id": "ac31fb5f71e6",
@@ -9307,28 +9096,6 @@
 "summary": "",
 "tags": [],
 "title": "How Catherine O’Hara’s death influenced ‘The Studio’ season 2 (exclusive)"
-},
-"aea724338f81": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "aea724338f81",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbWZpMWY0Mlp3eG5vWG0wcVBDTU1OandfdTJ6YXAwVXdkS0IxTkZiNi04RVVQNmFaT2E1ekpDOVdsYzFwVmFEX3YwUHoySEpIREZDeGk1WTk1VnFMLTF3RzdMU1BPRE8zejRYSGw2MjdJY3NlXzhiM0xKeDZoSnczWnc0OE1JRlZrbUdleU5mWjN4TE1IZEJ4eVJWS2J2NEQz?oc=5",
-"outlet": "Page Six",
-"people": [],
-"published": "2026-12-20T14:54:00+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Timothée Chalamet drops F-bomb on ‘SNL’ with ominous AI warning: ‘We don’t all want to f–king die’"
 },
 "aed5420a4ff6": {
 "first_seen": "2026-12-21T16:28:34+00:00",
@@ -10121,28 +9888,6 @@
 "summary": "",
 "tags": [],
 "title": "“Merry AF” Amy Schumer Poses in Plunging Bathing Suit During Tropical Trip With Diane Sawyer"
-},
-"bf4a5be96a81": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "bf4a5be96a81",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3BDdnAwektQS1JTdEQwX2RXd2FaTjhTbUwtam42WER1U1h2WjgyWUpWVnFaS0EzaUtfRHlIQ3JBNnVPVXRKR2NrUEJCVHF2NC0yTHZIcVN2ZGVIYXVfWjFMRFJnYkxPTnVrMk9DVjVKZnNEQzlwczhxNkN5alc4OTJkaGIweXp6OFZuLTBwUmwybDFKamg4?oc=5",
-"outlet": "TMZ",
-"people": [],
-"published": "2026-12-20T13:47:30+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kylie Jenner & Timothée Chalamet Head to 'SNL' Afterparties After F-Bomb Drop"
 },
 "bfc339fabe24": {
 "first_seen": "2026-12-26T13:23:30+00:00",
@@ -11867,28 +11612,6 @@
 "summary": "",
 "tags": [],
 "title": "Big Time Rush’s Carlos PenaVega Claims He ‘Wasn’t Invited’ to Bandmate James Maslow’s Wedding"
-},
-"ed5471d9c717": {
-"first_seen": "2026-12-20T18:49:51+00:00",
-"id": "ed5471d9c717",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVjY2xRek94V0pOQ2xPT3dpYm1nMERqeS1FdHpUemJjcGhYaFl1WThmQTAxQ1BVOUJKWndPSWRfSWQ5djBPTWNlcVdkcjN2ZVhCUlFDNzRLNjM2aVhJZVNReGo0c1h0NXlSMkVybTBrbXVETXE2Z0NENVNGb2VYNENsZ2Z6alhITmFYMy1yN1R4dw?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-20T14:51:49+00:00",
-"query": "\"Saturday Night Live\" OR \"SNL\" OR \"Jimmy Kimmel Live\" OR \"The Tonight Show\" OR \"Late Night with Seth Meyers\" OR \"The Late Show\"",
-"query_relevant": false,
-"rehash": false,
-"relevant": true,
-"shows": [
-"SNL"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Timothée Chalamet Drops F-Bomb Live While Warning About the Dangers of AI on ‘SNL’"
 },
 "ee3ec58c3e2f": {
 "first_seen": "2026-12-24T18:05:01+00:00",
