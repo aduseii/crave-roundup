@@ -127,6 +127,7 @@
 "cbe0904fd045": "2026-12-25T21:01:37+00:00",
 "cef6e9e97af0": "2026-12-25T01:42:55+00:00",
 "cfe8373d2c11": "2026-12-25T21:20:46+00:00",
+"d014c74d180d": "2026-12-27T02:47:31+00:00",
 "d0b7e3000fe1": "2026-12-24T15:00:54+00:00",
 "d23856001d2d": "2026-12-21T17:00:38+00:00",
 "d99b967b6900": "2026-12-24T15:35:53+00:00",
@@ -658,7 +659,7 @@
 "time": "2026-12-26T17:31:15+00:00"
 }
 ],
-"gn_cursor": 19,
+"gn_cursor": 37,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1108,10 +1109,6 @@
 "at": "2026-12-20T08:23:09+00:00",
 "u": "https://image.tmdb.org/t/p/w300/dRFzPIAinOjXbYOqYEax0sGrfTl.jpg"
 },
-"tmdbperson:neil patrick harris": {
-"at": "2026-12-20T02:42:27+00:00",
-"u": "https://image.tmdb.org/t/p/w300/rpdnM30mpwVapsQhwV2dLNEmFEL.jpg"
-},
 "tmdbperson:nick conway": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": ""
@@ -1243,6 +1240,10 @@
 "tmdbperson:tiffany brissette": {
 "at": "2026-12-26T06:31:02+00:00",
 "u": "https://image.tmdb.org/t/p/w300/zpV8IuFfXL3lJYaFrnsNPOimT0C.jpg"
+},
+"tmdbperson:tiffany haddish": {
+"at": "2026-12-27T02:47:32+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8Db5Q34nvTlaTLnRlwXOiealCbE.jpg"
 },
 "tmdbperson:tim allen": {
 "at": "2026-12-21T01:08:10+00:00",
@@ -11076,6 +11077,28 @@
 "Interview"
 ],
 "title": "Annie Potts says her ‘Young Sheldon’ coworkers are driving Ubers as Hollywood jobs disappear: “It’s just got to change”"
+},
+"d014c74d180d": {
+"first_seen": "2026-12-27T02:47:25+00:00",
+"id": "d014c74d180d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYUFqM3FENVRmVnFaWU1ITXl2dEZxMVpGamVEVTFQd3NyaWx0N1Y2cEFVSFlrTG9yX1NSRnRhcG9uOXN5RGJGRF9TTDRoSUlEV3JRbllrVFpmZTA4S1Z4aWtRVlV6a291QnpxdDVNRUY2YXdIU1NkMWRfZlJzdUttNGt2eE81VWhXZzhYRkpXMGFSX1l5bWI4Zi1tWHg0YTY3eGRXQS1oNFM1N1l5cmJkZXZTbmxTVkc3?oc=5",
+"outlet": "People.com",
+"people": [
+"Tiffany Haddish"
+],
+"published": "2026-12-27T02:42:22+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Tiffany Haddish Returns to L.A. Comedy Club That Fed Her When She Was Homeless 30 Years Ago"
 },
 "d0b7e3000fe1": {
 "first_seen": "2026-12-24T15:00:40+00:00",
