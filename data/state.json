@@ -88,6 +88,7 @@
 "90d878a2e861": "2026-12-24T08:22:42+00:00",
 "9507297c1666": "2026-12-25T20:35:52+00:00",
 "952b30f71c08": "2026-12-25T14:19:49+00:00",
+"95719e9d5814": "2026-12-27T13:37:58+00:00",
 "9687b77c9042": "2026-12-25T02:06:22+00:00",
 "96ea9ce4eb5b": "2026-12-24T03:27:08+00:00",
 "972f6ae6a6af": "2026-12-25T11:55:48+00:00",
@@ -669,7 +670,7 @@
 "time": "2026-12-27T06:30:57+00:00"
 }
 ],
-"gn_cursor": 105,
+"gn_cursor": 14,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1422,6 +1423,10 @@
 "tmdbtv:ghosts": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/iF84KplrqtgTkx4fFYTA2JXiXIq.jpg"
+},
+"tmdbtv:glee": {
+"at": "2026-12-27T13:37:58+00:00",
+"u": "https://image.tmdb.org/t/p/w780/1orqm4lN8VtYGlxZ1g12ip6iwmG.jpg"
 },
 "tmdbtv:hangin' with mr. cooper": {
 "at": "2026-12-22T18:07:25+00:00",
@@ -8074,6 +8079,31 @@
 "summary": "",
 "tags": [],
 "title": "The Fresh Prince Of Bel-Air Exists In The Same Universe As Several Hit '70s Sitcoms"
+},
+"95719e9d5814": {
+"first_seen": "2026-12-27T13:37:52+00:00",
+"id": "95719e9d5814",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNb0NlTUVNNGNJV0tYcGNyc2I2aHFfZlMtT0ZPWjJYSU1rTksxRVdFYU5PYjdGalpQNWdfSjRKQ0hlQ1dHZGpWNzFFUHExaTQxeXBGNWQ4ajdwRmRITFZWNHFOUnB6bEg3endIRnR4RHRWa3VSWmViTXo2NFNSY2VpQ0VlSVRPYVNNbE91U0lObHUybThuZ0M0WWV4Q3U0bFcxdUE1aVduYWx1b2UwblNMSmN0cWVfTXVaMmNqcHduMVp3bEhDNjdEcQ?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-27T13:30:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Glee"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Revival",
+"Interview"
+],
+"title": "Jordan Roth Reveals If He’d Do ‘Glee’ Reboot After Working with Ryan Murphy on ‘The Shards’ (Exclusive)"
 },
 "96066559f7ad": {
 "first_seen": "2026-12-22T18:06:55+00:00",
