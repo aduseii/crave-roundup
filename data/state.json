@@ -658,6 +658,11 @@
 "edition": "evening",
 "name": "2026-12-26-evening",
 "time": "2026-12-26T17:31:15+00:00"
+},
+{
+"edition": "morning",
+"name": "2026-12-27-morning",
+"time": "2026-12-27T06:30:57+00:00"
 }
 ],
 "gn_cursor": 13,
@@ -842,6 +847,10 @@
 "at": "2026-12-21T06:57:54+00:00",
 "u": "https://image.tmdb.org/t/p/w300/8OTRD3d6N0GKy1Z0LJaWZ3MVxXr.jpg"
 },
+"tmdbperson:cinthya carmona": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w300/GaZ3EBBcvVNSvVaNwljshB8kD8.jpg"
+},
 "tmdbperson:colman domingo": {
 "at": "2026-12-24T01:50:47+00:00",
 "u": "https://image.tmdb.org/t/p/w300/t0cgfvtA7Thxnrtj5baRi656zlc.jpg"
@@ -881,6 +890,10 @@
 "tmdbperson:donald faison": {
 "at": "2026-12-20T14:53:36+00:00",
 "u": "https://image.tmdb.org/t/p/w300/gNwWP1CHob9Y8fjY69w7EwGxMoz.jpg"
+},
+"tmdbperson:e. e. bell": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w300/db5cg2wIfrCASypvWJRqivoHZh8.jpg"
 },
 "tmdbperson:elisa donovan": {
 "at": "2026-12-26T01:06:32+00:00",
@@ -1214,6 +1227,10 @@
 "at": "2026-12-21T23:14:47+00:00",
 "u": "https://image.tmdb.org/t/p/w300/eq7FeNDJFUVtdHAtvzNkOIapzX.jpg"
 },
+"tmdbperson:siobhán mcsweeney": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w300/jmV2i134wdzQzta68sQVJj855Ey.jpg"
+},
 "tmdbperson:sofia vergara": {
 "at": "2026-12-21T16:17:40+00:00",
 "u": "https://image.tmdb.org/t/p/w300/l79eVtn6bSOaiq7R0UGu60foMrK.jpg"
@@ -1330,9 +1347,17 @@
 "at": "2026-12-21T16:43:16+00:00",
 "u": "https://image.tmdb.org/t/p/w780/ArLn4fRjLqqMtyPTB22qaTK4Cxt.jpg"
 },
+"tmdbtv:bob": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/e8hR7O4lrF6j7hUDcEYTLy2zk5v.jpg"
+},
 "tmdbtv:bonino": {
 "at": "2026-12-26T06:31:01+00:00",
 "u": ""
+},
+"tmdbtv:brothers": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w780/lt9fFOFhR6QI5oIAvfWVx4G7nt0.jpg"
 },
 "tmdbtv:cabin pressure": {
 "at": "2026-12-24T06:31:51+00:00",
@@ -1394,9 +1419,21 @@
 "at": "2026-12-20T15:06:32+00:00",
 "u": "https://image.tmdb.org/t/p/w780/sQW1zQChtQcGt33gNTytcBMfcKm.jpg"
 },
+"tmdbtv:executive stress": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w500/kIyQLF9eIv9RysxOS5ugiJUZPGO.jpg"
+},
 "tmdbtv:extended family": {
 "at": "2026-12-23T06:30:34+00:00",
 "u": "https://image.tmdb.org/t/p/w780/2Aa4syVY1ph4teoVRwBYpkhLXPM.jpg"
+},
+"tmdbtv:extras": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/bWShstEC6UN1EuHpqGUGOnLmjqH.jpg"
+},
+"tmdbtv:eyes down": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w500/zqpgtbHA6GGL2XJOjeYZG7ajnZn.jpg"
 },
 "tmdbtv:family guy": {
 "at": "2026-12-22T04:07:17+00:00",
@@ -1454,6 +1491,10 @@
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/atunKr9UU9ktxEkMJ13azL9Kvi5.jpg"
 },
+"tmdbtv:just our luck": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/xvaYB6ZVO4nfUOwyu5fL1Is8PW2.jpg"
+},
 "tmdbtv:keeping up appearances": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/7PVrAFtg3eAkRhfXzCE00j6XtKn.jpg"
@@ -1482,6 +1523,10 @@
 "at": "2026-12-21T16:29:04+00:00",
 "u": "https://image.tmdb.org/t/p/w780/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg"
 },
+"tmdbtv:nanny and the professor": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/pWRcr0E93rGIzWb847OXzed8Zhn.jpg"
+},
 "tmdbtv:no place like home": {
 "at": "2026-12-22T11:00:39+00:00",
 "u": "https://image.tmdb.org/t/p/w500/gY2KnNNuodFm6k1JH2tlq9j3gYK.jpg"
@@ -1493,6 +1538,10 @@
 "tmdbtv:only murders in the building": {
 "at": "2026-12-21T06:57:56+00:00",
 "u": "https://image.tmdb.org/t/p/w780/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg"
+},
+"tmdbtv:outnumbered": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/d9OoIg7Ekz8Uwab9ByEAsiuI7DH.jpg"
 },
 "tmdbtv:parks and recreation": {
 "at": "2026-12-20T08:22:32+00:00",
@@ -1533,6 +1582,10 @@
 "tmdbtv:seinfeld": {
 "at": "2026-12-21T23:14:45+00:00",
 "u": "https://image.tmdb.org/t/p/w780/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
+},
+"tmdbtv:shaky ground": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w500/toKCOmeUIX4cRQ74WDqRiH2DMwP.jpg"
 },
 "tmdbtv:silicon valley": {
 "at": "2026-12-22T11:00:30+00:00",
@@ -1618,6 +1671,10 @@
 "at": "2026-12-21T06:58:03+00:00",
 "u": "https://image.tmdb.org/t/p/w780/lUKLz31z3desr58inCZHY5zEcv9.jpg"
 },
+"tmdbtv:the office": {
+"at": "2026-12-27T06:31:20+00:00",
+"u": "https://image.tmdb.org/t/p/w780/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg"
+},
 "tmdbtv:the royal bodyguard": {
 "at": "2026-12-26T06:31:01+00:00",
 "u": "https://image.tmdb.org/t/p/w500/l4y32vsPTdIZjukjALnOP1kc0pq.jpg"
@@ -1625,6 +1682,10 @@
 "tmdbtv:the royle family": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/h7qobus8Ic3vBqF5kefMP7o0jrh.jpg"
+},
+"tmdbtv:the spa": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w780/j7KnlbwQgxqtKJrH9AUC0fe2XPt.jpg"
 },
 "tmdbtv:the studio": {
 "at": "2026-12-20T13:04:42+00:00",
@@ -1677,6 +1738,10 @@
 "tmdbtv:victoria wood": {
 "at": "2026-12-21T06:58:04+00:00",
 "u": "https://image.tmdb.org/t/p/w780/tl0qss69R2slzA889lyG80Luj6F.jpg"
+},
+"tmdbtv:whack-o!": {
+"at": "2026-12-27T06:31:21+00:00",
+"u": "https://image.tmdb.org/t/p/w780/aghBlIzgBPRgRFYpmyZxVKbKsUH.jpg"
 },
 "tmdbtv:whatever happened to the likely lads?": {
 "at": "2026-12-24T06:31:52+00:00",
@@ -139078,6 +139143,362 @@
 "multi",
 "prime",
 "video"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"4e2f99d4131b",
+"551466922550"
+],
+"people": [
+"Roseanne Barr"
+],
+"shows": [
+"Roseanne"
+],
+"tags": [
+"Exit"
+],
+"tokens": [
+"barr",
+"episode",
+"own",
+"quit",
+"roseanne",
+"sitcom",
+"threaten"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"447b32557a2d",
+"76846223b3d5"
+],
+"people": [
+"Mackenzie Phillips"
+],
+"shows": [
+"One Day at a Time"
+],
+"tags": [
+"Interview"
+],
+"tokens": [
+"celibacy",
+"happy",
+"mackenzie",
+"month",
+"phillip",
+"reason",
+"reveal",
+"shar",
+"she",
+"single",
+"very",
+"year"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"16024ecf3483",
+"03e91995d4b9",
+"417e95c3cee6"
+],
+"people": [
+"Candace Cameron Bure"
+],
+"shows": [
+"Full House"
+],
+"tags": [],
+"tokens": [
+"bure",
+"cameron",
+"candace",
+"celebrat",
+"christma",
+"family",
+"grandma",
+"grateful",
+"photo",
+"sweet"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"46e9c23d383e",
+"5b9c8bee7738"
+],
+"people": [
+"Janelle James"
+],
+"shows": [
+"Abbott Elementary"
+],
+"tags": [
+"Interview"
+],
+"tokens": [
+"abbott",
+"elementary",
+"fame",
+"isolat",
+"jame",
+"janelle",
+"part",
+"reveal"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"daff1c466345",
+"ba6edb971fc6"
+],
+"people": [],
+"shows": [],
+"tags": [
+"Revival"
+],
+"tokens": [
+"90s",
+"animat",
+"classic",
+"comedy",
+"cube",
+"eight",
+"episod",
+"got",
+"ice",
+"last",
+"movie",
+"off",
+"spin"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"f3bf1c6713a4"
+],
+"people": [
+"Aisha Tyler"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"aisha",
+"director",
+"got",
+"horror",
+"lore",
+"much",
+"off",
+"origin",
+"pay",
+"pure",
+"scene",
+"tyler",
+"unadulterat",
+"wildernes",
+"yellowjacket"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"d0fbaa74abe8"
+],
+"people": [
+"Candace Cameron Bure"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"bure",
+"cameron",
+"candace",
+"celebration",
+"christma",
+"multigeneration",
+"peek",
+"shar"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"05c796a472c9",
+"23b41750efe9"
+],
+"people": [
+"Jason Schwartzman",
+"Ted Danson",
+"Zach Galifianakis"
+],
+"shows": [],
+"tags": [
+"Cancel/End"
+],
+"tokens": [
+"brilliant",
+"cancel",
+"comedy",
+"danson",
+"detective",
+"hbo",
+"soon",
+"ted",
+"too",
+"way"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"eedff7df3a0d"
+],
+"people": [
+"Jennifer Aniston",
+"Kate Hudson"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"2026",
+"aniston",
+"best",
+"celeb",
+"denim",
+"hudson",
+"jean",
+"jennifer",
+"kate",
+"lengthen",
+"pant",
+"relax",
+"trend",
+"worn"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"d014c74d180d"
+],
+"people": [
+"Tiffany Haddish"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"ago",
+"club",
+"comedy",
+"fed",
+"haddish",
+"homeles",
+"return",
+"she",
+"tiffany",
+"year"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"59d9ea2a3f48"
+],
+"people": [
+"Nick Frost"
+],
+"shows": [],
+"tags": [],
+"tokens": [
+"actor",
+"costume",
+"exclusive",
+"film",
+"frost",
+"harry",
+"item",
+"keep",
+"nick",
+"potter",
+"sentiment",
+"while"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"ec4c0a206659"
+],
+"people": [
+"Mackenzie Phillips"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"again",
+"find",
+"interest",
+"love",
+"mackenzie",
+"not",
+"phillip",
+"she"
+]
+},
+{
+"at": "2026-12-27T06:30:57+00:00",
+"edition": "2026-12-27-morning",
+"ids": [
+"14aefb4959ea"
+],
+"people": [
+"Delta Burke",
+"John Ritter"
+],
+"shows": [],
+"tags": [
+"Interview"
+],
+"tokens": [
+"asked",
+"been",
+"burke",
+"cast",
+"delta",
+"design",
+"ever",
+"gerald",
+"instead",
+"john",
+"mcraney",
+"ritter",
+"she",
+"since",
+"together",
+"women"
 ]
 }
 ]
