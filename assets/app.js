@@ -9,6 +9,11 @@
   var GROK_LINK_LIMIT = 7000; // longer packets are copied only
   var ROOT = window.ROUNDUP_ROOT || "";
 
+  const sheet = document.createElement("link");
+  sheet.rel = "stylesheet";
+  sheet.href = new URL("desk.css", document.currentScript.src).href;
+  document.head.append(sheet);
+
   function load(key, fallback) {
     try {
       var v = localStorage.getItem(key);
@@ -127,7 +132,7 @@
     rows.forEach(function (r) {
       r.classList.remove("next");
       if (posted.has(r.dataset.id)) done++;
-      else if (!next) next = r;
+      else if (!next && !r.classList.contains("gone")) next = r;
     });
     $("sched-done").textContent = String(done);
     $("sched-bar").style.width = Math.round(done / rows.length * 100) + "%";
@@ -156,7 +161,7 @@
     if (!box) return;
     box.innerHTML = "";
     if (!live.length) { box.hidden = true; return; }
-    live.slice(0, 2).forEach(function (s) {
+    live.slice(0, 1).forEach(function (s) {
       var a = document.createElement("a");
       a.className = "bb";
       a.href = ROOT + "breaking.html#s-" + s.id;
@@ -168,7 +173,7 @@
       a.appendChild(tag); a.appendChild(t);
       box.appendChild(a);
     });
-    if (live.length > 2) {
+    if (live.length > 1) {
       var more = document.createElement("a");
       more.className = "bb-more";
       more.href = ROOT + "breaking.html";
@@ -199,7 +204,7 @@
       refresh.textContent = "Refresh status";
       refresh.addEventListener("click", function () { refreshBreaking(); });
       panel.appendChild(refresh);
-      main.insertBefore(panel, main.firstChild);
+      main.append(panel);
     }
     fetch(ROOT + "status.json?t=" + Date.now(), {cache: "no-store"})
       .then(function (r) { if (!r.ok) throw new Error("unavailable"); return r.json(); })
@@ -256,7 +261,9 @@
         list.appendChild(b);
       });
     }
+    updateSchedule();
     updateCounts();
+    applyFilter();
   }
 
   function suggestions(item) {
@@ -318,13 +325,17 @@
   }
   function applyFilter() {
     var q = query.trim().toLowerCase();
+    const found = new Set();
     document.body.classList.toggle("filtering", filter !== "all" || !!q);
     all("section.sec").forEach(function (sec) {
       var off = filter !== "all" && sec.dataset.sec !== filter;
       if (!off && q) {
         var any = false;
         all(".item", sec).forEach(function (it) {
-          var hit = it.textContent.toLowerCase().indexOf(q) >= 0;
+          const body = it.querySelector(".body") || it;
+          const hit = (body.textContent + " " + (it.dataset.terms || "")).toLowerCase().includes(q)
+            && (!it.classList.contains("gone") || document.body.classList.contains("show-hidden"));
+          if (hit) found.add(it.dataset.id || it);
           it.classList.toggle("nomatch", !hit);
           if (hit) any = true;
         });
@@ -333,9 +344,17 @@
         all(".item.nomatch", sec).forEach(function (it) { it.classList.remove("nomatch"); });
       }
       sec.classList.toggle("off", off);
-      if (filter !== "all" && !off) all("details.more", sec).forEach(function (d) { d.open = true; });
+      if ((q || filter !== "all") && !off) all("details.more", sec).forEach(function (d) { d.open = true; });
     });
-    all(".chip[data-filter]").forEach(function (c) { c.classList.toggle("on", c.dataset.filter === filter); });
+    all(".chip[data-filter]").forEach(c => {
+      c.classList.toggle("on", c.dataset.filter === filter);
+      c.setAttribute("aria-pressed", String(c.dataset.filter === filter));
+    });
+    const results = $("matches");
+    if (results) {
+      results.hidden = !q;
+      results.textContent = found.size ? found.size + (found.size === 1 ? " story" : " stories") : "No matches. Try another search or section.";
+    }
   }
   function initChips() {
     all(".chip[data-filter]").forEach(function (chip) {
@@ -343,23 +362,11 @@
         filter = chip.dataset.filter === filter ? "all" : chip.dataset.filter;
         applyFilter();
         var bar = document.querySelector("header.top");
-        var y = filter === "all" ? 0 : (document.querySelector("main").getBoundingClientRect().top + window.scrollY - (bar ? bar.offsetHeight : 0));
+        var y = matchMedia("(min-width: 1000px)").matches || filter === "all" ? 0 : (document.querySelector("main").getBoundingClientRect().top + window.scrollY - (bar ? bar.offsetHeight : 0));
         window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
         chip.scrollIntoView({ inline: "nearest", block: "nearest" });
       });
     });
-    var sb = $("searchbtn"), row = $("searchrow"), input = $("search");
-    if (sb && row && input) {
-      sb.addEventListener("click", function () {
-        var open = row.hidden;
-        row.hidden = !open;
-        sb.setAttribute("aria-expanded", open ? "true" : "false");
-        sb.classList.toggle("on", open);
-        if (open) input.focus();
-        else { input.value = ""; query = ""; applyFilter(); }
-      });
-      input.addEventListener("input", function () { query = input.value; applyFilter(); });
-    }
     // links like #sec-news from elsewhere still land on their section
     if (location.hash && location.hash.indexOf("#s-") === 0) {
       var target = document.querySelector(location.hash);
@@ -379,7 +386,87 @@
     updateTray();
   });
 
+  function setupDesk() {
+    const mast = document.querySelector(".mast");
+    if (!mast) return;
+    const current = mast.querySelector(".tabs .on");
+    if (current) current.setAttribute("aria-current", "page");
+    const articles = all("section.sec .item");
+    if (!articles.length) return;
+
+    let input = $("search");
+    if (!input) {
+      input = document.createElement("input");
+      input.type = "search";
+      input.id = "search";
+      input.setAttribute("aria-label", "Search stories");
+    }
+    input.addEventListener("input", function () { query = input.value; applyFilter(); });
+    const search = document.createElement("div");
+    search.className = "desk-search";
+    input.placeholder = "Search stories";
+    search.append(input);
+    mast.append(search);
+    if ($("searchbtn")) $("searchbtn").remove();
+    if ($("searchrow")) $("searchrow").remove();
+
+    const results = document.createElement("p");
+    results.id = "matches";
+    results.setAttribute("role", "status");
+    results.hidden = true;
+    document.querySelector("main").prepend(results);
+    const intro = document.querySelector(".intro");
+    if (intro) {
+      const toggle = document.createElement("button");
+      toggle.className = "act density";
+      toggle.textContent = "Compact view";
+      function density(compact) {
+        document.body.classList.toggle("compact", compact);
+        toggle.setAttribute("aria-pressed", String(compact));
+      }
+      density(load("scr_density", "") === "compact");
+      toggle.onclick = () => {
+        const compact = !document.body.classList.contains("compact");
+        density(compact);
+        store("scr_density", compact ? "compact" : "regular");
+      };
+      intro.prepend(toggle);
+    }
+    articles.forEach(item => {
+      const source = item.querySelector(".meta a[href]");
+      if (!source || !/^https?:$/.test(source.protocol)) return;
+      const title = item.querySelector("span.t");
+      if (title) {
+        const link = source.cloneNode(false);
+        link.removeAttribute("id");
+        link.className = "t";
+        link.textContent = title.textContent;
+        title.replaceWith(link);
+      }
+      let actions = item.querySelector(".acts");
+      if (!actions) {
+        actions = document.createElement("div");
+        actions.className = "acts";
+        item.append(actions);
+      }
+      const copy = document.createElement("button");
+      copy.type = "button";
+      copy.className = "act copy-link";
+      copy.textContent = "Copy link";
+      copy.setAttribute("aria-live", "polite");
+      let timer;
+      copy.onclick = async () => {
+        const ok = await copyText(source.href);
+        copy.textContent = ok ? "Link copied" : "Copy blocked";
+        clearTimeout(timer);
+        timer = setTimeout(() => { copy.textContent = "Copy link"; }, 1800);
+      };
+      actions.insertBefore(copy, actions.querySelector(".quiet"));
+    });
+  }
+
   function init() {
+    setupDesk();
     var h = $("header");
     if (h) {
       h.value = load(LS_HEADER, window.ROUNDUP_DEFAULT_HEADER || "");
@@ -488,7 +575,7 @@
     });
 
     var sh = $("showhidden");
-    if (sh) sh.addEventListener("change", function () { document.body.classList.toggle("show-hidden", sh.checked); });
+    if (sh) sh.addEventListener("change", function () { document.body.classList.toggle("show-hidden", sh.checked); applyFilter(); });
 
     initChips();
     initWriter();
