@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.14
+  "fetch_seconds": 0.19
  },
  {
   "type": "feed",
@@ -13,15 +13,15 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.13
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
   "name": "Us Weekly",
-  "ok": true,
-  "count": 20,
-  "resolved": "Us",
-  "fetch_seconds": 0.29
+  "ok": false,
+  "count": 0,
+  "error": "FetchError: HTTP 403",
+  "fetch_seconds": 0.15
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.45
+  "fetch_seconds": 0.44
  },
  {
   "type": "feed",
@@ -37,7 +37,7 @@
   "ok": true,
   "count": 50,
   "resolved": "Entertainment Weekly | Entertainment News for Pop Culture Fans",
-  "fetch_seconds": 0.68
+  "fetch_seconds": 0.35
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.17
+  "fetch_seconds": 0.13
  },
  {
   "type": "feed",
@@ -53,7 +53,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV",
-  "fetch_seconds": 0.18
+  "fetch_seconds": 0.13
  },
  {
   "type": "feed",
@@ -61,7 +61,7 @@
   "ok": true,
   "count": 10,
   "resolved": "TV | Hollywood Reporter",
-  "fetch_seconds": 0.15
+  "fetch_seconds": 0.09
  },
  {
   "type": "feed",
@@ -69,34 +69,34 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.38
+  "fetch_seconds": 0.43
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": true,
-  "count": 8,
+  "count": 9,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
   "ok": true,
-  "count": 25,
+  "count": 26,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 11,
+  "count": 12,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 22,
+  "count": 21,
   "resolved": ""
  },
  {
@@ -110,21 +110,21 @@
   "type": "search",
   "name": "site:eonline.com when:6h",
   "ok": true,
-  "count": 14,
+  "count": 13,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 7,
+  "count": 8,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:deadline.com when:6h",
   "ok": true,
-  "count": 10,
+  "count": 8,
   "resolved": ""
  },
  {
@@ -138,14 +138,14 @@
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 5,
+  "count": 6,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tvline.com when:6h",
   "ok": true,
-  "count": 27,
+  "count": 26,
   "resolved": ""
  }
 ]
