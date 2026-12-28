@@ -382,6 +382,10 @@ def tag_title(title: str, shows: list[str] | None = None) -> list[str]:
     streaming = bool(STREAM_RE.search(t))
     exit_text = STREAM_LEAVING_RE.sub(" ", t)
     for name, pat in TAG_RULES:
+        if name == "Death" and re.search(
+                r"\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten) years? (?:after|since)\b[^.!?]{0,65}\b(?:death|died|passed away)\b|"
+                r"\b(?:death anniversary|anniversary of (?:his |her |their )?death)\b", t, re.I):
+            continue  # remembrance is not a new death announcement
         if name == "Cancel/End" and re.search(r"\b(?:recalls?|reflects?|looks? back|opens up|says|discusses|explains?)\b", t, re.I) and not re.search(r"\b(?:cancel(?:s|ed|led)|axed|not renewed|to end with)\b", t, re.I):
             continue
         if name == "Revival" and SHELVED_RE.search(t):
@@ -694,7 +698,16 @@ def load_state() -> dict:
 
 
 def save_state(state: dict) -> None:
-    write_text(STATE_FILE, json.dumps(state, ensure_ascii=False, indent=0, sort_keys=True))
+    # Persist atomically so a killed worker cannot leave an empty delivery ledger.
+    retry = _TG_CHAT.get("retry_until", 0)
+    if retry > time.time():
+        state["telegram_retry_until"] = retry
+    else:
+        state.pop("telegram_retry_until", None)
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    tmp.replace(STATE_FILE)
 
 
 def merge(state: dict, raw: list[dict], wl: Watchlist, now: dt.datetime) -> int:
@@ -782,12 +795,22 @@ def same_event(it: dict, c: dict) -> bool:
     tags = set(it.get("tags", [])) & c["tags"] & set(BREAKING_TAGS)
     if not tags or not it.get("strong"):
         return False
-    shared_show = bool(set(it["shows"]) & c["shows"])
-    shared_person = bool(set(it["people"]) & c["people"])
-    # A shared actor/show is not enough for distinct casting or personal announcements.
-    if tags & {"Casting", "Engagement", "Pregnancy", "Trailer", "Reunion", "Awards", "Upcoming"}:
-        return (shared_show or shared_person) and jaccard(tokens(it["title"]), c["tokens"]) >= 0.4
-    return shared_show or shared_person
+    # Do not collapse separate events just because they involve the same actor.
+    for m in c["members"]:
+        if abs((item_time(it) - item_time(m)).total_seconds()) > 36 * 3600:
+            continue
+        shared_show = bool(set(it["shows"]) & set(m["shows"]))
+        shared_person = bool(set(it["people"]) & set(m["people"]))
+        common = tags & set(m.get("tags", []))
+        if common & {"Renewal", "Cancel/End", "Revival"} and shared_show:
+            if any(fold(show).lower() in fold(it["title"]).lower() and
+                   fold(show).lower() in fold(m["title"]).lower() for show in set(it["shows"]) & set(m["shows"])):
+                return True
+        if "Death" in common and shared_person:
+            return True
+        if common and (shared_show or shared_person) and jaccard(tokens(it["title"]), tokens(m["title"])) >= 0.4:
+            return True
+    return False
 
 
 # Big developments always stand alone: a death is never folded into an earlier story about the person.
@@ -812,8 +835,6 @@ def same_story(it: dict, c: dict) -> bool:
     for m in c["members"]:
         if abs((item_time(it) - item_time(m)).total_seconds()) > 36 * 3600:
             continue
-        if len(people & set(m["people"])) >= 2:
-            return True
         b = tokens(m["title"]) - names
         both = len(a & b)
         if both >= 2 and both / min(len(a), len(b)) >= 0.4:
@@ -835,10 +856,13 @@ def build_clusters(items: list[dict]) -> list[dict]:
             for c in clusters:
                 if c["kind"] == "video":
                     continue
-                if set(it["people"]) & c["people"] and ("Death" in it["tags"]) != ("Death" in c["tags"]):
-                    continue  # a death always gets its own story, however alike the headlines are
-                s = jaccard(tk, c["tokens"])
+                if set(it["tags"]) & HARD_TAGS != c["tags"] & HARD_TAGS:
+                    continue  # an important new development must not be hidden inside older coverage
                 shared = set(it["shows"]) & c["shows"]
+                if (set(it["tags"]) & {"Renewal", "Cancel/End"} and
+                        it["shows"] and c["shows"] and not shared):
+                    continue  # distinct shows, even with the same star or outlet
+                s = jaccard(tk, c["tokens"])
                 if same_event(it, c):
                     s = max(s, 0.99)
                 elif s < 0.5 and same_story(it, c):
@@ -1350,6 +1374,13 @@ TELEGRAM_FILE = DATA_DIR / "telegram.json"
 _TG_CHAT: dict = {}
 
 
+def restore_telegram_cooldown(state):
+    retry = float(state.get("telegram_retry_until", 0) or 0)
+    if retry > time.time():
+        _TG_CHAT["retry_until"] = retry
+        _TG_CHAT["retry_at"] = time.monotonic() + (retry - time.time())
+
+
 def telegram_chat(cfg: dict) -> str | None:
     """The chat to alert. Found once from the bot's messages (the user taps Start
     in their bot), then remembered in data/telegram.json."""
@@ -1411,8 +1442,12 @@ def send_telegram(text: str, cfg: dict | None = None) -> bool:
     def limited(response):
         if response.status_code != 429:
             return False
-        wait = int(response.json().get("parameters", {}).get("retry_after", 30))
-        _TG_CHAT["retry_at"] = time.monotonic() + max(1, wait)
+        try:
+            wait = max(1, int(response.json().get("parameters", {}).get("retry_after", 30)))
+        except (TypeError, ValueError):
+            wait = 30
+        _TG_CHAT["retry_at"] = time.monotonic() + wait
+        _TG_CHAT["retry_until"] = time.time() + wait
         log(f"  Telegram rate limited, deferring alerts for {wait}s")
         return True
 
@@ -1440,7 +1475,16 @@ def send_telegram(text: str, cfg: dict | None = None) -> bool:
             # A rejected keyboard must not strand an otherwise valid story.
             plain = html.unescape(re.sub(r"<[^>]+>", "", str(text)))
             urls = [b["url"] for row in text.buttons for b in row if "url" in b]
-            fallback = "\n".join([plain[:2800], *urls])[:4000]
+            urls += [b.get("copy_text", {}).get("text", "") for row in text.buttons for b in row]
+            urls += [html.unescape(u) for u in re.findall(r'<a\s+href="([^"]+)"', str(text), re.I)]
+            urls = list(dict.fromkeys(u for u in urls if u.startswith(("https://", "http://"))))
+            # Prefer complete source links to a truncated story when the keyboard fails.
+            selected = []
+            for u in urls:
+                if sum(len(x) + 1 for x in selected) + len(u) <= 3900:
+                    selected.append(u)
+            room = 4000 - sum(len(u) + 1 for u in selected)
+            fallback = "\n".join([plain[:min(2800, room)], *selected])
             r = SESSION.post(f"https://api.telegram.org/bot{token}/sendMessage",
                              data={"chat_id": chat, "text": fallback}, timeout=20)
         if limited(r):
@@ -2439,6 +2483,40 @@ def telegram_clusters(state: dict, now: dt.datetime, cfg: dict) -> list[dict]:
     return clusters
 
 
+def already_alerted(c: dict, alerted: dict) -> bool:
+    """Remember newly discovered copies of an already delivered story."""
+    previous = [alerted[m["id"]] for m in c["members"] if m["id"] in alerted]
+    if not previous:
+        return False
+    first = min(previous)
+    for m in c["members"]:
+        alerted.setdefault(m["id"], first)
+    return True
+
+
+def alert_queues(state, now, cfg, breaking):
+    """One clustering pass for immediate news and digest reports, not two competing queues."""
+    eligible = {m["id"]: m for c in breaking for m in c["members"] if telegram_allowed(m)}
+    all_stories = cfg.get("telegram", {}).get("all_comedy_stories")
+    if all_stories:
+        state.setdefault("instagram_digest_slot", iso(instagram_slot(now)))
+        eligible.update((m["id"], m) for c in telegram_clusters(state, now, cfg) for m in c["members"])
+    alerted = state.setdefault("alerted", {})
+    cutoff = now - dt.timedelta(hours=BREAKING_ALERT_HOURS)
+    queue, reports = [], []
+    for c in build_clusters(list(eligible.values())):
+        if already_alerted(c, alerted):
+            continue
+        if all_stories and instagram_report(c):
+            if c["time"] >= now - dt.timedelta(hours=24):
+                reports.append(c)
+        elif c["time"] >= cutoff:
+            queue.append(c)
+    queue.sort(key=telegram_priority)
+    reports.sort(key=telegram_priority)
+    return queue, reports
+
+
 def live_clusters(state: dict, now: dt.datetime) -> list[dict]:
     """Every comedy story first seen in the last LIVE_PAGE_HOURS, newest first, between roundups."""
     cutoff = now - dt.timedelta(hours=LIVE_PAGE_HOURS)
@@ -2702,9 +2780,10 @@ def run(mode: str) -> int:
     REPEAT_HOURS = float(fr.get("repeat_memory_hours", REPEAT_HOURS))
     NOT_NEWS = load_not_news()
     load_story_rules()
+    state = load_state()
+    restore_telegram_cooldown(state)
     if os.environ.get("TELEGRAM_BOT_TOKEN"):
         telegram_chat(cfg)
-    state = load_state()
     if mode == "auto":
         mode = pick_mode(state, now)
         log(f"auto: doing the {mode} run")
@@ -2732,29 +2811,8 @@ def run(mode: str) -> int:
     # breaking: alert once per story, keep the breaking page current
     clusters = breaking_clusters(state, now)
     alerted = state.setdefault("alerted", {})
-    alert_cutoff = now - dt.timedelta(hours=BREAKING_ALERT_HOURS)
-    def unsent(cs):  # older stories still show on the page, but don't buzz your phone
-        return [c for c in cs if not any(m["id"] in alerted for m in c["members"]) and c["time"] >= alert_cutoff]
-    # Apply exclusions before clustering so a blocked headline cannot
-    # become the lead or source of an otherwise eligible alert.
-    eligible = [m for c in clusters for m in c["members"] if telegram_allowed(m)]
-    fresh = sorted(unsent(build_clusters(eligible)), key=telegram_priority)
-    queue = list(fresh)
-    reports = []
-    if cfg.get("telegram", {}).get("all_comedy_stories"):
-        have = {m["id"] for c in fresh for m in c["members"]}
-        # Remember the current window on activation, avoiding a retroactive
-        # ping. Ordinary Instagram reports can wait longer than six hours.
-        state.setdefault("instagram_digest_slot", iso(instagram_slot(now)))
-        for c in telegram_clusters(state, now, cfg):
-            if any(m["id"] in have or m["id"] in alerted for m in c["members"]):
-                continue
-            if instagram_report(c):
-                if c["time"] >= now - dt.timedelta(hours=24):
-                    reports.append(c)
-            elif c["time"] >= alert_cutoff:
-                queue.append(c)
-    queue.sort(key=telegram_priority)
+    queue, reports = alert_queues(state, now, cfg, clusters)
+    fresh = [c for c in queue if c["breaking"]]
     sent = 0
     if first_run:
         log("First run: noting current breaking stories without alerting")
@@ -2773,6 +2831,13 @@ def run(mode: str) -> int:
                 save_state(state)
         if cfg.get("telegram", {}).get("all_comedy_stories"):
             sent += instagram_digest(state, reports, now, cfg, sent)
+        # Persist accepted IDs and rate limits before slower page/caption work.
+        save_state(state)
+        if sent or _TG_CHAT.get("retry_until", 0) > time.time():
+            try:
+                (Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "roundup_changed").write_text("1")
+            except OSError:
+                pass
         # Caption generation must never delay the initial breaking notification.
         draft_many(fresh[:MAX_ALERTS], cfg, limit=MAX_ALERTS)
     # Only acknowledge delivered alerts; failed and overflow alerts can retry.
@@ -2793,7 +2858,7 @@ def run(mode: str) -> int:
     write_live_page(live, now)
     try:  # tells the workflow whether this check found anything worth publishing straight away
         (Path(os.environ.get("RUNNER_TEMP", "/tmp")) / "roundup_changed").write_text(
-            "1" if (added or sent or mode != "breaking") else "0")
+            "1" if (added or sent or mode != "breaking" or _TG_CHAT.get("retry_until", 0) > time.time()) else "0")
     except OSError:
         pass
     write_text(DOCS_DIR / "status.json", json.dumps({"checked": iso(now_utc()), "mode": mode,
