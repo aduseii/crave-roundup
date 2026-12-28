@@ -21,6 +21,7 @@
 "15f7c15ec4d9": "2026-12-23T09:49:02+00:00",
 "16024ecf3483": "2026-12-26T18:54:45+00:00",
 "197adb6f863e": "2026-12-25T14:19:49+00:00",
+"1a64d2f48e3d": "2026-12-28T19:30:28+00:00",
 "1d7351384b28": "2026-12-25T23:19:40+00:00",
 "1d8d08c680a8": "2026-12-25T21:03:46+00:00",
 "1f9ed90bab78": "2026-12-23T14:10:47+00:00",
@@ -134,6 +135,7 @@
 "9aea937a550d": "2026-12-28T18:02:50+00:00",
 "9e5618c91c60": "2026-12-28T17:17:07+00:00",
 "9ec24462f153": "2026-12-28T00:01:54+00:00",
+"9ed6cd44ec9e": "2026-12-28T19:30:27+00:00",
 "a200527a3162": "2026-12-28T18:02:50+00:00",
 "a243961b7966": "2026-12-25T14:19:48+00:00",
 "a2dd8588fa61": "2026-12-24T19:59:17+00:00",
@@ -149,6 +151,7 @@
 "af8795cf93aa": "2026-12-28T18:02:50+00:00",
 "afd0e2d0f885": "2026-12-25T19:46:51+00:00",
 "b1bcaa6f5c08": "2026-12-27T16:01:03+00:00",
+"b21b81ccd875": "2026-12-28T19:30:28+00:00",
 "b22492a5ee60": "2026-12-27T11:17:12+00:00",
 "b2b0186a8726": "2026-12-25T14:55:59+00:00",
 "b34eea626851": "2026-12-28T17:17:07+00:00",
@@ -732,7 +735,7 @@
 "time": "2026-12-28T17:30:16+00:00"
 }
 ],
-"gn_cursor": 46,
+"gn_cursor": 52,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -817,6 +820,10 @@
 "og:https://www.tmz.com/2026/12/27/celebs-pose-with-holiday-lights/": {
 "at": "2026-12-27T20:05:09+00:00",
 "u": "https://imagez.tmz.com/image/55/16by9/2026/12/16/55e61677c78b46b3905fd38b8ccf85bd_xl.jpg"
+},
+"og:https://www.tmz.com/2026/12/28/daniel-lillford-dead/": {
+"at": "2026-12-28T19:30:29+00:00",
+"u": "https://imagez.tmz.com/image/42/16by9/2026/12/28/4222081b12da4647bf6497e5979e2e19_xl.jpg"
 },
 "tmdbperson:adam korson": {
 "at": "2026-12-28T06:31:46+00:00",
@@ -2602,6 +2609,28 @@
 "summary": "A couple of cameos in the latter seasons of \"The Fresh Prince of Bel-Air\" linked it to a sprawling sitcom universe made up of several classic shows.",
 "tags": [],
 "title": "The Fresh Prince Of Bel-Air Exists In The Same Universe As Several Hit '70s Sitcoms"
+},
+"1a64d2f48e3d": {
+"first_seen": "2026-12-28T19:30:20+00:00",
+"id": "1a64d2f48e3d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fbVUzdmk3MFp3dXdBejYtOHVaWlp2RjRBNnpfbDczN0tZZU5WWjVJN0Zad3ItNHRSSE1iVUZxV3A4cHRMZlVoNFNVaUFfejdzX1h1R2ZUdWpHZmlvMDVoWkxR?oc=5",
+"outlet": "TMZ",
+"people": [],
+"published": "2026-12-28T19:27:34+00:00",
+"query": "site:tmz.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Trailer Park Boys"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "'Trailer Park Boys' Star Daniel Lillford Dead"
 },
 "1a7889eabff2": {
 "first_seen": "2026-12-21T23:11:50+00:00",
@@ -8625,6 +8654,27 @@
 ],
 "title": "Charlie Sheen says he started smoking cigarettes on the set of “Platoon” because Johnny Depp looked cool doing it"
 },
+"9ed6cd44ec9e": {
+"first_seen": "2026-12-28T19:30:20+00:00",
+"id": "9ed6cd44ec9e",
+"image": "https://deadline.com/wp-content/uploads/2026/12/Emily-Deschanel-and-James-Roday-Rodriguez.jpg",
+"kind": "article",
+"link": "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268/",
+"outlet": "Deadline",
+"people": [
+"James Roday Rodriguez"
+],
+"published": "2026-12-28T19:28:57+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "EXCLUSIVE: Writer-director Sarah Smick has wrapped production on her second feature, Thoughts and Prayers, inspired by her real life during the Pacific Palisades fire.",
+"tags": [],
+"title": "Emily Deschanel & James Roday Rodriguez Set Sarah Smick’s ‘Thoughts And Prayers’ Inspired By Director’s Palisades Fire Experience"
+},
 "a1cb68457e66": {
 "first_seen": "2026-12-22T17:51:38+00:00",
 "id": "a1cb68457e66",
@@ -9329,6 +9379,28 @@
 "summary": "Before Don Knotts broke out thanks to The Andy Griffith Show, the TV star got his start in an adventure series set in space that was backed by Jell-O.",
 "tags": [],
 "title": "Don Knotts' First TV Role Was On A Space Opera Sponsored By Jell-O"
+},
+"b21b81ccd875": {
+"first_seen": "2026-12-28T19:30:20+00:00",
+"id": "b21b81ccd875",
+"ig_mention": true,
+"image": "",
+"kind": "article",
+"link": "https://www.tmz.com/2026/12/28/daniel-lillford-dead/",
+"outlet": "TMZ",
+"people": [],
+"published": "2026-12-28T19:27:34+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Trailer Park Boys"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Daniel Lillford -- who played Private Leslie Dancer in \"Trailer Park Boys\" -- has died. The show announced his passing on Instagram, sharing ... \"Daniel 'Private Dancer' Lillford sadly passed away at his home on Christmas Day, surrounded by his…",
+"tags": [],
+"title": "'Trailer Park Boys' Star Daniel Lillford Dead"
 },
 "b222a00a989f": {
 "first_seen": "2026-12-23T21:12:38+00:00",
