@@ -1004,9 +1004,9 @@ SITCOM_Q = "wd:Q170238"                  # sitcom
 COUNTRIES = "wd:Q30 wd:Q145 wd:Q16"      # USA, UK, Canada
 
 
-def sparql(query: str) -> list[dict]:
+def sparql(query: str, timeout: int = 90) -> list[dict]:
     r = http_get(WDQS, params={"query": query, "format": "json"},
-                 headers={"Accept": "application/sparql-results+json"}, timeout=90)
+                 headers={"Accept": "application/sparql-results+json"}, timeout=timeout)
     return r.json()["results"]["bindings"]
 
 
@@ -1051,6 +1051,105 @@ GROUP BY ?person ?name ?date ?born ?links ?gender ?article
 ORDER BY DESC(?links)
 LIMIT {limit}
 """
+
+
+def family_query(today: dt.date) -> str:
+    """Discover adult children who are independently public figures, with cited birthdays."""
+    return f"""
+SELECT ?child ?name ?date ?parent ?parentName ?gender ?article
+       (SAMPLE(?reference) AS ?source)
+       (GROUP_CONCAT(DISTINCT ?showName; separator="|") AS ?shows) WHERE {{
+  VALUES ?country {{ {COUNTRIES} }}
+  ?show wdt:P136 {SITCOM_Q} ; wdt:P495 ?country ; wdt:P161 ?parent .
+  {{ ?parent wdt:P40 ?child . }} UNION {{ ?child wdt:P22|wdt:P25 ?parent . }}
+  ?child wdt:P31 wd:Q5 ; p:P569 ?birth .
+  ?birth a wikibase:BestRank ; psv:P569 ?node ; prov:wasDerivedFrom/pr:P854 ?reference .
+  ?node wikibase:timeValue ?date ; wikibase:timePrecision ?prec .
+  FILTER(?prec >= 11 && MONTH(?date) = {today.month} && DAY(?date) = {today.day}
+         && YEAR(?date) <= {today.year - 18})
+  FILTER NOT EXISTS {{ ?child wdt:P570 ?death . }}
+  ?article schema:about ?child ; schema:isPartOf <https://en.wikipedia.org/> .
+  ?child rdfs:label ?name . FILTER(LANG(?name) = "en")
+  ?parent rdfs:label ?parentName . FILTER(LANG(?parentName) = "en")
+  ?show rdfs:label ?showName . FILTER(LANG(?showName) = "en")
+  OPTIONAL {{ ?child wdt:P21 ?g . ?g rdfs:label ?gender . FILTER(LANG(?gender) = "en") }}
+}}
+GROUP BY ?child ?name ?date ?parent ?parentName ?gender ?article
+LIMIT 50
+"""
+
+
+def family_birthdays(today: dt.date, health: list[dict]) -> list[dict]:
+    """Editorial, parent-shared milestones plus cited public adult biographies."""
+    rows = []
+    path = CONFIG_DIR / "family_birthdays.json"
+    if path.exists():
+        try:
+            curated = json.loads(path.read_text(encoding="utf-8"))
+            if not isinstance(curated, list):
+                raise ValueError("family birthday list must be an array")
+            rows.extend(r for r in curated if isinstance(r, dict))
+            health.append({"type": "local", "name": "family birthdays", "ok": True, "count": len(rows)})
+        except (OSError, ValueError) as e:
+            health.append({"type": "local", "name": "family birthdays", "ok": False, "count": 0,
+                           "error": type(e).__name__})
+    try:
+        public = sparql(family_query(today), timeout=15)
+        for row in public:
+            when = _date(_v(row, "date"))
+            if not when or today.year - when.year < 18:
+                continue
+            qid = _v(row, "child").rsplit("/", 1)[-1]
+            if not re.fullmatch(r"Q[0-9]+", qid) or not _v(row, "article"):
+                continue
+            rows.append({"name": _v(row, "name"), "parent": _v(row, "parentName"),
+                         "relationship": {"male": "son", "female": "daughter"}.get(_v(row, "gender"), "child"),
+                         "shows": _v(row, "shows").split("|"), "birthday": when.isoformat(),
+                         "source": _v(row, "source"), "source_name": "Birth-date reference", "qid": qid,
+                         "wiki": _v(row, "article")})
+        health.append({"type": "wikidata", "name": "public adult family birthdays", "ok": True,
+                       "count": len(public)})
+    except Exception as e:
+        health.append({"type": "wikidata", "name": "public adult family birthdays", "ok": False,
+                       "count": 0, "error": redact(f"{type(e).__name__}: {e}")[:200]})
+    out = {}
+    for row in rows:
+        when = _date(str(row.get("birthday", "")))
+        name, parent, source = (str(row.get(k, "")).strip() for k in ("name", "parent", "source"))
+        if not when or (when.month, when.day) != (today.month, today.day) or when >= today:
+            continue
+        years = today.year - when.year
+        if not name or not parent or not source.startswith("https://"):
+            continue
+        if years < 18 and row.get("parent_shared") is not True:
+            continue
+        # Curated entries take precedence; merge known parent credits for duplicate public biographies.
+        key = fold(name).casefold()
+        if key in out:
+            old = out[key]
+            if parent not in old["parent"] and not old.get("curated"):
+                old["parent"] += " and " + parent
+                old["shows"] = list(dict.fromkeys(old["shows"] + row.get("shows", [])))
+            continue
+        relation = row.get("relationship", "child")
+        out[key] = {"qid": row.get("qid") or "family-" + hashlib.sha256(key.encode()).hexdigest()[:16],
+                    "name": name, "parent": parent,
+                    "relationship": relation if relation in ("son", "daughter", "child") else "child",
+                    "years": years, "shows": [str(x) for x in row.get("shows", []) if x][:6],
+                    "source": source, "source_name": row.get("source_name") or "Source",
+                    "wiki": row.get("wiki", ""), "curated": "qid" not in row}
+    return sorted(out.values(), key=lambda b: (b["parent"].casefold(), b["name"].casefold()))
+
+
+def family_caption(b: dict) -> str:
+    return f"Happy birthday to {b['name']}, {b['parent']}'s {b['relationship']}, who turns {b['years']} today!"
+
+
+def family_links(b: dict) -> list[tuple[str, str]]:
+    links = [(b["source_name"], b["source"])]
+    if b.get("wiki", "").startswith("https://"):
+        links.append(("Wikipedia", b["wiki"]))
+    return links
 
 
 def show_query(month: int, day: int, prop: str, limit: int) -> str:
@@ -1142,6 +1241,16 @@ def anniversaries(today: dt.date, health: list[dict]) -> dict:
             health.append({"type": "wikidata", "name": name, "ok": False, "count": 0, "error": msg})
             log(f"  FAIL wikidata {name}: {msg}")
         time.sleep(1)
+    family = family_birthdays(today, health)
+    # A child who also stars in a sitcom should not appear twice in the birthday lookout.
+    by_name = {fold(b["name"]).casefold(): b for b in out.get("birthdays", [])}
+    out["family_birthdays"] = []
+    for b in family:
+        match = by_name.get(fold(b["name"]).casefold())
+        if match and match["years"] == b["years"]:
+            match["family"] = b
+        else:
+            out["family_birthdays"].append(b)
     return out
 
 
@@ -2287,7 +2396,7 @@ def cluster_list(clusters: list[dict], now: dt.datetime) -> str:
 
 
 def anniv_total(ann: dict) -> int:
-    return sum(len(ann.get(k, [])) for k in ("birthdays", "deaths", "premieres", "finales"))
+    return sum(len(ann.get(k, [])) for k in ("birthdays", "family_birthdays", "deaths", "premieres", "finales"))
 
 
 def first_show(shows: list[str]) -> str:
@@ -2309,8 +2418,15 @@ def anniv_html(ann: dict, today: dt.date) -> str:
     block("Birthdays", ann.get("birthdays", []), lambda b: item_html(
         f"bday-{b['qid']}-{today.year}", birthday_packet(b),
         f"{b['name']}, turns {b['years']} today", label="Birthday", when=f"born {b['date'].year}",
-        meta=links(b), summary=", ".join(b["shows"]), image=b.get("image", ""), ph=b["name"], face=True,
+        meta=links(b) + (" · " + links_html(family_links(b["family"])) if b.get("family") else ""),
+        summary=", ".join(b["shows"]) + (f". {b['family']['parent']}'s {b['family']['relationship']}" if b.get("family") else ""),
+        image=b.get("image", ""), ph=b["name"], face=True,
         mutable=False, caption=caption_html(birthday_caption(b), "Caption in your birthday format")))
+    block("Sitcom & comedy actors' children", ann.get("family_birthdays", []), lambda b: item_html(
+        f"family-bday-{b['qid']}-{today.year}", family_caption(b) + "\n" + b["source"],
+        f"{b['name']}, turns {b['years']} today", label="Birthday",
+        meta=links_html(family_links(b)), summary=f"{b['parent']}'s {b['relationship']} · " + ", ".join(b["shows"]),
+        thumb=False, mutable=False, caption=caption_html(family_caption(b), "Family birthday caption")))
     block("Death anniversaries", ann.get("deaths", []), lambda d: item_html(
         f"death-{d['qid']}-{today.year}", death_packet(d),
         f"{d['name']}, passed away {plural_years(d['years'])} ago today", label="Remembering",
@@ -2718,8 +2834,20 @@ def build_edition(mode: str, state: dict, health: list[dict], now: dt.datetime, 
     url = site_url()
     top = "\n".join(f"{i + 1}. {c['primary']['title']}" for i, c in enumerate(ranked[:3]))
     if not rerun:  # one Telegram note per edition, even if it's rebuilt
+        family = ann.get("family_birthdays", []) + [b["family"] for b in ann.get("birthdays", []) if b.get("family")]
+        family_note = ""
+        notified = state.get("family_birthday_notified", {})
+        seen = set(notified.get("ids", [])) if notified.get("date") == today.isoformat() else set()
+        family = [b for b in family if b["qid"] not in seen]
+        if family:
+            lines = [f'• {html.escape(b["name"])} · {html.escape(b["parent"])}’s {b["relationship"]}, {b["years"]}'
+                     for b in family[:10]]
+            state["_family_notice_ids"] = sorted(seen | {b["qid"] for b in family})
+            family_note = "\n\n<b>Family birthday lookout</b>\n" + "\n".join(lines)
+            if len(family) > 10:
+                family_note += "\nMore in the roundup."
         state["_notice"] = TelegramMessage(
-            f"<b>{mode.title()} roundup</b> · {len(clusters)} stories\n\n<b>Top picks</b>\n{html.escape(top)}",
+            f"<b>{mode.title()} roundup</b> · {len(clusters)} stories\n\n<b>Top picks</b>\n{html.escape(top)}{family_note}",
             [[{"text": "Read full roundup", "url": f"{url}/editions/{name}.html"}]] if url else [])
     state["editions"] = [e for e in state.get("editions", []) if e["name"] != name]
     state["editions"].append({"name": name, "edition": mode, "time": iso(now)})
@@ -2873,8 +3001,10 @@ def run(mode: str) -> int:
 
     name = build_edition(mode, state, health, now, cfg)
     notice = state.get("_notice")
-    if notice:
-        send_telegram(notice, cfg)
+    if notice and send_telegram(notice, cfg):
+        if state.get("_family_notice_ids"):
+            state["family_birthday_notified"] = {"date": now.date().isoformat(), "ids": state["_family_notice_ids"]}
+    state.pop("_family_notice_ids", None)
     write_archive(state)
     write_text(DATA_DIR / "health.json", json.dumps(health, indent=1))
     state.pop("_notice", None)
