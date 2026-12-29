@@ -58,10 +58,12 @@
 "39cec77b09df": "2026-12-22T15:03:03+00:00",
 "3c4645e927e0": "2026-12-28T01:08:12+00:00",
 "3f03a05e64bb": "2026-12-28T21:47:26+00:00",
+"413f999fc7cf": "2026-12-29T09:58:20+00:00",
 "417e95c3cee6": "2026-12-26T18:54:45+00:00",
 "41c81e532565": "2026-12-28T22:04:36+00:00",
 "42c80982a03c": "2026-12-28T17:19:43+00:00",
 "447b32557a2d": "2026-12-26T23:26:36+00:00",
+"45a2fbd45f1c": "2026-12-29T09:58:20+00:00",
 "46a42d788b04": "2026-12-26T16:01:33+00:00",
 "46e9c23d383e": "2026-12-26T23:20:12+00:00",
 "46f08383bfcd": "2026-12-26T00:44:59+00:00",
@@ -243,6 +245,7 @@
 "f3bf1c6713a4": "2026-12-26T23:03:11+00:00",
 "f48b9bc5e036": "2026-12-26T01:36:09+00:00",
 "f4f51846ed4a": "2026-12-27T15:01:38+00:00",
+"f5a60d958488": "2026-12-28T21:10:53+00:00",
 "f69bc9382af8": "2026-12-27T08:48:20+00:00",
 "f70350930df5": "2026-12-27T11:17:12+00:00",
 "f9672aedb918": "2026-12-27T15:01:38+00:00",
@@ -782,8 +785,12 @@
 "time": "2026-12-29T06:31:05+00:00"
 }
 ],
-"gn_cursor": 14,
+"gn_cursor": 20,
 "images": {
+"og:https://www.hollywoodreporter.com/tv/tv-news/daniel-lillford-dead-trailer-park-boys-actor-1236786540/": {
+"at": "2026-12-29T09:58:20+00:00",
+"u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Daniel-Lillford-obit-temp-screenshot-H-2026.png?w=1296&h=730&crop=1"
+},
 "og:https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/": {
 "at": "2026-12-24T18:46:04+00:00",
 "u": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg?crop=0px%2C193px%2C3600px%2C2015px&resize=1440%2C810"
@@ -875,6 +882,10 @@
 "og:https://www.tmz.com/2026/12/28/joey-lawrence-sued-for-fraud/": {
 "at": "2026-12-29T00:06:30+00:00",
 "u": "https://imagez.tmz.com/image/57/16by9/2026/12/28/5781d27865bc44e79c111485a87a16f6_xl.jpg"
+},
+"og:https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/": {
+"at": "2026-12-29T09:58:20+00:00",
+"u": "https://imagez.tmz.com/image/d8/16by9/2026/12/18/d8c6d4dfe9574c919d1687cbffc17439_xl.jpg"
 },
 "tmdbperson:adam korson": {
 "at": "2026-12-28T06:31:46+00:00",
@@ -1043,6 +1054,10 @@
 "tmdbperson:hilary duff": {
 "at": "2026-12-22T11:00:30+00:00",
 "u": "https://image.tmdb.org/t/p/w300/48Pwyp6ASq8MjW2g4JERj47TeO4.jpg"
+},
+"tmdbperson:holly robinson peete": {
+"at": "2026-12-29T09:58:21+00:00",
+"u": "https://image.tmdb.org/t/p/w300/5UNaBbjJDQ70CPGLWtP9ZFrRx9f.jpg"
 },
 "tmdbperson:issa rae": {
 "at": "2026-12-22T17:54:25+00:00",
@@ -4237,6 +4252,27 @@
 ],
 "title": "Richard Pryor's Acting Debut Was On This Hit '60s Western Spy Series"
 },
+"413f999fc7cf": {
+"first_seen": "2026-12-29T09:58:13+00:00",
+"id": "413f999fc7cf",
+"image": "",
+"kind": "article",
+"link": "https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/",
+"outlet": "TMZ",
+"people": [
+"Catherine O'Hara"
+],
+"published": "2026-12-29T08:45:06+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "2026 was a long year ... so let’s take a moment to remember the celebs we sadly lost over the past 12 months. Dolly Parton and Catherine O'Hara were two icons whose impact stretched far beyond Hollywood ... Dolly died in August, and her loss hit…",
+"tags": [],
+"title": "Celebrity Deaths in 2026: Dolly Parton, Catherine O'Hara, RJ Mitte"
+},
 "417e95c3cee6": {
 "first_seen": "2026-12-26T18:54:39+00:00",
 "id": "417e95c3cee6",
@@ -4505,6 +4541,28 @@
 "summary": "",
 "tags": [],
 "title": "Inside the real-life love stories behind ‘Designing Women’"
+},
+"45a2fbd45f1c": {
+"first_seen": "2026-12-29T09:58:13+00:00",
+"id": "45a2fbd45f1c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnZQUlI5M1kwS2JYUjFhYlNKS0VDMEdTendpcmxicXlrb0M5bGI2MFlYdVctdjg4eGlNMEQxcGM0MHRqSklSMVpoMnN4ZVVlNWhvSWtWR0Q2Z3BHenpFb09XLWZud0hJLW85YjZGMWctWkpRUmtPOTl4Ql9QOHpSMDRlNUpFeUw0bllkOVgxY3BHcVloR0l5bm13?oc=5",
+"outlet": "TMZ",
+"people": [
+"Catherine O'Hara"
+],
+"published": "2026-12-29T08:45:06+00:00",
+"query": "site:tmz.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Celebrity Deaths in 2026: Dolly Parton, Catherine O'Hara, RJ Mitte"
 },
 "468b20021f30": {
 "first_seen": "2026-12-24T21:06:39+00:00",
@@ -12438,6 +12496,30 @@
 "summary": "Showrunner Jacob Tierney and producer Brendan Brady preview what’s to come in an exclusive new interview.",
 "tags": [],
 "title": "“Heated Rivalry” bosses promise ‘the same smutty show’ in season 2 as Shane and Ilya ‘grow up a bit’ (exclusive)"
+},
+"f5a60d958488": {
+"first_seen": "2026-12-29T09:58:13+00:00",
+"id": "f5a60d958488",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGRGYi1pcmRvUG1PcDNjWmo0NGl2VlZSRDhUaWRnOE9vV0ZZQTgwcEx1NXp4b0taNGE3Q3hYY2RIa2JDS0ViZXY5aVlEZ3hDaU9xZFJTTFgwMVZfYW9mYS1OVUFMWWxFXzIxaXBXaUY3TVJvdnBRVGNxbzh3ajlteWYyZVlqbEZIRk9pUEJVNHF6cXJpY2FMNGF0N3pGQ0tSNkJnbnA3WW8?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Holly Robinson Peete"
+],
+"published": "2026-12-29T09:55:06+00:00",
+"query": "site:usmagazine.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Holly Robinson Peete Reveals Why She Won’t Go On ‘Dancing With the Stars’: ‘Polite No’"
 },
 "f69bc9382af8": {
 "first_seen": "2026-12-27T08:48:14+00:00",
