@@ -137,6 +137,7 @@
 "90d878a2e861": "2026-12-24T08:22:42+00:00",
 "921eee2de639": "2026-12-28T17:17:11+00:00",
 "92406f4e7eee": "2026-12-28T21:32:30+00:00",
+"94a33c6a8557": "2026-12-29T00:51:15+00:00",
 "9507297c1666": "2026-12-25T20:35:52+00:00",
 "950f1b0e5f54": "2026-12-28T02:20:47+00:00",
 "952b30f71c08": "2026-12-25T14:19:49+00:00",
@@ -198,6 +199,7 @@
 "cb5adaa36602": "2026-12-29T00:34:17+00:00",
 "cb8cc02c3972": "2026-12-26T13:36:27+00:00",
 "cbe0904fd045": "2026-12-25T21:01:37+00:00",
+"ce86f9d51875": "2026-12-29T00:51:13+00:00",
 "cef6e9e97af0": "2026-12-25T01:42:55+00:00",
 "cfe8373d2c11": "2026-12-25T21:20:46+00:00",
 "d014c74d180d": "2026-12-27T02:47:31+00:00",
@@ -766,7 +768,7 @@
 "time": "2026-12-28T17:30:16+00:00"
 }
 ],
-"gn_cursor": 68,
+"gn_cursor": 74,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -955,6 +957,10 @@
 "tmdbperson:conan o'brien": {
 "at": "2026-12-22T17:54:25+00:00",
 "u": "https://image.tmdb.org/t/p/w300/deRbViPut0t80miscBpP2DhBJU5.jpg"
+},
+"tmdbperson:constance wu": {
+"at": "2026-12-29T00:51:15+00:00",
+"u": "https://image.tmdb.org/t/p/w300/7nT6QsetU2RCUwopPmq2NFSnLDL.jpg"
 },
 "tmdbperson:david henrie": {
 "at": "2026-12-22T17:54:25+00:00",
@@ -1427,6 +1433,10 @@
 "tmdbtv:for the love of ada": {
 "at": "2026-12-26T06:31:01+00:00",
 "u": "https://image.tmdb.org/t/p/w780/jopyMRwhGpNDO9b3NVgUm7gzdjc.jpg"
+},
+"tmdbtv:friends": {
+"at": "2026-12-29T00:51:15+00:00",
+"u": "https://image.tmdb.org/t/p/w780/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg"
 },
 "tmdbtv:gavin & stacey": {
 "at": "2026-12-25T07:07:55+00:00",
@@ -7895,6 +7905,30 @@
 ],
 "title": "‘Artificial’s Ike Barinholtz Explains His Elon Musk Portrayal Is Not “A Straight Impression”"
 },
+"94a33c6a8557": {
+"first_seen": "2026-12-29T00:51:07+00:00",
+"id": "94a33c6a8557",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXd4Wjl4M1R6UndJZ0RqOVhhSTZiZ3JFVUFTNGFIQmYzRGN0bVNObm5NbnltNEphV2dBejI0RS1nX3hWRFpuN0dmNEc5YnpCN0UzSFVtMzZvUGpvcFJRdm1iaUxWMXNIZXhuQ2czbjdWYWJiLXRpZUl3YVAyQjFTaHNhX0R6ZmdwU1E0LVRuVGc?oc=5",
+"outlet": "People.com",
+"people": [
+"David Schwimmer"
+],
+"published": "2026-12-29T00:45:00+00:00",
+"query": "site:people.com when:1h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Friends"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Mandy Moore Is ‘Very Into’ This Exact Quince Sweater,  It’s the ‘Friends’-Inspired Knit David Schwimmer Owns"
+},
 "9507297c1666": {
 "first_seen": "2026-12-25T20:35:46+00:00",
 "id": "9507297c1666",
@@ -10509,6 +10543,30 @@
 "Interview"
 ],
 "title": "“California Dreams” star says entire cast had ‘massive egos’ they had to work through"
+},
+"ce86f9d51875": {
+"first_seen": "2026-12-29T00:51:07+00:00",
+"id": "ce86f9d51875",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTkU3SzIycEQwYWNYWVhqUGh6RUJncHFDVmxMbXJHejdCa3RVWmtvODRSY0R4OU9hSDBXYVJVMTA5RjNlNW95UTl3UkRhMUVVVFZoVDNUcG96UFJobDhaVDdRY1ptazItenJJY2JUZ1BsYzFxX2g1VXJiTzVFV1VCdVZSQTVrbS1BYnRIbk1qTkpqODQ?oc=5",
+"outlet": "People.com",
+"people": [
+"Constance Wu"
+],
+"published": "2026-12-29T00:47:20+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Constance Wu Reveals How Motherhood Is Helping Her Heal Her ‘Inner 3-Year-Old’"
 },
 "cef6e9e97af0": {
 "first_seen": "2026-12-25T01:42:47+00:00",
