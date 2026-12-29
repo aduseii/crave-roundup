@@ -183,6 +183,7 @@
 "a243961b7966": "2026-12-25T14:19:48+00:00",
 "a2dd8588fa61": "2026-12-24T19:59:17+00:00",
 "a306ae2f7ba1": "2026-12-24T15:31:32+00:00",
+"a558d8537351": "2026-12-29T17:19:12+00:00",
 "a59fba34c029": "2026-12-29T00:19:10+00:00",
 "a6b5cf113f38": "2026-12-23T20:03:07+00:00",
 "a6b9422c2500": "2026-12-28T17:19:42+00:00",
@@ -806,7 +807,7 @@
 "time": "2026-12-29T06:31:05+00:00"
 }
 ],
-"gn_cursor": 70,
+"gn_cursor": 82,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1023,6 +1024,10 @@
 "tmdbperson:delta burke": {
 "at": "2026-12-26T21:14:08+00:00",
 "u": "https://image.tmdb.org/t/p/w300/yfxtyiGXomUpDQXWjj60TmFIFHT.jpg"
+},
+"tmdbperson:desi arnaz": {
+"at": "2026-12-29T17:19:12+00:00",
+"u": "https://image.tmdb.org/t/p/w300/5XLcxJCZYUX2t7PuCwvE9hOOYzI.jpg"
 },
 "tmdbperson:don knotts": {
 "at": "2026-12-27T16:01:03+00:00",
@@ -9279,6 +9284,32 @@
 "Interview"
 ],
 "title": "Dynasty's Maxwell Caulfield Says He's 'Benefited' From Age Gap With Wife"
+},
+"a558d8537351": {
+"first_seen": "2026-12-29T17:19:06+00:00",
+"id": "a558d8537351",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMldJbmZwOFFVMjJxSEFjUUY4Zko5cXd6VzBHTE1mVlVjRzhtWjcwNE4wcXpDTExfWG9PTUtDdUlIWnF6d3JFb0ViNGpRRU1YaHlkU2hvZG5KX2dMaHNmVjZremRBOG9IYnN3ZFRoMUxsRTVwSXBZelV4YkF6Nnc5N0ktSTVaYkVqTlc5aDg4TmNlX3dmSVcxMFhCSUNZbURYSVh0SV82bHdNblBJanpMWmFUeEhJX2dFcS11dkhrbnZVQQ?oc=5",
+"outlet": "People.com",
+"people": [
+"Desi Arnaz",
+"Lucie Arnaz",
+"Lucille Ball"
+],
+"published": "2026-12-29T17:14:48+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Lucie Arnaz Says Lucille Ball and Desi Arnaz’s ‘Personal Problems’ Never Took Away from Their Respect for Each Other as Performers (Exclusive)"
 },
 "a59fba34c029": {
 "first_seen": "2026-12-29T00:23:24+00:00",
