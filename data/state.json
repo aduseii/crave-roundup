@@ -105,6 +105,7 @@
 "73e2fa501d50": "2026-12-24T19:33:21+00:00",
 "75f74296d577": "2026-12-27T16:05:21+00:00",
 "76846223b3d5": "2026-12-26T23:26:36+00:00",
+"780fc61ced13": "2026-12-29T00:06:30+00:00",
 "784ee480c621": "2026-12-23T16:28:49+00:00",
 "78f02978abbd": "2026-12-28T17:17:09+00:00",
 "78fee5758c8e": "2026-12-25T14:19:39+00:00",
@@ -233,6 +234,7 @@
 "fa19511c4a85": "2026-12-23T17:00:51+00:00",
 "fa634b1ed927": "2026-12-27T14:01:34+00:00",
 "fb6b702f478c": "2026-12-26T14:06:20+00:00",
+"fbcaf4d4348c": "2026-12-29T00:06:30+00:00",
 "fe66785c8d59": "2026-12-25T00:34:32+00:00"
 },
 "drafts": {},
@@ -758,7 +760,7 @@
 "time": "2026-12-28T17:30:16+00:00"
 }
 ],
-"gn_cursor": 33,
+"gn_cursor": 57,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -847,6 +849,10 @@
 "og:https://www.tmz.com/2026/12/28/frankie-muniz-shares-cryptic-post/": {
 "at": "2026-12-28T19:49:44+00:00",
 "u": "https://imagez.tmz.com/image/0f/16by9/2026/12/28/0f4b7e372c6042e3bd2cddba2d051fa1_xl.jpg"
+},
+"og:https://www.tmz.com/2026/12/28/joey-lawrence-sued-for-fraud/": {
+"at": "2026-12-29T00:06:30+00:00",
+"u": "https://imagez.tmz.com/image/57/16by9/2026/12/28/5781d27865bc44e79c111485a87a16f6_xl.jpg"
 },
 "tmdbperson:adam korson": {
 "at": "2026-12-28T06:31:46+00:00",
@@ -6602,6 +6608,27 @@
 ],
 "title": "'OMITB' Star Reveals If [Spoiler] Will Return Amid Unresolved Story Line"
 },
+"780fc61ced13": {
+"first_seen": "2026-12-29T00:06:23+00:00",
+"id": "780fc61ced13",
+"image": "",
+"kind": "article",
+"link": "https://www.tmz.com/2026/12/28/joey-lawrence-sued-for-fraud/",
+"outlet": "TMZ",
+"people": [
+"Joey Lawrence"
+],
+"published": "2026-12-29T00:00:32+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Joey Lawrence is being sued for fraud by a woman who claims he borrowed money and sold some of her jewelry without her permission ... TMZ has learned. In court docs, obtained by TMZ, Anna Damergis claims she developed a friendship with Joey and…",
+"tags": [],
+"title": "Joey Lawrence Faces $150K Fraud Lawsuit Over Unpaid Loans, Jewelry"
+},
 "783972eb1aef": {
 "first_seen": "2026-12-23T16:52:08+00:00",
 "id": "783972eb1aef",
@@ -12088,6 +12115,28 @@
 "summary": "",
 "tags": [],
 "title": "How John Lithgow Mastered Dumbledore’s Voice in New ‘Harry Potter’ Series (Exclusive)"
+},
+"fbcaf4d4348c": {
+"first_seen": "2026-12-29T00:06:23+00:00",
+"id": "fbcaf4d4348c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzdHRvSVNKTHRGQWRNWnlzM1AxaWR5dW9NcGtyTjhWRjdYUDVTVU5tN2xES1lXNVRwS291TV9nRTVscWRTTWdQMC01ZVZ3WklTT1VEQ0hLQ3hKZHBSQlJGM0Y2MXF2VnhJWFMwcg?oc=5",
+"outlet": "TMZ",
+"people": [
+"Joey Lawrence"
+],
+"published": "2026-12-29T00:00:32+00:00",
+"query": "site:tmz.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Joey Lawrence Faces $150K Fraud Lawsuit Over Unpaid Loans, Jewelry"
 },
 "fe2c9eb2d14d": {
 "first_seen": "2026-12-25T00:34:25+00:00",
