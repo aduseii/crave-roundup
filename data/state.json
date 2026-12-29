@@ -36,6 +36,7 @@
 "22debd0ee15a": "2026-12-25T14:19:47+00:00",
 "23b41750efe9": "2026-12-26T17:57:02+00:00",
 "24cb8dea23fc": "2026-12-28T21:10:53+00:00",
+"270c7ec9cc22": "2026-12-29T00:19:10+00:00",
 "2747758b1b1c": "2026-12-28T17:17:07+00:00",
 "2763eea7f152": "2026-12-24T21:17:33+00:00",
 "28b89d3024b6": "2026-12-24T12:30:26+00:00",
@@ -760,7 +761,7 @@
 "time": "2026-12-28T17:30:16+00:00"
 }
 ],
-"gn_cursor": 87,
+"gn_cursor": 93,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1245,6 +1246,10 @@
 "tmdbperson:taylor ball": {
 "at": "2026-12-28T06:31:46+00:00",
 "u": "https://image.tmdb.org/t/p/w300/bs2b3HrpX0A5nZgt7d1i8KoTXoR.jpg"
+},
+"tmdbperson:ted danson": {
+"at": "2026-12-29T00:19:11+00:00",
+"u": "https://image.tmdb.org/t/p/w300/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
 },
 "tmdbperson:terry crews": {
 "at": "2026-12-22T04:17:56+00:00",
@@ -3149,6 +3154,28 @@
 "summary": "",
 "tags": [],
 "title": "Kylie Jenner supports Timothée Chalamet at ‘SNL’ in behind-the-scenes photos"
+},
+"270c7ec9cc22": {
+"first_seen": "2026-12-29T00:19:04+00:00",
+"id": "270c7ec9cc22",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUUQyV0xPeGRGYlByWkY4UHJDcGhFM1daR3dxYmdFT3I4a0tETzhTcUxlRjl3R0Q5bDltRzhhRld4bk5XV0FKVElhaWdUQ3ZnRXBPSjBmRm0xS0lxelY3ZVpHcWRBVTFjaTVpVEI0UmhVV0M0MGR4MkhKVS10V3FKLW52bGh3NTBXZ29GZjhiUTNRZw?oc=5",
+"outlet": "TVLine",
+"people": [
+"Ted Danson"
+],
+"published": "2026-12-29T00:12:00+00:00",
+"query": "site:tvline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ted Danson Starred In A '90s Fantasy Miniseries Adapted From A Classic Book"
 },
 "2747758b1b1c": {
 "first_seen": "2026-12-28T22:06:38+00:00",
