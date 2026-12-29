@@ -25,6 +25,7 @@
 "15f7c15ec4d9": "2026-12-23T09:49:02+00:00",
 "16024ecf3483": "2026-12-26T18:54:45+00:00",
 "17ed6885e0ab": "2026-12-28T21:30:10+00:00",
+"18e9a1eea3dd": "2026-12-29T01:23:24+00:00",
 "197adb6f863e": "2026-12-25T14:19:49+00:00",
 "1a64d2f48e3d": "2026-12-28T19:30:28+00:00",
 "1d7351384b28": "2026-12-25T23:19:40+00:00",
@@ -770,7 +771,7 @@
 "time": "2026-12-28T17:30:16+00:00"
 }
 ],
-"gn_cursor": 49,
+"gn_cursor": 55,
 "images": {
 "og:https://www.cbsnews.com/video/timothe-chalamet-makes-ai-plea-hours-before-openai-announces-model-shutdown/": {
 "at": "2026-12-22T03:56:27+00:00",
@@ -1555,6 +1556,10 @@
 "tmdbtv:scrubs": {
 "at": "2026-12-24T11:09:20+00:00",
 "u": "https://image.tmdb.org/t/p/w780/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
+},
+"tmdbtv:seinfeld": {
+"at": "2026-12-29T01:23:24+00:00",
+"u": "https://image.tmdb.org/t/p/w780/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg"
 },
 "tmdbtv:shaky ground": {
 "at": "2026-12-27T06:31:20+00:00",
@@ -2685,6 +2690,28 @@
 "Interview"
 ],
 "title": "Lamorne Morris reveals how costar pranked him during Fargo death scene: ‘F--- you, Jon Hamm’"
+},
+"18e9a1eea3dd": {
+"first_seen": "2026-12-29T01:23:18+00:00",
+"id": "18e9a1eea3dd",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQamVGZ1ZHWGl3eTFUZV9NQ0pUNlBIcU1yNktRRmZtSUFIcEhEd0c1WlJIb3U5VnFDalZEalZBdUhwT1B0VU83dTJ1S04tRFlYbmxROVhMV09yOEFXRWU0Q3FNcEgzZ2RIa3cyS0hxdWlFc3BhNUxOLTVIYXF3RW1JdUJ5aUF2Nk52N3hKTUstMXVxV1A4M2dTaUFBLVZiOU0?oc=5",
+"outlet": "People.com",
+"people": [],
+"published": "2026-12-29T01:16:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Seinfeld"
+],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "‘Seinfeld’ Writer Tried to Keep Festivus a Family Secret. Then His Brother Spilled Everything"
 },
 "197adb6f863e": {
 "first_seen": "2026-12-25T14:19:39+00:00",
@@ -9448,7 +9475,7 @@
 "tags": [
 "Death"
 ],
-"title": "Daniel Lillford Dies; Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’"
+"title": "Daniel Lillford Dies: Character Actor Played Private/Colonel Leslie Dancer On ‘Trailer Park Boys’"
 },
 "af8795cf93aa": {
 "first_seen": "2026-12-28T18:02:43+00:00",
