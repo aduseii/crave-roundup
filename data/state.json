@@ -59,7 +59,6 @@
 "2c4eac76b46d": "2026-12-26T01:06:32+00:00",
 "2d448b51bb00": "2026-12-28T21:47:26+00:00",
 "2f96d230f93e": "2026-12-28T21:21:38+00:00",
-"303cff5f8a60": "2026-12-23T19:19:17+00:00",
 "323a12fc1566": "2026-12-28T22:52:30+00:00",
 "32e991285492": "2026-12-29T18:02:04+00:00",
 "355f69c0c546": "2026-12-29T04:15:34+00:00",
@@ -124,6 +123,7 @@
 "5d82754c6de1": "2026-12-28T17:17:07+00:00",
 "5e3e9a1c72ef": "2026-12-28T17:17:09+00:00",
 "5f22c6ba6389": "2026-12-24T18:00:51+00:00",
+"5fc0704be645": "2026-12-28T01:01:46+00:00",
 "6057eeb04560": "2026-12-28T01:01:46+00:00",
 "611291c3e876": "2026-12-24T10:33:09+00:00",
 "615701f46f5c": "2026-12-23T21:34:23+00:00",
@@ -917,7 +917,7 @@
 "time": "2026-12-30T17:32:09+00:00"
 }
 ],
-"gn_cursor": 101,
+"gn_cursor": 16,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1378,10 +1378,6 @@
 "tmdbperson:richard paul": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w300/nNJ9kzM5IkBgNW01QsyPpITLTgZ.jpg"
-},
-"tmdbperson:robert carradine": {
-"at": "2026-12-23T19:19:18+00:00",
-"u": "https://image.tmdb.org/t/p/w300/kQrhmy4WKxFP8Zz8H3CUosHrhPp.jpg"
 },
 "tmdbperson:ron howard": {
 "at": "2026-12-30T18:32:28+00:00",
@@ -3891,28 +3887,6 @@
 "tags": [],
 "title": "Amanda Bynes Shows Off Natural Brows During At-Home Bleach Hair Transformation"
 },
-"303cff5f8a60": {
-"first_seen": "2026-12-23T19:19:09+00:00",
-"id": "303cff5f8a60",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMld4Ulh2SGE0dFIzNXdvWlhnZG4zUzA3SGplT3BJbkh3M3kxQXV4cWxXb0o1VThCZDMzaEhkdGhKQ01PY2F5cGw2bFBDbXFIWkUybDRVZDEtQ2ZYVW1kT0dERkdFY29sOURnX0lEOFg5OHZpVXZjUW9mbFVXZllROXBNbUNGbGNlTFFHZHVWX0tMdkR2SVdkNWNva2g1WDhkSjZBZ1BiR0d4dlBP?oc=5",
-"outlet": "People.com",
-"people": [
-"Robert Carradine"
-],
-"published": "2026-12-23T19:15:11+00:00",
-"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Robert Carradine’s Family Reaches Conditional Settlement in Wrongful Death Lawsuit"
-},
 "31513270a7d2": {
 "first_seen": "2026-12-23T20:05:09+00:00",
 "id": "31513270a7d2",
@@ -6110,6 +6084,28 @@
 "summary": "",
 "tags": [],
 "title": "Neil Patrick Harris Almost Played A Key Role In Firefly"
+},
+"5fc0704be645": {
+"first_seen": "2026-12-30T19:25:19+00:00",
+"id": "5fc0704be645",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fking-queens-kevin-james-offensive-153209712_83d64b.jpg?w%3D683",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/30/celebrity-news/kevin-james-and-leah-reminis-surprising-off-camera-interactions-with-extras-revealed-after-writers-nightmare-experience/",
+"outlet": "Page Six",
+"people": [
+"Kevin James",
+"Leah Remini"
+],
+"published": "2026-12-30T19:24:04+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": true,
+"source_type": "direct",
+"strong": true,
+"summary": "James and Remini starred as married couple Doug and Carrie Heffernan on the beloved CBS sitcom, which ran for nine seasons from 1998 to 2007.",
+"tags": [],
+"title": "Kevin James and Leah Remini’s surprising off-camera interactions with extras revealed after writer’s ‘nightmare’ experience"
 },
 "6057eeb04560": {
 "first_seen": "2026-12-30T14:38:25+00:00",
@@ -11109,27 +11105,6 @@
 "summary": "Henchy was arrested earlier this month on suspicion of misdemeanor DWI in Southampton Village, N.Y.",
 "tags": [],
 "title": "Brooke Shields shares Christmas photo without husband Chris Henchy following his DWI arrest"
-},
-"c7bfe73a1505": {
-"first_seen": "2026-12-23T19:17:00+00:00",
-"id": "c7bfe73a1505",
-"image": "https://www.usmagazine.com/wp-content/uploads/2024/10/Natalie-Martinez-Answers-Questions-About-Bad-Monkey-Finale-—-Starting-With-That-Surprising-Split-2.jpg",
-"kind": "article",
-"link": "https://www.usmagazine.com/entertainment/news/bad-monkey-author-addresses-shows-future-after-book-changes/",
-"outlet": "Us Weekly",
-"people": [],
-"published": "2026-12-23T13:15:49+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [
-"Bad Monkey"
-],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Bad Monkey author Carl Hiaasen addressed the show’s biggest book changes,  and weighed in on how long it could air. “I’d say [creator] Bill [Lawrence] can do anything. It’ll depend on the stories, and I would probably pay a little closer attention,” Hiaasen exclusively told Us.",
-"tags": [],
-"title": "'Bad Monkey' Author Teases How Long Show Could Air After Big Book Changes"
 },
 "c7de7b6abf73": {
 "first_seen": "2026-12-25T14:34:37+00:00",
