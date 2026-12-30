@@ -316,6 +316,7 @@
 "ec32438d7bd3": "2026-12-27T20:05:09+00:00",
 "ec4c0a206659": "2026-12-26T21:14:08+00:00",
 "ec98ab317f0b": "2026-12-23T22:45:28+00:00",
+"ed083f323302": "2026-12-30T14:32:00+00:00",
 "ed1afefea0ea": "2026-12-23T18:12:36+00:00",
 "ed35b991c44d": "2026-12-25T15:06:43+00:00",
 "eddda6bbc800": "2026-12-29T18:57:33+00:00",
@@ -883,7 +884,7 @@
 "time": "2026-12-30T06:31:57+00:00"
 }
 ],
-"gn_cursor": 66,
+"gn_cursor": 72,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1012,6 +1013,10 @@
 "tmdbperson:barbara eden": {
 "at": "2026-12-26T16:03:42+00:00",
 "u": "https://image.tmdb.org/t/p/w300/wFTdqWI7RDAbOlcejwHwKUOn4mr.jpg"
+},
+"tmdbperson:betty white": {
+"at": "2026-12-30T14:32:00+00:00",
+"u": "https://image.tmdb.org/t/p/w300/2Vlr5E1EoD4GglLHoSolLztBQWM.jpg"
 },
 "tmdbperson:bob monkhouse": {
 "at": "2026-12-29T06:31:37+00:00",
@@ -12770,6 +12775,30 @@
 "Interview"
 ],
 "title": "Macaulay Culkin reveals why he memorized every line when he hosted “Saturday Night Live” at 11"
+},
+"ed083f323302": {
+"first_seen": "2026-12-30T14:31:44+00:00",
+"id": "ed083f323302",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZHlWYmJBZWN3SW1EbTVXYjZTTGxNS21wS1k4M3Z6M2YtMUhHejhTS0ZsQy1uZy1VSVZSOXBzdUd0dVVsTVk2bzJ0aFhyZ2tNNFJVYnFaZFlxUXB5Z1Fka3JoazlPekVvNTItMlp4dXZQd2R6d3lZRnpXX0UwdGpqbEY0UlMzdTZjTWpJXw?oc=5",
+"outlet": "People.com",
+"people": [
+"Betty White"
+],
+"published": "2026-12-30T14:25:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Amy Hill Recalls ‘Horrible’ ‘Maybe This Time’ Set, Despite Enjoying Working with Betty White"
 },
 "ed1afefea0ea": {
 "first_seen": "2026-12-23T18:12:28+00:00",
