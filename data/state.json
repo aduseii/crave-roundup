@@ -70,6 +70,7 @@
 "3995e34dc0f6": "2026-12-26T14:02:04+00:00",
 "3b89c137c27b": "2026-12-29T14:17:34+00:00",
 "3c4645e927e0": "2026-12-28T01:08:12+00:00",
+"3d4a99815861": "2026-12-30T03:48:59+00:00",
 "3e0800b98014": "2026-12-30T03:29:53+00:00",
 "3f03397647f4": "2026-12-29T04:15:34+00:00",
 "3f03a05e64bb": "2026-12-28T21:47:26+00:00",
@@ -273,6 +274,7 @@
 "d0fb7daa6c25": "2026-12-28T22:46:08+00:00",
 "d0fbaa74abe8": "2026-12-27T07:00:51+00:00",
 "d21e3e43f2b9": "2026-12-29T19:08:20+00:00",
+"d3f514ac2f5b": "2026-12-29T18:57:33+00:00",
 "d428ab724a6d": "2026-12-29T11:36:49+00:00",
 "d5f08be82c1b": "2026-12-27T16:01:03+00:00",
 "d6502185bffa": "2026-12-29T15:28:50+00:00",
@@ -864,7 +866,7 @@
 "time": "2026-12-29T17:31:48+00:00"
 }
 ],
-"gn_cursor": 107,
+"gn_cursor": 22,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1321,6 +1323,10 @@
 "tmdbperson:sally field": {
 "at": "2026-12-29T03:20:33+00:00",
 "u": "https://image.tmdb.org/t/p/w300/iMeq1j9Xwvaf6PbTJ0FQz69fpuA.jpg"
+},
+"tmdbperson:sam lerner": {
+"at": "2026-12-30T03:48:59+00:00",
+"u": "https://image.tmdb.org/t/p/w300/tHTUqTxciQIEdQYdaKWPorWyRbm.jpg"
 },
 "tmdbperson:sarah jessica parker": {
 "at": "2026-12-25T19:34:04+00:00",
@@ -4174,6 +4180,30 @@
 "Interview"
 ],
 "title": "‘The King of Queens’ writer says working on sitcom was a ‘nightmare’"
+},
+"3d4a99815861": {
+"first_seen": "2026-12-30T03:48:52+00:00",
+"id": "3d4a99815861",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeE04d2JWUEREOXZPLW9mVkNkTi1vd1dSZFgwaW9NZDI0WjBscGVTdzgyUFAxdlZyamZLQzhFaHhwQXQwamVoanR5bG5mMVB4dG9LMkZucE1jZHZQelBWN0hUbHp5cHpTc1d5SjNtM2pLT2ZGNVN0Yl92a1p1MUV3dQ?oc=5",
+"outlet": "The Hollywood Reporter",
+"people": [
+"Sam Lerner"
+],
+"published": "2026-12-29T23:40:48+00:00",
+"query": "site:hollywoodreporter.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Casting"
+],
+"title": "Sam Lerner, Camille Hyde, Nikola Djuricko to Star in Comedic Thriller ‘Jacob and the Wolf’ (Exclusive)"
 },
 "3e0800b98014": {
 "first_seen": "2026-12-30T03:29:46+00:00",
@@ -11593,6 +11623,27 @@
 "Interview"
 ],
 "title": "Andy Richter reveals why one of his favorite ‘Elf’ scenes could have been creepy"
+},
+"d3f514ac2f5b": {
+"first_seen": "2026-12-30T03:48:52+00:00",
+"id": "d3f514ac2f5b",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjoyce-carol-oates-attends-34th-153294911.jpg?w%3D683",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/29/celebrity-news/seth-rogen-dragged-as-thoroughly-unattractive-by-author-carol-joyce-oates-in-shocking-rant/",
+"outlet": "Page Six",
+"people": [
+"Seth Rogen"
+],
+"published": "2026-12-30T03:47:21+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "The actor's mom clapped back at the novelist on X.",
+"tags": [],
+"title": "Seth Rogen dragged as ‘thoroughly unattractive’ by author Carol Joyce Oates in shocking rant"
 },
 "d428ab724a6d": {
 "first_seen": "2026-12-29T11:36:42+00:00",
