@@ -29,6 +29,7 @@
 "15c7597364e8": "2026-12-29T18:57:33+00:00",
 "16024ecf3483": "2026-12-26T18:54:45+00:00",
 "1643dd18ff8e": "2026-12-29T02:18:38+00:00",
+"16fc3b037461": "2026-12-28T01:01:46+00:00",
 "17ed6885e0ab": "2026-12-28T21:30:10+00:00",
 "18e9a1eea3dd": "2026-12-29T01:23:24+00:00",
 "197adb6f863e": "2026-12-25T14:19:49+00:00",
@@ -334,7 +335,6 @@
 "ef8692010cc4": "2026-12-27T17:04:43+00:00",
 "efa769adc6d6": "2026-12-29T18:57:33+00:00",
 "f0fd59535815": "2026-12-25T00:59:51+00:00",
-"f1676971568a": "2026-12-23T15:39:21+00:00",
 "f3bf1c6713a4": "2026-12-26T23:03:11+00:00",
 "f48b9bc5e036": "2026-12-26T01:36:09+00:00",
 "f4a316f17c55": "2026-12-29T18:57:33+00:00",
@@ -893,7 +893,7 @@
 "time": "2026-12-30T06:31:57+00:00"
 }
 ],
-"gn_cursor": 40,
+"gn_cursor": 52,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1618,6 +1618,10 @@
 "tmdbtv:keeping up appearances": {
 "at": "2026-12-25T07:07:55+00:00",
 "u": "https://image.tmdb.org/t/p/w780/7PVrAFtg3eAkRhfXzCE00j6XtKn.jpg"
+},
+"tmdbtv:kevin can wait": {
+"at": "2026-12-30T15:42:34+00:00",
+"u": "https://image.tmdb.org/t/p/w780/1hu8Gx4xd9mnrrd53STKIFLEXgK.jpg"
 },
 "tmdbtv:kiss me kate": {
 "at": "2026-12-26T06:31:01+00:00",
@@ -2849,6 +2853,30 @@
 "summary": "Tim Allen has had a legendary TV career, including his latest role on Shifting Gears. Here's why he thinks he might be done when the sitcom comes to an end.",
 "tags": [],
 "title": "Why Tim Allen's TV Career Will 'Probably' End With Shifting Gears"
+},
+"16fc3b037461": {
+"first_seen": "2026-12-30T15:42:28+00:00",
+"id": "16fc3b037461",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWFdSRTBkdDNuU2FUUmtoNndkdG1qd2gtYXZ3UklSNFNYd3RZWVZKWmF3OFhOV2t3Y0FaNGZvMXVlUHhpcjhzdkpadmtkeUJVQ2F3TGtxZU93enFoem9EYjNGeHNYZUp6dWxmZ2NPdjFLMXVST19WUDZoR0FwT3lRMkJqNTVFOGF6LTVPZlJGLXpZSm8wMkFNZDdfUXNXWWpmTWc?oc=5",
+"outlet": "Us Weekly",
+"people": [
+"Kevin James"
+],
+"published": "2026-12-30T15:41:12+00:00",
+"query": "site:usmagazine.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [
+"Kevin Can Wait"
+],
+"sitcom": true,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Kevin James’ Sitcom Ups and Downs Over the Years: ‘King of Queens’ Success to ‘Kevin Can Wait’ Drama"
 },
 "1779edabd965": {
 "first_seen": "2026-12-30T09:06:03+00:00",
@@ -13245,49 +13273,6 @@
 "summary": "",
 "tags": [],
 "title": "Brooke Shields Poses With Husband Chris Henchy and Their 2 Daughters on Christmas After His Arrest"
-},
-"f1676971568a": {
-"first_seen": "2026-12-23T15:39:09+00:00",
-"id": "f1676971568a",
-"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Famanda-bynes-spotted-stepping-hands-152603481.jpg?w%3D917",
-"kind": "article",
-"link": "https://pagesix.com/2026/12/23/celebrity-news/amanda-bynes-denies-using-nitrous-oxide-with-wild-claim-about-canisters-contents/",
-"outlet": "Page Six",
-"people": [
-"Amanda Bynes"
-],
-"published": "2026-12-23T15:38:39+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "The former Nickelodeon star was photographed sitting on a curb with an apparent nitrous oxide canister during a recent Los Angeles outing.",
-"tags": [],
-"title": "Amanda Bynes denies using nitrous oxide with wild claim about canister’s contents"
-},
-"f181a5373d37": {
-"first_seen": "2026-12-23T15:41:23+00:00",
-"id": "f181a5373d37",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQckt1RUVPX3RPV0xWd3ZfUGpVNThZc3FNb0FuUGU0M1hrTTFJQ3kxb3gwNXZTMVdMM0tLRXBGbnFMd3dfSXFGeUZDc2JDTndKZHNKc0ZvNE8yY2lEV2VRbG5MQUtDLXRHTmducnJpS3ZmYXhMU0NtRlJ6aWNtSXg3OW56bUMtN2NaLUlROE5FX1loX2x6aDFzTHFNNzNHY3hwcUszeUZ4eVFOV1lSbmsxU2l3c2l3LXlKQjJrSC1odWNSVnZFOWRDcVFQLTF1aEtLMU45S1FxX1Z1VE4xRnlqci1FZUN5Wl9aMTd4c2RJcmpWNGZVdnk4d3lWWlA?oc=5",
-"outlet": "Page Six",
-"people": [
-"Amanda Bynes"
-],
-"published": "2026-12-23T15:38:00+00:00",
-"query": "site:pagesix.com when:6h",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Amanda Bynes denies using nitrous oxide with wild claim about canister’s contents"
 },
 "f36653bd89da": {
 "first_seen": "2026-12-25T01:53:28+00:00",
