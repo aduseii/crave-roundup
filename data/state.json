@@ -205,6 +205,7 @@
 "9556987169bd": "2026-12-29T19:08:20+00:00",
 "95719e9d5814": "2026-12-27T13:37:58+00:00",
 "9582488f7c07": "2026-12-29T17:31:58+00:00",
+"96302ac3ef03": "2026-12-30T18:32:28+00:00",
 "9687b77c9042": "2026-12-25T02:06:22+00:00",
 "96ea9ce4eb5b": "2026-12-24T03:27:08+00:00",
 "972f6ae6a6af": "2026-12-25T11:55:48+00:00",
@@ -911,7 +912,7 @@
 "time": "2026-12-30T17:32:09+00:00"
 }
 ],
-"gn_cursor": 78,
+"gn_cursor": 84,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1376,6 +1377,10 @@
 "tmdbperson:robert carradine": {
 "at": "2026-12-23T19:19:18+00:00",
 "u": "https://image.tmdb.org/t/p/w300/kQrhmy4WKxFP8Zz8H3CUosHrhPp.jpg"
+},
+"tmdbperson:ron howard": {
+"at": "2026-12-30T18:32:28+00:00",
+"u": "https://image.tmdb.org/t/p/w300/tDKn6gAgvARdQRfuem2JwyNcP3B.jpg"
 },
 "tmdbperson:sally field": {
 "at": "2026-12-29T03:20:33+00:00",
@@ -4305,7 +4310,7 @@
 "people": [
 "Seth Rogen"
 ],
-"published": "2026-12-30T18:27:02+00:00",
+"published": "2026-12-30T18:27:25+00:00",
 "query": "site:hollywoodreporter.com when:6h",
 "query_relevant": true,
 "rehash": false,
@@ -8729,6 +8734,28 @@
 "summary": "There are some major TV roles to be filled in 2027, including casts for major franchises like Star Trek, Fast & The Furious, Warhammer and Glee, as well iconic parts such as the next Doctor Who (probably) and Voldemort.",
 "tags": [],
 "title": "TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027"
+},
+"96302ac3ef03": {
+"first_seen": "2026-12-30T18:32:21+00:00",
+"id": "96302ac3ef03",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYnYzb1JVdktZYzJtY2lfeVU4SDRqRUU5ZUVzX0FvUUpQR3RlMHRYa1lQNDhIU1Z0WnVnRk01TWkyRF9DSEwxWllYVHBGM0R0djRyVkdLX2l5WXA4em04RDJBTW00MUVkQUp4T3dpV0l6QWZKMGZoV1NnTmdUSVRWRXdTVkFqTlMydUpxWEtBaW1ZR2N1MWpR?oc=5",
+"outlet": "People.com",
+"people": [
+"Ron Howard"
+],
+"published": "2026-12-30T18:27:47+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Ron Howard Documents a ‘Close Encounter’ with a Predator During His New England Walkabout"
 },
 "9687b77c9042": {
 "first_seen": "2026-12-25T02:06:15+00:00",
