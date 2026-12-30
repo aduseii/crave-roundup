@@ -58,6 +58,7 @@
 "2b61f2a5cb1e": "2026-12-29T02:18:38+00:00",
 "2c4eac76b46d": "2026-12-26T01:06:32+00:00",
 "2d448b51bb00": "2026-12-28T21:47:26+00:00",
+"2efa18395d19": "2026-12-30T14:32:00+00:00",
 "2f96d230f93e": "2026-12-28T21:21:38+00:00",
 "323a12fc1566": "2026-12-28T22:52:30+00:00",
 "32e991285492": "2026-12-29T18:02:04+00:00",
@@ -128,7 +129,6 @@
 "6057eeb04560": "2026-12-28T01:01:46+00:00",
 "60fea069a27b": "2026-12-30T21:32:25+00:00",
 "611291c3e876": "2026-12-24T10:33:09+00:00",
-"615701f46f5c": "2026-12-23T21:34:23+00:00",
 "61bdf51176ad": "2026-12-28T21:47:26+00:00",
 "631023fc7da1": "2026-12-30T17:30:06+00:00",
 "63314fb1374d": "2026-12-30T14:02:00+00:00",
@@ -921,7 +921,7 @@
 "time": "2026-12-30T17:32:09+00:00"
 }
 ],
-"gn_cursor": 43,
+"gn_cursor": 49,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1438,10 +1438,6 @@
 "tmdbperson:tony shalhoub": {
 "at": "2026-12-29T14:30:26+00:00",
 "u": "https://image.tmdb.org/t/p/w300/1zfBSuAmOr1xXjNg4WzFWPm5B0Z.jpg"
-},
-"tmdbperson:valerie bertinelli": {
-"at": "2026-12-23T21:34:23+00:00",
-"u": "https://image.tmdb.org/t/p/w300/4RfjZrYOOK8220rYSilsAxw1w5K.jpg"
 },
 "tmdbperson:will ferrell": {
 "at": "2026-12-24T06:31:44+00:00",
@@ -3793,6 +3789,30 @@
 "tags": [],
 "title": "Anna Faris shares rare photo of 14-year-old son Jack with Chris Pratt from mother-son vacation"
 },
+"2efa18395d19": {
+"first_seen": "2026-12-30T21:34:27+00:00",
+"id": "2efa18395d19",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYlpObmtoS0c3OFJtaGpOaXVKekFNQlZMOGUwMzUxVUdiNS1uQ182ZGFMVU5lZXFHRG5aSFJpcU5haE5BR2I5OTA4N0xlQmNZTVNFTVpNaFY1a2l3b2NJV2tqdmpEV3hoUE1JNk9fRkdLeF8tclhYc2tucWxtTndQbGUzN3ZaeWZhREpZcQ?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Betty White"
+],
+"published": "2026-12-30T21:30:00+00:00",
+"query": "site:ew.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Amy Hill recalls working with ‘creep’ producer on ‘Maybe This Time,’ praises Betty White"
+},
 "2f740fcbb746": {
 "first_seen": "2026-12-25T21:05:48+00:00",
 "id": "2f740fcbb746",
@@ -3955,27 +3975,6 @@
 "Interview"
 ],
 "title": "'The Rookie: North's Jay Ellis Talks Playing Black Cop On TV In 2027 & More"
-},
-"33a4a3e9e5db": {
-"first_seen": "2026-12-23T21:34:15+00:00",
-"id": "33a4a3e9e5db",
-"image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1200626620_b855f1.jpg?crop=0px%2C71px%2C2796px%2C1581px&resize=1000%2C563&quality=86&strip=all",
-"kind": "article",
-"link": "https://www.usmagazine.com/shopping/news/jennifer-aniston-cocoon-cardigan-look-for-less/",
-"outlet": "Us Weekly",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-23T15:30:55+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Leave it to Jennifer Aniston to make what’s essentially a wearable blanket look like something we’d wear to a fancy lunch. The actress’ draped ‘cocoon’ cardigan is everything we love about her winter style: comfortable, understated and just the right amount of classy.",
-"tags": [],
-"title": "Jennifer Aniston’s ‘Cocoon’ Cardigan Oozes *Classy Woman* Winter Style"
 },
 "355f69c0c546": {
 "first_seen": "2026-12-29T10:24:12+00:00",
@@ -6176,28 +6175,6 @@
 "Interview"
 ],
 "title": "Jenifer Lewis recalls how con man swindled her out of $50K"
-},
-"615701f46f5c": {
-"first_seen": "2026-12-23T21:34:15+00:00",
-"id": "615701f46f5c",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ3lOM28ydGdLdTlORGtXd0FHd0NWNkt5SDkyRzNDei1SQnlTZDZ2TnRXOWxVaDdNQ1FaVjFCYTQtMnEtbVNERE8zZU5Ca0lXZ2JOemJBY1RMRWZtVHFTbkVuU2xnRjVSTWpvc1l3MF9mdEpjRGhic0VGOWNkVlBQQndmN3hpLXpXY2ZxYXN2R0pjdEItR1lmdUpOdkRtOXVCYU95alJJMW8tT0E?oc=5",
-"outlet": "People.com",
-"people": [
-"Valerie Bertinelli"
-],
-"published": "2026-12-23T21:30:37+00:00",
-"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Valerie Bertinelli Shares Nostalgic Photo with Late Ex-Husband Eddie Van Halen and Their Young Son Wolfie"
 },
 "61bdf51176ad": {
 "first_seen": "2026-12-28T23:02:58+00:00",
