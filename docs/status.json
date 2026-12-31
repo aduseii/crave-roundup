@@ -1,1 +1,1 @@
-{"checked": "2026-12-31T15:57:34+00:00", "mode": "breaking", "sources": 20, "healthy": 20, "failed": [], "fetched": 301, "added": 0, "breaking": 1, "alerts_sent": 0}
+{"checked": "2026-12-31T16:02:06+00:00", "mode": "breaking", "sources": 20, "healthy": 18, "failed": ["site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d", "site:variety.com when:6h"], "fetched": 269, "added": 1, "breaking": 1, "alerts_sent": 0}
