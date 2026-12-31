@@ -117,6 +117,7 @@
 "5183346cb967": "2026-12-28T17:19:43+00:00",
 "526bdfedc05d": "2026-12-31T20:39:21+00:00",
 "53318f4ca2c2": "2026-12-31T14:08:42+00:00",
+"53d2458ee38c": "2026-12-31T21:55:54+00:00",
 "547828b80140": "2026-12-31T20:07:34+00:00",
 "551466922550": "2026-12-26T23:56:19+00:00",
 "55508c66da78": "2026-12-30T20:33:52+00:00",
@@ -947,7 +948,7 @@
 "time": "2026-12-31T17:30:03+00:00"
 }
 ],
-"gn_cursor": 102,
+"gn_cursor": 108,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1412,6 +1413,10 @@
 "tmdbperson:sam lerner": {
 "at": "2026-12-30T03:48:59+00:00",
 "u": "https://image.tmdb.org/t/p/w300/tHTUqTxciQIEdQYdaKWPorWyRbm.jpg"
+},
+"tmdbperson:sara gilbert": {
+"at": "2026-12-31T21:55:54+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8D0ahnddH6EOS8zE5DAV7mAcGzy.jpg"
 },
 "tmdbperson:sarah jessica parker": {
 "at": "2026-12-25T19:34:04+00:00",
@@ -5350,6 +5355,28 @@
 "Interview"
 ],
 "title": "Tobey Maguire Starred In A '90s Sitcom That Nobody Talks About"
+},
+"53d2458ee38c": {
+"first_seen": "2026-12-31T21:55:47+00:00",
+"id": "53d2458ee38c",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeUVzbEd6U2pxRHNPb1p5TDd4RDNlRU9TcVdGVHZSRzJlSnhFRGw3elNvTGRENVBTdE85OHZMR1hrME43WTNVTXMwNlRsTzFnUkhMVjlnakNzYlU5a2tkOTZoeXNSMnIxWV9MbDBQdS1fSUs2dmdiQlVLeWN0akUwZGR3?oc=5",
+"outlet": "People.com",
+"people": [
+"Sara Gilbert"
+],
+"published": "2026-12-31T21:51:40+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Everything Melissa Gilbert Has Said About Her Relationship with Sister Sara Gilbert"
 },
 "541fb72e5edc": {
 "first_seen": "2026-12-26T16:57:26+00:00",
