@@ -115,6 +115,7 @@
 "50b414a8f2e6": "2026-12-30T14:01:58+00:00",
 "50c6e06aeb19": "2026-12-29T18:02:05+00:00",
 "5183346cb967": "2026-12-28T17:19:43+00:00",
+"526bdfedc05d": "2026-12-31T20:39:21+00:00",
 "53318f4ca2c2": "2026-12-31T14:08:42+00:00",
 "547828b80140": "2026-12-31T20:07:34+00:00",
 "551466922550": "2026-12-26T23:56:19+00:00",
@@ -943,7 +944,7 @@
 "time": "2026-12-31T17:30:03+00:00"
 }
 ],
-"gn_cursor": 98,
+"gn_cursor": 1,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1328,6 +1329,10 @@
 "tmdbperson:mary tyler moore": {
 "at": "2026-12-30T01:29:25+00:00",
 "u": "https://image.tmdb.org/t/p/w300/v4tIqWFbCcvqLrFhhHbeelR5f1l.jpg"
+},
+"tmdbperson:mel blanc": {
+"at": "2026-12-31T20:39:22+00:00",
+"u": "https://image.tmdb.org/t/p/w300/8fevv4K06TmHsYom2XfmxgKrTcd.jpg"
 },
 "tmdbperson:mindy kaling": {
 "at": "2026-12-29T07:22:43+00:00",
@@ -5382,6 +5387,30 @@
 "summary": "",
 "tags": [],
 "title": "Scott Bakula was apparently too charming for his own good on ‘Designing Women’"
+},
+"526bdfedc05d": {
+"first_seen": "2026-12-31T20:39:15+00:00",
+"id": "526bdfedc05d",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmpSOVI5UlItTjFWS0tzWVpzckdMWjVYU1VObjJ2VzFOczYyc1VYbF95WDR5aVdqNTdPQUxOWFhnNTFpSndWTDJDNE9ZTGowUzNVdEtxYjZ5VlJHekNXSUVZY2hiWWNBN3hCc001XzZOWUZLbk9vUFNlY2VYVWUtY3VfYUp6VFZuMS1TNWFJV3JCU2E4cldfODRB?oc=5",
+"outlet": "People.com",
+"people": [
+"Mel Blanc"
+],
+"published": "2026-12-31T20:35:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "‘Toy Story 5’ Voice Actor Jeff Bergman Recalls Meeting His Idol Mel Blanc (Exclusive)"
 },
 "531f1047fd99": {
 "first_seen": "2026-12-25T12:02:04+00:00",
