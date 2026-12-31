@@ -141,7 +141,6 @@
 "649aee6a23d1": "2026-12-28T21:32:30+00:00",
 "6616890a1339": "2026-12-30T19:02:09+00:00",
 "662a1a5e1ecb": "2026-12-27T18:05:25+00:00",
-"67c9b2f69374": "2026-12-24T00:41:59+00:00",
 "68217a964551": "2026-12-29T18:57:33+00:00",
 "687ec3964193": "2026-12-29T18:55:24+00:00",
 "688918324754": "2026-12-28T01:01:46+00:00",
@@ -929,7 +928,7 @@
 "time": "2026-12-30T17:32:09+00:00"
 }
 ],
-"gn_cursor": 20,
+"gn_cursor": 38,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1710,10 +1709,6 @@
 "tmdbtv:rick and morty": {
 "at": "2026-12-30T22:45:02+00:00",
 "u": "https://image.tmdb.org/t/p/w780/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg"
-},
-"tmdbtv:saturday night live": {
-"at": "2026-12-24T00:41:59+00:00",
-"u": "https://image.tmdb.org/t/p/w780/sSAX59Kf01lBRkBW4UcIL4kIoIm.jpg"
 },
 "tmdbtv:scrubs": {
 "at": "2026-12-24T11:09:20+00:00",
@@ -6519,30 +6514,6 @@
 "tags": [],
 "title": "Beloved '60s Sitcom Mister Ed Was Part Of A Bigger Television Universe"
 },
-"67c9b2f69374": {
-"first_seen": "2026-12-24T00:41:52+00:00",
-"id": "67c9b2f69374",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNalJrQi1pRVI2TXJvLTBELTFYNmhuUFBYM25vZ3FEWlpDbWF2NC1ER0VwcVNEanpDZkwzN18xNHpCZ2VaVWhXYjdMTWVHNE1SV1ZfS1R0N3JQRldmdng4V1BaN0gxdDFBd3FaejZDNC10RHFMRTJncWdiSG5VZXk3eA?oc=5",
-"outlet": "The Hollywood Reporter",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-30T17:06:10+00:00",
-"query": "site:hollywoodreporter.com when:6h",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [
-"Interview"
-],
-"title": "Jennifer Aniston Makes Surprise Appearance on ‘The Comeback’ Podcast to Quiz Valerie Cherish"
-},
 "68217a964551": {
 "first_seen": "2026-12-30T14:29:36+00:00",
 "id": "68217a964551",
@@ -10243,6 +10214,29 @@
 "Interview"
 ],
 "title": "Fortune Feimster Reveals She Had to Advocate for Mom to Stay Hospitalized for 9 Days"
+},
+"aee6f9325e0b": {
+"first_seen": "2026-12-31T00:44:35+00:00",
+"id": "aee6f9325e0b",
+"image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbillboard-marlboro-cigarettes-iconic-marlboro-153351950.jpg",
+"kind": "article",
+"link": "https://pagesix.com/2026/12/30/celebrity-news/marlboro-man-peter-walker-dead-at-99/",
+"outlet": "Page Six",
+"people": [],
+"published": "2026-12-31T00:42:44+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"Father Knows Best"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "The actor also appeared in \"Father Knows Best.\"",
+"tags": [
+"Death"
+],
+"title": "‘Marlboro Man’ legend Peter Walker dead at 99"
 },
 "af6420992f03": {
 "first_seen": "2026-12-24T11:09:12+00:00",
