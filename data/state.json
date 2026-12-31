@@ -95,7 +95,6 @@
 "46f08383bfcd": "2026-12-26T00:44:59+00:00",
 "477d133aa16b": "2026-12-27T14:01:34+00:00",
 "47e77db2d755": "2026-12-28T00:01:54+00:00",
-"485f65c7a067": "2026-12-24T02:05:58+00:00",
 "48e1bc57890f": "2026-12-29T19:08:20+00:00",
 "4986aa59bb20": "2026-12-30T23:36:23+00:00",
 "4a28c4b4f25c": "2026-12-31T01:16:48+00:00",
@@ -291,6 +290,7 @@
 "c3b4d871c122": "2026-12-29T18:55:24+00:00",
 "c5fade1b6ee2": "2026-12-28T21:51:44+00:00",
 "c89c618e9284": "2026-12-28T17:17:07+00:00",
+"c9141cb8c8c7": "2026-12-29T18:57:33+00:00",
 "c9f49bef7c87": "2026-12-25T14:19:46+00:00",
 "ca657e8984c7": "2026-12-24T18:05:09+00:00",
 "ca81fa1cc268": "2026-12-29T14:21:52+00:00",
@@ -930,7 +930,7 @@
 "time": "2026-12-30T17:32:09+00:00"
 }
 ],
-"gn_cursor": 36,
+"gn_cursor": 60,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1047,10 +1047,6 @@
 "tmdbperson:amanda seyfried": {
 "at": "2026-12-29T14:32:46+00:00",
 "u": "https://image.tmdb.org/t/p/w300/gPNOoCM0Wk2qzUMAonnFY6hI80a.jpg"
-},
-"tmdbperson:amy poehler": {
-"at": "2026-12-24T02:05:58+00:00",
-"u": "https://image.tmdb.org/t/p/w300/rwmvRonpluV6dCPiQissYrchvSD.jpg"
 },
 "tmdbperson:andy griffith": {
 "at": "2026-12-24T21:17:33+00:00",
@@ -5025,29 +5021,6 @@
 "Interview"
 ],
 "title": "Charlie Sheen recalls picking up a bad habit from Johnny Depp on the set of ‘Platoon’"
-},
-"485f65c7a067": {
-"first_seen": "2026-12-24T02:05:50+00:00",
-"id": "485f65c7a067",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1saUlGZVgtd2hhRG16RTJDWTlYSzZjaFgtSFdnVndzZk1qSnUxMy1KRnhpYnBNS3JYY3N1NUpXRUpYZ29wbkJOZjB4RU1Jb1dLRm1wQklKUHlfZElDelBCQU9INkI0WnlJclNWWkJZNks0aEp1clZXVnI0b01MUGs?oc=5",
-"outlet": "People.com",
-"people": [
-"Amy Poehler",
-"Tina Fey"
-],
-"published": "2026-12-24T02:00:00+00:00",
-"query": "site:people.com when:1h",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Tina Fey and Amy Poehler Convinced Us to Give Cool (Not Cheesy!) Prints a Try With These Sweaters"
 },
 "48e1bc57890f": {
 "first_seen": "2026-12-29T20:06:15+00:00",
@@ -11110,6 +11083,28 @@
 "Cancel/End"
 ],
 "title": "'XO, Kitty' Star Anna Cathcart Reacts to Netflix Series Cancellation"
+},
+"c9141cb8c8c7": {
+"first_seen": "2026-12-31T02:10:09+00:00",
+"id": "c9141cb8c8c7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcG03cmJPeWtUODZwbGdPRm84aVAwZnJWQzd4LTFkQnkzM2hpQXV4eFVFZ2ZRMXk3RVdDUmZLN0ZaS2pWNnl0T2s4NjFDQk5LVm5qYjRTWDVIQU5FU1ItdzNDQVYzQlg1dllvYXh4UnRkYVR2aTBMWXpBZk5yc3ZMQ2o2ZlFBUjE5UFJUT0JESG9CcUxES3VWbFM4MGlUYklJdmpxZWFwYk5nRUlqSVdJcUpOTnlQN0F1djJvag?oc=5",
+"outlet": "E! News",
+"people": [
+"Seth Rogen"
+],
+"published": "2026-12-30T20:36:33+00:00",
+"query": "site:eonline.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Seth Rogen’s Mom Feuds With Author Over Claim He’s “Thoroughly Unattractive”"
 },
 "c9f49bef7c87": {
 "first_seen": "2026-12-25T14:19:39+00:00",
