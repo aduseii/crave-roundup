@@ -69,6 +69,7 @@
 "355f69c0c546": "2026-12-29T04:15:34+00:00",
 "35feac0d3ed1": "2026-12-28T01:01:46+00:00",
 "3692672037e4": "2026-12-28T01:01:46+00:00",
+"36cb98dfba21": "2027-01-01T05:56:52+00:00",
 "3820a729bd00": "2026-12-28T17:17:07+00:00",
 "38455f0b8eb7": "2026-12-29T12:02:26+00:00",
 "3995e34dc0f6": "2026-12-26T14:02:04+00:00",
@@ -371,6 +372,7 @@
 "e60328a40b98": "2026-12-30T17:30:06+00:00",
 "e6ba8b651a25": "2026-12-29T15:28:51+00:00",
 "e7491dd4945d": "2026-12-31T17:34:41+00:00",
+"e87e4f4bc8b7": "2027-01-01T18:05:42+00:00",
 "eb5d4fdbfb5d": "2026-12-29T18:59:42+00:00",
 "eb634d100fce": "2026-12-29T14:02:29+00:00",
 "ec310e6d2a25": "2026-12-30T01:29:22+00:00",
@@ -970,7 +972,7 @@
 "time": "2027-01-01T17:31:08+00:00"
 }
 ],
-"gn_cursor": 80,
+"gn_cursor": 92,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1127,6 +1129,10 @@
 "tmdbperson:chevy chase": {
 "at": "2026-12-29T00:34:17+00:00",
 "u": "https://image.tmdb.org/t/p/w300/A1X2BvR8vEXvwXdJa5uYAYVCO2k.jpg"
+},
+"tmdbperson:christine baranski": {
+"at": "2027-01-01T18:05:42+00:00",
+"u": "https://image.tmdb.org/t/p/w300/q6Zi3BYlmoim1JXXMGgRVS5C87x.jpg"
 },
 "tmdbperson:cinthya carmona": {
 "at": "2026-12-27T06:31:21+00:00",
@@ -2103,7 +2109,7 @@
 "Hilary Duff"
 ],
 "published": "2027-01-01T17:54:32+00:00",
-"query": "site:people.com when:1h",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
 "query_relevant": true,
 "rehash": false,
 "relevant": true,
@@ -2518,28 +2524,6 @@
 "summary": "",
 "tags": [],
 "title": "‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’"
-},
-"105af6e4ccd2": {
-"first_seen": "2026-12-25T18:01:33+00:00",
-"id": "105af6e4ccd2",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVE3Y2FXMzE4QmRwNTMxTlhhNWVGbk5DUi03Rk5sSXl4QnpjZzhVbTVpb3EzNkNiQktaU3NCR3prSkJtTEtGYVR6R19DYlU2NU5ZZ0hOMVE0UlpPT01ldzMwZXYxVlNsbmFsQU5lNlhRbHBFQ0NXWEoyODg4eEE0VkxqaFRCa19pM0d3RkY4ZTJrbDMzQlVmYXN5NWJrLUd0bVgzRHdNSUhYNUNJVG4wRHRvMjUxUQ?oc=5",
-"outlet": "TVLine",
-"people": [
-"Ernest Borgnine"
-],
-"published": "2026-12-25T17:52:00+00:00",
-"query": "site:tvline.com when:6h",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Kids Recognized Ernest Borgnine From This Offbeat Cartoon Show"
 },
 "116af73558ca": {
 "first_seen": "2026-12-31T12:36:38+00:00",
@@ -3883,6 +3867,28 @@
 "summary": "",
 "tags": [],
 "title": "‘King of Queens’ writer slams sitcom as a ‘nightmare,’ names beloved A-lister she ‘did not get along with’"
+},
+"36cb98dfba21": {
+"first_seen": "2027-01-01T18:05:36+00:00",
+"id": "36cb98dfba21",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZWI1cEdUUVNCOVNtLVo4Zy1BcHhaVGVpOXBNVl90bFJiaFA3MFV2Vnk2Q1ZSWUwzT0ZjSU5mTy1HZllFVFhFSVN6WEpwWDUzdFY3Sjh0UUs2cTYwanFvM2lNeWVwd2ZseEJXTVFtUzNfZUtrWnhmczJLVmxKaXc0MEl2TG5sQUNTbF9hVGRPYThubnVXTG1ORQ?oc=5",
+"outlet": "Entertainment Weekly",
+"people": [
+"Dave Chappelle"
+],
+"published": "2027-01-01T18:00:27+00:00",
+"query": "site:ew.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [],
+"title": "Dave Chappelle faces backlash for homophobic joke calling Andy Cohen a ‘wife’ on New Year’s Eve Live"
 },
 "3820a729bd00": {
 "first_seen": "2026-12-29T16:53:37+00:00",
@@ -12080,6 +12086,31 @@
 "summary": "\"Will & Grace\" star Eric McCormack's ex-wife Janet Holden scored a hefty lump sum from the actor's retirement account, TMZ has learned. Per court docs, Janet will receive a cut of Eric's account as part of their divorce settlement. The…",
 "tags": [],
 "title": "'Will & Grace' Star Eric McCormack's Ex-Wife Scores 6-Figure Sum From His Retirement Account"
+},
+"e87e4f4bc8b7": {
+"first_seen": "2027-01-01T18:05:36+00:00",
+"id": "e87e4f4bc8b7",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkZPaHgta1lrMEpKVk9iR3Y1Uktxb0dXT283RFRZaWoyejhWdjNwakVPUDhRT3lPSUFtWXNreExXQ21TVzNldlBVLWJRUTh0ZTJQV1piWDRmMy1BSFZBd0g1QzB4NnhPOGRYUGtSUUxoTFZ6NUFMcTlnMHhnOE1OUGxnTzB2SVI5clV2S0ozU2JNTld6eEVsWm1CVXFudFVOa3FCWDMwUFcwT3c5QnkxZmJySml2eVJ1?oc=5",
+"outlet": "People.com",
+"people": [
+"Christine Baranski",
+"Cynthia Nixon"
+],
+"published": "2027-01-01T18:00:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Cynthia Nixon Reveals What’s Changed in Her Friendship with Christine Baranski 42 Years After They Met"
 },
 "e93ef6297647": {
 "first_seen": "2026-12-28T18:00:22+00:00",
