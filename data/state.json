@@ -41,6 +41,7 @@
 "1ee4b3f88dda": "2026-12-30T09:33:52+00:00",
 "1fa22748a97b": "2026-12-30T20:01:49+00:00",
 "1fb3ec808baf": "2026-12-29T18:57:33+00:00",
+"1ff6791bef77": "2027-01-01T09:32:38+00:00",
 "2174919419d1": "2026-12-29T21:52:08+00:00",
 "219184b3995f": "2026-12-28T21:10:53+00:00",
 "221d8e919ed8": "2026-12-30T21:51:35+00:00",
@@ -291,7 +292,6 @@
 "b23ee6e8457a": "2026-12-29T18:57:33+00:00",
 "b2b0186a8726": "2026-12-25T14:55:59+00:00",
 "b34eea626851": "2026-12-28T17:17:07+00:00",
-"b40926d83055": "2026-12-25T09:36:08+00:00",
 "b49c8f108d5a": "2026-12-31T22:02:21+00:00",
 "b4e5b06cfa53": "2026-12-29T00:34:17+00:00",
 "b9eb7f642b27": "2026-12-29T18:57:33+00:00",
@@ -957,7 +957,7 @@
 "time": "2027-01-01T06:31:01+00:00"
 }
 ],
-"gn_cursor": 96,
+"gn_cursor": 108,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1602,10 +1602,6 @@
 "tmdbtv:eyes down": {
 "at": "2026-12-27T06:31:21+00:00",
 "u": "https://image.tmdb.org/t/p/w500/zqpgtbHA6GGL2XJOjeYZG7ajnZn.jpg"
-},
-"tmdbtv:fleabag": {
-"at": "2026-12-25T09:36:08+00:00",
-"u": "https://image.tmdb.org/t/p/w780/hXdQ4MWsEOX6qg6VydKrLb3YJ4g.jpg"
 },
 "tmdbtv:for the love of ada": {
 "at": "2026-12-26T06:31:01+00:00",
@@ -3091,6 +3087,27 @@
 "summary": "The author called the comedian \"thoroughly unattractive\" in a shocking post on X Monday.",
 "tags": [],
 "title": "Seth Rogen’s mom, 71, leaps to the actor’s defense after Joyce Carol Oates’ burn with savage response"
+},
+"1ff6791bef77": {
+"first_seen": "2027-01-01T09:36:48+00:00",
+"id": "1ff6791bef77",
+"image": "https://www.tvline.com/img/gallery/quote-of-the-day-by-michael-j-fox-i-was-dumpster-diving-because-i-knew/l-intro-1797429373.jpg",
+"kind": "article",
+"link": "https://www.tvline.com/2347791/quote-of-the-day-michael-j-fox-life-before-fame/",
+"outlet": "TVLine",
+"people": [
+"Michael J. Fox"
+],
+"published": "2027-01-01T09:25:00+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Back to the Future actor Michael J. Fox shares what his life was like before he became famous, reflecting on what has changed over the decades.",
+"tags": [],
+"title": "Quote Of The Day By Michael J. Fox: 'I Was Dumpster Diving Because I Knew...'"
 },
 "2011f1ae1976": {
 "first_seen": "2026-12-25T17:25:11+00:00",
@@ -10167,28 +10184,6 @@
 "Cancel/End"
 ],
 "title": "Anna Cathcart and More ‘XO, Kitty’ Stars Break Their Silence After Show’s Shocking Cancellation"
-},
-"b40926d83055": {
-"first_seen": "2026-12-25T09:35:55+00:00",
-"id": "b40926d83055",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzYtcVBIR3ctc1NBSjUwNHNhYmxVZER1RmdPdzRSenREOHdzQkxBbEc3RjU0elItTTNmdWJqeVNqNkFEVDlkVU1WWHRSVERHN2R1RTdKUXJ3VDFuLXhjbXZIOHpoVXdwM0RuaUlDU2pLVDBOSXE2OW5hY1NCcUNSeEk2WXc4Y1M3UFlRQk9BMGVrWDQtWFE?oc=5",
-"outlet": "People.com",
-"people": [],
-"published": "2026-12-25T09:30:00+00:00",
-"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [
-"Fleabag"
-],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Priest in Wales Goes Viral as Real-Life ‘Hot Priest’ from ‘Fleabag’"
 },
 "b49c8f108d5a": {
 "first_seen": "2026-12-31T22:06:30+00:00",
