@@ -946,7 +946,7 @@
 "time": "2026-12-31T17:30:03+00:00"
 }
 ],
-"gn_cursor": 43,
+"gn_cursor": 67,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1043,6 +1043,10 @@
 "og:https://www.tmz.com/2026/12/31/eric-mccormack-ex-wife-receives-massive-sum-from-his-retirement/": {
 "at": "2026-12-31T17:34:41+00:00",
 "u": "https://imagez.tmz.com/image/a0/16by9/2026/12/31/a083754396094572b6560b51a1487df3_xl.jpg"
+},
+"og:https://www.tmz.com/2026/12/31/tyrese-gibson-talks-filming-with-james-franco/": {
+"at": "2027-01-01T00:55:42+00:00",
+"u": "https://imagez.tmz.com/image/8e/16by9/2027/01/01/8ed5f0fde19b494dbdce57d4673b1ee7_xl.jpg"
 },
 "tmdbperson:adam korson": {
 "at": "2026-12-28T06:31:46+00:00",
@@ -1823,6 +1827,10 @@
 "tmdbtv:the spa": {
 "at": "2026-12-27T06:31:21+00:00",
 "u": "https://image.tmdb.org/t/p/w780/j7KnlbwQgxqtKJrH9AUC0fe2XPt.jpg"
+},
+"tmdbtv:the wonder years": {
+"at": "2027-01-01T00:55:42+00:00",
+"u": "https://image.tmdb.org/t/p/w780/XuJi5lKkYLCFpJprfSUZveRof7.jpg"
 },
 "tmdbtv:to the manor born": {
 "at": "2026-12-25T07:07:55+00:00",
@@ -6707,6 +6715,29 @@
 ],
 "title": "Marlo Thomas says staying in home she shared with Phil Donahue was too painful after his death: ‘It just got too sad’"
 },
+"72470ee6df43": {
+"first_seen": "2027-01-01T00:55:35+00:00",
+"id": "72470ee6df43",
+"image": "",
+"kind": "article",
+"link": "https://www.tmz.com/2026/12/31/tyrese-gibson-talks-filming-with-james-franco/",
+"outlet": "TMZ",
+"people": [
+"Jason Lee"
+],
+"published": "2027-01-01T00:52:16+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "direct",
+"strong": false,
+"summary": "Tyrese Gibson won't fast or furiously accept another offer to work with James Franco ... admitting shooting \"Annapolis\" with the star wasn't a good time. The actor discussed the difficult time again during an interview on \"The Jason Lee Show\" ...…",
+"tags": [
+"Interview"
+],
+"title": "Tyrese Gibson Says Working With James Franco Was 'Horrible'"
+},
 "73d466207f83": {
 "first_seen": "2026-12-28T17:17:00+00:00",
 "id": "73d466207f83",
@@ -10239,28 +10270,6 @@
 "tags": [],
 "title": "Seth Rogen’s Mom Feuds With Author Over Claim He’s “Thoroughly Unattractive”"
 },
-"ba22c1d38d8b": {
-"first_seen": "2026-12-25T00:53:24+00:00",
-"id": "ba22c1d38d8b",
-"kind": "article",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc1B6NUVrOENmOTZKNWItemVtYWw4WXUyUW40dUtEQU9rbTd1WllSU21kd3BIcTNaeXdrREtmaU5lZGZ2NWFUVlhDOW1qYm5yNWRpNU83UlVNc01QVmw5Qk5BVmNJeDdNMFFqcXNqTkFDcFdkRXlPdlowZlhaSEV3cTdmUWZwNVlUZE14Y3Nja3hZVHhaeHdjM01R?oc=5",
-"outlet": "Entertainment Weekly",
-"people": [
-"Brooke Shields"
-],
-"published": "2026-12-25T00:49:34+00:00",
-"query": "site:ew.com when:6h",
-"query_relevant": true,
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "gnews",
-"strong": true,
-"summary": "",
-"tags": [],
-"title": "Brooke Shields shares Christmas photo without husband Chris Henchy following his DWI arrest"
-},
 "ba6edb971fc6": {
 "first_seen": "2026-12-26T23:15:50+00:00",
 "id": "ba6edb971fc6",
@@ -10662,27 +10671,6 @@
 "summary": "",
 "tags": [],
 "title": "Ike Barinholtz details playing ‘bully’ Elon Musk ‘behind closed doors’ in Artificial : ‘He’s an alpha’"
-},
-"c6d34301a578": {
-"first_seen": "2026-12-25T00:51:17+00:00",
-"id": "c6d34301a578",
-"image": "https://ew.com/thmb/nvbRMn0f0E35unwcHBk-7wzcxfE=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Brooke-Shields-Shares-Christmas-Eve-Photos-with-Daughters-122426-0da128f5f2e44b79a52489e75f73561a.jpg",
-"kind": "article",
-"link": "https://ew.com/brooke-shields-shares-christmas-photo-without-husband-after-dwi-arrest-12414016",
-"outlet": "Entertainment Weekly",
-"people": [
-"Brooke Shields"
-],
-"published": "2026-12-25T00:49:34+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Henchy was arrested earlier this month on suspicion of misdemeanor DWI in Southampton Village, N.Y.",
-"tags": [],
-"title": "Brooke Shields shares Christmas photo without husband Chris Henchy following his DWI arrest"
 },
 "c7de7b6abf73": {
 "first_seen": "2026-12-25T14:34:37+00:00",
