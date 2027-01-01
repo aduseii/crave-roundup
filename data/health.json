@@ -5,7 +5,7 @@
   "ok": true,
   "count": 10,
   "resolved": "Page Six",
-  "fetch_seconds": 0.2
+  "fetch_seconds": 0.21
  },
  {
   "type": "feed",
@@ -13,7 +13,7 @@
   "ok": true,
   "count": 20,
   "resolved": "TMZ.com",
-  "fetch_seconds": 0.11
+  "fetch_seconds": 0.18
  },
  {
   "type": "feed",
@@ -21,7 +21,7 @@
   "ok": true,
   "count": 20,
   "resolved": "Us",
-  "fetch_seconds": 0.18
+  "fetch_seconds": 0.22
  },
  {
   "type": "feed",
@@ -29,7 +29,7 @@
   "ok": true,
   "count": 30,
   "resolved": "E! Online (US) - Top Stories",
-  "fetch_seconds": 0.48
+  "fetch_seconds": 0.43
  },
  {
   "type": "feed",
@@ -45,7 +45,7 @@
   "ok": true,
   "count": 12,
   "resolved": "Deadline",
-  "fetch_seconds": 0.09
+  "fetch_seconds": 0.1
  },
  {
   "type": "feed",
@@ -69,14 +69,14 @@
   "ok": true,
   "count": 20,
   "resolved": "TVLine - All TV. No Interference. TV News & Spoilers by TVLine",
-  "fetch_seconds": 0.3
+  "fetch_seconds": 0.35
  },
  {
   "type": "search",
   "name": "site:people.com when:1h",
   "ok": false,
   "count": 0,
-  "error": "FetchError: HTTP 429"
+  "error": "FetchError: no stories in feed"
  },
  {
   "type": "search",
@@ -89,14 +89,14 @@
   "type": "search",
   "name": "site:pagesix.com when:6h",
   "ok": true,
-  "count": 8,
+  "count": 7,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:tmz.com when:6h",
   "ok": true,
-  "count": 17,
+  "count": 16,
   "resolved": ""
  },
  {
@@ -117,7 +117,7 @@
   "type": "search",
   "name": "site:ew.com when:6h",
   "ok": true,
-  "count": 4,
+  "count": 5,
   "resolved": ""
  },
  {
@@ -131,14 +131,14 @@
   "type": "search",
   "name": "site:variety.com when:6h",
   "ok": true,
-  "count": 14,
+  "count": 17,
   "resolved": ""
  },
  {
   "type": "search",
   "name": "site:hollywoodreporter.com when:6h",
   "ok": true,
-  "count": 10,
+  "count": 8,
   "resolved": ""
  },
  {
@@ -147,47 +147,5 @@
   "ok": true,
   "count": 4,
   "resolved": ""
- },
- {
-  "type": "wikidata",
-  "name": "birthdays",
-  "ok": true,
-  "count": 15
- },
- {
-  "type": "wikidata",
-  "name": "deaths",
-  "ok": true,
-  "count": 6
- },
- {
-  "type": "wikidata",
-  "name": "premieres",
-  "ok": true,
-  "count": 5
- },
- {
-  "type": "wikidata",
-  "name": "finales",
-  "ok": true,
-  "count": 3
- },
- {
-  "type": "local",
-  "name": "family birthdays",
-  "ok": true,
-  "count": 19
- },
- {
-  "type": "wikidata",
-  "name": "public adult family birthdays",
-  "ok": true,
-  "count": 0
- },
- {
-  "type": "tmdb",
-  "name": "upcoming premieres",
-  "ok": true,
-  "count": 25
  }
 ]
