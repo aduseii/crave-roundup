@@ -163,6 +163,7 @@
 "6f4d92700d9a": "2026-12-27T23:06:29+00:00",
 "6fa56066edc9": "2026-12-29T18:55:24+00:00",
 "6fcdc9dea61e": "2026-12-30T19:02:09+00:00",
+"72bcde251927": "2027-01-01T02:06:28+00:00",
 "73d466207f83": "2026-12-28T17:17:10+00:00",
 "73da4052be9e": "2026-12-29T18:02:04+00:00",
 "745e92089225": "2026-12-31T16:42:28+00:00",
@@ -213,6 +214,7 @@
 "8e0fedd686a1": "2027-01-01T00:57:51+00:00",
 "8ea91df06f23": "2026-12-27T20:05:09+00:00",
 "8ed24a52da4b": "2026-12-31T14:08:42+00:00",
+"8f946b198fc3": "2027-01-01T02:06:28+00:00",
 "8f9c703002e5": "2026-12-28T17:17:07+00:00",
 "90bdf03f93f6": "2026-12-27T19:20:32+00:00",
 "921eee2de639": "2026-12-28T17:17:11+00:00",
@@ -944,7 +946,7 @@
 "time": "2026-12-31T17:30:03+00:00"
 }
 ],
-"gn_cursor": 41,
+"gn_cursor": 47,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1037,6 +1039,10 @@
 "og:https://www.tmz.com/2026/12/31/eric-mccormack-ex-wife-receives-massive-sum-from-his-retirement/": {
 "at": "2026-12-31T17:34:41+00:00",
 "u": "https://imagez.tmz.com/image/a0/16by9/2026/12/31/a083754396094572b6560b51a1487df3_xl.jpg"
+},
+"og:https://www.tmz.com/2026/12/31/jameela-jamil-reveals-she-was-bedridden-for-months/": {
+"at": "2027-01-01T02:06:28+00:00",
+"u": "https://imagez.tmz.com/image/d7/16by9/2027/01/01/d711164948de4739b7825e5fb47b0809_xl.jpg"
 },
 "og:https://www.tmz.com/2026/12/31/tyrese-gibson-talks-filming-with-james-franco/": {
 "at": "2027-01-01T00:55:42+00:00",
@@ -6712,6 +6718,31 @@
 ],
 "title": "Tyrese Gibson Says Working With James Franco Was 'Horrible'"
 },
+"72bcde251927": {
+"first_seen": "2027-01-01T02:06:21+00:00",
+"id": "72bcde251927",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUFV5WUMxZUVDQ1pFY1JuZGJJYkJ4cE1nRHlSWVM0YjdSX1h0QmFHZ0JPNFFBSDhDcnQybEl1WmowVzM0NWVnZVpCMWVjaGxmRXk5MUppZmM2c0RsME5fTnJqai1hV0FSdk5DeHh3cDRGcHNvV1RSaXI5cXJHU2RyR3FhZnBHdXJKUGc?oc=5",
+"outlet": "TMZ",
+"people": [
+"Jameela Jamil"
+],
+"published": "2027-01-01T02:01:23+00:00",
+"query": "site:tmz.com when:6h",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Death",
+"Interview"
+],
+"title": "Jameela Jamil Says She Nearly Died From Illness That Landed Her in Bed For 8 Months"
+},
 "73d466207f83": {
 "first_seen": "2026-12-28T17:17:00+00:00",
 "id": "73d466207f83",
@@ -8140,6 +8171,33 @@
 "tags": [],
 "title": "‘The Brady Bunch Movie’ Star Jennifer Elise Cox Teases ‘Jan First’ New Year’s Cameo"
 },
+"8f946b198fc3": {
+"first_seen": "2027-01-01T02:06:21+00:00",
+"id": "8f946b198fc3",
+"ig_mention": true,
+"image": "",
+"kind": "article",
+"link": "https://www.tmz.com/2026/12/31/jameela-jamil-reveals-she-was-bedridden-for-months/",
+"outlet": "TMZ",
+"people": [
+"Jameela Jamil"
+],
+"published": "2027-01-01T02:01:23+00:00",
+"rehash": false,
+"relevant": true,
+"shows": [
+"The Good Place"
+],
+"sitcom": false,
+"source_type": "direct",
+"strong": true,
+"summary": "Jameela Jamil says she nearly died from an illness that completely derailed her 2026 ... and she's not sure 2027 is going to be better. \"The Good Place\" actress announced the news in her end-of-year Instagram post ... which included photos of her…",
+"tags": [
+"Death",
+"Interview"
+],
+"title": "Jameela Jamil Says She Nearly Died From Illness That Landed Her in Bed For 8 Months"
+},
 "8f9c703002e5": {
 "first_seen": "2026-12-29T16:51:26+00:00",
 "id": "8f9c703002e5",
@@ -8579,27 +8637,6 @@
 "summary": "",
 "tags": [],
 "title": "Ron Howard Documents a ‘Close Encounter’ with a Predator During His New England Walkabout"
-},
-"9687b77c9042": {
-"first_seen": "2026-12-25T02:06:15+00:00",
-"id": "9687b77c9042",
-"image": "",
-"kind": "article",
-"link": "https://www.tmz.com/2026/12/24/jennifer-aniston-boyfriend-jim-curtis-shares-christmas-plans/",
-"outlet": "TMZ",
-"people": [
-"Jennifer Aniston"
-],
-"published": "2026-12-25T02:04:05+00:00",
-"rehash": false,
-"relevant": true,
-"shows": [],
-"sitcom": false,
-"source_type": "direct",
-"strong": true,
-"summary": "Jennifer Aniston’s boyfriend Jim Curtis is giving us a little peek at his Christmas plans ... but he’s keeping quiet when it comes to his famous girlfriend. We caught up with Jim out in Los Angeles and asked how he’d be spending the holiday…",
-"tags": [],
-"title": "Jennifer Aniston’s Boyfriend Jim Curtis Shares Christmas Plans, Dodges Question About Her"
 },
 "972f6ae6a6af": {
 "first_seen": "2026-12-25T11:55:42+00:00",
