@@ -403,6 +403,7 @@
 "f4f51846ed4a": "2026-12-27T15:01:38+00:00",
 "f506b552bb5b": "2026-12-30T17:30:06+00:00",
 "f548b69e8c20": "2026-12-28T19:34:47+00:00",
+"f582fd20f332": "2027-01-01T22:10:53+00:00",
 "f5a60d958488": "2026-12-28T21:10:53+00:00",
 "f69bc9382af8": "2026-12-27T08:48:20+00:00",
 "f6e7a19ad09c": "2026-12-30T17:30:06+00:00",
@@ -977,7 +978,7 @@
 "time": "2027-01-01T17:31:08+00:00"
 }
 ],
-"gn_cursor": 98,
+"gn_cursor": 19,
 "images": {
 "og:https://www.hollywoodreporter.com/tv/tv-news/barry-cutler-dead-days-of-our-lives-parrot-man-1236786702/": {
 "at": "2026-12-29T17:04:26+00:00",
@@ -1434,6 +1435,10 @@
 "tmdbperson:pippa duffy": {
 "at": "2026-12-28T06:31:46+00:00",
 "u": "https://image.tmdb.org/t/p/w300/uzsxZMJs7iV1K73kX8LhJVktzwf.jpg"
+},
+"tmdbperson:reba mcentire": {
+"at": "2027-01-01T22:10:53+00:00",
+"u": "https://image.tmdb.org/t/p/w300/q4T5XDHzVepqQi4NoqI9GKJcD3s.jpg"
 },
 "tmdbperson:rebel wilson": {
 "at": "2026-12-25T23:47:12+00:00",
@@ -2039,7 +2044,7 @@
 "people": [
 "Zach Cregger"
 ],
-"published": "2026-12-31T07:32:47+00:00",
+"published": "2027-01-01T18:33:47+00:00",
 "query": "site:hollywoodreporter.com when:6h",
 "query_relevant": true,
 "rehash": false,
@@ -12649,6 +12654,31 @@
 "summary": "",
 "tags": [],
 "title": "Rebecca Romijn Shares Unseen Photos of Her, Jerry O’Connell’s Twins on 18th Birthday"
+},
+"f582fd20f332": {
+"first_seen": "2027-01-01T22:10:46+00:00",
+"id": "f582fd20f332",
+"kind": "article",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUJJSGpoTVFraks2Q2lvY1h5dGdQREJmVkNkNXBJLTZSZkY5TXlXamhjWV9ybk85X01jaE1hakhqRlgyNGxvTE1kNlIwUDlPbFBfTHJVLXl3Sno1cEJmSUwybXpDVTFneEJKdHRZVi1oMnpCUU1uLWJkSjFyeHJXT2NLZG9kNjVFV3M2M0dVSUpWNTVtTjFIU21DekY?oc=5",
+"outlet": "People.com",
+"people": [
+"Reba McEntire",
+"Rex Linn"
+],
+"published": "2027-01-01T22:05:00+00:00",
+"query": "site:people.com (sitcom OR comedy OR \"TV show\" OR costar) when:1d",
+"query_relevant": true,
+"rehash": false,
+"relevant": true,
+"shows": [],
+"sitcom": false,
+"source_type": "gnews",
+"strong": true,
+"summary": "",
+"tags": [
+"Interview"
+],
+"title": "Rex Linn Says He and Fiancée Reba McEntire Hope to Marry ‘Next Spring’"
 },
 "f5a60d958488": {
 "first_seen": "2026-12-29T09:58:13+00:00",
